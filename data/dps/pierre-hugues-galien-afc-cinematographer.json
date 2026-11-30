@@ -16,7 +16,10 @@
     "img": "img/pierre-hugues-galien-afc-cinematographer.webp",
     "og": "img/pierre-hugues-galien-afc-cinematographer-og-1796054591184.jpg",
     "color": true,
-    "ogColor": true
+    "ogColor": true,
+    "bioEn": [
+      "Pierre-Hugues is a French cinematographer based in Paris."
+    ]
   },
   "categories": [
     "FEATURED",
