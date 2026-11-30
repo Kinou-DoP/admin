@@ -13,7 +13,12 @@
       "title": "La Troisième Guerre"
     },
     "8284": {
-      "title": "Noura Rêve"
+      "title": "Noura Rêve",
+      "info": {
+        "starring": "Hend Sabri, Lotfi Abdelli, Hakim Boumsaoudi",
+        "camera": "Alexa Mini",
+        "lenses": "Zeiss Ultra Prime"
+      }
     },
     "8307": {
       "title": "Tombé du ciel"
@@ -55,7 +60,27 @@
       "title": "L’île au trésor"
     },
     "8330": {
-      "title": "Dirty Difficult Dangerous"
+      "title": "Dirty Difficult Dangerous",
+      "extras": [
+        {
+          "title": "Dirty Difficult Dangerous - stills",
+          "stills": [
+            "https://images.slatecdn.net/FnzyT1MKwJsb7ak4UXzRBZp9VZASXlouQ7QIb8mN5QU/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy9i/NDFjZGIxOC0yOWY4/LTRkNmItOWY1MS01/NzJlODBmODYyMWUv/MXVudGl0bGVkLTEu/MjQyLjIuanBn.webp",
+            "https://images.slatecdn.net/vAc1gACAlm2I0coWKnwXHO7GVhxwd8fqabymHLENSYs/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy9h/NjY4ZmM5MC0wZTY4/LTQwMmItOGQ2Ny01/MzVlMWE2ODY1OTkv/MnVudGl0bGVkLTEu/NjQuMS5qcGc.webp",
+            "https://images.slatecdn.net/1lKfnR5Q0l4qViB_LtuNV4-2VZBjTFDRm3FYzW_L4o0/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy9l/MjY2MTU4Mi1iNDUw/LTQwMGUtOGM1MS0w/YTBlN2UzMDIzMzQv/M3VudGl0bGVkLTEu/My4zLmpwZw.webp",
+            "https://images.slatecdn.net/_mPXXFEfHEQpyCwgaFBdwNd98S-Y4l_n5aMqMF7uXo8/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy85/NmVkMWY1Mi1hZTQ5/LTQyNGUtYjk5MS1k/NTI5Yzk2MzkyNjYv/NHVudGl0bGVkLTEu/MzguMy5qcGc.webp",
+            "https://images.slatecdn.net/ZpvOYeG9xd7mBk-pKqfkXeYIT2kH0J417VqtTuIOOaM/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy9k/Nzk1OTgyNS00Y2U1/LTRjZjItYjQ2OS0y/ZjBiNTdhZWIyNDEv/NXVudGl0bGVkLTEu/MTg0LjEuanBn.webp",
+            "https://images.slatecdn.net/sgggLvZEP685_TjFljecs4V8AlYpnls5UjXCAy6mrqw/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy84/Y2Q0YzcwYS01ZDgx/LTRhOWEtOTIxNi0y/MTVmZTQ0OGQxZWEv/NnVudGl0bGVkLTEu/MjE1LjIuanBn.webp",
+            "https://images.slatecdn.net/rSC9PKCN8k4_oAvQbH6S0w018sNjQn51iFtZqHgiXGg/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy84/MTY0Y2FiYi1jYTNi/LTQ5YTAtYmIyYS1i/NTEwODFhOTQ0Y2Uv/N3VudGl0bGVkLTEu/MjI1LjEuanBn.webp",
+            "https://images.slatecdn.net/umtkcjlvKQDtfXHIFyIzxEYuG6nXqdET4-iAYqiHHIo/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy83/NmRlYTMwNi00NjA3/LTQ2MzEtYjFjMS0z/NTA5MDkyM2I0OWIv/OHVudGl0bGVkLTEu/MzU2LjMuanBn.webp",
+            "https://images.slatecdn.net/iXw8FBNF51sHPHg-4wXxn8cUcquUbmy_xkJrszm2mnk/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy9i/ZjBmMTcyNS0yNmU4/LTQzNTYtYWI5OC0z/NTI2MDE2NDAyM2Uv/OXVudGl0bGVkLTEu/OTcuMi5qcGc.webp",
+            "https://images.slatecdn.net/OAXKKJeUk6Mq4Wzl4fE3LTPJRaLdRYNH_yWXToq2U5c/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy9l/YTJjYjUxNi05YTM3/LTQzMTctYjE1OC02/ZDY3MDBjM2NlNWYv/MTB1bnRpdGxlZC0x/Ljk4LjIuanBn.webp",
+            "https://images.slatecdn.net/ltgUfmpbzqZOcWOhZsIjRNlHhQSj_gApSR7soHrgp9E/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy85/MGYzMzc4Zi0wNTI0/LTQ1Y2UtODA2ZS0x/ZmY1NTc5MmE2MTIv/MTF1bnRpdGxlZC0x/LjIzNy4xLmpwZw.webp",
+            "https://images.slatecdn.net/XR9yqY1dyT2emmrKRBzwQ2pixkcnx25XgEGw9Z3-kMY/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy9l/YjE2MTZmZi01ODA0/LTRiNGUtODUyMC1i/ZDMzYmMwNGExN2Qv/MTJ1bnRpdGxlZC0x/LjM0MC4xLmpwZw.webp"
+          ],
+          "key": "s8310"
+        }
+      ]
     },
     "8331": {
       "title": "Vent du Nord"
