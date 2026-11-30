@@ -5,13 +5,18 @@
       "kind": "film",
       "key": "depot/s8xheqg3dq6nivt7t7qy/biotherm_-_life_plankton_-director-s_cut_damien_krisl-1080p-.mp4",
       "web": true,
-      "progress": {
-        "step": "web",
-        "pct": 76
+      "answer": {
+        "full": "https://d3toxii6rvamjf.cloudfront.net/nous/mx361mbs3rm84m/web.mp4",
+        "ws": 44666474,
+        "dur": 52.245,
+        "w": 1920,
+        "h": 1080,
+        "os": 36681505
       }
     }
   ],
   "at": "2026-11-30T11:09:39.016Z",
   "by": "John",
-  "startedAt": "2026-11-30T11:10:23.157Z"
+  "startedAt": "2026-11-30T11:10:23.157Z",
+  "doneAt": "2026-11-30T11:11:57.335Z"
 }
