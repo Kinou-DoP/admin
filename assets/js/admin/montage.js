@@ -62,37 +62,29 @@ function montageWin(films, opt) {
   }
   // Recadrage d'un bloc (b.c) : { bw, ox, oy } = partie gardée, en fractions de l'image entière (null = pas de recadrage).
   function cropOf(b) { return b && b.c && b.c.z > 1 ? { bw: 1 / b.c.z, ox: (1 - 1 / b.c.z) * b.c.x / 100, oy: (1 - 1 / b.c.z) * b.c.y / 100 } : null; }
-  var ckKey = "", shownT = -1;
-  // Règle stricte (Gus 30/11 : le cadrage de l'ancien bloc « glitchait » un instant) : le recadrage appliqué est TOUJOURS celui du bloc auquel appartient l'image réellement affichée
-  // (rappel image par image du navigateur : temps exact de l'image montrée), jamais celui du bloc « en cours » qui change un peu avant ou après l'image.
-  function viewBlock() {
-    if (mode !== "seq") return null;
-    var c = blocks[cur], e = FR * .45, inB = function (b) { return b && loaded === b.f.full && shownT >= b.s - e && shownT <= b.s + b.d - e; };
-    if (shownT < 0 || inB(c)) return c;
-    for (var k = 0; k < blocks.length; k++) if (inB(blocks[k])) return blocks[k];
-    return c;
+  var shownT = -1, shownB = null, lastMode = "src";
+  // Lecture du montage : l'image est dessinée sur un canvas, image par image, avec le recadrage DE SON bloc (Gus 30/11 : jamais d'image mal cadrée ni d'image de trop).
+  // Le navigateur donne le temps exact de chaque image présentée (rappel image par image) : si elle appartient au bloc en cours, on la dessine (cadrage compris, dans le même geste) ;
+  // sinon (image d'un autre plan, image après la fin du bloc, saut en cours) on ne dessine RIEN : l'image précédente reste, figée. La vidéo elle-même est cachée dans ce mode.
+  var frz = el("canvas", { class: "hfreeze", hidden: true });
+  function inBlock(b, t) { var e = FR * .45; return !!b && loaded === b.f.full && t >= b.s - e && t <= b.s + b.d - e; }
+  function viewBlock() { return mode === "seq" ? (shownB || blocks[cur]) : null; } // bloc dont l'image est à l'écran (écran de téléphone)
+  function paintFrame(t) {
+    if (mode !== "seq" || !vid.videoWidth) return;
+    var b = blocks[cur]; if (!inBlock(b, t)) return;
+    var dpr = window.devicePixelRatio || 1, W = Math.round(vid.clientWidth * dpr), H = Math.round(vid.clientHeight * dpr); if (!W || !H) return;
+    if (frz.width !== W || frz.height !== H) { frz.width = W; frz.height = H; }
+    var cb = cropOf(b) || { bw: 1, ox: 0, oy: 0 }, vw = vid.videoWidth, vh = vid.videoHeight, f = cb.bw / zm; // partie de l'image entière qui remplit l'écran : recadrage du bloc, puis zoom global
+    var sx = cb.ox + cb.bw * zpos[0] * (1 - 1 / zm), sy = cb.oy + cb.bw * zpos[1] * (1 - 1 / zm), pw = f * vw, ph = f * vh, r = Math.min(W / pw, H / ph), dw = pw * r, dh = ph * r, cx = frz.getContext("2d");
+    cx.fillStyle = "#000"; cx.fillRect(0, 0, W, H);
+    try { cx.drawImage(vid, sx * vw, sy * vh, pw, ph, (W - dw) / 2, (H - dh) / 2, dw, dh); } catch (e) { return; }
+    shownB = b; frz.hidden = false; vid.style.opacity = "0";
   }
-  // Image figée (Gus 30/11 : « jamais une mauvaise image, plutôt une image figée ») : quand le cadrage doit changer (changement de bloc, saut sur la règle), la dernière image
-  // affichée reste figée sur une copie (canvas) avec SON cadrage, jusqu'à ce que la première image du nouveau bloc soit présentée ET recadrée.
-  var frz = el("canvas", { class: "hfreeze", hidden: true }), frozen = null, frzT = 0;
-  function ckOf(b) { return b && b.c && b.c.z > 1 ? [b.c.z, b.c.x, b.c.y].join() : ""; }
-  function freezeFor(tb) { // tb = bloc qui va s'afficher
-    if (!tb || !vid.videoWidth || ckOf(tb) === ckKey) return;
-    var W = vid.clientWidth, H = vid.clientHeight, vw = vid.videoWidth, vh = vid.videoHeight, r = Math.min(W / vw, H / vh);
-    frz.width = W; frz.height = H; var cx = frz.getContext("2d"); cx.fillStyle = "#000"; cx.fillRect(0, 0, W, H);
-    try { cx.drawImage(vid, (W - vw * r) / 2, (H - vh * r) / 2, vw * r, vh * r); } catch (e) { return; }
-    frz.style.transformOrigin = vid.style.transformOrigin; frz.style.transform = vid.style.transform; frz.hidden = false; frozen = tb;
-    clearTimeout(frzT); frzT = setTimeout(unfreeze, 700); // filet : si l'image attendue n'arrive pas
-  }
-  function unfreeze() { clearTimeout(frzT); frozen = null; frz.hidden = true; }
-  function cropKey() { var b = viewBlock(); return b && b.c && b.c.z > 1 ? [b.c.z, b.c.x, b.c.y].join() : ""; }
-  if (vid.requestVideoFrameCallback) (function vf() { vid.requestVideoFrameCallback(function (now, m) { shownT = m.mediaTime; if (cropKey() !== ckKey) applyZoom(); if (frozen && viewBlock() === frozen && ckKey === ckOf(frozen)) unfreeze(); vf(); }); })();
-  function applyZoom() {
-    var vb = viewBlock(), cb = vb && vb.c && vb.c.z > 1 ? vb.c : null; ckKey = cb ? [cb.z, cb.x, cb.y].join() : "";
-    if (cb) { // le bloc joué est montré recadré (puis zoom global) : une seule transformation, origine en haut à gauche
-      var W = vid.clientWidth, H = vid.clientHeight, S = zm * cb.z;
-      vid.style.transformOrigin = "0 0"; vid.style.transform = "translate(" + (zpos[0] * W * (1 - zm) + zm * cb.x / 100 * W * (1 - cb.z)) + "px," + (zpos[1] * H * (1 - zm) + zm * cb.y / 100 * H * (1 - cb.z)) + "px) scale(" + S + ")";
-    } else { vid.style.transform = zm > 1 ? "scale(" + zm + ")" : ""; vid.style.transformOrigin = zpos[0] * 100 + "% " + zpos[1] * 100 + "%"; }
+  function syncMode() { if ((mode === "seq") === (lastMode === "seq")) return; lastMode = mode; if (mode === "seq") { if (vid.paused && !vid.seeking) paintFrame(shownT); } else { shownB = null; frz.hidden = true; vid.style.opacity = ""; } }
+  if (vid.requestVideoFrameCallback) (function vf() { vid.requestVideoFrameCallback(function (now, m) { shownT = m.mediaTime; syncMode(); paintFrame(shownT); vf(); }); })();
+  function applyZoom() { // zoom global de l'extrait (hors lecture du montage : en lecture, le canvas le contient)
+    vid.style.transform = zm > 1 ? "scale(" + zm + ")" : ""; vid.style.transformOrigin = zpos[0] * 100 + "% " + zpos[1] * 100 + "%";
+    if (mode === "seq" && vid.paused && !vid.seeking) paintFrame(shownT); // à l'arrêt seulement : en lecture, c'est le rappel image par image qui dessine (temps exact de l'image)
     drawPhone();
   }
   function phoneX(b) { return !b ? (opt.phoneX === undefined ? 50 : opt.phoneX) : b.x === undefined ? (opt.phoneX === undefined ? 50 : opt.phoneX) : b.x; }
@@ -166,11 +158,11 @@ function montageWin(films, opt) {
   function playSrc() { stopRev(); loopI = -1; mode = "src"; playing = true; var t = loaded === src.full ? vid.currentTime : act().s; load(src, t, true); ph.hidden = true; }
   function playSeq(from) {
     if (!blocks.length) return; stopRev(); mode = "seq"; playing = true; cur = from === undefined ? (mode === "seq" && loaded ? cur : 0) : from; cur = clamp(cur, 0, blocks.length - 1);
-    var b = blocks[cur]; if (loaded === b.f.full && vid.currentTime >= b.s && vid.currentTime < b.s + b.d - .05) { var p = vid.play(); if (p && p.catch) p.catch(function () {}); } else { freezeFor(b); load(b.f, b.s, true); }
+    var b = blocks[cur]; if (loaded === b.f.full && vid.currentTime >= b.s && vid.currentTime < b.s + b.d - .05) { var p = vid.play(); if (p && p.catch) p.catch(function () {}); } else load(b.f, b.s, true);
   }
   function seekSeq(t) { // un instant du montage (règle) : on se place dans le bon bloc
     if (!blocks.length) return; pause(); mode = "seq"; t = clamp(t, 0, total() - .01); var i = 0; while (i < blocks.length - 1 && before(i + 1) <= t) i++;
-    freezeFor(blocks[i]); cur = i; load(blocks[i].f, blocks[i].s + (t - before(i)), false); drawCursor();
+    cur = i; load(blocks[i].f, blocks[i].s + (t - before(i)), false); drawCursor();
   }
   // Fin d'un bloc en lecture : rattrapée dès que la DERNIÈRE image du bloc est affichée (rappel image par image du navigateur), pour ne jamais laisser passer l'image du plan d'après ;
   // le minuteur de secours (tick) ne sert que si le navigateur saute cette image (lecture ×2 / ×4).
@@ -182,8 +174,8 @@ function montageWin(films, opt) {
   function advance() {
     var b = blocks[cur]; if (!b) return;
     if (loopI === cur) { hop(b.f, b.s); return; }
-    if (cur + 1 < blocks.length) { freezeFor(blocks[cur + 1]); cur++; hop(blocks[cur].f, blocks[cur].s); }
-    else if (EX || SNIP) { freezeFor(blocks[0]); cur = 0; hop(blocks[0].f, blocks[0].s); } /* extrait : le montage tourne en boucle */
+    if (cur + 1 < blocks.length) { cur++; hop(blocks[cur].f, blocks[cur].s); }
+    else if (EX || SNIP) { cur = 0; hop(blocks[0].f, blocks[0].s); } /* extrait : le montage tourne en boucle */
     else { pause(); cur = 0; load(blocks[0].f, blocks[0].s, false); }
   }
   // Fin de bloc sans image en trop : quand l'avant-dernière (ou la dernière) image est affichée, on arrête la vidéo, on affiche explicitement la dernière image du bloc (déplacement
@@ -233,7 +225,7 @@ function montageWin(films, opt) {
     pband.addEventListener("pointermove", mv); pband.addEventListener("pointerup", up);
   });
   function drawCursor() {
-    if (cropKey() !== ckKey) applyZoom();
+    syncMode(); if (mode === "seq" && vid.paused && !vid.seeking) paintFrame(shownT);
     drawPhone(); drawPhoneScreen(); // repères de lecture : sur la frise de la source, et sur la règle du montage (mode montage)
     var pp = pcz(vid.paused ? sn(vid.currentTime) : vid.currentTime); dPh.hidden = loaded !== src.full || mode === "seq" && blocks[cur] && blocks[cur].f !== src || pp < 0 || pp > 100; if (!dPh.hidden) dPh.style.left = pp + "%";
     var b = blocks[cur]; ph.hidden = !(mode === "seq" && b && loaded === b.f.full); if (!ph.hidden) ph.style.left = (before(cur) + clamp(vid.currentTime - b.s, 0, b.d)) / total() * 100 + "%";
