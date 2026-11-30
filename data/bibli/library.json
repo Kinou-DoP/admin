@@ -423,14 +423,26 @@
       "dops": [],
       "cats": [],
       "src": "upload",
-      "enc": {
-        "path": "data/encode/film-1796061389736-0h1ym.json",
-        "id": "mx3kktrcgq0c25"
-      },
       "size": 70003832,
       "at": "2026-11-30T17:56:29.736Z",
       "by": "Gurvan",
-      "mkey": "depot/iyaj2a66kxzb3zfnac77/Callista-extrait.mp4"
+      "mkey": "depot/iyaj2a66kxzb3zfnac77/Callista-extrait.mp4",
+      "full": "https://d3toxii6rvamjf.cloudfront.net/nous/mx3kktrcgq0c25/web.mp4",
+      "video": "https://d3toxii6rvamjf.cloudfront.net/nous/mx3kktrcgq0c25/extrait-78990.mp4",
+      "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mx3kktrcgq0c25/vignette-800.webp",
+      "img1600": "https://d3toxii6rvamjf.cloudfront.net/nous/mx3kktrcgq0c25/vignette-1600.webp",
+      "thumbT": 79.99,
+      "snip": {
+        "s": 78.99,
+        "d": 5,
+        "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mx3kktrcgq0c25/extrait-78990.mp4",
+        "vf": "https://d3toxii6rvamjf.cloudfront.net/nous/mx3kktrcgq0c25/web.mp4"
+      },
+      "dur": 118.485,
+      "w": 1920,
+      "h": 1080,
+      "ws": 85074052,
+      "os": 70003832
     }
   ]
 }
