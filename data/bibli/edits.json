@@ -2243,11 +2243,6 @@
     },
     "s8330": {
       "img": "https://d3toxii6rvamjf.cloudfront.net/depot/qptsz9tzt39yt6hvszyd/vignette.webp",
-      "hist": {
-        "img": [
-          "https://images.slatecdn.net/sFePWs4HtRKV6zZnr7AA-k4bRkQ5IdUkmoBT2clZKUA/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy9m/YmY2MTEyMC1hZGVm/LTQzZDEtYWU1Zi02/OTU0ZTIwYTk0OTEv/OHVudGl0bGVkLTEu/MzU2LjMuanBn.webp"
-        ]
-      },
       "snip": {
         "s": 81.64,
         "d": 1.32,
@@ -2306,17 +2301,14 @@
               "y": 39.6
             }
           }
-        ]
+        ],
+        "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mx3fcf45n8m9be/montage-81640-1320_37520-1280_38800-1160_42160-1120_53760-1120_73320-1400_c14.505.455-14.504.331-14.500.310-14.500.277.mp4",
+        "vf": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/126b96b0-0feb-4285-a5a2-2229fec22e09-1280x720.2500.mp4"
       },
-      "pend": {
-        "snip": {
-          "path": "data/encode/rapide-1796052599430-e5zob.json",
-          "id": "mx3fcf45n8m9be",
-          "s": 81.64,
-          "d": 1.32,
-          "pj": "[{\"s\":81.64,\"d\":1.32,\"c\":{\"z\":1.4,\"x\":50.5,\"y\":45.5}},{\"s\":37.52,\"d\":1.28,\"c\":{\"z\":1.43,\"x\":50.4,\"y\":33.1}},{\"s\":38.8,\"d\":1.16,\"c\":{\"z\":1.4,\"x\":50,\"y\":31}},{\"s\":42.16,\"d\":1.12,\"c\":{\"z\":1.4,\"x\":50,\"y\":27.7}},{\"s\":53.76,\"d\":1.12,\"c\":{\"z\":1.41,\"x\":50,\"y\":36.4}},{\"s\":73.32,\"d\":1.4,\"c\":{\"z\":1.4,\"x\":50.5,\"y\":39.6}}]",
-          "from": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/126b96b0-0feb-4285-a5a2-2229fec22e09-1280x720.2500.mp4"
-        }
+      "hist": {
+        "img": [
+          "https://images.slatecdn.net/sFePWs4HtRKV6zZnr7AA-k4bRkQ5IdUkmoBT2clZKUA/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy9m/YmY2MTEyMC1hZGVm/LTQzZDEtYWU1Zi02/OTU0ZTIwYTk0OTEv/OHVudGl0bGVkLTEu/MzU2LjMuanBn.webp"
+        ]
       }
     },
     "s8283": {
