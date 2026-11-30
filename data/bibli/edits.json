@@ -1838,7 +1838,17 @@
           "img": "https://d3toxii6rvamjf.cloudfront.net/depot/ejtj3mwqxqyyazuyf3ii/vignette.webp",
           "key": "emx344o0eufcsrn"
         }
-      ]
+      ],
+      "pend": {
+        "snip": {
+          "path": "data/encode/rapide-1796041089056-uh9x1.json",
+          "id": "mx38hpnk91ccys",
+          "s": 2.64,
+          "d": 1.72,
+          "pj": "[{\"s\":2.64,\"d\":1.72},{\"s\":43.6,\"d\":1.96},{\"s\":50.52,\"d\":1.32},{\"s\":53.44,\"d\":1.56},{\"s\":66.56,\"d\":1.64}]",
+          "from": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1a1f942b-8499-4066-b668-ad9319167603-0x1080.5000.mp4"
+        }
+      }
     },
     "emx344o0eufcsrn": {
       "title": "La Frappe - Extrait - Le Gâteau",
