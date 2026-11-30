@@ -140,7 +140,7 @@
       "slate": 9640,
       "cat": "COMMERCIAL",
       "featured": true,
-      "featuredOrder": 5
+      "featuredOrder": 8
     },
     {
       "title": "Nivea Petals",
@@ -246,7 +246,7 @@
       "slate": 9613,
       "cat": "COMMERCIAL",
       "featured": true,
-      "featuredOrder": 2
+      "featuredOrder": 6
     },
     {
       "title": "Lancôme",
@@ -282,7 +282,7 @@
       "slate": 9599,
       "cat": "COMMERCIAL",
       "featured": true,
-      "featuredOrder": 6
+      "featuredOrder": 7
     },
     {
       "title": "Biotherm",
@@ -291,7 +291,9 @@
       "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/569812a8-1216-412f-90ab-8cc19471a030-1280x720.2500.mp4",
       "img": "https://images.slatecdn.net/MNsjPtff4UUgTaxhCeb8p2WllHQPgXIYmQfI_q9j0CE/w:1440/q:100/aHR0cHM6Ly9tZWRp/YS11cy13ZXN0c2xh/dGVhcHBjb20uczMu/dXMtd2VzdC0xLmFt/YXpvbmF3cy5jb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy85/NTk4LTY3ZWY5ZTEx/OTA5ZTAzLjI3Mzcy/NjYwLTQ5NmYwYmIz/NmQ4ZjNiN2I2Mzg5/YjIxMGJkNjBjZjQz/LmpwZw.webp",
       "slate": 9598,
-      "cat": "COMMERCIAL"
+      "cat": "COMMERCIAL",
+      "featured": true,
+      "featuredOrder": 2
     },
     {
       "title": "L'Oréal Color Vibrancy Hires",
@@ -317,9 +319,7 @@
       "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/fbeac730-1373-4efa-bfa0-58e48db9597f-1280x720.2500.mp4",
       "img": "https://images.slatecdn.net/p_V25A2elcA9taTgmCNYGEOdqK44L8jqyzv9uXkdFiY/w:1440/q:100/aHR0cHM6Ly9tZWRp/YS11cy13ZXN0c2xh/dGVhcHBjb20uczMu/dXMtd2VzdC0xLmFt/YXpvbmF3cy5jb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy85/NTg4LTY3ZWY5ZTMw/NmE3MWMwLjU3Njcw/MTQ0LThhZWU2ZWQw/MTcwY2VmM2ViNGY3/NjhhNWY5NjUzMmNk/LmpwZw.webp",
       "slate": 9588,
-      "cat": "COMMERCIAL",
-      "featured": true,
-      "featuredOrder": 9
+      "cat": "COMMERCIAL"
     },
     {
       "title": "Samsung Galaxy S9",
@@ -330,7 +330,7 @@
       "slate": 9587,
       "cat": "COMMERCIAL",
       "featured": true,
-      "featuredOrder": 7
+      "featuredOrder": 5
     },
     {
       "title": "Hyundai Tucson",
@@ -341,7 +341,7 @@
       "slate": 9585,
       "cat": "COMMERCIAL",
       "featured": true,
-      "featuredOrder": 8
+      "featuredOrder": 9
     }
   ]
 }
