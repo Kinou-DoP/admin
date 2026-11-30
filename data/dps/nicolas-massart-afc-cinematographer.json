@@ -3,7 +3,24 @@
   "name": "Nicolas Massart, AFC",
   "hue": 0,
   "overrides": {},
-  "about": {},
+  "about": {
+    "bioEn": [
+      "Nicolas Massart is a french cinematographer based in Paris.",
+      "He works on commercials and a variety of narrative films.",
+      "These diverse and enriching experiences have without a doubt enabled him to develop a rich array of skills. Passion is what drives him.",
+      "It is where he finds enthusiasm for all the project he is involved in."
+    ],
+    "links": [
+      {
+        "label": "IMDb",
+        "url": "https://www.imdb.com/name/nm1190254/"
+      }
+    ],
+    "instagram": "https://www.instagram.com/nmassartdop/",
+    "pos": "60% 44%",
+    "img": "img/nicolas-massart-afc-cinematographer.webp",
+    "og": "img/nicolas-massart-afc-cinematographer-og-1796039673625.jpg"
+  },
   "categories": [
     "FEATURED",
     "NARRATIVE",
