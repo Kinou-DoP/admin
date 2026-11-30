@@ -87,7 +87,17 @@ function montageWin(films, opt) {
   // et c'est le rappel image par image, avec son temps exact, qui la dessine.
   function repaint() { if (vid.paused && !vid.seeking && shownT >= 0 && loaded) try { vid.currentTime = shownT + FR * .25; } catch (e) {} }
   function syncMode() { if ((mode === "seq") === (lastMode === "seq")) return; lastMode = mode; if (mode === "seq") repaint(); else { shownB = null; frz.hidden = true; vid.style.opacity = ""; } }
-  if (vid.requestVideoFrameCallback) (function vf() { vid.requestVideoFrameCallback(function (now, m) { shownT = m.mediaTime; syncMode(); paintFrame(shownT, m); vf(); }); })();
+  // Cadence : aussi recalée pendant toute lecture (écart entre deux images CONSÉCUTIVES, médiane de 30) : si la mesure d'ouverture a échoué (lecture muette refusée), la grille image par image se corrige seule.
+  var cadP = -1, cadF = -1, cadD = [];
+  function cadence(m) {
+    if (cadP >= 0 && m.presentedFrames === cadF + 1 && !vid.paused) {
+      var d = m.mediaTime - cadP;
+      if (d > .008 && d < .06) { cadD.push(d); if (cadD.length >= 30) { cadD.sort(function (a, b) { return a - b; }); var f = 1 / cadD[15], best = FPS.reduce(function (a, c) { return Math.abs(c - f) < Math.abs(a - f) ? c : a; }, FPS[0]); cadD = [];
+        if (Math.abs(best - f) / best < .08 && Math.abs(best * FR - 1) > .004) { FR = 1 / best; frMeasured = true; drawBar(); } } }
+    } else cadD = [];
+    cadP = m.mediaTime; cadF = m.presentedFrames;
+  }
+  if (vid.requestVideoFrameCallback) (function vf() { vid.requestVideoFrameCallback(function (now, m) { shownT = m.mediaTime; cadence(m); syncMode(); paintFrame(shownT, m); vf(); }); })();
   function applyZoom() { // zoom global de l'extrait (hors lecture du montage : en lecture, le canvas le contient)
     vid.style.transform = zm > 1 ? "scale(" + zm + ")" : ""; vid.style.transformOrigin = zpos[0] * 100 + "% " + zpos[1] * 100 + "%";
     if (mode === "seq") repaint();
@@ -299,8 +309,11 @@ function montageWin(films, opt) {
       w.style.setProperty("--hue", b.hue);
       w.addEventListener("click", function () {
         if (bar._dragged) return; loopI = -1;
-        if (i === sel && !(loaded === b.f.full && Math.abs(vid.currentTime - b.s) < .06)) { pause(); mode = "src"; showAt(b.s); drawDet(); load(b.f, b.s, false); return; } // curseur ailleurs : retour au début du bloc ; déjà au début : désélection
-        selectBlock(i === sel ? -1 : i);
+        // Curseur déjà sur ce bloc (lecture du montage ou source) : il reste où il est (Gus 30/11) ; clic sur le bloc choisi = désélection. Curseur ailleurs : retour au début du bloc.
+        var onIt = mode === "seq" ? cur === i && !!blocks[cur] && loaded === b.f.full : loaded === b.f.full && vid.currentTime >= b.s - .001 && vid.currentTime < b.s + b.d;
+        if (onIt) { if (i === sel) selectBlock(-1, true); else { sel = i; src = b.f; showAt(b.s); drawBar(); } return; }
+        if (i === sel) { pause(); mode = "src"; showAt(b.s); drawDet(); load(b.f, b.s, false); return; }
+        selectBlock(i);
       });
       bar.appendChild(w);
     });
@@ -314,7 +327,7 @@ function montageWin(films, opt) {
     for (var t = step; t < tot; t += step) ruler.appendChild(el("i", { class: "hrt", style: "left:" + t / tot * 100 + "%" }, [el("span", { text: fmt(t).replace(/,\d+$/, "") })]));
   }
   function showAt(t) { if (!zw) return; var sp = zw[1] - zw[0]; if (t < zw[0] || t > zw[1] - sp * .05) { var a = clamp(t - sp * .12, 0, src.dur - sp); zw = [a, a + sp]; } } // frise zoomée : on l'amène sur t
-  function selectBlock(i) { sel = i; if (i >= 0) { src = blocks[i].f; showAt(blocks[i].s); drawBar(); load(src, blocks[i].s, false); } else { drawBar(); load(src, selFree().s, false); } }
+  function selectBlock(i, stay) { sel = i; if (stay) { drawBar(); return; } mode = "src"; if (i >= 0) { src = blocks[i].f; showAt(blocks[i].s); drawBar(); load(src, blocks[i].s, false); } else { drawBar(); load(src, selFree().s, false); } }
   function removeAt(i) { snap(); loopI = -1; blocks.splice(i, 1); if (sel === i) sel = -1; else if (sel > i) sel--; cur = clamp(cur, 0, Math.max(0, blocks.length - 1)); drawBar(); }
   function addBlock() { // « + Ajouter ce bloc » : la sélection devient un bloc du montage ; la suivante démarre juste après
     if (sel >= 0) { selectBlock(-1); return; }
@@ -525,7 +538,7 @@ function montageWin(films, opt) {
       if (a.d > room()) a.d = r3(Math.max(MIND, room()));
       drawBar(); return;
     }
-    if (k === "ArrowLeft" || k === "ArrowRight") { e.preventDefault(); e.stopPropagation(); e.stopImmediatePropagation(); pause(); var st = (e.shiftKey ? 1 : FR) * (k === "ArrowLeft" ? -1 : 1); if (loaded === src.full) vid.currentTime = clamp(sn(vid.currentTime + st), 0, src.dur); }
+    if (k === "ArrowLeft" || k === "ArrowRight") { e.preventDefault(); e.stopPropagation(); e.stopImmediatePropagation(); stepF(k === "ArrowLeft" ? -1 : 1, e.shiftKey); }
   }
   window.addEventListener("keydown", onKey, true);
   function close() { pause(); window.removeEventListener("keydown", onKey, true); ov.remove(); if (opt.onClose) { var f = opt.onClose; opt.onClose = null; f(); } }
@@ -538,7 +551,28 @@ function montageWin(films, opt) {
   function iconBtn(path, title, fn) { var b = el("button", { type: "button", class: "btn ghost hicon", title: title, on: { click: fn } }); b.innerHTML = '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="' + path + '"/></svg>'; return b; }
   function revGo() { startRev(revOn ? Math.min(3, lvl + 1) : 1); } // Z / J : à l'envers, appuis répétés = plus vite
   function fwdGo() { if (playing && !revOn) setSpd(Math.min(3, lvl + 1)); else { stopRev(); setSpd(0); if (mode === "seq") playSeq(); else playSrc(); setSpd(1); } } // E : avant, idem
-  function stepF(dir) { pause(); mode = "src"; if (loaded === src.full) vid.currentTime = clamp(sn(vid.currentTime + dir * FR) + FR * .25, 0, src.dur - .04); }
+  // Pas à pas (flèches, boutons) : sur la frise du BAS (montage) il suit le montage, d'un bloc à l'autre ; sur la frise du haut il suit la vidéo source (Gus 30/11).
+  // Toujours un quart d'image après l'image visée (jamais pile sur la limite : le navigateur afficherait parfois l'image d'avant = la même image deux fois), puis garde-fou :
+  // si l'image affichée n'a pas changé (cadence mal estimée), on saute un peu plus loin.
+  function curIdx() { var b = blocks[cur], n = Math.max(1, Math.round(b.d / FR)), t = shownT >= 0 && loaded === b.f.full ? shownT : vid.currentTime; return clamp(Math.round((t - b.s) / FR), 0, n - 1); }
+  function guardDup(from, dir, retry) {
+    vid.addEventListener("seeked", function w() { vid.removeEventListener("seeked", w);
+      setTimeout(function () { if (vid.paused && !playing && shownT >= 0 && Math.abs(shownT - from) < FR * .3) try { vid.currentTime = retry; } catch (e) {} }, 120); });
+  }
+  function stepSeq(dir, big) {
+    var b = blocks[cur]; if (!b) return;
+    if (big) { seekSeq(clamp(before(cur) + curIdx() * FR + dir, 0, Math.max(0, total() - .001))); return; }
+    var n = Math.max(1, Math.round(b.d / FR)), nk = curIdx() + dir, from = shownT;
+    if (nk >= n) { if (cur + 1 >= blocks.length) return; cur++; b = blocks[cur]; nk = 0; from = -9; }
+    else if (nk < 0) { if (cur === 0) return; cur--; b = blocks[cur]; nk = Math.max(1, Math.round(b.d / FR)) - 1; from = -9; }
+    var t = b.s + nk * FR; load(b.f, t, false); if (from > -9 && loaded === b.f.full) guardDup(from, dir, from + (dir > 0 ? 1.3 : -.35) * FR); drawCursor();
+  }
+  function stepF(dir, big) {
+    pause(); if (mode === "seq" && blocks.length) { stepSeq(dir, big); return; }
+    mode = "src"; if (loaded !== src.full) return;
+    var from = shownT >= 0 ? shownT : vid.currentTime; vid.currentTime = clamp(sn(vid.currentTime + dir * (big ? 1 : FR)) + FR * .25, 0, src.dur - .04);
+    if (!big) guardDup(from, dir, from + (dir > 0 ? 1.3 : -.35) * FR);
+  }
   var hctlEl = null, rcSlot = el("div", { class: "hslot" });
   // Accueil : pas d'en-tête, seulement « Fermer » en haut à droite (↶ ↷ avec les boutons de lecture) ; autres montages : en-tête avec le nom.
   var closeB = el("button", { type: "button", class: "btn ghost hmclose", text: "Fermer", on: { click: close } });
