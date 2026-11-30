@@ -2241,7 +2241,10 @@
     "imx36q26d": {
       "title": "DONNE BATTERIE",
       "dir": "Carmen Leroi",
-      "prod": "Sans Regret"
+      "prod": "Sans Regret",
+      "dops": [
+        "Martin Rit"
+      ]
     }
   }
 }
