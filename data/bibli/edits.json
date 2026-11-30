@@ -2671,6 +2671,42 @@
         "Documentary"
       ],
       "img": "https://d3toxii6rvamjf.cloudfront.net/depot/nysgcda3vy5wv3tiabyh/vignette.webp",
+      "snip": {
+        "s": 51.28,
+        "d": 2.24,
+        "parts": [
+          {
+            "s": 51.28,
+            "d": 2.24
+          },
+          {
+            "s": 95.72,
+            "d": 1.96
+          },
+          {
+            "s": 127.76,
+            "d": 4.68
+          },
+          {
+            "s": 145.24,
+            "d": 2.32
+          },
+          {
+            "s": 160.04,
+            "d": 1.96
+          }
+        ]
+      },
+      "hist": {
+        "snip": [
+          {
+            "s": 117.547,
+            "d": 5,
+            "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mx367vwzuutn68/extrait-117547.mp4",
+            "vf": "https://d3toxii6rvamjf.cloudfront.net/nous/mx367vwzuutn68/web.mp4"
+          }
+        ]
+      },
       "extras": [
         {
           "title": "Stills",
