@@ -2206,6 +2206,7 @@
       "types": [
         "Documentary"
       ],
+      "full": "https://d3toxii6rvamjf.cloudfront.net/nous/mx367vwzuutn68/web.mp4",
       "img": "https://d3toxii6rvamjf.cloudfront.net/depot/nysgcda3vy5wv3tiabyh/vignette.webp",
       "extras": [
         {
@@ -2234,7 +2235,8 @@
           ],
           "up": true
         }
-      ]
+      ],
+      "enc": null
     }
   }
 }
