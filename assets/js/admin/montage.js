@@ -72,8 +72,21 @@ function montageWin(films, opt) {
     for (var k = 0; k < blocks.length; k++) if (inB(blocks[k])) return blocks[k];
     return c;
   }
+  // Image figée (Gus 30/11 : « jamais une mauvaise image, plutôt une image figée ») : quand le cadrage doit changer (changement de bloc, saut sur la règle), la dernière image
+  // affichée reste figée sur une copie (canvas) avec SON cadrage, jusqu'à ce que la première image du nouveau bloc soit présentée ET recadrée.
+  var frz = el("canvas", { class: "hfreeze", hidden: true }), frozen = null, frzT = 0;
+  function ckOf(b) { return b && b.c && b.c.z > 1 ? [b.c.z, b.c.x, b.c.y].join() : ""; }
+  function freezeFor(tb) { // tb = bloc qui va s'afficher
+    if (!tb || !vid.videoWidth || ckOf(tb) === ckKey) return;
+    var W = vid.clientWidth, H = vid.clientHeight, vw = vid.videoWidth, vh = vid.videoHeight, r = Math.min(W / vw, H / vh);
+    frz.width = W; frz.height = H; var cx = frz.getContext("2d"); cx.fillStyle = "#000"; cx.fillRect(0, 0, W, H);
+    try { cx.drawImage(vid, (W - vw * r) / 2, (H - vh * r) / 2, vw * r, vh * r); } catch (e) { return; }
+    frz.style.transformOrigin = vid.style.transformOrigin; frz.style.transform = vid.style.transform; frz.hidden = false; frozen = tb;
+    clearTimeout(frzT); frzT = setTimeout(unfreeze, 700); // filet : si l'image attendue n'arrive pas
+  }
+  function unfreeze() { clearTimeout(frzT); frozen = null; frz.hidden = true; }
   function cropKey() { var b = viewBlock(); return b && b.c && b.c.z > 1 ? [b.c.z, b.c.x, b.c.y].join() : ""; }
-  if (vid.requestVideoFrameCallback) (function vf() { vid.requestVideoFrameCallback(function (now, m) { shownT = m.mediaTime; if (cropKey() !== ckKey) applyZoom(); vf(); }); })();
+  if (vid.requestVideoFrameCallback) (function vf() { vid.requestVideoFrameCallback(function (now, m) { shownT = m.mediaTime; if (cropKey() !== ckKey) applyZoom(); if (frozen && viewBlock() === frozen && ckKey === ckOf(frozen)) unfreeze(); vf(); }); })();
   function applyZoom() {
     var vb = viewBlock(), cb = vb && vb.c && vb.c.z > 1 ? vb.c : null; ckKey = cb ? [cb.z, cb.x, cb.y].join() : "";
     if (cb) { // le bloc joué est montré recadré (puis zoom global) : une seule transformation, origine en haut à gauche
@@ -153,11 +166,11 @@ function montageWin(films, opt) {
   function playSrc() { stopRev(); loopI = -1; mode = "src"; playing = true; var t = loaded === src.full ? vid.currentTime : act().s; load(src, t, true); ph.hidden = true; }
   function playSeq(from) {
     if (!blocks.length) return; stopRev(); mode = "seq"; playing = true; cur = from === undefined ? (mode === "seq" && loaded ? cur : 0) : from; cur = clamp(cur, 0, blocks.length - 1);
-    var b = blocks[cur]; if (loaded === b.f.full && vid.currentTime >= b.s && vid.currentTime < b.s + b.d - .05) { var p = vid.play(); if (p && p.catch) p.catch(function () {}); } else load(b.f, b.s, true);
+    var b = blocks[cur]; if (loaded === b.f.full && vid.currentTime >= b.s && vid.currentTime < b.s + b.d - .05) { var p = vid.play(); if (p && p.catch) p.catch(function () {}); } else { freezeFor(b); load(b.f, b.s, true); }
   }
   function seekSeq(t) { // un instant du montage (règle) : on se place dans le bon bloc
     if (!blocks.length) return; pause(); mode = "seq"; t = clamp(t, 0, total() - .01); var i = 0; while (i < blocks.length - 1 && before(i + 1) <= t) i++;
-    cur = i; load(blocks[i].f, blocks[i].s + (t - before(i)), false); drawCursor();
+    freezeFor(blocks[i]); cur = i; load(blocks[i].f, blocks[i].s + (t - before(i)), false); drawCursor();
   }
   // Fin d'un bloc en lecture : rattrapée dès que la DERNIÈRE image du bloc est affichée (rappel image par image du navigateur), pour ne jamais laisser passer l'image du plan d'après ;
   // le minuteur de secours (tick) ne sert que si le navigateur saute cette image (lecture ×2 / ×4).
@@ -169,8 +182,8 @@ function montageWin(films, opt) {
   function advance() {
     var b = blocks[cur]; if (!b) return;
     if (loopI === cur) { hop(b.f, b.s); return; }
-    if (cur + 1 < blocks.length) { cur++; hop(blocks[cur].f, blocks[cur].s); }
-    else if (EX || SNIP) { cur = 0; hop(blocks[0].f, blocks[0].s); } /* extrait : le montage tourne en boucle */
+    if (cur + 1 < blocks.length) { freezeFor(blocks[cur + 1]); cur++; hop(blocks[cur].f, blocks[cur].s); }
+    else if (EX || SNIP) { freezeFor(blocks[0]); cur = 0; hop(blocks[0].f, blocks[0].s); } /* extrait : le montage tourne en boucle */
     else { pause(); cur = 0; load(blocks[0].f, blocks[0].s, false); }
   }
   // Fin de bloc sans image en trop : quand l'avant-dernière (ou la dernière) image est affichée, on arrête la vidéo, on affiche explicitement la dernière image du bloc (déplacement
@@ -253,8 +266,17 @@ function montageWin(films, opt) {
     fr.addEventListener("pointerup", function () { dr = null; });
     // lecture du bloc en boucle
     cv.addEventListener("loadedmetadata", function () { cv.currentTime = b.s; var pr = cv.play(); if (pr && pr.catch) pr.catch(function () {}); });
-    cv.addEventListener("timeupdate", function () { if (cv.currentTime >= b.s + b.d - .02 || cv.currentTime < b.s - .3) cv.currentTime = b.s; });
-    function close2() { cv.pause(); cv.removeAttribute("src"); cv.load(); win.remove(); window.removeEventListener("keydown", esc2, true); }
+    // Fin de bloc sans image en trop (même règle que la lecture du montage) : dès que l'avant-dernière image est affichée (rappel image par image), on arrête, on affiche
+    // explicitement la dernière image du bloc, on la garde une image, puis on repart au début.
+    var hold = false, e0 = b.s + b.d;
+    function wrap() { hold = true; cv.pause(); var go = function () { setTimeout(function () { if (!win.isConnected) return; cv.addEventListener("seeked", function w() { cv.removeEventListener("seeked", w); hold = false; var pr = cv.play(); if (pr && pr.catch) pr.catch(function () {}); }); cv.currentTime = b.s + FR * .25; }, FR * 1000); };
+      cv.addEventListener("seeked", function w() { cv.removeEventListener("seeked", w); go(); }); cv.currentTime = Math.max(b.s, e0 - .001); }
+    if (cv.requestVideoFrameCallback) (function cvf() { cv.requestVideoFrameCallback(function (now, m) { if (!win.isConnected) return; if (!hold && m.mediaTime >= e0 - FR * 1.5) wrap(); cvf(); }); })();
+    else cv.addEventListener("timeupdate", function () { if (!hold && cv.currentTime >= e0 - FR * 1.5) wrap(); });
+    var endC = 0; // deuxième filet : un minuteur arrête la vidéo une image et demi avant la fin (précision de la milliseconde)
+    function armC() { clearTimeout(endC); if (hold || cv.paused || !win.isConnected) return; var dt = (e0 - FR * 1.5 - cv.currentTime) / (cv.playbackRate || 1); if (!(dt > 0)) { if (cv.currentTime < e0 + .5) wrap(); return; } endC = setTimeout(function () { if (!hold && !cv.paused && win.isConnected) wrap(); }, dt * 1000); }
+    ["playing", "seeked"].forEach(function (n) { cv.addEventListener(n, armC); });
+    function close2() { clearTimeout(endC); cv.pause(); cv.removeAttribute("src"); cv.load(); win.remove(); window.removeEventListener("keydown", esc2, true); }
     function esc2(e) { if (e.key === "Escape") { e.stopPropagation(); close2(); } }
     window.addEventListener("keydown", esc2, true);
     bx.appendChild(el("span", { class: "label", text: "Recadrer le bloc " + (i + 1) + " (" + fmt(b.s) + " → " + fmt(b.s + b.d) + ")" }));
@@ -523,7 +545,7 @@ function montageWin(films, opt) {
   // Accueil : pas d'en-tête, seulement « Fermer » en haut à droite (↶ ↷ avec les boutons de lecture) ; autres montages : en-tête avec le nom.
   var closeB = el("button", { type: "button", class: "btn ghost hmclose", text: "Fermer", on: { click: close } });
   box.appendChild(closeB); // pas d'en-tête : « Fermer » en haut à droite, le nom du montage en haut de la colonne de droite
-  box.appendChild(el("div", { class: "hmain" + (EX ? " hmhome" : "") }, [el("div", { class: "hvid" + (EX ? " hvhome" : "") }, [el("div", { class: "hvrow" }, [EX ? phoneCv : "", el("div", { class: "hvw" }, [vid, pband])]), (hctlEl = el("div", { class: "hctl" }, [
+  box.appendChild(el("div", { class: "hmain" + (EX ? " hmhome" : "") }, [el("div", { class: "hvid" + (EX ? " hvhome" : "") }, [el("div", { class: "hvrow" }, [EX ? phoneCv : "", el("div", { class: "hvw" }, [vid, frz, pband])]), (hctlEl = el("div", { class: "hctl" }, [
     iconBtn("M5 5h2v14H5zM20 5v14L9 12z", "Image précédente (←)", function () { stepF(-1); }),
     el("button", { type: "button", class: "btn ghost hplay", text: "▶ / ❚❚", title: "Lire la vidéo source (espace)", on: { click: function () { if (playing && mode === "src") pause(); else playSrc(); } } }),
     iconBtn("M17 5h2v14h-2zM4 5v14l11-7z", "Image suivante (→)", function () { stepF(1); }),
