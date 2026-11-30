@@ -425,12 +425,12 @@
       "src": "upload",
       "enc": {
         "path": "data/encode/film-1796061389736-0h1ym.json",
-        "id": "mx3kktrcgq0c25",
-        "sending": true
+        "id": "mx3kktrcgq0c25"
       },
       "size": 70003832,
       "at": "2026-11-30T17:56:29.736Z",
-      "by": "Gurvan"
+      "by": "Gurvan",
+      "mkey": "depot/iyaj2a66kxzb3zfnac77/Callista-extrait.mp4"
     }
   ]
 }
