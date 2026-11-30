@@ -4,6 +4,19 @@
   "hue": 0,
   "overrides": {
     "10909": {
+      "info": {
+        "year": "2027",
+        "starring": "Nisrin Erradi, Hajar Graigaa, Fatima Attif",
+        "synopsis": "Hasna et Meriem quittent pour la première fois le Maroc. Elles rejoignent l’Andalousie comme saisonnières dans les serres de fraises, pour offrir une vie meilleure à leurs familles. Très vite, elles sont confrontées à la dure réalité de leur situation. Ensemble, elles vont s’insurger contre tout un système d’exploitation – au risque de tout perdre.",
+        "runtime": "101 min",
+        "camera": "Arri Alexa 35",
+        "awards": "Prix post-production (nom exact non vu), Festival international du film de Marrakech (Ateliers de l'Atlas) 2025\nOfficial selection, Festival du film francophone d'Angoulême 2026\nOfficial selection • Un certain regard, Festival de Cannes 2026",
+        "awardsFrom": {
+          "38e9e1012a7f": "Prix post-production (nom exact non vu), Festival international du film de Marrakech (Ateliers de l'Atlas) 2025",
+          "1c86eae1c4a3": "Official selection, Festival du film francophone d'Angoulême 2026",
+          "56267d928ad3": "Official selection • Un certain regard, Festival de Cannes 2026"
+        }
+      },
       "extras": [
         {
           "link": "https://kinou.slateapp.com/work/les-fraises-stills",
@@ -22,23 +35,22 @@
             "https://images.slatecdn.net/libSLS_mQKYL14NDG9FgDY0K6unXx9CwvBXPIx_o4W0/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9pbGx1c3Ry/YXRpb24vZjM5NjRk/MGQtYmM1ZS00MzYw/LWJhYTctNTFjMmU0/MGU4MDk3L2ZyYWlz/ZXMtMTAtZXh0cmFj/dHBpY3Mud2VicA.webp"
           ]
         }
-      ],
-      "info": {
-        "year": "2027",
-        "starring": "Nisrin Erradi, Hajar Graigaa, Fatima Attif",
-        "synopsis": "Hasna et Meriem quittent pour la première fois le Maroc. Elles rejoignent l’Andalousie comme saisonnières dans les serres de fraises, pour offrir une vie meilleure à leurs familles. Très vite, elles sont confrontées à la dure réalité de leur situation. Ensemble, elles vont s’insurger contre tout un système d’exploitation – au risque de tout perdre.",
-        "awards": "Prix post-production (nom exact non vu), Festival international du film de Marrakech (Ateliers de l'Atlas) 2025\nOfficial selection, Festival du film francophone d'Angoulême 2026\nOfficial selection • Un certain regard, Festival de Cannes 2026",
-        "runtime": "101 min",
-        "camera": "Arri Alexa 35",
-        "awardsFrom": {
-          "38e9e1012a7f": "Prix post-production (nom exact non vu), Festival international du film de Marrakech (Ateliers de l'Atlas) 2025",
-          "1c86eae1c4a3": "Official selection, Festival du film francophone d'Angoulême 2026",
-          "56267d928ad3": "Official selection • Un certain regard, Festival de Cannes 2026"
-        }
-      }
+      ]
     }
   },
-  "about": {},
+  "about": {
+    "instagram": "https://www.instagram.com/tristangaland/",
+    "links": [
+      {
+        "label": "IMDb",
+        "url": "https://www.imdb.com/name/nm3736260/"
+      }
+    ],
+    "website": "https://www.tristangaland.com/",
+    "pos": "58% 57%",
+    "img": "img/tristan-galand-sbc.webp",
+    "og": "img/tristan-galand-sbc-og-1796058379875.jpg"
+  },
   "categories": [
     "FEATURED",
     "MUSIC VIDEO",
