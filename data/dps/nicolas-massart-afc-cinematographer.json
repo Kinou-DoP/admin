@@ -280,7 +280,9 @@
       "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/10441962-df4a-4e29-8474-c7c0586cb6f8-1280x720.2500.mp4",
       "img": "https://images.slatecdn.net/DyU3CV4Xr03QRJWGA6OxdA_G1eGlR6amBgVfPFzcijs/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8w/ODI2YmZiYi1lNWJh/LTQ4YzEtYjVkMC1i/YmNjYTMxOWE4ODYv/MTc1OTg1NzI4MDA4/Ni5qcGc.webp",
       "slate": 10127,
-      "cat": "BEAUTY"
+      "cat": "BEAUTY",
+      "featured": true,
+      "featuredOrder": 7
     },
     {
       "title": "L'Oréal Vitamino Color Sprectrum",
@@ -381,7 +383,9 @@
       "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1f29bb45-0565-436f-8e2b-2fab19dcfd45-1280x720.2500.mp4",
       "img": "https://images.slatecdn.net/MJ-KHRpQBo09GbHD3r948QxmkCZA3OOjhHFyXU04qPI/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy80/NTRkMjc2MS0yNGIz/LTQxNmQtOTQ3Zi1k/OTdhY2QzZTA2ZjEv/Y2FwdHVyZS1kLWVj/cmFuLTIwMjQtMDkt/MjYtYS0xMy41NC41/Mi5wbmc.webp",
       "slate": 7918,
-      "cat": "COMEDY"
+      "cat": "COMEDY",
+      "featured": true,
+      "featuredOrder": 9
     },
     {
       "title": "La Maison Saint Gobain",
@@ -486,7 +490,9 @@
       "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/e288b082-7545-405c-abef-e09ecfbf1197-1280x720.2500.mp4",
       "img": "https://images.slatecdn.net/COG38K94I7b5df_ZIDzRgq4rAmuBGZL7PUOo8oLrdnU/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy85/YTM0MmViYS0xNjEw/LTQyN2EtYWNhNC04/NTFjMmU1ZDRjMDcv/Y2FwdHVyZS1kLWVj/cmFuLTIwMjItMDct/MDEtYS0xNC4wNS41/OS5wbmc.webp",
       "slate": 6226,
-      "cat": "FOOD"
+      "cat": "FOOD",
+      "featured": true,
+      "featuredOrder": 8
     },
     {
       "title": "McBaguette Mc Donald's",
@@ -598,6 +604,17 @@
       "img": "https://images.slatecdn.net/P59d2mple6UNqKyVZdaGfgnANCjYS9LexGvKo8Fh3iE/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8x/NTk3MjQ3NjAwNzUz/L2Jlbi1sLW9uY2xl/LmpwZw.webp",
       "slate": 216,
       "cat": "MUSIC VIDEO"
+    },
+    {
+      "title": "Bandes Annonces César | Denis Podalydès",
+      "sub": "Hugo Gélin\nMatters Films",
+      "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/10520/9cd2c011-0cdc-11f1-9ce3-0215583debcb.mp4",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/3614a242-51ae-4d38-817c-35eb8cc5f9fa-0x1080.5000.mp4",
+      "img": "https://images.slatecdn.net/9JrGzgk0O60KefXzY6kVHHCvLPAY0jTjtJYXJKYGPek/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy9i/YWM2YjRjNC0zZWQz/LTQ5YjQtOTFkMy04/MTIzYWQ1ZWVmZGMv/MTc3MTQyNzY3ODE4/MS5qcGc.webp",
+      "slate": 10520,
+      "cat": "",
+      "featured": true,
+      "featuredOrder": 6
     }
   ]
 }
