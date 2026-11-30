@@ -1774,13 +1774,12 @@
       }
     },
     "emx344o0eufcsrn": {
-      "title": "LA FRAPPE - EXTRAIT - le gâteau",
+      "title": "La FRAPPE - EXTRAIT - le gâteau",
       "dir": "Julien Gaspar-Oliveri",
       "prod": "Easy Tiger",
       "dops": [
         "Martin Rit"
       ],
-      "full": "https://d3toxii6rvamjf.cloudfront.net/nous/mx344o0eufcsrn/web.mp4",
       "img": "https://d3toxii6rvamjf.cloudfront.net/depot/ejtj3mwqxqyyazuyf3ii/vignette.webp",
       "thumbT": 31.996,
       "crop": {
@@ -1788,8 +1787,7 @@
         "x": 50,
         "y": 0,
         "t": false
-      },
-      "enc": null
+      }
     }
   }
 }
