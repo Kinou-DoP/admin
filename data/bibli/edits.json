@@ -3475,17 +3475,9 @@
             "s": 66.92,
             "d": 1.08
           }
-        ]
-      },
-      "pend": {
-        "snip": {
-          "path": "data/encode/rapide-1796055087537-dthgk.json",
-          "id": "mx3gtqy90hhhic",
-          "s": 61.6,
-          "d": 1.24,
-          "pj": "[{\"s\":61.6,\"d\":1.24},{\"s\":65.56,\"d\":1.24},{\"s\":59.64,\"d\":1.6},{\"s\":74.8,\"d\":0.88},{\"s\":66.92,\"d\":1.08}]",
-          "from": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/cdeced2b-690d-41bd-bd56-e954a648a096-1280x720.2500.mp4"
-        }
+        ],
+        "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mx3gtqy90hhhic/montage-61600-1240_65560-1240_59640-1600_74800-880_66920-1080.mp4",
+        "vf": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/cdeced2b-690d-41bd-bd56-e954a648a096-1280x720.2500.mp4"
       }
     }
   }
