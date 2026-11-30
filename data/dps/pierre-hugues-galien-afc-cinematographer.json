@@ -3,7 +3,19 @@
   "name": "Pierre-Hugues Galien, AFC",
   "hue": 0,
   "overrides": {},
-  "about": {},
+  "about": {
+    "website": "https://pierrehuguesgalien.com/",
+    "instagram": "https://www.instagram.com/pierrehuguesgalien/",
+    "links": [
+      {
+        "label": "IMDb",
+        "url": "https://www.imdb.com/name/nm1257198/"
+      }
+    ],
+    "pos": "45% 50%",
+    "img": "img/pierre-hugues-galien-afc-cinematographer.webp",
+    "og": "img/pierre-hugues-galien-afc-cinematographer-og-1796054581174.jpg"
+  },
   "categories": [
     "FEATURED",
     "FEATURE FILM",
