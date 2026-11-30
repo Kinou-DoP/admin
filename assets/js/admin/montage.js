@@ -60,12 +60,23 @@ function montageWin(films, opt) {
     else zbox.appendChild(slider("Recadrage", function () { return zm; }, function (v) { zm = zph = v; }));
     zbox.appendChild(el("button", { type: "button", class: "btn ghost", text: split ? "Rassembler" : "Séparer", title: split ? "Le même recadrage sur ordinateur et sur téléphone" : "Un recadrage différent sur ordinateur et sur téléphone", on: { click: function () { split = !split; if (!split) zph = zm; drawZoom(); applyZoom(); } } }));
   }
-  function applyZoom() { vid.style.transform = zm > 1 ? "scale(" + zm + ")" : ""; vid.style.transformOrigin = zpos[0] * 100 + "% " + zpos[1] * 100 + "%"; drawPhone(); }
+  // Recadrage d'un bloc (b.c) : { bw, ox, oy } = partie gardée, en fractions de l'image entière (null = pas de recadrage).
+  function cropOf(b) { return b && b.c && b.c.z > 1 ? { bw: 1 / b.c.z, ox: (1 - 1 / b.c.z) * b.c.x / 100, oy: (1 - 1 / b.c.z) * b.c.y / 100 } : null; }
+  var ckKey = "";
+  function applyZoom() {
+    var cb = mode === "seq" && blocks[cur] && blocks[cur].c && blocks[cur].c.z > 1 ? blocks[cur].c : null; ckKey = cb ? [cb.z, cb.x, cb.y].join() : "";
+    if (cb) { // le bloc joué est montré recadré (puis zoom global) : une seule transformation, origine en haut à gauche
+      var W = vid.clientWidth, H = vid.clientHeight, S = zm * cb.z;
+      vid.style.transformOrigin = "0 0"; vid.style.transform = "translate(" + (zpos[0] * W * (1 - zm) + zm * cb.x / 100 * W * (1 - cb.z)) + "px," + (zpos[1] * H * (1 - zm) + zm * cb.y / 100 * H * (1 - cb.z)) + "px) scale(" + S + ")";
+    } else { vid.style.transform = zm > 1 ? "scale(" + zm + ")" : ""; vid.style.transformOrigin = zpos[0] * 100 + "% " + zpos[1] * 100 + "%"; }
+    drawPhone();
+  }
   function phoneX(b) { return !b ? (opt.phoneX === undefined ? 50 : opt.phoneX) : b.x === undefined ? (opt.phoneX === undefined ? 50 : opt.phoneX) : b.x; }
   function drawPhoneScreen() { // écran de téléphone : ce que verra le téléphone (bloc en lecture ou choisi), avec son cadrage et son zoom
-    if (!EX || !vid.videoWidth) return; var b = mode === "seq" && playing ? blocks[cur] : sel >= 0 ? blocks[sel] : mode === "seq" ? blocks[cur] : null, cx = phoneCv.getContext("2d"), vw = vid.videoWidth, vh = vid.videoHeight, z = zph;
+    if (!EX || !vid.videoWidth) return; var b = mode === "seq" && playing ? blocks[cur] : sel >= 0 ? blocks[sel] : mode === "seq" ? blocks[cur] : null, cx = phoneCv.getContext("2d"), cb = cropOf(b), vw = vid.videoWidth * (cb ? cb.bw : 1), vh = vid.videoHeight * (cb ? cb.bw : 1), z = zph;
+    var ox = cb ? cb.ox * vid.videoWidth : 0, oy = cb ? cb.oy * vid.videoHeight : 0; // le bloc recadré : le téléphone voit cette partie de l'image
     var w0 = vh * PHONE_A, x0 = Math.max(0, (vw - w0)) * phoneX(b) / 100, sw = w0 / z, sh = vh / z, sx = x0 + w0 * (zpos[0] - zpos[0] / z), sy = vh * (zpos[1] - zpos[1] / z);
-    try { cx.drawImage(vid, sx, sy, sw, sh, 0, 0, phoneCv.width, phoneCv.height); } catch (e) {}
+    try { cx.drawImage(vid, ox + sx, oy + sy, sw, sh, 0, 0, phoneCv.width, phoneCv.height); } catch (e) {}
   }
   vid.addEventListener("pointerdown", function (e) { // vidéo agrandie : on la fait glisser pour choisir la partie gardée (point de cadrage)
     if (!EX || zm <= 1 || e.button) return; e.preventDefault(); var r = vid.parentNode.getBoundingClientRect(), x0 = e.clientX, y0 = e.clientY, p0 = zpos.slice(); try { vid.setPointerCapture(e.pointerId); } catch (x) {}
@@ -185,18 +196,20 @@ function montageWin(films, opt) {
     var b = phoneBlock(); pband.hidden = !b; if (!b) return;
     var x = phoneX(b), a = PHONE_A, z = zph, left0 = x / 100 * (1 - a / VID_A), w0 = a / VID_A;
     // zone vue par le téléphone dans la vidéo (fractions de l'image) puis, comme l'image est agrandie par le zoom ordinateur, son emplacement à l'écran
-    var L = left0 + w0 * (zpos[0] - zpos[0] / z), W = w0 / z, T = zpos[1] * (1 - 1 / z), H = 1 / z, m = zm;
+    var L = left0 + w0 * (zpos[0] - zpos[0] / z), W = w0 / z, T = zpos[1] * (1 - 1 / z), H = 1 / z, m = zm, cb = cropOf(b);
+    if (cb) { L = cb.ox + L * cb.bw; W *= cb.bw; T = cb.oy + T * cb.bw; H *= cb.bw; } // bloc recadré : la bande est placée dans la partie gardée
     pband.style.left = (zpos[0] + (L - zpos[0]) * m) * 100 + "%"; pband.style.width = W * m * 100 + "%";
     pband.style.top = (zpos[1] + (T - zpos[1]) * m) * 100 + "%"; pband.style.height = H * m * 100 + "%"; pband.style.bottom = "auto";
   }
   pband.addEventListener("pointerdown", function (e) {
     var b = phoneBlock(); if (!b) return; e.preventDefault(); pband.setPointerCapture(e.pointerId);
     var x0 = e.clientX, p0 = phoneX(b), w = pband.parentNode.getBoundingClientRect().width * zm;
-    function mv(ev) { b.x = Math.round(clamp(p0 + (ev.clientX - x0) / w * VID_A / (VID_A - PHONE_A) * 100, 0, 100) * 10) / 10; drawPhone(); }
+    function mv(ev) { var cbw = cropOf(b) ? cropOf(b).bw : 1; b.x = Math.round(clamp(p0 + (ev.clientX - x0) / w / cbw * VID_A / (VID_A - PHONE_A) * 100, 0, 100) * 10) / 10; drawPhone(); }
     function up() { pband.removeEventListener("pointermove", mv); pband.removeEventListener("pointerup", up); }
     pband.addEventListener("pointermove", mv); pband.addEventListener("pointerup", up);
   });
   function drawCursor() {
+    var ck = mode === "seq" && blocks[cur] && blocks[cur].c && blocks[cur].c.z > 1 ? [blocks[cur].c.z, blocks[cur].c.x, blocks[cur].c.y].join() : ""; if (ck !== ckKey) applyZoom();
     drawPhone(); drawPhoneScreen(); // repères de lecture : sur la frise de la source, et sur la règle du montage (mode montage)
     var pp = pcz(vid.paused ? sn(vid.currentTime) : vid.currentTime); dPh.hidden = loaded !== src.full || mode === "seq" && blocks[cur] && blocks[cur].f !== src || pp < 0 || pp > 100; if (!dPh.hidden) dPh.style.left = pp + "%";
     var b = blocks[cur]; ph.hidden = !(mode === "seq" && b && loaded === b.f.full); if (!ph.hidden) ph.style.left = (before(cur) + clamp(vid.currentTime - b.s, 0, b.d)) / total() * 100 + "%";
@@ -238,8 +251,8 @@ function montageWin(films, opt) {
     bx.appendChild(stage);
     bx.appendChild(el("div", { class: "bcbrow" }, [el("label", { class: "hzl" }, [el("span", { text: "Recadrage" }), zr, zl]), el("label", { class: "bcck" }, [resCk, " Voir le résultat"])]));
     bx.appendChild(el("div", { class: "fwbtns" }, [
-      el("button", { type: "button", class: "btn primary", text: "Appliquer", on: { click: function () { snap(); if (c.z > 1) b.c = { z: Math.round(c.z * 100) / 100, x: c.x, y: c.y }; else delete b.c; close2(); drawBar(); } } }),
-      b.c ? el("button", { type: "button", class: "btn ghost", text: "Retirer le recadrage de ce bloc", on: { click: function () { snap(); delete b.c; close2(); drawBar(); } } }) : null,
+      el("button", { type: "button", class: "btn primary", text: "Appliquer", on: { click: function () { snap(); if (c.z > 1) b.c = { z: Math.round(c.z * 100) / 100, x: c.x, y: c.y }; else delete b.c; close2(); drawBar(); applyZoom(); } } }),
+      b.c ? el("button", { type: "button", class: "btn ghost", text: "Retirer le recadrage de ce bloc", on: { click: function () { snap(); delete b.c; close2(); drawBar(); applyZoom(); } } }) : null,
       el("button", { type: "button", class: "btn ghost", text: "Annuler", on: { click: close2 } })]));
     win.appendChild(bx); win.addEventListener("click", function (e) { if (e.target === win) close2(); }); document.body.appendChild(win); paint();
   }
