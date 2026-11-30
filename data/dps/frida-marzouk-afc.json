@@ -3,5 +3,135 @@
   "name": "Frida Marzouk, AFC",
   "hue": 0,
   "overrides": {},
-  "about": {}
+  "about": {},
+  "categories": [
+    "FEATURED",
+    "FEATURE FILM",
+    "COMMERCIAL",
+    "SHORT FILM",
+    "DOCUMENTARY"
+  ],
+  "clips": [
+    {
+      "title": "Ce qui nous mène à toi",
+      "sub": "Khalil Cherti\nKazak Productions",
+      "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/11342/bf36aff3-c3bf-11f1-a349-0215583debcb.mp4",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/d02ce03f-822b-46ad-ac36-c45076ad1316-0x1080.5000.mp4",
+      "img": "https://images.slatecdn.net/MSjpEZ990PmqSd8uvD2UD6pBvzyoEUU95me13J0X_fE/rs:fill:1440:810:1/q:80/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy9k/MjNhM2VlMy1iOGMz/LTQyNDctODk3OS0y/MzI1YzE3MWUwODIv/Y2VxdWlub3VzbWVu/ZWF0b2ktc3RpbGxz/LTAwMDg2NDI0Lmpw/Zw?v=1&format=webp",
+      "slate": 11342,
+      "cat": "FEATURE FILM",
+      "featured": true,
+      "featuredOrder": 1
+    },
+    {
+      "title": "Where The Wind Comes From",
+      "sub": "Amel Guellaty\nHaut les Mains Productions, Atlas Vision Productions",
+      "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/11149/5647a194-8159-11f1-a349-0215583debcb.mp4",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/959a0297-6e50-449e-bc77-93673cc8b6b3-0x1080.5000.mp4",
+      "img": "https://images.slatecdn.net/-20QyvLmpCDiM7DVCYsqkyxgTtbLeaY3SNvnx8C9Rrg/rs:fill:1440:810:1/q:80/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy84/NDBhODU4Ni1mMGVj/LTQyMjgtOTVkZi02/MzA4Njk5NTc0MzAv/c3RpbGxzLXd0d2Nm/LXNjb3BlLTAwMDkw/MDAyLnBuZw?v=1&format=webp",
+      "slate": 11149,
+      "cat": "FEATURE FILM",
+      "featured": true,
+      "featuredOrder": 2
+    },
+    {
+      "title": "Nomad Shadow | Extract",
+      "sub": "Eimi Imanishi\nDialectic",
+      "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/10709/ae382788-3da2-11f1-a349-0215583debcb.mp4",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/fe915c81-b505-4838-9d5c-7b14e20646de-0x1080.5000.mp4",
+      "img": "https://images.slatecdn.net/mV1BKaSwusU4vQA38iZenCPvt4VayFcGs_1A1YGNJGo/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy81/Njc1NmZiYi0xZDU5/LTRiZDctYWUyYS1k/YzJiMDM0YjQ3MTYv/Y2FwdHVyZS1kLWVj/cmFuLTIwMjYtMDQt/MjEtYS0xOC41My4w/MS5wbmc.webp",
+      "slate": 10709,
+      "cat": "FEATURE FILM",
+      "featured": true,
+      "featuredOrder": 4
+    },
+    {
+      "title": "Cotton Queen",
+      "sub": "Suzannah Mirghani\nArte",
+      "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/10708/2744ff0f-7567-11f1-a349-0215583debcb.mp4",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/26a9d421-def0-4918-85a6-09aeca4e1699-0x1080.5000.mp4",
+      "img": "https://images.slatecdn.net/_x9On8CzgK6GFyiDKNFKRSxmlz_q_XtJd6w9glYuF0c/rs:fill:1440:810:1/q:80/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy9k/YjczOTAzMy05ZDA2/LTQzMjEtOTM3MC04/ODI2MWRjYmY4ODgv/Y2FwdHVyZS1kLWVj/cmFuLTIwMjYtMDct/MDEtYS0xOC4wNy40/Ny5wbmc?v=1&format=webp",
+      "slate": 10708,
+      "cat": "FEATURE FILM",
+      "featured": true,
+      "featuredOrder": 5
+    },
+    {
+      "title": "Where The Wind Comes From | Trailer",
+      "sub": "Amel Guellaty\nAtlas Vision Productions, Haut les Mains Productions",
+      "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/10198/0cf7cb9d-b3eb-11f0-9ce3-0215583debcb.mp4",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/99f84735-944a-4591-87dd-b0327d6f128f-1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/lf1v8V6yRYLMUWlEAOrnHedGVKembec5YDwPhf-U-VE/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy9i/MDA4ODY0NC02NmUz/LTRhN2MtYWRhOC1k/Nzk4Yzk3YWNkODgv/Y2FwdHVyZS1kLWVj/cmFuLTIwMjUtMTAt/MjgtYS0xMS40Mi41/Ny5wbmc.webp",
+      "slate": 10198,
+      "cat": "FEATURE FILM",
+      "featured": true,
+      "featuredOrder": 6
+    },
+    {
+      "title": "CHRONIQUES DHAÏFA",
+      "sub": "Scandar Copti\nFresco Films",
+      "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/10074/0c8a9517-8d62-11f0-9ce3-0215583debcb.mp4",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/ccb023c0-e9ff-4583-ae06-f6c985f32d82-1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/ErzFCfppPRz3xowQHMoK3Z3O6hXJPc5rog1ccFWyl4E/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy9m/MDYxYmE1YS05M2Y4/LTQ4MjYtODRkYi1l/YzgxZjM5NWZiYzUv/Y2FwdHVyZS1kLWVj/cmFuLTIwMjUtMDkt/MDYtYS0xNC4xOS4y/MS5wbmc.webp",
+      "slate": 10074,
+      "cat": "FEATURE FILM"
+    },
+    {
+      "title": "Alam | Trailer",
+      "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/9953/7f4ca41c-3e27-11f1-a349-0215583debcb.mp4",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/af5d9f1c-d58c-4f32-8a07-b85edd3e5fb4-1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/ALMonyouZDJILIGop6Bunv_-ZSeW9w6cYS1d9OkBfmU/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy82/MjZiN2FiMS1mZGQ5/LTQ4NjMtOGZlMS0z/NWQxN2UxMDg2ZjYv/Y2FwdHVyZS1kLWVj/cmFuLTIwMjYtMDQt/MjItYS0xMC40My4y/NC5wbmc.webp",
+      "slate": 9953,
+      "cat": "FEATURE FILM"
+    },
+    {
+      "title": "Promis Le Ciel",
+      "sub": "Erige Sehiri\nManeki, Henia",
+      "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/9925/71d6fc90-fade-11f0-9ce3-0215583debcb.mp4",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/35eeb075-a85a-4243-b4c2-f92bd70817b1-1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/jtwQa69E5z60Tdi3tc6ycLTcDOK65wjmtbMgxgigAMk/rs:fill:1440:810:1/q:80/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy85/MThkMDEyZC1kNjA5/LTRiMmYtYjAzYS0x/NTdiY2FhMzJlZGMv/MS1jb3B5cmlnaHQt/Yy1tYW5la2lmaWxt/cy1oZW5pYS1wcm9k/dWN0aW9uLmpwZw?v=1&format=webp",
+      "slate": 9925,
+      "cat": "FEATURE FILM",
+      "featured": true,
+      "featuredOrder": 3
+    },
+    {
+      "title": "Kenneth Cole - Mankind Rise",
+      "sub": "Julien Vallon",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1a4df5db-1fb2-45b8-987c-5c68188edb8a-1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/mQaynxbxePq7NkVaN2am3CwuRsOGuvr-qyyyjBYd9lg/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy9l/MjJiY2QxNi0xY2U5/LTQxNDAtYmY3Mi03/MzM1NGVmMWQxNGIv/MTc1MDIzOTI2MDcx/OS5qcGc.webp",
+      "slate": 9956,
+      "cat": "COMMERCIAL",
+      "featured": true,
+      "featuredOrder": 9
+    },
+    {
+      "title": "She Sings Trailer",
+      "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/9954/dc5b54d9-3e28-11f1-a349-0215583debcb.mp4",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/c5c229d6-2c5d-4996-8488-9ab23d7e9100-1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/14hDoakxXwWH1MQZujzjUkJTFRdY2S7tBR9DZ2OOcxg/w:1440/q:100/aHR0cHM6Ly9tZWRp/YS11cy13ZXN0c2xh/dGVhcHBjb20uczMu/dXMtd2VzdC0xLmFt/YXpvbmF3cy5jb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy85/OTU0LTY4NTE5YzJj/YzRiY2IxLjYwNjg3/NTAxLTlhN2MyZTZl/NTI2ZjllMWQ5OTZj/OWIyMWZlMzAyNjE3/LmpwZw.webp",
+      "slate": 9954,
+      "cat": "SHORT FILM"
+    },
+    {
+      "title": "BYE BYE TIBERIAS Trailer  TIFF 2023",
+      "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/9951/179ab45a-3e29-11f1-a349-0215583debcb.mp4",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/0a8be8e2-2668-49c8-9587-cbefca6f736d-1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/YbeVpa4SMWpdQIIWDszjBD79oxCXuJH6gfwYyzhhdvM/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8z/NTcwNjliNi02ZTRm/LTQ3NDgtODNjMS1m/OGE4MmUxNjBkOGEv/Y2FwdHVyZS1kLWVj/cmFuLTIwMjYtMDQt/MjItYS0xMC41NS4y/NS5wbmc.webp",
+      "slate": 9951,
+      "cat": "DOCUMENTARY",
+      "featured": true,
+      "featuredOrder": 8
+    },
+    {
+      "title": "Under The Fig Trees  Official UK Trailer",
+      "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/9949/16903526-3e28-11f1-a349-0215583debcb.mp4",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/3d0ab44c-afa7-4c12-b4a3-62bf29b9c22d-1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/ZBCOpxJrsjNAmumCYg9mYpU2IaBMC2qtdsdgZoVuc0Q/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy9k/NDVmYjg4Ni04MzU1/LTRiNjMtYmFhYi00/NTQxN2M2OTlmNTEv/Y2FwdHVyZS1kLWVj/cmFuLTIwMjYtMDQt/MjItYS0xMC40OS4x/MS5wbmc.webp",
+      "slate": 9949,
+      "cat": "DOCUMENTARY",
+      "featured": true,
+      "featuredOrder": 7
+    }
+  ]
 }
