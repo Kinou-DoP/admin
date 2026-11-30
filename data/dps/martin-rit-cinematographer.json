@@ -52,16 +52,54 @@
       "title": "Tombé du ciel"
     },
     "8311": {
-      "title": "Adieu Pan"
+      "title": "Adieu Pan",
+      "info": {
+        "runtime": "16 min",
+        "year": "2014",
+        "starring": "Jean-Louis Coulloc'h, Noémie Rosset",
+        "synopsis": "c’est la saison du brame. deux grimpeurs, michel et frédérique, ont pris le train qui va à la forêt. la forêt de fontainebleau, ses rochers ronds et ses bruyères en fleur.",
+        "camera": "aaton xtr prod (16 mm)",
+        "lenses": "zeiss g.o.",
+        "ratio": "1.66"
+      }
     },
     "8312": {
-      "title": "L'âge tendre"
+      "title": "L'âge tendre",
+      "info": {
+        "runtime": "26 min",
+        "year": "2020",
+        "starring": "Noée Abita, Marie Denarnaud, Ilies Kadri, Felix Kysyl",
+        "camera": "alexa mini",
+        "lenses": "zooms angénieux optimo dp 16-42 mm et 30-80 mm",
+        "ratio": "1.5",
+        "synopsis": "diane, seize ans, vit de façon exclusive dans les yeux de sa mère, sophie. leur fusion est de plus en plus encombrante pour l’adolescente. au lycée, elle voudrait être aimée comme à la maison, et l’exprime de manière maladroite, comme lorsqu’elle échange une faveur contre un regard, dans les toilettes. grande gueule, provocatrice et en quête d’attention, la jeune fille cherche à se démarquer de sa mère et souhaite, le temps d’un week-end, vivre comme une grande.",
+        "awards": "nommé aux césar 2022\nMention Spéciale du Jury Critique, Amarcort Film Festival (Italie)\nMeilleur Court Métrage de fiction – Amsterdam Independant Film Festival (Pays-Bas)\nMeilleur Court Métrage Européen, Sevilla Indie Film Festival (Espagne)"
+      }
     },
     "8313": {
-      "title": "La contre-allée"
+      "title": "La contre-allée",
+      "info": {
+        "year": "2014",
+        "runtime": "30 min",
+        "starring": "Laure Calamy, Bruce Chatirichvili, Kevin Kugler, Philippe Schnee, Bruno",
+        "synopsis": "suzanne se prostitue depuis 15 ans. elle a son bout de trottoir, ses habitués, sa liberté. un jour, de jeunes prostituées africaines s’installent en périphérie. suzanne est menacée.",
+        "ratio": "1.85",
+        "camera": "arri alexa",
+        "lenses": "angénieux optimo 15-40 t2.6 et 45-120 t2.8"
+      }
     },
     "8314": {
-      "title": "Les ronds-points de l'hiver"
+      "title": "Les ronds-points de l'hiver",
+      "info": {
+        "year": "2016",
+        "runtime": "59 min",
+        "starring": "Lola Creton, Stanislas Merhar, Serge Bozon",
+        "camera": "aaton xtr-a (16 mm)",
+        "lenses": "zeiss g.o. et canon 11,5-138 t2.5",
+        "ratio": "1.37",
+        "awards": "festival du moyen-métrage de brive 2016\nfestival de pantin 2016",
+        "synopsis": "une jeune femme vit retirée dans une grande maison à joigny, une petite ville de l'yonne. la vie y est calme et douce malgré l'hiver qui n'en finit pas. de leur côté, un policier et un gendarme enquêtent sur un crime mystérieux, qui scelle pour eux une histoire d'amitié."
+      }
     },
     "8316": {
       "title": "Marinaleda",
@@ -80,19 +118,68 @@
           ],
           "key": "s8315"
         }
-      ]
+      ],
+      "info": {
+        "year": "2023",
+        "runtime": "50 min",
+        "starring": "Pauline Belle, Luc Chessel, François Rivière",
+        "camera": "alexa mini",
+        "lenses": "zoom angénieux 25-250",
+        "ratio": "1.618",
+        "synopsis": "deux vampires font du stop sur les routes de france. leur objectif : marinaleda, une petite ville d’andalousie. suite à un quiproquo, ils rencontrent lise, une jeune femme qui leur propose de les héberger pour la nuit. elle découvre qu’ils sont des vampires et ils passent la soirée à discuter, autour d’une bonne bouteille de vin.",
+        "awards": "festival international du film de rotterdam"
+      }
     },
     "8317": {
-      "title": "Pastorale"
+      "title": "Pastorale",
+      "info": {
+        "year": "2016",
+        "starring": "Rémi Taffanel",
+        "runtime": "20 min",
+        "camera": "red epic mx",
+        "lenses": "zeiss super speed mkii",
+        "ratio": "1.66",
+        "synopsis": "paul a traversé la france pour retrouver madeleine, une bergère dont il fut amoureux. mais sur le chemin de l'alpage il ne croise que moutons éparpillés par l'orage et berger inquiet.",
+        "awards": "compétition internationale entrevues belfort 2016\nfestivals de nice 2016, grenoble 2017"
+      }
     },
     "8318": {
-      "title": "Souvenir inoubliable d'un ami"
+      "title": "Souvenir inoubliable d'un ami",
+      "info": {
+        "year": "2018",
+        "runtime": "28 min",
+        "starring": "Ralph Hilali, Nathalie Issa, Joseph El Hachem, Tamara Makdissi, Joe Issa",
+        "camera": "arri alexa mini",
+        "lenses": "zeiss cp 2 et zoom angénieux 30-80 mm",
+        "ratio": "1.33",
+        "synopsis": "au liban, chadi, un garçon de 13 ans, premier de la classe, découvre qu'il peut monnayer son talent pour gagner l'intérêt de la jolie raya qu'il n'ose pas aborder."
+      }
     },
     "8319": {
-      "title": "Un adieu"
+      "title": "Un adieu",
+      "info": {
+        "year": "2019",
+        "runtime": "24 min",
+        "starring": "Luna Carpiaux, Satya Dusaugey, Caroline Gay, Marc-Henri Parmeggiani",
+        "camera": "red helium en mode \"16 mm numérique\"",
+        "lenses": "zeiss G.o. 16 mm",
+        "ratio": "1.66",
+        "awards": "prix jean vigo 2020\nnommé aux césar 2021\nTalent 2021 de la Fête du court-métrage",
+        "synopsis": "une voiture longe les côtes françaises. à l'intérieur, un père emmène sa fille à paris commencer sa vie étudiante, une nouvelle vie dans une ville inconnue, loin de son enfance et loin de lui. ce voyage en tête à tête est leur premier et peut-être leur dernier. rien ne semble exceptionnel et pourtant ils savent tous les deux qu'ils vont devoir se dire au revoir."
+      }
     },
     "8320": {
-      "title": "Une habitude de jeune homme"
+      "title": "Une habitude de jeune homme",
+      "info": {
+        "runtime": "38 min",
+        "year": "2019",
+        "starring": "Alexandre Prince, Pierre Baux, Michèle Moretti, Pierre Léon",
+        "camera": "alexa mini",
+        "lenses": "panavision primo l",
+        "ratio": "1.66",
+        "awards": "FESTIVAL DE PANTIN 2019\nfestival de BRIVE 2020",
+        "synopsis": "cela aurait pu être une journée habituelle pour virgil, mais bon. d'abord victime d'une étrange agression, le jeune homme est ensuite contraint de partager la loge de robert lesmur, l'acteur principal de la pièce où il est figurant. personnage inquiétant, robert fait naître chez virgil des sentiments qui vont bien vite le dépasser."
+      }
     },
     "8322": {
       "title": "Callista"
@@ -304,6 +391,30 @@
         "runtime": "92 min",
         "ratio": "1.85",
         "synopsis": "léo vient juste de terminer ses classes et pour sa première affectation, il écope d’une mission sentinelle. le voilà arpentant les rues de la capitale, sans rien à faire sinon rester à l’affût d’une éventuelle menace. c’est alors qu’on lui donne la mission de sécuriser les abords d’une grande manifestation contre le gouvernement. léo se retrouve plongé au milieu d’une foule en colère. toute l’impuissance accumulée depuis des semaines va ressortir d’un coup..."
+      }
+    },
+    "imx36q26d": {
+      "info": {
+        "awards": "sélection officielle semaine de la critique cannes 2025",
+        "year": "2025",
+        "ratio": "1.89",
+        "runtime": "25 min",
+        "starring": "Marie Rosselet Ruiz, Clara Choi, Nicolas Pietri, Lyes Salem, Nicolas Pariser",
+        "synopsis": "lila accueille son amie agathe qui vient vivre en colocation avec elle. lila doit se débarrasser d’une encombrante batterie laissée par son ex. la vendre ou la donner, la donner à qui et comment ? agathe et lila en débattent. lila décide de faire un geste généreux en la donnant sur une plateforme en ligne mais ce don l’amène vers des aventures qu’elle n’aurait pas soupçonnées.",
+        "camera": "sony FX3",
+        "lenses": "leitz"
+      }
+    },
+    "imx36tl4p": {
+      "info": {
+        "year": "2023",
+        "runtime": "20 min",
+        "ratio": "1.33",
+        "camera": "arri alexa mini",
+        "lenses": "cooke s4",
+        "awards": "selection officielle venise orizzonti 2023\nprix special du jury clermont-ferrand 2024",
+        "synopsis": "au liban, sur le chantier du front de mer, raed, agent de sécurité doit empêcher les promeneurs d’accéder au bord de mer. mais alors que l’horizon est bouché chaque jour d’avantage par le chantier, raed fait des rencontres singulières. rêves ou incarnations de ses désirs ?",
+        "starring": "Raed Yassin, Rodrigue Sleiman, Said Serhan, Hala Dabadji"
       }
     }
   },
