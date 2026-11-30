@@ -1771,7 +1771,34 @@
         "img": [
           "https://images.slatecdn.net/73f8wYOEnoAB1HwG0hKT9krfVRzNH1mp8vFwDR3AFGA/rs:fill:1440:810:1/q:80/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy80/Y2QxMTBmZi04NmM2/LTQwYzItYjlhZi0x/NDMzZjNhNWQ0MTEv/bGEtZnJhcHBlLXBo/b3RvLTEtYy0yMDI2/LWVhc3ktdGlnZXIu/anBn?v=1&format=webp"
         ]
-      }
+      },
+      "extras": [
+        {
+          "title": "La Frappe • Extrait",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/b455a9b9-a26c-49e0-9968-e8aa7f3e2ffc-0x1080.5000.mp4",
+          "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/10863/2047d00c-5488-11f1-a349-0215583debcb.mp4",
+          "img": "https://images.slatecdn.net/7iws5xg9clHSFfThDqKSbUkvNkBfM1BzspwBfPzmmmk/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy82/MWVkZmMxOC0wMTNi/LTQ1YzctYTZkNC04/MWZlOTIzNzk5M2Uv/NTljZjdiMjAxM2Qx/NzExZDEyZmRiNTU0/NTgyMmNlNDguanBn.webp",
+          "key": "s10863"
+        },
+        {
+          "title": "Stills",
+          "stills": [
+            "https://d3toxii6rvamjf.cloudfront.net/depot/s9sccynweqxy7vywebgn/001.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/s9sccynweqxy7vywebgn/002.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/s9sccynweqxy7vywebgn/003.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/s9sccynweqxy7vywebgn/004.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/s9sccynweqxy7vywebgn/005.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/s9sccynweqxy7vywebgn/006.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/s9sccynweqxy7vywebgn/007.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/s9sccynweqxy7vywebgn/008.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/s9sccynweqxy7vywebgn/009.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/s9sccynweqxy7vywebgn/010.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/s9sccynweqxy7vywebgn/011.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/s9sccynweqxy7vywebgn/012.webp"
+          ],
+          "up": true
+        }
+      ]
     },
     "emx344o0eufcsrn": {
       "title": "La Frappe - Extrait - Le Gâteau",
