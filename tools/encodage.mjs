@@ -69,12 +69,17 @@ async function fpsOf(src) {
   const vals = String(r.out || "").split(/[\s,]+/).map((x) => { const m = /^(\d+)\/(\d+)$/.exec(x); return m && +m[2] ? +m[1] / +m[2] : 0; }).filter((x) => x >= 10 && x <= 120);
   return vals[0] || 25;
 }
+// Recadrage d'un bloc (montage de l'admin, Gus 30/11 : cacher des sous-titres) : c = { z, x, y } (z > 1, x et y en % comme le recadrage des fiches). On garde 1 / z de l'image
+// (cadre placé selon x, y) puis on la remet à la taille d'origine : tous les blocs gardent les mêmes dimensions (collage sans réencodage).
+const cOf = (x) => { const z = +(x && x.c && x.c.z); if (!(z > 1)) return undefined; const p = (v) => (Number.isFinite(+v) ? Math.max(0, Math.min(100, +v)) : 50); return { z: Math.min(3, Math.round(z * 100) / 100), x: p(x.c.x), y: p(x.c.y) }; };
+const cropVf = (c, W, H) => (!c || !W || !H ? "" : "crop=" + W + "/" + c.z + ":" + H + "/" + c.z + ":(" + W + "-" + W + "/" + c.z + ")*" + (c.x / 100).toFixed(4) + ":(" + H + "-" + H + "/" + c.z + ")*" + (c.y / 100).toFixed(4) + ",scale=" + W + ":" + H + ":flags=lanczos,");
+const cTag = (parts) => (parts.some((x) => x.c) ? "_c" + parts.map((x) => (x.c ? [x.c.z, x.c.x, x.c.y].map((v) => Math.round(v * 10)).join(".") : "0")).join("-") : "");
 async function coupe(src, s, d) { const fps = await fpsOf(src); return { ss: String(Math.max(0, s - 0.5 / fps)), n: String(Math.max(1, Math.round(d * fps))) }; }
 // Extrait : 720p au plus (1280 de large), sans son, léger (~1–2 Mo pour 5 s), lisible avant la fin du téléchargement.
-async function snippet(src, s, d, out) {
+async function snippet(src, s, d, out, crop, dims) {
   const c = await coupe(src, s, d);
   await must("ffmpeg", ["-y", "-v", "error", "-ss", c.ss, "-i", src, "-frames:v", c.n, "-fps_mode", "passthrough", "-an", "-map", "0:v:0", // passthrough : aucune image dupliquée ni sautée pour « remplir » le début
-    "-vf", "setpts=PTS-STARTPTS,scale='min(1280,iw)':-2:flags=lanczos,format=yuv420p", "-c:v", "libx264", "-preset", "slow", "-crf", "24",
+    "-vf", "setpts=PTS-STARTPTS," + cropVf(crop, dims && dims.w, dims && dims.h) + "scale='min(1280,iw)':-2:flags=lanczos,format=yuv420p", "-c:v", "libx264", "-preset", "slow", "-crf", "24",
     "-maxrate", "3M", "-bufsize", "6M", "-movflags", "+faststart", out], "extrait");
 }
 async function frames(src, t, dir) {
@@ -149,11 +154,11 @@ async function edit(j, dir, tell) {
     const au = await hasAudio(file);
     if (!fps) { const r = await run("ffprobe", ["-v", "error", "-select_streams", "v:0", "-show_entries", "stream=r_frame_rate", "-of", "csv=p=0", file]); const m = /(\d+)\/(\d+)/.exec(r.out || ""); fps = m && +m[2] ? Math.min(60, Math.max(12, Math.round(+m[1] / +m[2]))) : 25; }
     for (const i of idx) {
-      const x = parts[i], s = Math.max(0, Math.min(+x.s, pr.dur - 0.2)), d = Math.min(+x.d, pr.dur - s), out = join(dir, "seg" + i + ".mp4");
+      const x = parts[i], s = Math.max(0, Math.min(+x.s, pr.dur - 0.2)), d = Math.min(+x.d, pr.dur - s), out = join(dir, "seg" + i + ".mp4"), cv = cropVf(cOf(x), pr.w, pr.h);
       const args = ["-y", "-v", "error", "-ss", String(s), "-t", String(d), "-i", file];
       if (!au) args.push("-f", "lavfi", "-t", String(d), "-i", "anullsrc=r=48000:cl=stereo");
       args.push("-map", "0:v:0", "-map", au ? "0:a:0" : "1:a:0",
-        "-vf", "scale=1920:1080:force_original_aspect_ratio=decrease:flags=lanczos,pad=1920:1080:(ow-iw)/2:(oh-ih)/2:black,setsar=1,fps=" + fps + ",format=yuv420p",
+        "-vf", cv + "scale=1920:1080:force_original_aspect_ratio=decrease:flags=lanczos,pad=1920:1080:(ow-iw)/2:(oh-ih)/2:black,setsar=1,fps=" + fps + ",format=yuv420p",
         "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-profile:v", "high", "-maxrate", "12M", "-bufsize", "24M", "-g", String(fps),
         "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-ac", "2", "-shortest", out);
       await must("ffmpeg", args, "morceau " + (i + 1));
@@ -181,8 +186,8 @@ async function post(j, dir, tell) {
 async function snip(j, dir) {
   const src = await source(j.src);
   // Montage (Gus 26/11) : `parts: [{ s, d }, …]` = plusieurs blocs bout à bout (30 s au total au plus, 8 blocs au plus) ; sinon un seul bloc s, d.
-  let parts = Array.isArray(j.parts) && j.parts.length > 1 ? j.parts.slice(0, 8).map((x) => ({ s: Math.max(0, +x.s || 0), d: Math.max(0.5, Math.min(+x.d || 5, 30)) })) : null;
-  if (parts) { let tot = 0; parts = parts.filter((x) => (tot += x.d) <= 30.001); if (parts.length < 2) parts = null; }
+  let parts = Array.isArray(j.parts) && (j.parts.length > 1 || (j.parts[0] && j.parts[0].c)) ? j.parts.slice(0, 8).map((x) => ({ s: Math.max(0, +x.s || 0), d: Math.max(0.5, Math.min(+x.d || 5, 30)), c: cOf(x) })) : null;
+  if (parts) { let tot = 0; parts = parts.filter((x) => (tot += x.d) <= 30.001); if (parts.length < 2 && !(parts[0] && parts[0].c)) parts = null; }
   const ex = join(dir, "extrait.mp4");
   if (!parts) {
     const s = Math.max(0, +j.s || 0), d = Math.max(0.5, Math.min(+j.d || 5, 30));
@@ -190,11 +195,12 @@ async function snip(j, dir) {
     return { video: await put(ex, "nous/" + j.id + "/extrait-" + Math.round(s * 1000) + ".mp4", "video/mp4"), snip: { s: r3(s), d: r3(d) } };
   }
   const files = [];
-  for (let i = 0; i < parts.length; i++) { const f = join(dir, "part" + i + ".mp4"); await snippet(src, parts[i].s, parts[i].d, f); files.push(f); }
+  const dims = parts.some((x) => x.c) ? await probe(src) : null;
+  for (let i = 0; i < parts.length; i++) { const f = join(dir, "part" + i + ".mp4"); await snippet(src, parts[i].s, parts[i].d, f, parts[i].c, dims); files.push(f); }
   fs.writeFileSync(join(dir, "liste.txt"), files.map((f) => "file '" + f + "'").join("\n") + "\n");
   await must("ffmpeg", ["-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", join(dir, "liste.txt"), "-c", "copy", "-movflags", "+faststart", ex], "montage");
-  const tag = parts.map((x) => Math.round(x.s * 1000) + "-" + Math.round(x.d * 1000)).join("_").slice(0, 80);
-  return { video: await put(ex, "nous/" + j.id + "/montage-" + tag + ".mp4", "video/mp4"), snip: { s: r3(parts[0].s), d: r3(parts[0].d), parts: parts.map((x) => ({ s: r3(x.s), d: r3(x.d) })) } };
+  const tag = (parts.map((x) => Math.round(x.s * 1000) + "-" + Math.round(x.d * 1000)).join("_") + cTag(parts)).slice(0, 110);
+  return { video: await put(ex, "nous/" + j.id + "/montage-" + tag + ".mp4", "video/mp4"), snip: { s: r3(parts[0].s), d: r3(parts[0].d), parts: parts.map((x) => (x.c ? { s: r3(x.s), d: r3(x.d), c: x.c } : { s: r3(x.s), d: r3(x.d) })) } };
 }
 async function thumb(j, dir) {
   const src = await source(j.src), t = Math.max(0, +j.t || 0), im = await frames(src, t, dir);
@@ -204,23 +210,23 @@ async function thumb(j, dir) {
 // Extrait de l'accueil (Gus 27/11) : le montage (blocs [{ s, d }]) coupé en UN petit fichier, 1080p au plus, sans son, à l'image près, pour que la page d'accueil ne saute plus
 // dans le film complet (fluide même en connexion faible). Tous les blocs : mêmes réglages, collés sans réencodage ; une image clé toutes les 12 images (boucle et saut rapides).
 async function home(j, dir) {
-  const parts = Array.isArray(j.parts) ? j.parts.slice(0, 12).map((x) => ({ s: Math.max(0, +x.s || 0), d: +x.d || 0 })).filter((x) => x.d >= 0.04) : [];
+  const parts = Array.isArray(j.parts) ? j.parts.slice(0, 12).map((x) => ({ s: Math.max(0, +x.s || 0), d: +x.d || 0, c: cOf(x) })).filter((x) => x.d >= 0.04) : [];
   if (!parts.length) throw new Error("montage vide");
   let tot = 0; parts.forEach((x) => (tot += x.d)); if (tot > 40) throw new Error("montage de plus de 40 s");
-  const src = await source(j.src), files = [];
+  const src = await source(j.src), files = [], dims = parts.some((x) => x.c) ? await probe(src) : null;
   for (let i = 0; i < parts.length; i++) {
     const f = join(dir, "bloc" + i + ".mp4");
     const c = await coupe(src, parts[i].s, parts[i].d);
     await must("ffmpeg", ["-y", "-v", "error", "-ss", c.ss, "-i", src, "-frames:v", c.n, "-fps_mode", "passthrough", "-an", "-map", "0:v:0",
-      "-vf", "setpts=PTS-STARTPTS,scale='min(1920,iw)':-2:flags=lanczos,format=yuv420p", "-c:v", "libx264", "-preset", "medium", "-crf", "21", "-g", "12", "-keyint_min", "6", "-movflags", "+faststart", f], "bloc " + (i + 1));
+      "-vf", "setpts=PTS-STARTPTS," + cropVf(parts[i].c, dims && dims.w, dims && dims.h) + "scale='min(1920,iw)':-2:flags=lanczos,format=yuv420p", "-c:v", "libx264", "-preset", "medium", "-crf", "21", "-g", "12", "-keyint_min", "6", "-movflags", "+faststart", f], "bloc " + (i + 1));
     files.push(f);
   }
   fs.writeFileSync(join(dir, "liste.txt"), files.map((f) => "file '" + f + "'").join("\n") + "\n");
   const out = join(dir, "accueil.mp4");
   await must("ffmpeg", ["-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", join(dir, "liste.txt"), "-c", "copy", "-movflags", "+faststart", out], "assemblage");
   const p = await probe(out); if (!p.dur) throw new Error("fichier illisible");
-  const tag = parts.map((x) => Math.round(x.s * 1000) + "-" + Math.round(x.d * 1000)).join("_").slice(0, 100);
-  return { video: await put(out, "nous/accueil/" + j.id + "/" + tag + ".mp4", "video/mp4"), dur: r3(p.dur), parts: parts.map((x) => ({ s: r3(x.s), d: r3(x.d) })), mo: r3(fs.statSync(out).size / 1e6) };
+  const tag = (parts.map((x) => Math.round(x.s * 1000) + "-" + Math.round(x.d * 1000)).join("_") + cTag(parts)).slice(0, 120);
+  return { video: await put(out, "nous/accueil/" + j.id + "/" + tag + ".mp4", "video/mp4"), dur: r3(p.dur), parts: parts.map((x) => (x.c ? { s: r3(x.s), d: r3(x.d), c: x.c } : { s: r3(x.s), d: r3(x.d) })), mo: r3(fs.statSync(out).size / 1e6) };
 }
 const WORK = { film, edit, post, snip, thumb, home };
 
