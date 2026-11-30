@@ -3,9 +3,14 @@
     {
       "id": "mx344o0eufcsrn",
       "kind": "film",
-      "key": "depot/b2ub5rr789nxtrns66ag/LA-FRAPPE-EXTRAIT-1-le-gateau.mov"
+      "key": "depot/b2ub5rr789nxtrns66ag/LA-FRAPPE-EXTRAIT-1-le-gateau.mov",
+      "progress": {
+        "step": "lecture",
+        "pct": 0
+      }
     }
   ],
   "at": "2026-11-30T10:16:08.331Z",
-  "by": "Gurvan"
+  "by": "Gurvan",
+  "startedAt": "2026-11-30T10:16:39.576Z"
 }
