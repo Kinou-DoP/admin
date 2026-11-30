@@ -3720,7 +3720,9 @@
       "img": "https://d3toxii6rvamjf.cloudfront.net/depot/25dkkdikibra85mj3jcb/vignette.webp",
       "snip": {
         "s": 104.4,
-        "d": 9.44
+        "d": 9.44,
+        "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mx3kvu999dw2bz/extrait-104400.mp4",
+        "vf": "https://d3toxii6rvamjf.cloudfront.net/nous/mx3kktrcgq0c25/web.mp4"
       },
       "hist": {
         "snip": [
@@ -3731,16 +3733,6 @@
             "vf": "https://d3toxii6rvamjf.cloudfront.net/nous/mx3kktrcgq0c25/web.mp4"
           }
         ]
-      },
-      "pend": {
-        "snip": {
-          "path": "data/encode/rapide-1796061903597-gny90.json",
-          "id": "mx3kvu999dw2bz",
-          "s": 104.4,
-          "d": 9.44,
-          "pj": "null",
-          "from": "https://d3toxii6rvamjf.cloudfront.net/nous/mx3kktrcgq0c25/web.mp4"
-        }
       }
     }
   }
