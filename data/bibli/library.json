@@ -296,12 +296,12 @@
       "src": "upload",
       "enc": {
         "path": "data/encode/film-1796033761934-0xhkk.json",
-        "id": "mx344o0eufcsrn",
-        "sending": true
+        "id": "mx344o0eufcsrn"
       },
       "size": 172023437,
       "at": "2026-11-30T10:16:01.934Z",
-      "by": "Gurvan"
+      "by": "Gurvan",
+      "mkey": "depot/b2ub5rr789nxtrns66ag/LA-FRAPPE-EXTRAIT-1-le-gateau.mov"
     }
   ]
 }
