@@ -182,13 +182,28 @@
       }
     },
     "8322": {
-      "title": "Callista"
+      "title": "Callista",
+      "info": {
+        "year": "2019",
+        "runtime": "26 min",
+        "camera": "panasonic au-eva1",
+        "lenses": "canon 24-105 t4",
+        "synopsis": "restée paraplégique après un accident, callista, 29 ans, a changé de vie. après avoir quitté paris , elle a repris des études de linguistique à poitiers, où elle s'est installée. bataillant pour retrouver l'usage de ses jambes, la jeune femme s'occupe aussi d'un jeune migrant originaire du soudan..."
+      }
     },
     "8323": {
       "title": "Le repos des braves"
     },
     "8327": {
-      "title": "L’île au trésor"
+      "title": "L’île au trésor",
+      "info": {
+        "year": "2018",
+        "runtime": "97 min",
+        "ratio": "1.66",
+        "lenses": "canon 24-105 t4 samyang 24mm t1,5 nikon af 50mm t1,8",
+        "camera": "canon c100 mk2",
+        "synopsis": "un été sur une île de loisirs en région parisienne.\n\nterrain d'aventures, de drague et de transgression pour les uns, lieu de refuge et d'évasion pour les autres. de sa plage payante à ses recoins cachés, l'exploration d'un royaume de l'enfance, en résonance avec les tumultes du monde."
+      }
     },
     "8330": {
       "title": "Dirty Difficult Dangerous",
@@ -415,6 +430,15 @@
         "awards": "selection officielle venise orizzonti 2023\nprix special du jury clermont-ferrand 2024",
         "synopsis": "au liban, sur le chantier du front de mer, raed, agent de sécurité doit empêcher les promeneurs d’accéder au bord de mer. mais alors que l’horizon est bouché chaque jour d’avantage par le chantier, raed fait des rencontres singulières. rêves ou incarnations de ses désirs ?",
         "starring": "Raed Yassin, Rodrigue Sleiman, Said Serhan, Hala Dabadji"
+      }
+    },
+    "emx367vwzuutn68": {
+      "info": {
+        "runtime": "52 min",
+        "year": "2025",
+        "camera": "sony fx3",
+        "lenses": "sony 24-105",
+        "synopsis": "de sa petite communauté gitane d’arles à la cérémonie des jo : l’incroyable parcours de piche, la drag à barbe. mars 2025, salle l’élysée montmartre, à paris. sur scène, on attend piche, rappeur queer et drag queen dont la silhouette à barbe, révélée dans drag race france, a marqué à jamais la cérémonie d’ouverture des jeux olympiques de paris 2024. ce soir, c’est une première et une belle victoire : piche fait salle comble. dans les coulisses, piche se ressource auprès de sa mère nadia et de son frère jumeau, morgan. cette famille, c’est son socle principal depuis que la relation avec son père se soit déteriorée à l’adolescence. en entrant en relation avec des archives personnelles de mike et en recueillant les témoignages de ses proches, le film retrace le parcours d’un jeune garçon qui a su défier, oser, transgresser pour devenir l’une des personnalités les plus en vue de la révolution queer !"
       }
     }
   },
