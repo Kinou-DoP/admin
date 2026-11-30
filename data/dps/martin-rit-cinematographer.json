@@ -10,7 +10,13 @@
       "title": "Le Prix du Passage"
     },
     "8283": {
-      "title": "La Troisième Guerre"
+      "title": "La Troisième Guerre",
+      "info": {
+        "starring": "Anthony Bajon, Karim Leklou, Leïla Bekhti",
+        "awards": "In competition at the Venise Festival 2020",
+        "camera": "Alexa Mini",
+        "lenses": "Zooms Angénieux Anamorphiques"
+      }
     },
     "8284": {
       "title": "Noura Rêve",
