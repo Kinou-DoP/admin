@@ -305,7 +305,7 @@
       "slate": 8275,
       "cat": "FEATURE FILM",
       "featured": true,
-      "featuredOrder": 9
+      "featuredOrder": 10
     },
     {
       "title": "Dirty Difficult Dangerous - bande-annonce",
@@ -325,7 +325,18 @@
       "slate": 8282,
       "cat": "FEATURE FILM",
       "featured": true,
-      "featuredOrder": 8
+      "featuredOrder": 9
+    },
+    {
+      "title": "La Troisième Guerre",
+      "sub": "Giovanni Aloi\nCapricci",
+      "video": "https://d3toxii6rvamjf.cloudfront.net/nous/mx37jiwyyaedkx/extrait-57557.mp4",
+      "full": "https://d3toxii6rvamjf.cloudfront.net/nous/mx37jiwyyaedkx/web.mp4",
+      "img": "https://d3toxii6rvamjf.cloudfront.net/depot/sm4n5edz7gbmv8ewi97g/001.webp",
+      "slate": "emx37jiwyyaedkx",
+      "cat": "FEATURE FILM",
+      "featured": true,
+      "featuredOrder": 7
     },
     {
       "title": "La Troisième Guerre - Bande-Annonce",
@@ -336,7 +347,7 @@
       "slate": 8283,
       "cat": "FEATURE FILM",
       "featured": true,
-      "featuredOrder": 7
+      "featuredOrder": 8
     },
     {
       "title": "Noura Rêve - Bande-Annonce",
