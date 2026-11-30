@@ -322,14 +322,26 @@
       "dops": [],
       "cats": [],
       "src": "upload",
-      "enc": {
-        "path": "data/encode/film-1796037271379-0aqj0.json",
-        "id": "mx367vwzuutn68"
-      },
       "size": 413798666,
       "at": "2026-11-30T11:14:31.379Z",
       "by": "Gurvan",
-      "mkey": "depot/ywiupgvtnrd6id7mb4u8/extrait-l-absent.mov"
+      "mkey": "depot/ywiupgvtnrd6id7mb4u8/extrait-l-absent.mov",
+      "full": "https://d3toxii6rvamjf.cloudfront.net/nous/mx367vwzuutn68/web.mp4",
+      "video": "https://d3toxii6rvamjf.cloudfront.net/nous/mx367vwzuutn68/extrait-117547.mp4",
+      "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mx367vwzuutn68/vignette-800.webp",
+      "img1600": "https://d3toxii6rvamjf.cloudfront.net/nous/mx367vwzuutn68/vignette-1600.webp",
+      "thumbT": 118.547,
+      "snip": {
+        "s": 117.547,
+        "d": 5,
+        "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mx367vwzuutn68/extrait-117547.mp4",
+        "vf": "https://d3toxii6rvamjf.cloudfront.net/nous/mx367vwzuutn68/web.mp4"
+      },
+      "dur": 176.32,
+      "w": 1920,
+      "h": 1080,
+      "ws": 186921773,
+      "os": 413798666
     }
   ]
 }
