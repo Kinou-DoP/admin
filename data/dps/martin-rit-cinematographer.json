@@ -9,11 +9,23 @@
         "starring": "Guillaume de Tonquédec, Victor Belmondo, Guilaine Londez, Jérémie Gillet, Julien de Saint Jean",
         "awards": "Sélection Officielle FFA Angoulême 2022",
         "camera": "Alexa Mini",
-        "lenses": "Fujinon Cabrio 19-90 / Zeiss G.O."
+        "lenses": "Fujinon Cabrio 19-90 / Zeiss G.O.",
+        "runtime": "98 min",
+        "synopsis": "le romancier stéphane belcourt a accepté de parrainer le bicentenaire d’une célèbre marque de cognac. c’est l’occasion de revenir pour la première fois dans la ville où il a grandi. sur place, il rencontre lucas, le fils de son premier amour. les souvenirs affluent : le désir irrépressible, les corps qui s’unissent, une passion u’il faut taire... ce premier amour s’appelait thomas. ils avaient 17 ans.",
+        "ratio": "2.39",
+        "year": "2023"
       }
     },
     "8282": {
-      "title": "Le Prix du Passage"
+      "title": "Le Prix du Passage",
+      "info": {
+        "runtime": "100 min",
+        "year": "2023",
+        "starring": "Alice Isaaz, Adam Bessa, Ilan Debrabant, Catherine Salée",
+        "camera": "alexa mini / sony FX3",
+        "lenses": "zoom cabrio 19-90 / série leica R",
+        "ratio": "1.85"
+      }
     },
     "8283": {
       "title": "La Troisième Guerre",
@@ -29,7 +41,11 @@
       "info": {
         "starring": "Hend Sabri, Lotfi Abdelli, Hakim Boumsaoudi",
         "camera": "Alexa Mini",
-        "lenses": "Zeiss Ultra Prime"
+        "lenses": "Zeiss Ultra Prime",
+        "runtime": "90 min",
+        "year": "2020",
+        "ratio": "2.39",
+        "synopsis": "noura a rencontré l’amour de sa vie, lassad, alors que sofiane, son mari, est une nouvelle fois en prison. indépendante, elle travaille dans un hôpital et élève seule ses trois enfants. les deux amants cachent leur liaison, menacés par cinq ans d’emprisonnement par la loi tunisienne si l’adultère est découvert. noura a entamé une procédure de divorce, mais sofiane est soudainement libéré quelques jours avant le jugement..."
       }
     },
     "8307": {
@@ -113,7 +129,10 @@
         "starring": "Clara Couturet, Ziad Jallad, Darina Al Joundi, Rifaat Tarabay",
         "awards": "In competition at the Venise Festival 2022 (Giornate Degli Autori)",
         "camera": "Red Weapon Dragon 6K",
-        "lenses": "Zeiss G.O. T 1.3"
+        "lenses": "Zeiss G.O. T 1.3",
+        "year": "2023",
+        "ratio": "1.33",
+        "runtime": "84 min"
       }
     },
     "8331": {
@@ -171,7 +190,17 @@
           ],
           "key": "s8309"
         }
-      ]
+      ],
+      "info": {
+        "starring": "Nathan Diarra, Hamadoun Kassogué, Ibrahim Koma",
+        "runtime": "84 min",
+        "camera": "alexa mini",
+        "lenses": "zeiss t2.1",
+        "ratio": "1.85",
+        "year": "2018",
+        "synopsis": "alors qu'il est sur la pente glissante de la délinquance, ady, jeune garçon métis franco-burkinabé est envoyé par son père au village, au burkina faso. c'est la première fois qu'il foule le sol de ses ancêtres paternels : il est enthousiaste. mais l'accueil réservé par son oncle amadou est rude, et ce qu'ady croyait être des vacances va très vite se transformer en séjour forcé...",
+        "awards": "sélection officielle festival de berlin 2017 - generation\nprix du jeune public european film awards 2018\nprix du public FIFF namur\nprix du public festival du cinéma arficain de tarifa et tanger\nprix du public festival cinémas d'afrique angers"
+      }
     },
     "8340": {
       "title": "Première Affaire",
@@ -198,14 +227,38 @@
         "awards": "Sélection Officielle Locarno 2023 (Piazza Grande)",
         "starring": "Noée Abita, Anders Danielsen Lie, Alexis Neises, François Morel, Saadia Bentaïeb",
         "camera": "Alexa Mini",
-        "lenses": "Zeiss G.O. / Zoom Angénieux Optimo 25-250"
+        "lenses": "Zeiss G.O. / Zoom Angénieux Optimo 25-250",
+        "runtime": "98 min",
+        "ratio": "1.66",
+        "year": "2024"
       }
     },
     "8348": {
-      "title": "Ceux qui rougissent"
+      "title": "Ceux qui rougissent",
+      "info": {
+        "episodes": "8 x 10 min",
+        "runtime": "10 min",
+        "year": "2024",
+        "starring": "Ulrich Bapeneck, Mani Choukrane, Stéphane Erös, Elio Fabbro, Angèle Gilbert, Anaëlle Heroguelle, Nicolas Kessler, Milla Kuentz, Kayna Lacomat, Marie Naïma, Charles Souris, Julien Gaspar-Oliveri",
+        "ratio": "1.618",
+        "camera": "alexa mini en mode 16 mm",
+        "lenses": "zooms canon 11,5 - 165",
+        "awards": "prix de la meilleure série format court séries mania 2024",
+        "synopsis": "une dizaine de lycéens en option théâtre voient débarquer un professeur remplaçant pour un mois. alors qu’ils déclament shakespeare en gardant leur distance, l’enseignant coupe court à la répétition. au coeur d’un âge où l’on avance souvent masqué, le regard trop haut ou la tête trop baissée, la question de l’intime s’impose à eux.",
+        "platforms": "Arte"
+      }
     },
     "9562": {
-      "title": "Le Domaine"
+      "title": "Le Domaine",
+      "info": {
+        "year": "2025",
+        "runtime": "91 min",
+        "starring": "Félix Lefebvre, Patrick D’Assumçao, Lola Le Lann, Lina-Camélia Lumbroso, Raphaël Thiéry, Rachid Guellaz",
+        "camera": "alexa mini",
+        "lenses": "zeiss g.o. / zoom angénieux 25-250 hr",
+        "ratio": "2.39",
+        "synopsis": "Damien, étudiant à la dérive, accepte un emploi dans un relais de chasse tenu par deux malfrats locaux. ces derniers utilisent leur domaine pour couvrir des activités illégales où jeux d’argent et prostitution se mêlent. suite à la disparition d’une escort, Damien s’engouffre dans une spirale de règlements de comptes."
+      }
     },
     "11143": {
       "info": {
@@ -215,7 +268,14 @@
           "da78bd78cb7a": "Valois de la mise en scène, Festival du film francophone d'Angoulême 2026",
           "c3b06d738301": "Valois de l'acteur (Diego Murgia), Festival du film francophone d'Angoulême 2026",
           "aa7fea3e6b66": "Official selection • Séances spéciales (hors compétition), Festival de Cannes • Semaine de la Critique 2026"
-        }
+        },
+        "camera": "alexa mini",
+        "lenses": "zeiss g.o. / zooms canon 11,5 - 165",
+        "ratio": "1.66",
+        "starring": "Diego Murgia, Bastien Bouillon & Romane Fringeli",
+        "year": "2026",
+        "runtime": "104 min",
+        "synopsis": "Enzo, 19 ans, et sa soeur carla, 20 ans, sont livrés à eux-mêmes depuis plusieurs années. quand leur père anthony est libéré de prison, enzo voit la promesse fragile d’une famille à reconstruire, contrairement à carla pour qui l’idée reste inconcevable. rattrapé par son passé, enzo doit se confronter à une vérité qu’il a trop longtemps gardée pour lui."
       },
       "extras": [
         {
@@ -239,7 +299,11 @@
         "awards": "In competition at the Venise Festival 2020",
         "camera": "Alexa Mini",
         "lenses": "Zooms Angénieux Anamorphiques",
-        "starring": "Anthony Bajon, Karim Leklou, Leïla Bekhti"
+        "starring": "Anthony Bajon, Karim Leklou, Leïla Bekhti",
+        "year": "2021",
+        "runtime": "92 min",
+        "ratio": "1.85",
+        "synopsis": "léo vient juste de terminer ses classes et pour sa première affectation, il écope d’une mission sentinelle. le voilà arpentant les rues de la capitale, sans rien à faire sinon rester à l’affût d’une éventuelle menace. c’est alors qu’on lui donne la mission de sécuriser les abords d’une grande manifestation contre le gouvernement. léo se retrouve plongé au milieu d’une foule en colère. toute l’impuissance accumulée depuis des semaines va ressortir d’un coup..."
       }
     }
   },
