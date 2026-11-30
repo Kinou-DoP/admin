@@ -1,0 +1,221 @@
+{
+  "slug": "tristan-galand-sbc",
+  "name": "Tristan Galand, SBC",
+  "hue": 0,
+  "overrides": {},
+  "about": {},
+  "categories": [
+    "FEATURED",
+    "MUSIC VIDEO",
+    "FEATURE FILM",
+    "DOCUMENTARY",
+    "SHORT FILM"
+  ],
+  "clips": [
+    {
+      "title": "Camille Yembe • Plastique",
+      "sub": "Milena Pasina\nCandid",
+      "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/10929/d5f14d6a-64cb-11f1-a349-0215583debcb.mp4",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/d7c0fca8-4214-44f9-9d68-c5fbc987d302-0x1080.5000.mp4",
+      "img": "https://images.slatecdn.net/BpVkV6c55JizbOcbeYUCxFol2Gr-PwR2l6V263GhNns/w:1440/q:100/aHR0cHM6Ly9tZWRp/YS11cy13ZXN0c2xh/dGVhcHBjb20uczMu/dXMtd2VzdC0xLmFt/YXpvbmF3cy5jb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8x/MDkyOS02YTI5NDFm/NmQyY2YzMi4zMTMx/OTUyNy1mZGRiYzll/MWVjNTkxZjg5Y2Jl/MzY0NzdjNDM2N2Vm/YS5qcGc.webp",
+      "slate": 10929,
+      "cat": "MUSIC VIDEO"
+    },
+    {
+      "title": "Conversation in G minor",
+      "sub": "Alana Osbourne and Camille Meynard\nStenola",
+      "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/9962/562a4c7e-4c40-11f0-bfce-022353abf6f5.mp4",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/c95d99b5-377f-4fe9-b0ed-d4bac7ee7d3f-1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/zRAE5-hseAeMZ2bOMqEHTZ3thBkkqkHD4wWn5JYkcI8/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8y/ZDdjOTE0Yi05ZjU4/LTQ1NjktYjYyMS1i/Mzg1NTQ1NjgxY2Iv/MTc1MDI0OTkzNTg5/My5qcGc.webp",
+      "slate": 9962,
+      "cat": "MUSIC VIDEO"
+    },
+    {
+      "title": "SHAKA SHAMS | Balrog",
+      "sub": "Yoann Stehr & Alice Khol\nSupertchip",
+      "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/9150/4ae1c810-4c3e-11f0-bfce-022353abf6f5.mp4",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/83dac19b-c590-4ef1-a2b5-ddae1e28bcdc-1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/0D_nmWFUtGh1PhzdcsZBt-lbv6kAQ4bBTzheEE73ubI/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy9l/MDZhNmEyMi0xZTFm/LTQ1MGUtYTk0OS05/ZWNmZTI2YzY0NGYv/MTc1MDI0OTA2MzQ1/Ni5qcGc.webp",
+      "slate": 9150,
+      "cat": "MUSIC VIDEO",
+      "featured": true,
+      "featuredOrder": 5
+    },
+    {
+      "title": "Devil's Hand ⧸ River Into Lake",
+      "sub": "Julien Bechara\nHumpty Dumpty Records / Playtime Films",
+      "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/9149/0483d846-4c3e-11f0-bfce-022353abf6f5.mp4",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/e69af393-304b-49b7-bf5a-0abf45c29074-1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/yB4lsddGuzqhiyDkBPXGLqb0z-vxWKqAlzojDbbyUU4/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy80/YjFmNGI5ZC04NzAz/LTQ3ZDQtOGZkZi0w/MDc5Njg3MTM2YzAv/MTc1MDI0ODkzNTc5/MC5qcGc.webp",
+      "slate": 9149,
+      "cat": "MUSIC VIDEO",
+      "featured": true,
+      "featuredOrder": 4
+    },
+    {
+      "title": "Veence Hanao X Le Motel - ASPHALTE",
+      "sub": "Bruno Tracq\nRien à voir / Speakeasy",
+      "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/9147/c0317193-4c3d-11f0-bfce-022353abf6f5.mp4",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/e9eb3d23-52c2-4cc6-bfa1-b10e58ee2d99-1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/TiEIzkyZRm5raNkn4v2keoqWLmYPNjG06ZE1c7euEUc/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy83/NDA3Njk5Ni0wZWRk/LTRkYWItYWFkMS0y/NTVkMWM5MzRhMmIv/MTc1MDI0ODgyMjg2/OC5qcGc.webp",
+      "slate": 9147,
+      "cat": "MUSIC VIDEO"
+    },
+    {
+      "title": "Candy Robbers - ＂1000 Miles＂",
+      "sub": "Tristan Galand\nCandy Robbers",
+      "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/9144/cf59b8ae-4c3e-11f0-bfce-022353abf6f5.mp4",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/bdfffc2c-e7b5-4d40-ba75-7e6e697faeda-1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/mkFHCkqlvsYh2EZVPvtoE_G6W8jxGvEp0Bne4AMi5qk/w:1440/q:100/aHR0cHM6Ly9tZWRp/YS11cy13ZXN0c2xh/dGVhcHBjb20uczMu/dXMtd2VzdC0xLmFt/YXpvbmF3cy5jb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy85/MTQ0LTY3MWZiZDc2/ZDIwNGM0LjI3ODc0/NzkzLWM4MDQzOTQ3/OTk0NjQ1MjZiNDkw/NDI2YjM4NmZkYTUy/LmpwZw.webp",
+      "slate": 9144,
+      "cat": "MUSIC VIDEO"
+    },
+    {
+      "title": "Les Fraises | Stills",
+      "sub": "Laïla Marrakchi\nLumen Production",
+      "img": "https://images.slatecdn.net/Srk5Ha7S0N2fNK_zaZUoHvz37cILXGEIxn29vgf6AVg/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9pbGx1c3Ry/YXRpb24vODkzMzZj/MTMtMmY1Yi00NjFj/LWIzMTUtODA5YjJm/YjYxMTcwL2ZyYWlz/ZXMtMC1leHRyYWN0/cGljcy53ZWJw.webp",
+      "stills": [
+        "https://images.slatecdn.net/Srk5Ha7S0N2fNK_zaZUoHvz37cILXGEIxn29vgf6AVg/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9pbGx1c3Ry/YXRpb24vODkzMzZj/MTMtMmY1Yi00NjFj/LWIzMTUtODA5YjJm/YjYxMTcwL2ZyYWlz/ZXMtMC1leHRyYWN0/cGljcy53ZWJw.webp",
+        "https://images.slatecdn.net/O0BBghvXW8kt0U4MliVIS2-aRXlgNZ7g-rfOrzT4SYs/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9pbGx1c3Ry/YXRpb24vZTdjMDFl/ZGQtM2Y0Yy00MDE5/LTllOGQtNTczMDhh/OWJkNmRhL2ZyYWlz/ZXMtMS1leHRyYWN0/cGljcy53ZWJw.webp",
+        "https://images.slatecdn.net/qFvGfbUFCVbvJEc604SP-e5GaUbTC00k0i5D15Dp7DY/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9pbGx1c3Ry/YXRpb24vOTdkN2Uw/YjctZTI2My00YzAz/LTkwMzAtOTY5OWEz/ZGZkMGM0L2ZyYWlz/ZXMtMi1leHRyYWN0/cGljcy53ZWJw.webp",
+        "https://images.slatecdn.net/d9kdtivptuL92XchKISabTdCDg9MauP5tJ8658SUAKw/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9pbGx1c3Ry/YXRpb24vMWY2OWNi/YWMtMzMxNC00MjA2/LTk3MDEtOWQ5MjIw/OTU5MjdkL2ZyYWlz/ZXMtMy1leHRyYWN0/cGljcy53ZWJw.webp",
+        "https://images.slatecdn.net/DFyfZgbvICQnyGgTbOIUpVd6Cw9DmlpDcnYal3lFF78/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9pbGx1c3Ry/YXRpb24vYjhhY2Fk/NTQtZjU5NS00MWY3/LTlkMDQtZjQ5YzY5/MWZjNTEwL2ZyYWlz/ZXMtNC1leHRyYWN0/cGljcy53ZWJw.webp",
+        "https://images.slatecdn.net/EoOEKYOmiAWTq3wW4ATF1FISWuOv3T4gAi9rjrMwH0U/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9pbGx1c3Ry/YXRpb24vOTYxOTcx/ZTktODJkZi00Zjc5/LWI0MzktYTc4YzUy/MGJiY2RhL2ZyYWlz/ZXMtNS1leHRyYWN0/cGljcy53ZWJw.webp",
+        "https://images.slatecdn.net/eCm7btGsM4soaA8HeiNu9clyky1X38QHfxsgJZsNMn0/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9pbGx1c3Ry/YXRpb24vYWRjMmVk/MzgtZWIyMS00MDA3/LWFlYzgtMTE2ODQ2/NjZiNzBmL2ZyYWlz/ZXMtNi1leHRyYWN0/cGljcy53ZWJw.webp",
+        "https://images.slatecdn.net/Jb3RQZMccRsZtEJob7rrFhIlepLK3SxWOoGt47yg_Eo/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9pbGx1c3Ry/YXRpb24vNTg5OTE5/OGMtMzhlOC00OGI5/LTgyOTQtZGYxMWZl/NmQzMTdmL2ZyYWlz/ZXMtNy1leHRyYWN0/cGljcy53ZWJw.webp",
+        "https://images.slatecdn.net/EuDkYZ1DDjigD0H06PGBFaFudOlv2utNb7wod06H4dk/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9pbGx1c3Ry/YXRpb24vNGMyMTFk/ZjItY2IxOC00MzQy/LWI1ODItNDJhZWU3/N2RlMDBlL2ZyYWlz/ZXMtOC1leHRyYWN0/cGljcy53ZWJw.webp",
+        "https://images.slatecdn.net/VLSVgoCBllIRFtYsdx1yrqoYcrl303amB5W7B4OVlFQ/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9pbGx1c3Ry/YXRpb24vMjU5ODU3/OWQtODMyZi00Yjhk/LTllOGMtNjc4N2Nh/OTM2MTU2L2ZyYWlz/ZXMtOS1leHRyYWN0/cGljcy53ZWJw.webp",
+        "https://images.slatecdn.net/libSLS_mQKYL14NDG9FgDY0K6unXx9CwvBXPIx_o4W0/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9pbGx1c3Ry/YXRpb24vZjM5NjRk/MGQtYmM1ZS00MzYw/LWJhYTctNTFjMmU0/MGU4MDk3L2ZyYWlz/ZXMtMTAtZXh0cmFj/dHBpY3Mud2VicA.webp"
+      ],
+      "slate": 11557,
+      "cat": "FEATURE FILM"
+    },
+    {
+      "title": "LES FRAISES",
+      "sub": "Laïla Marrakchi\nLumen Production",
+      "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/10909/9d13be77-6413-11f1-a349-0215583debcb.mp4",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/b6e9d833-fa68-481e-9ba0-85471ed276d3-0x1080.5000.mp4",
+      "img": "https://images.slatecdn.net/NzEy3IVTUGm1XuXacccSsNYmGk3T-C5AMZ4tVXF_Sas/rs:fill:1440:810:1/q:80/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy9i/YWRhZGQ1Ny05ODhk/LTQ3NGQtODFmNi0z/YjdmMzQzZmU5ZGUv/ZnJhaXNlcy0wLmpw/Zw?v=1&format=webp",
+      "slate": 10909,
+      "cat": "FEATURE FILM",
+      "featured": true,
+      "featuredOrder": 2
+    },
+    {
+      "title": "SOFT LEAVES | Bande annonce",
+      "sub": "Miwako Van Weyenberg\nPrime Time / Stenola",
+      "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/9958/160a367d-4c38-11f0-bfce-022353abf6f5.mp4",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1d6ca7c1-5df5-49ba-9056-ceadd31431de-1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/inQqfNP7zHodBD64Cy63ZDyOuysaLYz0DTJzl65AVr4/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8x/YTEzNzVkNi00MGI3/LTQ4MGItOGQ3ZC03/YWY0MDQ2ZTFkNDcv/c2wtMDIuanBn.webp",
+      "slate": 9958,
+      "cat": "FEATURE FILM",
+      "featured": true,
+      "featuredOrder": 3
+    },
+    {
+      "title": "Even lovers get the blues | TRAILER",
+      "sub": "Laurent Micheli\nStenola Productions, Grenade",
+      "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/9957/349295ae-4c38-11f0-bfce-022353abf6f5.mp4",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/5de6773e-a770-4445-a10a-0af0129c4ac2-1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/Yo_5M3NnGKCN7EDrTcb1GkOaXJrj0RXlhWILsw09rV8/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy9h/ODMwMThkMy1mNDM3/LTRlZmItYWExMy01/YzQ1MmIzZWIzMTkv/MTc1MDI0NjQ0NDQ3/MC5qcGc.webp",
+      "slate": 9957,
+      "cat": "FEATURE FILM"
+    },
+    {
+      "title": "L'histoire de Souleymane",
+      "sub": "Boris Lojkine\nUnité",
+      "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/9151/e79016eb-4c36-11f0-bfce-022353abf6f5.mp4",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/ceca9cc7-fe49-44d8-9e1d-e8404a3867b0-1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/IptZ5Mm4OfbRpUyTsYLJDYjAe1d_RcX8XtaZenfm8yw/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy80/YzQwNTljNy1lMmZm/LTRkZDQtODMyMS01/YmE3MzNjZDU0ZTQv/c291bGV5bWFuZS0w/Mi5qcGc.webp",
+      "slate": 9151,
+      "cat": "FEATURE FILM",
+      "featured": true,
+      "featuredOrder": 1
+    },
+    {
+      "title": "L'annonce",
+      "sub": "Bruno Tracq\nWrong Men",
+      "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/10928/aa46edb3-64cb-11f1-a349-0215583debcb.mp4",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/04fe1fd0-9734-4068-943f-c55886f4e9b0-0x1080.5000.mp4",
+      "img": "https://images.slatecdn.net/mJukrIJV4JtFbgWAzibJnHCU55eyvvI7x6Dc-l6qmZA/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy80/MjJlYTdjNC0wMjE1/LTQxOTktOWRlZi01/ZWIwMWE4YWUwMWEv/d2hhdHNhcHAtaW1h/Z2UtMjAyNi0wNi0x/MC1hdC0xMi40NS4x/OS5qcGVn.webp",
+      "slate": 10928,
+      "cat": "DOCUMENTARY"
+    },
+    {
+      "title": "Lettre à Théo | Trailer",
+      "sub": "Elodie Lélu\nIota Production",
+      "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/9961/b98e8291-4c3c-11f0-bfce-022353abf6f5.mp4",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/7a9ae623-5ac9-43a9-bca2-a7d8c555bda3-1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/pRne2SlB67K2Kry3Jk_Ivso9y7mxHEbZ3d8P11dAnl4/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy9k/YjIzYWEzMS1mZmYz/LTRiYTktYTkwNi0x/NDY4ODE0MzAwMTEv/bGF0LTMuanBn.webp",
+      "slate": 9961,
+      "cat": "DOCUMENTARY"
+    },
+    {
+      "title": "Absolute Beginners | Homer",
+      "sub": "Fabrizio Terranova\nDing Ding Dong",
+      "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/9960/f8854a99-4c3b-11f0-bfce-022353abf6f5.mp4",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/9b2c68f3-021a-4d1f-8e7a-22418bdbf839-1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/izacd2ucBmpqHUmpXSctcxLPnThxB4ik7XUHNXk5NdY/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy9i/MTRhZWYzNy00YjM4/LTRlMGItYmQ4ZS04/ZDc5NjdmMDI1NjQv/MTc1MDI0Nzg1NTM3/OC5qcGc.webp",
+      "slate": 9960,
+      "cat": "DOCUMENTARY"
+    },
+    {
+      "title": "My Voice Will Be With You",
+      "sub": "Bruno Tracq\nWrong Men / Supermouche",
+      "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/9148/cb78bcda-4c3a-11f0-bfce-022353abf6f5.mp4",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/a1c5d8e3-d615-40a7-b0a9-8c7b6a652af2-1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/SDBgT7eqig_3wz51v4UzUvNFMNg5muX8Slpk4eVEbmY/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy85/NzM5NDZlMC0zM2E4/LTQ5MjYtYTExMi1j/ZTRiNWZlNDA1NWMv/bWF2b2l4LTAzLmpw/Zw.webp",
+      "slate": 9148,
+      "cat": "DOCUMENTARY",
+      "featured": true,
+      "featuredOrder": 6
+    },
+    {
+      "title": "Kingston Honeybees Initiative",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/a05fa69d-dcfb-404c-b86f-9b3de4330ae1-1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/ZxUKj1NccyHSGdhRTu7HgvGBO28P5ITwjhE9AAjnZj0/w:1440/q:100/aHR0cHM6Ly9tZWRp/YS11cy13ZXN0c2xh/dGVhcHBjb20uczMu/dXMtd2VzdC0xLmFt/YXpvbmF3cy5jb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy85/MTQ1LTY3MWZiZDU3/Y2M4MjQ4LjU2NTgw/MDMzLTM2OTlkNDNi/Y2MwOTAxMGFjYThi/MzQyYTIzYTI4Zjk5/LmpwZw.webp",
+      "slate": 9145,
+      "cat": "DOCUMENTARY"
+    },
+    {
+      "title": "Life to Come | Teaser",
+      "sub": "Claudio Capanna\nStenola Productions",
+      "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/9142/7569c804-4c3c-11f0-bfce-022353abf6f5.mp4",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/3dc44daa-e757-45ec-bc4e-4659175858bc-1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/8w51b_VEH6N1_J3MtjaCcMxh7ENkzQGFgBV3VZ4ZQT4/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy82/ZDAyMzY1MC04OTQ5/LTRhZTgtYmU0My1j/NGU0YWQyNjYxOWEv/MTc1MDI0ODI2ODc4/OS5qcGc.webp",
+      "slate": 9142,
+      "cat": "DOCUMENTARY",
+      "featured": true,
+      "featuredOrder": 7
+    },
+    {
+      "title": "Le Puissant royaume | Extract",
+      "sub": "Julien Meynet\nIsla Production",
+      "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/9959/8818d43f-4c3a-11f0-bfce-022353abf6f5.mp4",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/90f97f56-3d02-4ccb-b6f2-ebb063ed6be7-1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/hYH5oitiz_bNRvHjW2uUD5xsWxFxqNSSDfQHGvXEw3Q/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy82/ZTQxZWFiNi01Yjdl/LTQyOWEtYTk5OC0w/ODM0ZGE5ZThhMmUv/bHByMDguanBn.webp",
+      "slate": 9959,
+      "cat": "SHORT FILM",
+      "featured": true,
+      "featuredOrder": 8
+    },
+    {
+      "title": "Family Trailer",
+      "sub": "Catherine Cosme\nHélicotronc",
+      "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/9146/0476af7f-4c3a-11f0-bfce-022353abf6f5.mp4",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/c214bdd6-548f-4a02-990d-26460089c1a1-1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/8LCnyf3I64oNkaaKU-cdQmcouxKv0-sZHy0q8Pu7z-g/w:1440/q:100/aHR0cHM6Ly9tZWRp/YS11cy13ZXN0c2xh/dGVhcHBjb20uczMu/dXMtd2VzdC0xLmFt/YXpvbmF3cy5jb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy85/MTQ2LTY3MWZiZDc2/ZDFhNjIxLjk5MDc3/Mjk2LTAzNWIxY2Ez/NDg0ZTExMTZmYjg5/YjI3NjAzMjZiOGFm/LmpwZw.webp",
+      "slate": 9146,
+      "cat": "SHORT FILM"
+    },
+    {
+      "title": "Droplets",
+      "sub": "Alana Osbourne\nChaliwate",
+      "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/9143/6029e8e6-4c3a-11f0-bfce-022353abf6f5.mp4",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/dd999aee-ecee-4f32-82c7-9435e3c9d4a0-1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/MWKe-CbmNq5tim1MFhAkwFAps5t3SYhIKMAHXdfnCrs/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy9h/ZjlkYjU3ZC05ODAz/LTRlMDMtYjI3ZS1i/MmE4ZWZiYjhkOTYv/MTc1MDI0NzM5MDcw/NC5qcGc.webp",
+      "slate": 9143,
+      "cat": "SHORT FILM"
+    }
+  ]
+}
