@@ -1774,6 +1774,32 @@
     },
     "s11143": {
       "img": "https://d3toxii6rvamjf.cloudfront.net/depot/ggy7fqfhjmiuxae33qzv/vignette.webp",
+      "snip": {
+        "s": 2.64,
+        "d": 1.72,
+        "parts": [
+          {
+            "s": 2.64,
+            "d": 1.72
+          },
+          {
+            "s": 43.6,
+            "d": 1.96
+          },
+          {
+            "s": 50.52,
+            "d": 1.32
+          },
+          {
+            "s": 53.44,
+            "d": 1.56
+          },
+          {
+            "s": 66.56,
+            "d": 1.64
+          }
+        ]
+      },
       "hist": {
         "img": [
           "https://images.slatecdn.net/73f8wYOEnoAB1HwG0hKT9krfVRzNH1mp8vFwDR3AFGA/rs:fill:1440:810:1/q:80/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy80/Y2QxMTBmZi04NmM2/LTQwYzItYjlhZi0x/NDMzZjNhNWQ0MTEv/bGEtZnJhcHBlLXBo/b3RvLTEtYy0yMDI2/LWVhc3ktdGlnZXIu/anBn?v=1&format=webp"
