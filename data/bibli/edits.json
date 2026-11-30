@@ -1780,7 +1780,13 @@
         "Martin Rit"
       ],
       "img": "https://d3toxii6rvamjf.cloudfront.net/depot/ejtj3mwqxqyyazuyf3ii/vignette.webp",
-      "thumbT": 31.996
+      "thumbT": 31.996,
+      "crop": {
+        "z": 1.07,
+        "x": 50,
+        "y": 0,
+        "t": false
+      }
     }
   }
 }
