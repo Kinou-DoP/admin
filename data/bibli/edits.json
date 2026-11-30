@@ -2206,7 +2206,35 @@
       "types": [
         "Documentary"
       ],
-      "img": "https://d3toxii6rvamjf.cloudfront.net/depot/nysgcda3vy5wv3tiabyh/vignette.webp"
+      "img": "https://d3toxii6rvamjf.cloudfront.net/depot/nysgcda3vy5wv3tiabyh/vignette.webp",
+      "extras": [
+        {
+          "title": "Stills",
+          "stills": [
+            "https://d3toxii6rvamjf.cloudfront.net/depot/xyy6ceb7ymppygucaki6/001.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/xyy6ceb7ymppygucaki6/002.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/xyy6ceb7ymppygucaki6/003.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/xyy6ceb7ymppygucaki6/004.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/xyy6ceb7ymppygucaki6/005.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/xyy6ceb7ymppygucaki6/006.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/xyy6ceb7ymppygucaki6/007.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/xyy6ceb7ymppygucaki6/008.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/xyy6ceb7ymppygucaki6/009.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/xyy6ceb7ymppygucaki6/010.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/xyy6ceb7ymppygucaki6/011.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/xyy6ceb7ymppygucaki6/012.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/xyy6ceb7ymppygucaki6/013.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/xyy6ceb7ymppygucaki6/014.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/xyy6ceb7ymppygucaki6/015.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/xyy6ceb7ymppygucaki6/016.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/xyy6ceb7ymppygucaki6/017.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/xyy6ceb7ymppygucaki6/018.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/xyy6ceb7ymppygucaki6/019.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/xyy6ceb7ymppygucaki6/020.webp"
+          ],
+          "up": true
+        }
+      ]
     }
   }
 }
