@@ -294,14 +294,26 @@
       "dops": [],
       "cats": [],
       "src": "upload",
-      "enc": {
-        "path": "data/encode/film-1796033761934-0xhkk.json",
-        "id": "mx344o0eufcsrn"
-      },
       "size": 172023437,
       "at": "2026-11-30T10:16:01.934Z",
       "by": "Gurvan",
-      "mkey": "depot/b2ub5rr789nxtrns66ag/LA-FRAPPE-EXTRAIT-1-le-gateau.mov"
+      "mkey": "depot/b2ub5rr789nxtrns66ag/LA-FRAPPE-EXTRAIT-1-le-gateau.mov",
+      "full": "https://d3toxii6rvamjf.cloudfront.net/nous/mx344o0eufcsrn/web.mp4",
+      "video": "https://d3toxii6rvamjf.cloudfront.net/nous/mx344o0eufcsrn/extrait-65867.mp4",
+      "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mx344o0eufcsrn/vignette-800.webp",
+      "img1600": "https://d3toxii6rvamjf.cloudfront.net/nous/mx344o0eufcsrn/vignette-1600.webp",
+      "thumbT": 66.867,
+      "snip": {
+        "s": 65.867,
+        "d": 5,
+        "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mx344o0eufcsrn/extrait-65867.mp4",
+        "vf": "https://d3toxii6rvamjf.cloudfront.net/nous/mx344o0eufcsrn/web.mp4"
+      },
+      "dur": 98.8,
+      "w": 1920,
+      "h": 1080,
+      "ws": 86231297,
+      "os": 172023437
     }
   ]
 }
