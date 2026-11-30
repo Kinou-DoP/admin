@@ -324,12 +324,12 @@
       "src": "upload",
       "enc": {
         "path": "data/encode/film-1796037271379-0aqj0.json",
-        "id": "mx367vwzuutn68",
-        "sending": true
+        "id": "mx367vwzuutn68"
       },
       "size": 413798666,
       "at": "2026-11-30T11:14:31.379Z",
-      "by": "Gurvan"
+      "by": "Gurvan",
+      "mkey": "depot/ywiupgvtnrd6id7mb4u8/extrait-l-absent.mov"
     }
   ]
 }
