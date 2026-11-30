@@ -179,6 +179,7 @@
           bibDirs(f).forEach(function (d) { put("dir", d); });
           bibProds(f).forEach(function (x) { put("prod", x); }); put("client", f.client); f.types.forEach(function (c) { put("type", c); }); f.cats.forEach(function (c) { put("cat", c); });
         });
+        var nImg = order.filter(bibIsImg).length; if (nImg) sug["type|" + bnrm(BIB_IMG)] = { type: "type", value: BIB_IMG, n: nImg };
         var res = { films: order, sug: Object.keys(sug).map(function (k) { return sug[k]; }), lib: lib || { items: [] }, pages: pages };
         if (!bad) bibCache = res; else res.partial = true; // lecture incomplète : pas gardée
         return res;
@@ -211,7 +212,10 @@
     var w = document.createElement("span"); w.className = "blinkic"; w.title = "Liée à " + (n - 1) + " autre" + (n > 2 ? "s" : "") + " vidéo" + (n > 2 ? "s" : "") + " (importées ensemble)"; w.appendChild(x); if (onClick) { w.classList.add("clk"); w.title += " · cliquer : créer un bout à bout"; w.addEventListener("click", onClick); } return w;
   }
   function grpCount(f) { return f.grp && bibCache ? bibCache.films.filter(function (x) { return x.grp === f.grp; }).length : 0; }
-  function bibHay(f) { f.hay = bnrm([f.title, f.dir, f.prod, f.client, f.dops.join(" "), f.cats.join(" "), f.types.join(" "), (f.tags || []).join(" ")].join(" ")); }
+  // Projet d'images (stills, photos) : ni film ni extrait vidéo. Taper « image » ou « stills » dans la recherche les montre tous (Gus 30/11, comme sur Slate).
+  var BIB_IMG = "Projets d'images (stills)";
+  function bibIsImg(f) { return !f.full && !f.video && !f.enc && !!(f.img || (f.images && f.images.length)); }
+  function bibHay(f) { f.hay = bnrm([f.title, f.dir, f.prod, f.client, f.dops.join(" "), f.cats.join(" "), f.types.join(" "), (f.tags || []).join(" "), bibIsImg(f) ? "image images stills still photo photos" : ""].join(" ")); }
   function bibApply(f, e) {
     if (!f._orig) { f._orig = {}; BIB_EK.forEach(function (k) { f._orig[k] = f[k] === undefined ? undefined : JSON.parse(JSON.stringify(f[k])); }); }
     BIB_EK.forEach(function (k) { if (e[k] !== undefined) f[k] = JSON.parse(JSON.stringify(e[k])); });
@@ -229,6 +233,7 @@
     if (c.type === "dir") return bibDirs(f).some(function (d) { return bnrm(d) === v; });
     if (c.type === "prod") return bibProds(f).some(function (x) { return bnrm(x) === v; });
     if (c.type === "client") return bnrm(f.client) === v;
+    if (c.type === "type" && v === bnrm(BIB_IMG)) return bibIsImg(f);
     if (c.type === "type") return f.types.some(function (x) { return bnrm(x) === v; });
     if (c.type === "cat") return f.cats.some(function (x) { return bnrm(x) === v; });
     return true;
