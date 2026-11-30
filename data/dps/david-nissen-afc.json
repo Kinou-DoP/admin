@@ -3,7 +3,27 @@
   "name": "David Nissen, AFC",
   "hue": 0,
   "overrides": {},
-  "about": {},
+  "about": {
+    "bioEn": [
+      "After studying photography, music and drawing at a Fine Arts school, David Nissen changed direction and turned to cinema, where he works as a director of photography on feature films and advertising projects, without ever losing his passion for photography.",
+      "French-Belgian photographer David Nissen takes viewers on an atmospheric journey through fog, rain and fading lights. He enjoys being in a contemplative state, walking, driving and listening to music, which serves as a major source of inspiration. He seeks out strong, powerful light and atmospheres capable of telling a story, inviting viewers to travel through his images. With his background in cinema, he naturally approaches photography like a film director searching for the perfect location. The result is a body of work that is moody, sublime and deeply cinematic.",
+      "His shoots in France and abroad provide opportunities to explore his photographic vision and create deeply personal and intimate series through solitary wanderings in places, each with its own story to tell or invent. The rare human figures that appear in his photographs take on the appearance of film characters, whose enigmatic thoughts viewers are left wondering about. The visual strength of certain places and architectural structures, captured in singular lighting conditions, draws viewers into a fictional world in which they become actors themselves, engaging in a silent exchange of glances.",
+      "By also photographing through imperfections, reflections and raindrops, his exploration of materiality gives his images a depth reminiscent of painting. His approach to photography is deliberately pictorial and emotional.",
+      "For David Nissen, photography has always been more than a profession: it is a passion, almost an obsession. Although he does not consider himself a professional photographer, he remains deeply passionate about the medium.",
+      "For him, cinematography and photography are two passions that merge and nourish one another: telling stories with light, in a return to the very roots of photography."
+    ],
+    "instagram": "https://www.instagram.com/david_nissen/",
+    "website": "https://davidnissenphoto.com/",
+    "links": [
+      {
+        "label": "IMDb",
+        "url": "https://www.imdb.com/fr/name/nm0632891/?ref_=nv_sr_srsg_0_tt_0_nm_8_in_0_q_david+nissen"
+      }
+    ],
+    "pos": "76% 40%",
+    "img": "img/david-nissen-afc.webp",
+    "og": "img/david-nissen-afc-og-1796036398432.jpg"
+  },
   "categories": [
     "FEATURED",
     "NARRATIVE",
