@@ -3717,9 +3717,21 @@
         "Short Film",
         "Stills"
       ],
-      "full": "https://d3toxii6rvamjf.cloudfront.net/nous/mx3kktrcgq0c25/web.mp4",
       "img": "https://d3toxii6rvamjf.cloudfront.net/depot/25dkkdikibra85mj3jcb/vignette.webp",
-      "enc": null
+      "snip": {
+        "s": 104.4,
+        "d": 9.44
+      },
+      "hist": {
+        "snip": [
+          {
+            "s": 78.99,
+            "d": 5,
+            "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mx3kktrcgq0c25/extrait-78990.mp4",
+            "vf": "https://d3toxii6rvamjf.cloudfront.net/nous/mx3kktrcgq0c25/web.mp4"
+          }
+        ]
+      }
     }
   }
 }
