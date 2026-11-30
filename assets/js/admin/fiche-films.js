@@ -535,7 +535,7 @@
   // object-position horizontale de #bgvid sur le site. Le recadrage (zoom / zoomPos) du film s'applique aussi.
   var PHONE_A = 9 / 17, VID_A = 16 / 9; // écran de téléphone, extrait
   function bgFilm() {
-    return slate.clips.filter(function (c) { return c.featured && c.video && !(state.overrides[c.slate] || {}).hidden; })
+    return slate.clips.filter(function (c) { return c.featured && (vcSnipOf(c) || vcOf(c).snip) && !(state.overrides[c.slate] || {}).hidden; })
       .sort(function (a, b) { return a.featuredOrder - b.featuredOrder; })[0];
   }
   // Vidéo d'aperçu : un extrait (adresse) ou un passage d'un film complet ({ src, start, end }) lu en boucle, sans le son.
@@ -608,13 +608,20 @@
     wrap._open = function () { if (box.hidden) btn.click(); };
     return wrap;
   }
+  // Extrait d'un film tel que le site le lit : extrait exporté, sinon le montage en blocs (lu dans le film complet), sinon l'extrait de la page.
+  function bgExtract(c) {
+    var e = vcOf(c), full = e.full || c.full;
+    if (e.snipVideo || (e.snip && e.snip.v && (!e.snip.vf || !full || e.snip.vf === full)) || (typeof e.video === "string" && e.video)) return vcSnipOf(c);
+    if (e.snip && full) return { src: full, start: e.snip.s, end: e.snip.s + e.snip.d, parts: e.snip.parts && e.snip.parts.length > 1 ? e.snip.parts : undefined };
+    return c.video;
+  }
   function filmPhoneCtl(c) {
     return phoneCtl({
-      label: "Cadrage téléphone (fond de la liste)", poster: c.img,
+      label: "Cadrage téléphone (fond de la liste)", poster: vcImg(c),
       hint: "Faites glisser la bande rouge : c'est la partie de l'extrait visible en fond de la liste sur téléphone.",
       get: function (k) { return (state.overrides[c.slate] || {})[k]; },
       setX: function (v) { setOverride(c, "phoneX", v); },
-      media: function () { return c.video; }
+      media: function () { return bgExtract(c); } // l'extrait ACTUEL du video club (celui du site), pas le vieil extrait de 30 s de la page (Gus 30/11)
     });
   }
 
