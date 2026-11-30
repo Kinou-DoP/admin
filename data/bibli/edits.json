@@ -2455,20 +2455,61 @@
     },
     "emx37jiwyyaedkx": {
       "title": "La Troisième Guerre",
-      "dir": "Giovanni Aloi",
-      "prod": "Capricci",
-      "dops": [
-        "Martin Rit"
-      ],
       "types": [
         "Fiction",
         "Feature Film",
         "narrative"
       ],
       "img": "https://d3toxii6rvamjf.cloudfront.net/depot/sm4n5edz7gbmv8ewi97g/001.webp",
+      "snip": {
+        "s": 0.75,
+        "d": 1.417,
+        "parts": [
+          {
+            "s": 0.75,
+            "d": 1.417
+          },
+          {
+            "s": 22.792,
+            "d": 1.042
+          },
+          {
+            "s": 8.917,
+            "d": 1.042
+          },
+          {
+            "s": 52.458,
+            "d": 1.167
+          },
+          {
+            "s": 63.875,
+            "d": 0.542
+          },
+          {
+            "s": 64.583,
+            "d": 0.959
+          },
+          {
+            "s": 69.083,
+            "d": 0.584
+          },
+          {
+            "s": 78.5,
+            "d": 1
+          }
+        ]
+      },
       "hist": {
         "img": [
           "https://d3toxii6rvamjf.cloudfront.net/nous/mx37jiwyyaedkx/vignette-800.webp"
+        ],
+        "snip": [
+          {
+            "s": 57.557,
+            "d": 5,
+            "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mx37jiwyyaedkx/extrait-57557.mp4",
+            "vf": "https://d3toxii6rvamjf.cloudfront.net/nous/mx37jiwyyaedkx/web.mp4"
+          }
         ]
       },
       "extras": [
