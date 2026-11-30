@@ -882,8 +882,9 @@
         if (typeof zth !== "undefined" && zth) zth.style.backgroundImage = it.img ? 'url("' + imgShow(it.img) + '")' : "";
         // Recadrage : l'extrait toujours ; la vignette seulement si « vignette aussi » (t), comme sur les pages.
         var c = it.crop || { z: 1, x: 50, y: 50 }, all = !it.crop || it.crop.t !== false;
-        pin.style.transform = all ? "scale(" + c.z + ")" : ""; pin.style.transformOrigin = c.x + "% " + c.y + "%";
-        if (pvid) { pvid.style.transform = all ? "" : "scale(" + c.z + ")"; pvid.style.transformOrigin = c.x + "% " + c.y + "%"; }
+        // Vignette : comme sur le site et dans les fiches, l'image est agrandie à z × la largeur et déplacée (x % y %) : une image 4:3 peut ainsi montrer son haut ou son bas.
+        pin.style.transform = ""; pin.style.backgroundSize = all && c.z > 1 ? c.z * 100 + "% auto" : ""; pin.style.backgroundPosition = all && c.z > 1 ? c.x + "% " + c.y + "%" : "";
+        if (pvid) { pvid.style.transform = "scale(" + c.z + ")"; pvid.style.transformOrigin = c.x + "% " + c.y + "%"; }
         if (thumbCk) { thumbCk.checked = !it.crop || it.crop.t !== false; thumbCk.disabled = !it.crop; }
       }
       function prevMeta() { pmeta.textContent = ""; pmeta.appendChild(el("strong", { text: it.title || "" })); pmeta.appendChild(el("span", { text: (it.types || it.cats || []).join(" · ") })); }
@@ -921,7 +922,7 @@
       var dragC = null;
       pv.addEventListener("pointerdown", function (e) { if (!it.crop) return; e.preventDefault(); pv.setPointerCapture(e.pointerId); dragC = { x: e.clientX, y: e.clientY, cx: it.crop.x, cy: it.crop.y, w: pv.clientWidth, h: pv.clientHeight }; });
       pv.addEventListener("pointermove", function (e) {
-        if (!dragC) return; var k = 100 / (it.crop.z - 1);
+        if (!dragC) return; var k = Math.min(400, 100 / (it.crop.z - 1));
         it.crop.x = Math.round(Math.max(0, Math.min(100, dragC.cx - (e.clientX - dragC.x) / dragC.w * k)));
         it.crop.y = Math.round(Math.max(0, Math.min(100, dragC.cy - (e.clientY - dragC.y) / dragC.h * k)));
         prevImg();
@@ -1325,6 +1326,30 @@
         if (/\/kinou\/production\//.test(src)) capture(SITE + "/api/media?u=" + encodeURIComponent(src), true, direct); else direct();
       }
       // Vignettes possibles : vignette d'origine + stills du film
+      // Cadrer la vignette sur l'image ENTIÈRE (Gus 30/11 : still en 4:3 → vignette 16:9 : voir le haut et le bas de l'image). Fenêtre de recadrage des stills,
+      // cadre 16:9 à déplacer sur toute l'image ; le résultat est le recadrage habituel (zoom + position) : z = 1 / largeur du cadre, x et y = sa position.
+      // Un cadre pleine largeur (4:3 qu'on fait glisser de haut en bas) donne z = 1,01 : 1 % d'agrandissement, invisible, pour que le site et les fiches appliquent la position.
+      function frameThumb() {
+        var u = it.img; if (!u) return;
+        var im = new Image();
+        im.onload = function () {
+          var r = im.naturalWidth / im.naturalHeight || 16 / 9, cr = it.crop, w, h, l, t;
+          if (cr && cr.z > 1) { w = Math.min(1, 1 / cr.z); h = Math.min(1, 9 * r / (16 * cr.z)); l = (1 - w) * cr.x / 100; t = (1 - h) * cr.y / 100; }
+          else { w = Math.min(1, 16 / 9 / r); h = Math.min(1, 9 * r / 16); l = (1 - w) / 2; t = (1 - h) / 2; }
+          cropWin("Cadrer la vignette (image entière)", [u], { l: l, t: t, w: w, h: h, ar: w / h * r }, function (c) {
+            if (!c || !(c.w > 0)) { delete it.crop; }
+            else {
+              var z = Math.max(1.01, Math.round(100 / c.w) / 100), wv = 1 / z, hv = Math.min(1, 9 * r / (16 * z)), cl = function (n, a, b) { return Math.max(a, Math.min(b, n)); };
+              var lv = cl(c.l + c.w / 2 - wv / 2, 0, 1 - wv), tv = cl(c.t + c.h / 2 - hv / 2, 0, 1 - hv);
+              it.crop = { z: z, x: wv < 1 ? Math.round(lv / (1 - wv) * 1000) / 10 : 50, y: hv < 1 ? Math.round(tv / (1 - hv) * 1000) / 10 : 50, t: true };
+            }
+            it.edited = true; chg(); prevImg(); if (zctl && zctl._apply) zctl._apply(); if (typeof zoom !== "undefined" && it.crop) zoom.value = String(Math.round(it.crop.z * 100)); if (typeof zlab === "function") zlab();
+          }, { thumb: true });
+        };
+        im.onerror = function () { window.alert("Image illisible."); };
+        im.src = imgShow(u);
+      }
+      function frameBtn() { return el("button", { type: "button", class: "btn ghost", text: "▣ Cadrer sur l'image entière", title: "Voir toute l'image de la vignette et placer le cadre 16:9 où tu veux (ex. un still en 4:3 : le haut ou le bas)", on: { click: frameThumb } }); }
       var thumbs = el("div", { class: "bthumbs" });
       function drawThumbs() {
         thumbs.textContent = "";
@@ -1483,7 +1508,7 @@
             if (lib) { lib.reset(); close(); return; } var keepKey = it.key; band.items[i] = bandItem(orig); band.items[i].key = keepKey; chg(); close();
           } } }) : null])),
         el("div", {}, [el("span", { class: "label", text: "Aperçu et recadrage (survol = extrait ; cliquer ou bouger le curseur pour régler)" }), zwrap,
-          player ? null : el("span", { class: "label", text: "Vignette" }), player ? null : thumbs,
+          player ? null : el("span", { class: "label", text: "Vignette" }), player ? null : thumbs, player ? null : frameBtn(),
           player ? null : upBtn("⤒ Importer une image", imgUp, "image", doImg), player ? null : imgUp,
           player ? null : histImgL, player ? null : histImg])]));
       box.appendChild(el("div", { class: "bmgrid" }, [
@@ -1563,7 +1588,7 @@
         var offImg = libF ? el("div", { class: "boff" }, [el("button", { type: "button", class: "blink", text: "★ En faire la vignette officielle du film", title: "Le film du video club prend cette vignette (sur le site et pour toutes les prochaines bandes)", on: { click: function () { official("img"); } } })]) : null;
         var offSnip = libF ? el("div", { class: "boff" }, [el("button", { type: "button", class: "blink", text: "★ En faire l'extrait officiel du film", title: "Le film du video club prend cet extrait (sur le site et pour toutes les prochaines bandes)", on: { click: function () { official("snip"); } } })]) : null;
         thumbPane = el("div", { class: "ppane" }, [el("div", { class: "tlrow" }, [upBtn("⤒ Importer une image", imgUp, "image", doImg), imgUp, el("span", { class: "tlgrow" }), grabB]),
-          el("span", { class: "label", text: "Ou une image du film" }), thumbs, histImgL, histImg, offImg]);
+          el("span", { class: "label", text: "Ou une image du film" }), thumbs, frameBtn(), histImgL, histImg, offImg]);
         var montBtn = el("button", { type: "button", class: "btn primary montbtn", text: "✂ Ouvrir la fenêtre de montage", title: "Régler l'extrait (30 s au plus) : blocs, zoom, image par image", on: { click: function () {
           if (!it.full && !src) return; var p0 = parts() || (it.snip ? [{ s: it.snip.s, d: it.snip.d }] : null);
           montageWin([{ key: it.key, title: it.title || "Film", full: it.full || src, dur: dur }], { mode: "snip", max: MAXD, parts: p0 && p0.length ? p0.map(function (x) { return { s: x.s, d: x.d }; }) : undefined, name: it.title,
@@ -1702,7 +1727,7 @@
     }
     function scCell(cell, c, u) { var q = scFor(c, u); cell.style.aspectRatio = q ? String(q.ar) : ""; scLayer(cell.firstChild, q); }
     function scLabel(c) { c = scNorm(c); if (!c) return "Recadrer"; var n = Object.keys(c.per || {}).length, b = scBase(c); return "Recadrage" + (b ? " " + (b.ar.toFixed(2).replace(".", ",")) + ":1" : "") + (n ? " · " + n + " image" + (n > 1 ? "s" : "") + " à part" : ""); }
-    function cropWin(title, urls, cur, done) { // cur : recadrage actuel ou null ; done(c | null) à « Appliquer » / « Retirer »
+    function cropWin(title, urls, cur, done, opt) { // cur : recadrage actuel ou null ; done(c | null) à « Appliquer » / « Retirer »
       var gc = scNorm(cur) || {}, per = {}, k = 0, ratios = {}, keep = false;
       Object.keys(gc.per || {}).forEach(function (u) { per[u] = gc.per[u]; }); delete gc.per; if (!(gc.w > 0)) gc = gc.ar > 0 ? gc : null; // groupe : null = pas de cadre commun
       var ov = el("div", { class: "bmodal bcropw" }), stage = el("div", { class: "bcst" }), im = el("img", { draggable: false }), rc = el("div", { class: "bcr" }), cnt = el("span", { class: "hint" });
@@ -1758,12 +1783,13 @@
         el("div", { class: "row" }, [el("button", { type: "button", class: "btn ghost", text: "◀", on: { click: function () { go(k - 1); } } }), cnt, el("button", { type: "button", class: "btn ghost", text: "▶", on: { click: function () { go(k + 1); } } })]),
         el("span", { class: "label", text: "Formes toutes faites" }), arRow,
         el("label", { class: "bcck" }, [keepCk, " Garder la forme en tirant un coin"]),
-        el("label", { class: "bcck" }, [ownCk, " Cadre à part pour cette image seulement"]), msg,
-        el("span", { class: "label", text: "Résultat sur toutes les images" }), strip,
+        opt && opt.thumb ? null : el("label", { class: "bcck" }, [ownCk, " Cadre à part pour cette image seulement"]), opt && opt.thumb ? null : msg,
+        opt && opt.thumb ? null : el("span", { class: "label", text: "Résultat sur toutes les images" }), opt && opt.thumb ? null : strip,
         el("div", { class: "fwbtns" }, [
           el("button", { type: "button", class: "btn primary", text: "Appliquer", on: { click: function () { ov.remove(); done(result()); } } }),
           el("button", { type: "button", class: "btn ghost", text: "Retirer tout recadrage", on: { click: function () { ov.remove(); done(null); } } }),
           el("button", { type: "button", class: "btn ghost", text: "Annuler", on: { click: function () { ov.remove(); } } })])]);
+      if (opt && opt.thumb) keepCk.checked = true; // vignette : la forme 16:9 se garde en tirant un coin
       ov.appendChild(box); ov.addEventListener("click", function (e) { if (e.target === ov) ov.remove(); }); document.body.appendChild(ov); go(0);
     }
     function modal(title, kids) {
