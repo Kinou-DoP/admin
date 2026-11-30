@@ -2,7 +2,70 @@
   "slug": "frida-marzouk-afc",
   "name": "Frida Marzouk, AFC",
   "hue": 0,
-  "overrides": {},
+  "overrides": {
+    "9925": {
+      "extras": [
+        {
+          "link": "https://kinou.slateapp.com/work/promis-le-ciel-extrait",
+          "title": "PROMIS LE CIEL - Extrait",
+          "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/10051/30d0060b-842b-11f0-9ce3-0215583debcb.mp4",
+          "img": "https://images.slatecdn.net/QYj9knO6xlVQPv-hrB8FHA9JhrTZyzJXU7ZvYV508-s/rs:fill:1440:810:1/q:80/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy85/ZWJhOTFmOC05YTUx/LTRlMTYtYTQ0OC0w/MzU4ZDMxZTJkY2Mv/Y2FwdHVyZS1kLWVj/cmFuLTIwMjUtMDkt/MDItYS0xMC40MS4x/Ni5wbmc?v=1&format=webp",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/f2dac955-4e88-4da0-98a7-ac968f902ebf-1280x720.2500.mp4"
+        }
+      ],
+      "info": {
+        "awards": "Meilleur long métrage, Festival de cinéma africain de Tarifa-Tanger (FCAT) 2026\nPrix du Public TV5MONDE+ du meilleur long métrage, Festival de cinéma africain de Tarifa-Tanger (FCAT) 2026\nPrize, Festival du film francophone d'Angoulême 2025\nÉtoile d'Or, Festival international du film de Marrakech 2025\nPrix de la Critique, Cinemamed 2025\nPrix Les Grenades, Cinemamed 2025\nOfficial selection • Un certain regard, Festival de Cannes 2025",
+        "awardsFrom": {
+          "0dc87f8e7029": "Meilleur long métrage, Festival de cinéma africain de Tarifa-Tanger (FCAT) 2026",
+          "8644b31e0f64": "Prix du Public TV5MONDE+ du meilleur long métrage, Festival de cinéma africain de Tarifa-Tanger (FCAT) 2026",
+          "b627233b3379": "Prize, Festival du film francophone d'Angoulême 2025",
+          "cf062b3493a4": "Étoile d'Or, Festival international du film de Marrakech 2025",
+          "9adb5e8f17c8": "Prix de la Critique, Cinemamed 2025",
+          "107c8b31f5d6": "Prix Les Grenades, Cinemamed 2025",
+          "3b0fbb32e2f2": "Official selection • Un certain regard, Festival de Cannes 2025"
+        }
+      }
+    },
+    "10708": {
+      "info": {
+        "awards": "Grand Prix de la fiction (FIFDH Fiction Grand Award), Festival international du film et des droits humains (FIFDH) 2026\nPrix du jury du meilleur film, Festival du film africain de Louxor 2026\nMeilleur long métrage, Durban International Film Festival 2026\nJury Award for Emerging Filmmaker, Minneapolis St. Paul International Film Festival 2026\nGolden Alexander Theo Angelopoulos du meilleur film, Festival international du film de Thessalonique 2025\nPrix du public, Festival du film de Doha 2025\nOfficial selection, Chicago International Film Festival 2025\nOfficial selection • Semaine internationale de la critique, Mostra de Venise • Semaine internationale de la critique 2025",
+        "awardsFrom": {
+          "08dfba4211a5": "Grand Prix de la fiction (FIFDH Fiction Grand Award), Festival international du film et des droits humains (FIFDH) 2026",
+          "541a00ec635a": "Prix du jury du meilleur film, Festival du film africain de Louxor 2026",
+          "c631a3b1b733": "Meilleur long métrage, Durban International Film Festival 2026",
+          "79bb56245b84": "Jury Award for Emerging Filmmaker, Minneapolis St. Paul International Film Festival 2026",
+          "114189c73008": "Golden Alexander Theo Angelopoulos du meilleur film, Festival international du film de Thessalonique 2025",
+          "0c6be8dca49d": "Prix du public, Festival du film de Doha 2025",
+          "8d068dfdc400": "Official selection, Chicago International Film Festival 2025",
+          "f18caaa965d9": "Official selection • Semaine internationale de la critique, Mostra de Venise • Semaine internationale de la critique 2025"
+        }
+      }
+    },
+    "11149": {
+      "info": {
+        "awards": "Golden Bee du meilleur long métrage, Mediterrane Film Festival 2025\nMeilleur film de fiction arabe, El Gouna Film Festival 2025\nOfficial selection • Compétition officielle fiction, Festival du film arabe de Malmö 2026\nOfficial selection • Stockholm Competition, Festival international du film de Stockholm 2025\nOfficial selection, International Film Festival Rotterdam 2025\nOfficial selection • World Cinema Dramatic Competition, Sundance Film Festival 2025",
+        "awardsFrom": {
+          "d8145c255a8b": "Golden Bee du meilleur long métrage, Mediterrane Film Festival 2025",
+          "5bbf2cae749f": "Meilleur film de fiction arabe, El Gouna Film Festival 2025",
+          "2cb60431dbaa": "Official selection • Compétition officielle fiction, Festival du film arabe de Malmö 2026",
+          "f7ddf7ee8c2a": "Official selection • Stockholm Competition, Festival international du film de Stockholm 2025",
+          "4ce0b1c6a0c7": "Official selection, International Film Festival Rotterdam 2025",
+          "40f12481848e": "Official selection • World Cinema Dramatic Competition, Sundance Film Festival 2025"
+        }
+      }
+    },
+    "11342": {
+      "info": {
+        "awards": "Valois du scénario, Festival du film francophone d'Angoulême 2026\nValois des étudiants, Festival du film francophone d'Angoulême 2026\nPrix du jury étudiant, Festival du Film Francophone d'Angoulême 2026\nOfficial selection • Compétition officielle, Festival du Film Francophone d'Angoulême 2026",
+        "awardsFrom": {
+          "6ea661122e1e": "Valois du scénario, Festival du film francophone d'Angoulême 2026",
+          "f9711d21663f": "Valois des étudiants, Festival du film francophone d'Angoulême 2026",
+          "353584b328f1": "Prix du jury étudiant, Festival du Film Francophone d'Angoulême 2026",
+          "3b03be4eb757": "Official selection • Compétition officielle, Festival du Film Francophone d'Angoulême 2026"
+        }
+      }
+    }
+  },
   "about": {},
   "categories": [
     "FEATURED",
