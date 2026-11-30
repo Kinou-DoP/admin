@@ -2,7 +2,27 @@
   "slug": "yann-maritaud-cinematographer",
   "name": "Yann Maritaud",
   "hue": 0,
-  "overrides": {},
+  "overrides": {
+    "10694": {
+      "extras": [
+        {
+          "link": "https://kinou.slateapp.com/work/la-poupee-extrait",
+          "title": "LA POUPÉE - Extrait",
+          "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/10050/cc6206b0-842a-11f0-9ce3-0215583debcb.mp4",
+          "img": "https://images.slatecdn.net/OJyImWqZ1pAeSRhvwgrxsTAe2LvThwPaYEy8ZqCN9Us/rs:fill:1440:810:1/q:80/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8z/YTNiMzQzZi0xM2Fi/LTQ3YjUtYWU5OC01/NzZiZTE4ZjgwOTYv/Y2FwdHVyZS1kLWVj/cmFuLTIwMjYtMDMt/MTctYS0xOC4zNi4x/MS5wbmc?v=1&format=webp",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/9c880132-faf5-42b6-a025-93e76235e678-1280x720.2500.mp4"
+        }
+      ],
+      "info": {
+        "awards": "Official selection • Compétition, Festival international du film de comédie de l'Alpe d'Huez 2026\nOfficial selection, Internationales Filmfestival Mannheim-Heidelberg 2025\nOfficial selection • Avant-première, Festival du film francophone d'Angoulême 2025",
+        "awardsFrom": {
+          "b63564aec0f4": "Official selection • Compétition, Festival international du film de comédie de l'Alpe d'Huez 2026",
+          "01ad3845d64b": "Official selection, Internationales Filmfestival Mannheim-Heidelberg 2025",
+          "a499cd05afe6": "Official selection • Avant-première, Festival du film francophone d'Angoulême 2025"
+        }
+      }
+    }
+  },
   "about": {},
   "categories": [
     "FEATURED",
