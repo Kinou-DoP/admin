@@ -62,9 +62,20 @@ function montageWin(films, opt) {
   }
   // Recadrage d'un bloc (b.c) : { bw, ox, oy } = partie gardée, en fractions de l'image entière (null = pas de recadrage).
   function cropOf(b) { return b && b.c && b.c.z > 1 ? { bw: 1 / b.c.z, ox: (1 - 1 / b.c.z) * b.c.x / 100, oy: (1 - 1 / b.c.z) * b.c.y / 100 } : null; }
-  var ckKey = "";
+  var ckKey = "", shownT = -1;
+  // Règle stricte (Gus 30/11 : le cadrage de l'ancien bloc « glitchait » un instant) : le recadrage appliqué est TOUJOURS celui du bloc auquel appartient l'image réellement affichée
+  // (rappel image par image du navigateur : temps exact de l'image montrée), jamais celui du bloc « en cours » qui change un peu avant ou après l'image.
+  function viewBlock() {
+    if (mode !== "seq") return null;
+    var c = blocks[cur], e = FR * .45, inB = function (b) { return b && loaded === b.f.full && shownT >= b.s - e && shownT <= b.s + b.d - e; };
+    if (shownT < 0 || inB(c)) return c;
+    for (var k = 0; k < blocks.length; k++) if (inB(blocks[k])) return blocks[k];
+    return c;
+  }
+  function cropKey() { var b = viewBlock(); return b && b.c && b.c.z > 1 ? [b.c.z, b.c.x, b.c.y].join() : ""; }
+  if (vid.requestVideoFrameCallback) (function vf() { vid.requestVideoFrameCallback(function (now, m) { shownT = m.mediaTime; if (cropKey() !== ckKey) applyZoom(); vf(); }); })();
   function applyZoom() {
-    var cb = mode === "seq" && blocks[cur] && blocks[cur].c && blocks[cur].c.z > 1 ? blocks[cur].c : null; ckKey = cb ? [cb.z, cb.x, cb.y].join() : "";
+    var vb = viewBlock(), cb = vb && vb.c && vb.c.z > 1 ? vb.c : null; ckKey = cb ? [cb.z, cb.x, cb.y].join() : "";
     if (cb) { // le bloc joué est montré recadré (puis zoom global) : une seule transformation, origine en haut à gauche
       var W = vid.clientWidth, H = vid.clientHeight, S = zm * cb.z;
       vid.style.transformOrigin = "0 0"; vid.style.transform = "translate(" + (zpos[0] * W * (1 - zm) + zm * cb.x / 100 * W * (1 - cb.z)) + "px," + (zpos[1] * H * (1 - zm) + zm * cb.y / 100 * H * (1 - cb.z)) + "px) scale(" + S + ")";
@@ -73,7 +84,7 @@ function montageWin(films, opt) {
   }
   function phoneX(b) { return !b ? (opt.phoneX === undefined ? 50 : opt.phoneX) : b.x === undefined ? (opt.phoneX === undefined ? 50 : opt.phoneX) : b.x; }
   function drawPhoneScreen() { // écran de téléphone : ce que verra le téléphone (bloc en lecture ou choisi), avec son cadrage et son zoom
-    if (!EX || !vid.videoWidth) return; var b = mode === "seq" && playing ? blocks[cur] : sel >= 0 ? blocks[sel] : mode === "seq" ? blocks[cur] : null, cx = phoneCv.getContext("2d"), cb = cropOf(b), vw = vid.videoWidth * (cb ? cb.bw : 1), vh = vid.videoHeight * (cb ? cb.bw : 1), z = zph;
+    if (!EX || !vid.videoWidth) return; var b = mode === "seq" && playing ? viewBlock() : sel >= 0 ? blocks[sel] : mode === "seq" ? blocks[cur] : null, cx = phoneCv.getContext("2d"), cb = cropOf(b), vw = vid.videoWidth * (cb ? cb.bw : 1), vh = vid.videoHeight * (cb ? cb.bw : 1), z = zph;
     var ox = cb ? cb.ox * vid.videoWidth : 0, oy = cb ? cb.oy * vid.videoHeight : 0; // le bloc recadré : le téléphone voit cette partie de l'image
     var w0 = vh * PHONE_A, x0 = Math.max(0, (vw - w0)) * phoneX(b) / 100, sw = w0 / z, sh = vh / z, sx = x0 + w0 * (zpos[0] - zpos[0] / z), sy = vh * (zpos[1] - zpos[1] / z);
     try { cx.drawImage(vid, ox + sx, oy + sy, sw, sh, 0, 0, phoneCv.width, phoneCv.height); } catch (e) {}
@@ -209,7 +220,7 @@ function montageWin(films, opt) {
     pband.addEventListener("pointermove", mv); pband.addEventListener("pointerup", up);
   });
   function drawCursor() {
-    var ck = mode === "seq" && blocks[cur] && blocks[cur].c && blocks[cur].c.z > 1 ? [blocks[cur].c.z, blocks[cur].c.x, blocks[cur].c.y].join() : ""; if (ck !== ckKey) applyZoom();
+    if (cropKey() !== ckKey) applyZoom();
     drawPhone(); drawPhoneScreen(); // repères de lecture : sur la frise de la source, et sur la règle du montage (mode montage)
     var pp = pcz(vid.paused ? sn(vid.currentTime) : vid.currentTime); dPh.hidden = loaded !== src.full || mode === "seq" && blocks[cur] && blocks[cur].f !== src || pp < 0 || pp > 100; if (!dPh.hidden) dPh.style.left = pp + "%";
     var b = blocks[cur]; ph.hidden = !(mode === "seq" && b && loaded === b.f.full); if (!ph.hidden) ph.style.left = (before(cur) + clamp(vid.currentTime - b.s, 0, b.d)) / total() * 100 + "%";
