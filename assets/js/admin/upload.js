@@ -180,7 +180,7 @@
   }
   // Mise en page en vigueur pour la vidéo n° i (son réglage, sinon celui de la dernière vidéo réglée au-dessus sans stills entre deux).
   function layOf(list, i) {
-    for (var j = i; j >= 0; j--) { var y = list[j]; if (!y || y.stills) return null; if (y.cols) return { d: y.cols.d || 1, m: y.cols.m || 1 }; }
+    for (var j = i; j >= 0; j--) { var y = list[j]; if (!y || y.stills || y.main) return null; if (y.cols) return { d: y.cols.d || 1, m: y.cols.m || 1 }; }
     return null;
   }
   // Film du video club (ou d'une bande) → ligne « sous le film » (Gus 26/11 : ajouter par recherche ou par lien de nos bandes).
@@ -310,9 +310,20 @@
   }
   function extrasCtl(get, set, label, ctx, opt) {
     var box = el("div", { class: "extras" }), openLay = -1; // réglage de colonnes ouvert (reste ouvert après un choix)
-    function save(list) { set(list); touch(); draw(); }
+    // Vidéo principale dans la liste (Gus 30/11) : une ligne `{ main: true }` marque la place du film de la fiche parmi les stills et vidéos de dessous
+    // (opt.main = la carte a une vidéo). Elle se déplace comme les autres lignes ; en 1re place (par défaut) elle n'est pas enregistrée.
+    function save(list) { if (list[0] && list[0].main) list = list.slice(1); set(list); touch(); draw(); }
+    function cur() { var l = extrasOf(get()).filter(function (x) { return opt && opt.main ? true : !x.main; }); if (opt && opt.main && !l.some(function (x) { return x.main; })) l.unshift({ main: true }); return l; }
     function kind(x) { return x.stills ? "Stills · " + x.stills.length : x.full || x.video ? "Vidéo" : "Vidéo · à publier"; }
     function row(x, i, list) {
+      if (x && x.main) {
+        var mup = el("button", { type: "button", class: "xbtn", title: "Monter", text: "↑", on: { click: function () { if (i > 0) { list.splice(i - 1, 0, list.splice(i, 1)[0]); save(list); } } } });
+        var mdn = el("button", { type: "button", class: "xbtn", title: "Descendre", text: "↓", on: { click: function () { if (i < list.length - 1) { list.splice(i + 1, 0, list.splice(i, 1)[0]); save(list); } } } });
+        mup.disabled = i === 0; mdn.disabled = i === list.length - 1;
+        var mrow = el("div", { class: "xrow xmain", "data-xi": String(i) }, [el("div", { class: "xline" }, [xGrip(null, i), el("span", { class: "xkind", text: "▶ Vidéo" }), el("span", { class: "xmaintxt", text: "Vidéo principale du film : glisse-la ou utilise les flèches pour mettre des stills avant" }), mup, mdn])]);
+        mrow.querySelector(".xgrip").replaceWith(xGrip(mrow, i));
+        return mrow;
+      }
       var input = el("input", { type: "url", class: "stills nodirty", placeholder: label, value: x ? x.link || x.title || "" : "" });
       if (x && !x.link && x.key) { input.readOnly = true; input.title = "Vidéo du video club (pas de lien) : on peut la déplacer, la masquer ou la retirer"; }
       var st = el("p", { class: "hint" });
@@ -375,12 +386,12 @@
     }
     function draw() {
       box.textContent = "";
-      var list = extrasOf(get());
+      var list = cur();
       list.forEach(function (x, i) { box.appendChild(row(x, i, list)); });
       box.appendChild(row(null, list.length, list));
     }
-    xDropZone(box, function (from, to) { var l = extrasOf(get()); l.splice(to, 0, l.splice(from, 1)[0]); save(l); }, function (key, at) {
-      bibLoad().then(function (d) { var f = d.films.filter(function (y) { return y.key === key; })[0]; if (!f) return; var l = extrasOf(get()); l.splice(at, 0, extraFromFilm(f)); save(l); });
+    xDropZone(box, function (from, to) { var l = cur(); l.splice(to, 0, l.splice(from, 1)[0]); save(l); }, function (key, at) {
+      bibLoad().then(function (d) { var f = d.films.filter(function (y) { return y.key === key; })[0]; if (!f) return; var l = cur(); l.splice(at, 0, extraFromFilm(f)); save(l); });
     });
     draw();
     return box;
