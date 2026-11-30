@@ -2247,6 +2247,66 @@
         "img": [
           "https://images.slatecdn.net/sFePWs4HtRKV6zZnr7AA-k4bRkQ5IdUkmoBT2clZKUA/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy9m/YmY2MTEyMC1hZGVm/LTQzZDEtYWU1Zi02/OTU0ZTIwYTk0OTEv/OHVudGl0bGVkLTEu/MzU2LjMuanBn.webp"
         ]
+      },
+      "snip": {
+        "s": 81.64,
+        "d": 1.32,
+        "parts": [
+          {
+            "s": 81.64,
+            "d": 1.32,
+            "c": {
+              "z": 1.4,
+              "x": 50.5,
+              "y": 45.5
+            }
+          },
+          {
+            "s": 37.52,
+            "d": 1.28,
+            "c": {
+              "z": 1.43,
+              "x": 50.4,
+              "y": 33.1
+            }
+          },
+          {
+            "s": 38.8,
+            "d": 1.16,
+            "c": {
+              "z": 1.4,
+              "x": 50,
+              "y": 31
+            }
+          },
+          {
+            "s": 42.16,
+            "d": 1.12,
+            "c": {
+              "z": 1.4,
+              "x": 50,
+              "y": 27.7
+            }
+          },
+          {
+            "s": 53.76,
+            "d": 1.12,
+            "c": {
+              "z": 1.41,
+              "x": 50,
+              "y": 36.4
+            }
+          },
+          {
+            "s": 73.32,
+            "d": 1.4,
+            "c": {
+              "z": 1.4,
+              "x": 50.5,
+              "y": 39.6
+            }
+          }
+        ]
       }
     },
     "s8283": {
