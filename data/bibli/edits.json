@@ -2263,7 +2263,12 @@
       ]
     },
     "s8318": {
-      "crop": null
+      "hist": {
+        "img": [
+          "https://images.slatecdn.net/Zh-oeHrlmkSgfRrw3PK6iadklFGytKStU5-8ZE9-6F0/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy82/ZmJhMDZjOC1hNTNl/LTQyNTktYmRjNy01/MTQyNDlmMjdiNjAv/MnVudGl0bGVkLTEu/MjguMi5qcGc.webp",
+          "https://images.slatecdn.net/Cw60Q5vBsDI8aql8_3mR-LSnsdCnyiaGD-CrLzdpN6Q/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy85/Y2UwY2RhYy0yOTIy/LTQ0ZGEtYmFjMi05/Yzk4MTkxMGFjZGYv/MXVudGl0bGVkLTIu/MTYuMy5qcGc.webp"
+        ]
+      }
     }
   }
 }
