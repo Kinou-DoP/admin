@@ -2107,6 +2107,31 @@
       }
     },
     "s8284": {
+      "prod": "Les Films de l'après-midi, Propaganda Productions",
+      "snip": {
+        "s": 13.64,
+        "d": 1.92,
+        "parts": [
+          {
+            "s": 13.64,
+            "d": 1.92,
+            "c": {
+              "z": 1.36,
+              "x": 50,
+              "y": 50
+            }
+          },
+          {
+            "s": 16.72,
+            "d": 1.96,
+            "c": {
+              "z": 1.7,
+              "x": 40.4,
+              "y": 32.2
+            }
+          }
+        ]
+      },
       "extras": [
         {
           "title": "Stills",
@@ -2146,11 +2171,6 @@
           ],
           "up": true
         }
-      ],
-      "dir": "Hinde Boujemaa",
-      "prod": "Les Films de l'après-midi, Propaganda Productions",
-      "dops": [
-        "Martin Rit"
       ]
     },
     "s8330": {
