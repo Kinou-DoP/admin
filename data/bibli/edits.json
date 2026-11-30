@@ -2291,7 +2291,6 @@
         "Feature Film",
         "narrative"
       ],
-      "full": "https://d3toxii6rvamjf.cloudfront.net/nous/mx37jiwyyaedkx/web.mp4",
       "extras": [
         {
           "title": "Stills",
@@ -2349,8 +2348,7 @@
           ],
           "up": true
         }
-      ],
-      "enc": null
+      ]
     }
   }
 }
