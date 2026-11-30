@@ -4,7 +4,13 @@
   "hue": 0,
   "overrides": {
     "8275": {
-      "title": "Arrête avec tes Mensonges"
+      "title": "Arrête avec tes Mensonges",
+      "info": {
+        "starring": "Guillaume de Tonquédec, Victor Belmondo, Guilaine Londez, Jérémie Gillet, Julien de Saint Jean",
+        "awards": "Sélection Officielle FFA Angoulême 2022",
+        "camera": "Alexa Mini",
+        "lenses": "Fujinon Cabrio 19-90 / Zeiss G.O."
+      }
     },
     "8282": {
       "title": "Le Prix du Passage"
