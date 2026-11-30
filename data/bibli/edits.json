@@ -1781,7 +1781,31 @@
         "Martin Rit"
       ],
       "img": "https://d3toxii6rvamjf.cloudfront.net/depot/ejtj3mwqxqyyazuyf3ii/vignette.webp",
+      "snip": {
+        "s": 40.36,
+        "d": 2.08,
+        "parts": [
+          {
+            "s": 40.36,
+            "d": 2.08
+          },
+          {
+            "s": 52.52,
+            "d": 12.64
+          }
+        ]
+      },
       "thumbT": 31.996,
+      "hist": {
+        "snip": [
+          {
+            "s": 65.867,
+            "d": 5,
+            "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mx344o0eufcsrn/extrait-65867.mp4",
+            "vf": "https://d3toxii6rvamjf.cloudfront.net/nous/mx344o0eufcsrn/web.mp4"
+          }
+        ]
+      },
       "crop": {
         "z": 1.07,
         "x": 50,
