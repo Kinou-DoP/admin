@@ -67,10 +67,13 @@ function montageWin(films, opt) {
   // Le navigateur donne le temps exact de chaque image présentée (rappel image par image) : si elle appartient au bloc en cours, on la dessine (cadrage compris, dans le même geste) ;
   // sinon (image d'un autre plan, image après la fin du bloc, saut en cours) on ne dessine RIEN : l'image précédente reste, figée. La vidéo elle-même est cachée dans ce mode.
   var frz = el("canvas", { class: "hfreeze", hidden: true });
-  function inBlock(b, t) { var e = FR * .45; return !!b && loaded === b.f.full && t >= b.s - e && t <= b.s + b.d - e; }
+  // Les images d'un bloc = celles qu'on voit en avançant image par image de son début (s) à sa fin (s + d) exclue, même si les images de la vidéo sont décalées de la grille :
+  // s - 1 image < temps de l'image <= s + d - 1 image (à une petite tolérance près).
+  function inBlock(b, t) { var e = FR * .2; return !!b && loaded === b.f.full && t > b.s - FR + e && t <= b.s + b.d - FR + e; }
   function viewBlock() { return mode === "seq" ? (shownB || blocks[cur]) : null; } // bloc dont l'image est à l'écran (écran de téléphone)
-  function paintFrame(t) {
+  function paintFrame(t, m) {
     if (mode !== "seq" || !vid.videoWidth) return;
+    if (m && !vid.paused && vid.currentTime > t + FR * 1.6) return; // rappel en retard : la vidéo a déjà avancé, l'image qu'on dessinerait ne serait plus celle annoncée : on garde la précédente
     var b = blocks[cur]; if (!inBlock(b, t)) return;
     var dpr = window.devicePixelRatio || 1, W = Math.round(vid.clientWidth * dpr), H = Math.round(vid.clientHeight * dpr); if (!W || !H) return;
     if (frz.width !== W || frz.height !== H) { frz.width = W; frz.height = H; }
@@ -80,11 +83,14 @@ function montageWin(films, opt) {
     try { cx.drawImage(vid, sx * vw, sy * vh, pw, ph, (W - dw) / 2, (H - dh) / 2, dw, dh); } catch (e) { return; }
     shownB = b; frz.hidden = false; vid.style.opacity = "0";
   }
-  function syncMode() { if ((mode === "seq") === (lastMode === "seq")) return; lastMode = mode; if (mode === "seq") { if (vid.paused && !vid.seeking) paintFrame(shownT); } else { shownB = null; frz.hidden = true; vid.style.opacity = ""; } }
-  if (vid.requestVideoFrameCallback) (function vf() { vid.requestVideoFrameCallback(function (now, m) { shownT = m.mediaTime; syncMode(); paintFrame(shownT); vf(); }); })();
+  // À l'arrêt, on ne dessine JAMAIS « l'image courante » de la vidéo (elle peut déjà être une image plus loin que celle annoncée) : on redemande la même image (déplacement de 1/4 d'image),
+  // et c'est le rappel image par image, avec son temps exact, qui la dessine.
+  function repaint() { if (vid.paused && !vid.seeking && shownT >= 0 && loaded) try { vid.currentTime = shownT + FR * .25; } catch (e) {} }
+  function syncMode() { if ((mode === "seq") === (lastMode === "seq")) return; lastMode = mode; if (mode === "seq") repaint(); else { shownB = null; frz.hidden = true; vid.style.opacity = ""; } }
+  if (vid.requestVideoFrameCallback) (function vf() { vid.requestVideoFrameCallback(function (now, m) { shownT = m.mediaTime; syncMode(); paintFrame(shownT, m); vf(); }); })();
   function applyZoom() { // zoom global de l'extrait (hors lecture du montage : en lecture, le canvas le contient)
     vid.style.transform = zm > 1 ? "scale(" + zm + ")" : ""; vid.style.transformOrigin = zpos[0] * 100 + "% " + zpos[1] * 100 + "%";
-    if (mode === "seq" && vid.paused && !vid.seeking) paintFrame(shownT); // à l'arrêt seulement : en lecture, c'est le rappel image par image qui dessine (temps exact de l'image)
+    if (mode === "seq") repaint();
     drawPhone();
   }
   function phoneX(b) { return !b ? (opt.phoneX === undefined ? 50 : opt.phoneX) : b.x === undefined ? (opt.phoneX === undefined ? 50 : opt.phoneX) : b.x; }
@@ -225,7 +231,7 @@ function montageWin(films, opt) {
     pband.addEventListener("pointermove", mv); pband.addEventListener("pointerup", up);
   });
   function drawCursor() {
-    syncMode(); if (mode === "seq" && vid.paused && !vid.seeking) paintFrame(shownT);
+    syncMode();
     drawPhone(); drawPhoneScreen(); // repères de lecture : sur la frise de la source, et sur la règle du montage (mode montage)
     var pp = pcz(vid.paused ? sn(vid.currentTime) : vid.currentTime); dPh.hidden = loaded !== src.full || mode === "seq" && blocks[cur] && blocks[cur].f !== src || pp < 0 || pp > 100; if (!dPh.hidden) dPh.style.left = pp + "%";
     var b = blocks[cur]; ph.hidden = !(mode === "seq" && b && loaded === b.f.full); if (!ph.hidden) ph.style.left = (before(cur) + clamp(vid.currentTime - b.s, 0, b.d)) / total() * 100 + "%";
