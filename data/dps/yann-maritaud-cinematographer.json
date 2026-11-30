@@ -1,0 +1,209 @@
+{
+  "slug": "yann-maritaud-cinematographer",
+  "name": "Yann Maritaud",
+  "hue": 0,
+  "overrides": {},
+  "about": {},
+  "categories": [
+    "FEATURED",
+    "FEATURE FILM",
+    "SHORT FILM",
+    "COMMERCIAL",
+    "MUSIC VIDEO"
+  ],
+  "clips": [
+    {
+      "title": "La Poupée",
+      "sub": "Sophie Beaulieu\nNovoprod",
+      "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/10694/111ee089-38e8-11f1-a349-0215583debcb.mp4",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/e100a053-30d3-4901-b59d-b5e75a3bec54-0x1080.5000.mp4",
+      "img": "https://images.slatecdn.net/jq32G6A1bBjxKbqvvV3QDHBXdNY6bwtl-mWAvP_z1g0/rs:fill:1440:810:1/q:80/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy84/OGUzOTZiYS1jMGRk/LTQyYmUtYTY5My1l/Mzg5ODQzMzA4ODcv/Y2FwdHVyZS1kLWVj/cmFuLTIwMjYtMDQt/MTUtYS0xOC4yNi40/MC5wbmc?v=1&format=webp",
+      "slate": 10694,
+      "cat": "FEATURE FILM",
+      "featured": true,
+      "featuredOrder": 1
+    },
+    {
+      "title": "Zénithal - Trailer",
+      "sub": "Jean-Baptiste Saurel\nKazak Productions",
+      "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/8874/8760bb46-3787-11ef-bfce-022353abf6f5.mp4",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/29560c8a-f1ac-4a81-b5ea-ed850eb794b0-1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/LvWixV1qDbSwbh3rVwrhHvbA9hO_qCl3_Fmim4YKPNg/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy83/MWEyOWJlNy0yYjVi/LTQyOGYtYTkwYi03/NzQwMGVjYzEwODQv/emVuaXRoYWwtMy1j/LTIwMjQta2F6YWst/cHJvZHVjdGlvbnMu/anBn.webp",
+      "slate": 8874,
+      "cat": "FEATURE FILM",
+      "featured": true,
+      "featuredOrder": 2
+    },
+    {
+      "title": "La fille qu'on appelle - bande-annonce",
+      "sub": "Charlène Favier\nArte",
+      "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/8342/26d263ba-d62c-11ee-ade3-028f723623ff.mp4",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/a0f21e29-fed2-4a9f-93e7-03ce9e2ce480-1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/96-wqfA60-o2oSJmbzMQ_Ar2hS7_tVs8RlUaztCy85Y/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8w/MjFlNThkZC0yNDYw/LTRjZDctOTE0OC0z/MDA4NDAxZTI1MzUv/d2hhdHNhcHAtaW1h/Z2UtMjAyNC0wMi0y/Mi1hdC0xMC4yOC40/NC5qcGVn.webp",
+      "slate": 8342,
+      "cat": "FEATURE FILM"
+    },
+    {
+      "title": "The Land Within - trailer",
+      "sub": "Fisnik Maxvillle\nAlva Films Productions",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/f9f57781-9a6e-416e-802a-3e1fefa38012-1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/aVySu9PCeYd2jHSN88AvlvQGCTYYPQ3H7CU1zUisKs0/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy9k/ZTI4YjA5YS04MjM4/LTRiZDctYTgxZS03/OWVjZTI0ZDY4MWQv/dGhlbGFuZHdpdGhp/bi1zdGlsbHMtNy5q/cGVn.webp",
+      "slate": 6660,
+      "cat": "FEATURE FILM",
+      "featured": true,
+      "featuredOrder": 3
+    },
+    {
+      "title": "La Maison - Bande Annonce",
+      "sub": "Anissa Bonnefont\nRadar Films",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/0c3dadff-d04c-46ad-9104-7c60a1accaf7-1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/qLfM2QxY3zRoPqk2c8vc8RRMpAD7bl1HTnrJtoWBmkU/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8z/NTI2NDNiNS1kNmFh/LTQ1NTMtYmRlMy0x/MDg0NmNjNWZmOTQv/NDgxODI3OS5qcGct/ci0xOTIwLTEwODAt/Zi1qcGctcS14LXh4/eXh4LmpwZw.webp",
+      "slate": 6367,
+      "cat": "FEATURE FILM",
+      "featured": true,
+      "featuredOrder": 4
+    },
+    {
+      "title": "Un Triomphe | Feature Film Trailer",
+      "sub": "Emmanuel Courcol\nAgat Films",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/7638dfea-fb28-4c61-ab8d-ce3b5bd0257d-1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/xmO4mRY5hg3ZP3L2Am66vRLc-y3jyopaF3b0wwWYEhc/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8x/NjAxNjMyNzMyNzAy/L2NhcHR1cmUtZC1l/Y3Jhbi0yMDIwLTEw/LTAyLWEtMTEuNTgu/MDQucG5n.webp",
+      "slate": 4591,
+      "cat": "FEATURE FILM",
+      "featured": true,
+      "featuredOrder": 5
+    },
+    {
+      "title": "Terrible Jungle | Feature Film Trailer",
+      "sub": "Hugo Benamozig et David Caviglioli\n22h22",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/3abc228c-81b0-48a8-acd4-d10a71186f94-1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/o3Trbst5-6cL7AOe_bCBCT25UIgOXtnkZSP8L4RRnIM/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8x/NTk1NDI5MTcxNzAy/L2NhcHR1cmUtZC1l/Y3Jhbi0yMDIwLTA3/LTIyLWEtMTYuNDUu/NDgucG5n.webp",
+      "slate": 4386,
+      "cat": "FEATURE FILM",
+      "featured": true,
+      "featuredOrder": 6
+    },
+    {
+      "title": "Slalom | Feature Film Trailer",
+      "sub": "Charlène Favier\nMille et Une Productions",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/50b47ac0-ba8c-4644-8520-95f43df69e16-1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/n5DOrt8Wzm721Fi3VsCz8vZMqzOmGoFhGM6-kKafeNQ/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8x/NjAzMjA4OTc3NTcy/L2pvdXIyZmV0ZS1z/bGFsb20taW1hZ2Ut/MjI5Mi5qcGc.webp",
+      "slate": 4327,
+      "cat": "FEATURE FILM",
+      "featured": true,
+      "featuredOrder": 7
+    },
+    {
+      "title": "Mignonnes | Feature Film Trailer",
+      "sub": "Maïmouna Doucouré\nBien ou Bien prod.",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/7d87cf5b-e12f-4688-aa79-5dfd2686e75f-1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/yDQ46nE1pnxTdxUsyznPfTqZ6BsgW9hZZDp20F03bd8/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8x/NTkzNTk4NTkzNDk4/L21pZ25vbm5lcy1k/ZS1tYWFtb3VuYS1k/b3Vjb3VyYy1wYXIt/amVhbi1taWNoZWwt/cGFwYXppYW4tcG91/ci1iaWVuLW91LWJp/ZW4tcHJvZHVjdGlv/bnMtMjAxOC0xMS5q/cGc.webp",
+      "slate": 4186,
+      "cat": "FEATURE FILM",
+      "featured": true,
+      "featuredOrder": 8
+    },
+    {
+      "title": "100 Kilos d'étoiles | Feature Film Trailer",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1561988040-100-kilos-detoiles-trailer.1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/QtZJufcGb4rtG8o75-e5y02lYGjt7oDWaHoqrPraxX4/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy82/MTQ5Zjg2YS1iOTU1/LTRjZjEtYjk3Ny1i/MmU5NDIzZTI3MDQv/cXVhdHJlLWFkb2xl/c2NlbnRlcy1zb2xp/ZGFpcmVzLW1hcmll/LXNvcGhpZS1jaGFt/Ym9uLTAtMTM5OS03/ODcuanBn.webp",
+      "slate": 3591,
+      "cat": "FEATURE FILM"
+    },
+    {
+      "title": "Cessez-Le-Feu | Feature Film Trailer",
+      "sub": "Emmanuel Courcol\nPolaris",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1552665314-cessez-trailer.1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/DnSfns1oZ3ZxzIFNSqZu0wfvFHHmjl4RkI0DX3rn200/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8x/NTk1NDk2MTQzMTQ1/L3doYXRzYXBwLWlt/YWdlLTIwMjAtMDUt/MTQtYXQtMTUuNDcu/MzkuanBlZw.webp",
+      "slate": 3272,
+      "cat": "FEATURE FILM"
+    },
+    {
+      "title": "Bleu-Gris | Trailer",
+      "sub": "Laëtitia Martinucci\nLes Films du Cygne",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1552914010-bleu-gris-trailer.1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/LtjijsH1R1Je1YvI5DNZIkM6aOggVXxpr0Tv_A7BGOE/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8x/NTk3MTQ2MDcwOTcy/L2JsZXUtZ3Jpcy5q/cGc.webp",
+      "slate": 3278,
+      "cat": "SHORT FILM"
+    },
+    {
+      "title": "The Dead Sea | Trailer",
+      "sub": "Stuart Gatt\n6th International Films",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1552913475-the-dead-sea-trailer.1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/LquztRQfDrtfwHWAj_37K02G2DuzbunLhPabf0Ez5qQ/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8x/NTk3MTQ2MTY2MTcw/L3RoZS1kZWFkLXNl/YS5qcGc.webp",
+      "slate": 3277,
+      "cat": "SHORT FILM"
+    },
+    {
+      "title": "Une Odeur de Pique Nique | Trailer",
+      "sub": "Luc Serrano\nPlus de Prod",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1552910261-trailer-une-odeur-de-pique-nique.1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/hiPvoV4KmkgE-fdaXQ9OWO2Z8hPy2XuAb9F_FfbkOJw/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8x/NTk3MTQ2NDgwNTM1/L3VuZS1vZGV1ci1k/ZS5qcGc.webp",
+      "slate": 3276,
+      "cat": "SHORT FILM"
+    },
+    {
+      "title": "Girl With A Backpack | Short Film Teaser",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1552909059-teaser-girl-with-a-backpack-2048x858..1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/vati1-oahxRo0X0cIuEK_VBnjrvNNUa7rH8OBYojXHE/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy9n/aXJsLXdpdGgtYS1i/YWNrcGFjay1zaG9y/dC1maWxtLXRlYXNl/ci02ZjJmMTlmNTEz/ZGQ1NTE3MDllNjcw/NzNiOGQ5YmY0Yi5q/cGc.webp",
+      "slate": 3275,
+      "cat": "SHORT FILM"
+    },
+    {
+      "title": "Dryad | Short Film Teaser",
+      "sub": "Thomas Vernay\nCumulus, Origine Films",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1552648904-dryad-teaser.1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/qrhrL7oADLFnuCTlLZmknYbcPKe5cW60zSa_3TCwyd8/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8x/NTk3MTQ2MzgxOTYw/L2RyeWFkLmpwZw.webp",
+      "slate": 3271,
+      "cat": "SHORT FILM"
+    },
+    {
+      "title": "Tangente | Short Film Trailer",
+      "sub": "Julie Jouve, Rida Belghiat\nLa Coupure",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1552648773-tangente-bande-annonce.1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/tpEuWALQ3uMRboJIcsnY0aWiRVda_ivUwzA3pTaAvBo/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8x/NTk3MTQ2MzAyMDE2/L3RhbmdlbnRlLmpw/Zw.webp",
+      "slate": 3269,
+      "cat": "SHORT FILM"
+    },
+    {
+      "title": "Maman(s) | Short Film Teaser",
+      "sub": "Maïmouna Doucouré\nBien ou Bien prod.",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1552648772-maman-s-teaser.1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/1WbsPxcHsepfigIlWzks1rpJ4qmyExtZkG0D_qrT6hk/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8x/NTk1NDk2MTI3Nzg3/L3doYXRzYXBwLWlt/YWdlLTIwMjAtMDUt/MTQtYXQtMTMuMzcu/NTAuanBlZw.webp",
+      "slate": 3267,
+      "cat": "SHORT FILM",
+      "featured": true,
+      "featuredOrder": 9
+    },
+    {
+      "title": "Odol Gorri | Short Film",
+      "sub": "Charlène Favier\nMille et Une Productions, Charlie Bus Production",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/77fe1d8a-966c-44d1-9c07-a9d5243406ff-1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/V07MW6pEF_Et9i6uzBT65If76eCH6lVZTDCCmShDpFA/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8x/NTk1NDk1ODQ2ODQ4/L2NhcHR1cmUtZC1l/Y3Jhbi0yMDIwLTA3/LTIzLWEtMTEuMTYu/MzUtMi5wbmc.webp",
+      "slate": 3266,
+      "cat": "SHORT FILM"
+    },
+    {
+      "title": "Institut Curie",
+      "sub": "Safy Nebbou\nSatellite My Love",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/bd59969b-c57c-4f47-b6cc-84af3a36b8c6-1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/77gVt9nG0DkBio6Wv1v8Whx0d3YSvlVFgbnuGTxOmh0/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy9j/MGUzOTU0OC1jNGMz/LTQyYjEtYjFlNi03/MzRkODAxYjQ2NTMv/MS5qcGc.webp",
+      "slate": 4859,
+      "cat": "COMMERCIAL"
+    },
+    {
+      "title": "L'Effondras \"Le Serpentaire\"",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1553511934-l-effondras-le-serpentaire.1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/hxvPzm0X9RTTfdtwzAvnVquBwUEX58Zz7M4_CNipMb8/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy9s/ZWZmb25kcmFzLWxl/LXNlcnBlbnRhaXJl/LWQ0MWVkZDA2ZjNh/ODkzNDRmYzhjYjk3/MjUyOWUwYWFiLmpw/Zw.webp",
+      "slate": 3290,
+      "cat": "MUSIC VIDEO"
+    },
+    {
+      "title": "Tom Rosenthal \"I Got Myself A Finish\"",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1553511933-tom-rosenthal.1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/VXE8s2Cl4lIN5RMN-gXYCBqXaGhtu6qONRAcrQFaVx0/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy90/b20tcm9zZW50aGFs/LWktZ290LW15c2Vs/Zi1hLWZpbmlzaC1l/OGRhOWFmMzMxMGNl/Yjk5MmNlYzA1Yjc1/MjU0M2YwMS5qcGc.webp",
+      "slate": 3289,
+      "cat": "MUSIC VIDEO"
+    }
+  ]
+}
