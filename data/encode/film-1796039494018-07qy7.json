@@ -4,13 +4,26 @@
       "id": "mx37jiwyyaedkx",
       "kind": "film",
       "key": "depot/nnbfr4zv7984wkahgah4/La-troisieme-guerre-bande-annonce.mp4",
-      "progress": {
-        "step": "vignette",
-        "pct": 0
+      "answer": {
+        "full": "https://d3toxii6rvamjf.cloudfront.net/nous/mx37jiwyyaedkx/web.mp4",
+        "ws": 49979903,
+        "video": "https://d3toxii6rvamjf.cloudfront.net/nous/mx37jiwyyaedkx/extrait-57557.mp4",
+        "snip": {
+          "s": 57.557,
+          "d": 5
+        },
+        "thumbT": 58.557,
+        "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mx37jiwyyaedkx/vignette-800.webp",
+        "img1600": "https://d3toxii6rvamjf.cloudfront.net/nous/mx37jiwyyaedkx/vignette-1600.webp",
+        "dur": 86.336,
+        "w": 1920,
+        "h": 1080,
+        "os": 54944614
       }
     }
   ],
   "at": "2026-11-30T11:51:40.638Z",
   "by": "Gurvan",
-  "startedAt": "2026-11-30T11:52:12.393Z"
+  "startedAt": "2026-11-30T11:52:12.393Z",
+  "doneAt": "2026-11-30T11:54:07.403Z"
 }
