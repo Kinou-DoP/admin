@@ -2791,6 +2791,14 @@
           "https://images.slatecdn.net/mQaynxbxePq7NkVaN2am3CwuRsOGuvr-qyyyjBYd9lg/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy9l/MjJiY2QxNi0xY2U5/LTQxNDAtYmY3Mi03/MzM1NGVmMWQxNGIv/MTc1MDIzOTI2MDcx/OS5qcGc.webp"
         ]
       }
+    },
+    "s10694": {
+      "crop": {
+        "z": 1.06,
+        "x": 50,
+        "y": 50,
+        "t": false
+      }
     }
   }
 }
