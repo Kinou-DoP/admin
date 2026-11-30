@@ -1,0 +1,491 @@
+{
+  "slug": "pierre-hugues-galien-afc-cinematographer",
+  "name": "Pierre-Hugues Galien, AFC",
+  "hue": 0,
+  "overrides": {},
+  "about": {},
+  "categories": [
+    "FEATURED",
+    "FEATURE FILM",
+    "DANCE",
+    "SERIE",
+    "SHORT FILM",
+    "COMMERCIAL",
+    "MUSIC VIDEO",
+    "FASHION",
+    "BEAUTY / FASHION",
+    "DOCUMENTARY"
+  ],
+  "clips": [
+    {
+      "title": "Tombé Du Ciel",
+      "sub": "Mohamed Hamidi\nKissman Production",
+      "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/11253/35761d1a-ad19-11f1-a349-0215583debcb.mp4",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/e4b8bcc2-c361-4b33-9c62-506146eaed7a-0x1080.5000.mp4",
+      "img": "https://images.slatecdn.net/R0SxrqUkvs6rBRDGWZW9Wig7OQUXEU1aiVPDGt-K1pc/rs:fill:1440:810:1/q:80/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy82/NWFhZDUzNy05Y2Mx/LTRiOGEtYmNjZS0w/ZTQ1YjBkNjYyNGYv/Y2FwdHVyZS1kLWVj/cmFuLTIwMjYtMDkt/MTAtYS0xNS4xMC41/Ny5wbmc?v=1&format=webp",
+      "slate": 11253,
+      "cat": "FEATURE FILM",
+      "featured": true,
+      "featuredOrder": 1
+    },
+    {
+      "title": "La bonté des femmes - ST",
+      "sub": "Marc Dugain & Yves Angelo\nF Comme Film & France Television",
+      "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/8429/b76dfe54-e2cf-11ee-ade3-028f723623ff.mp4",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/de1e79a9-1851-4cf1-a064-d7139eeee498-1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/466CA4FOtcHnocZEJzXxmHOzOZ3PlOXyJ6PSoN1rIKY/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy82/Y2VjOGEyMy03OGVl/LTRiMTItYjE0OS03/ZTQ1N2RlOTM5MTkv/Y2FwdHVyZS1kLWVj/cmFuLTIwMjQtMDMt/MTUtYS0xNC4yMS40/Mi5wbmc.webp",
+      "slate": 8429,
+      "cat": "FEATURE FILM"
+    },
+    {
+      "title": "Maintenant ou jamais - ST",
+      "sub": "Serge Frydman\nNord-Ouest Films",
+      "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/8426/0372e7d3-e2b0-11ee-ade3-028f723623ff.mp4",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/e2e6c5a1-5609-4165-a080-740d9f6b8769-1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/anMTh1SdOeXYAipx4sNNJeE7rJjz6HWeMy2vKDG047g/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8z/ZjJjZjMzOC1iMzVk/LTQwNmUtOWYxNC0w/ODkxYzVlMDE0NjUv/Y2FwdHVyZS1kLWVj/cmFuLTIwMjQtMDMt/MTUtYS0xMC4zNy4z/Ni5wbmc.webp",
+      "slate": 8426,
+      "cat": "FEATURE FILM"
+    },
+    {
+      "title": "Au plus près du soleil - ST",
+      "sub": "Yves Angelo\nEpithete Films",
+      "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/8425/ef297968-e2af-11ee-ade3-028f723623ff.mp4",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/3b7728cc-00b8-4c61-bf16-97afeb5ad040-1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/Jz-f0_kRluj3uq5a7WPc6QRrpD6aQ3JluTddXmEvCJ0/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy9k/N2RhMzUyMi02ZTkz/LTQ1YzAtODZmZi1k/OWUyYzEwMGE5YmUv/Y2FwdHVyZS1kLWVj/cmFuLTIwMjQtMDMt/MTUtYS0xMC4zNC4x/NS5wbmc.webp",
+      "slate": 8425,
+      "cat": "FEATURE FILM",
+      "featured": true,
+      "featuredOrder": 8
+    },
+    {
+      "title": "Selfie | Feature Film Trailer",
+      "sub": "Marc Fitoussi, Vianney Lebasque, Tristan Aurouet, Cyril Gelblat, Thomas Bidegain\nMandoline Films",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/30030ffe-9061-49da-8e6d-5f7f32bd7915-1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/gvJe4Xy7EwIVhTJ1-aCsjUdRnsFR21vjHqqxltFox38/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy80/ZWIwZmUwYS0zMDVl/LTQ0ZTktOWFmZi0x/NzYzYmJlZjE3OWIv/YTE0My1jMDEwLTA3/MjR4Yy4wMzczNS5q/cGc.webp",
+      "slate": 4183,
+      "cat": "FEATURE FILM",
+      "featured": true,
+      "featuredOrder": 7
+    },
+    {
+      "title": "Jour J | Feature Film Trailer",
+      "sub": "Reem Kherici\nMandarin",
+      "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/2847/e14512d9-1a12-11f0-bfce-022353abf6f5.mp4",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1545841658-40587702_web.1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/Iy8oNJpnrDdDzzS7-z-Hw4DSd9vH-B5APwGyvXtgeOY/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy9k/N2QyMjkxYS05MmE1/LTQ3M2YtOTA1Mi03/NTcxOWJmNWY0YjIv/MTc0OTU2Nzc5MjM5/MC5qcGc.webp",
+      "slate": 2847,
+      "cat": "FEATURE FILM"
+    },
+    {
+      "title": "Monsieur Je Sais Tout | Camerimage Edit",
+      "sub": "François Prévôt-Leygonie & Stéphan Archinard\nWY PRODUCTIONS",
+      "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1212/a788659c-1a13-11f0-bfce-022353abf6f5.mp4",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1546526469-60505953_web.1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/TH0l6HNDA5VWTvlc67iYjX5IkF5cDR1OuWuHqs4wuYk/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy9l/NjkzNDNlMS05NDM4/LTQyMjktYjcwYi05/ODRhMzM2NDIzMTgv/YTAwNy1jMDA5LTA2/MTM5aC0wMDEtMTUx/MDczMmYtMTUxMDcz/Mi5qcGc.webp",
+      "slate": 1212,
+      "cat": "FEATURE FILM"
+    },
+    {
+      "title": "Tout Pour Être Heureux | Mood",
+      "sub": "Cyril Gelblat\nVendôme/Chapka Films",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1545398047-tout-pour-e-cc-82tre-heureux-technicolor-h264-1080x1920_wiredrive.1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/OVOMIWFxeE7N8FbiZogpnhUdfdH5lZAefWiCc_Ig9yY/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8x/NjAwMDk5NDQyMjQ5/L2NhcHR1cmUtZC1l/Y3Jhbi0yMDIwLTA5/LTE0LWEtMTguMDIu/NTEtMi5wbmc.webp",
+      "slate": 1189,
+      "cat": "FEATURE FILM"
+    },
+    {
+      "title": "lisa robert",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/819ddcf2-c6cf-4545-b9ab-92d50e293bd3-1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/GNBjRJiG5yB8pFlh4dMrKHSbjUCoYIHJHND2e8VNSDc/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8x/OGNhOGViOS0wYzcz/LTQwZjQtOWIzOC01/ZjZmNjFmNGYxYWIv/MTc0MjU1MDYxNDcw/Ni5qcGc.webp",
+      "slate": 9559,
+      "cat": "DANCE"
+    },
+    {
+      "title": "Vivaldis",
+      "sub": "Philippe Découflé\nOïbo, Compagnie DCA, Heliox Films",
+      "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/4265/0d9a6969-1a1c-11f0-bfce-022353abf6f5.mp4",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/285c84d7-a4e4-4b6c-9732-830ffb09b3a5-1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/nBCd8WGCCNzFVrN9em2pR7_kUYAwcc8bxqDCSUZieZU/w:1440/q:100/aHR0cHM6Ly9tZWRp/YS11cy13ZXN0c2xh/dGVhcHBjb20uczMu/dXMtd2VzdC0xLmFt/YXpvbmF3cy5jb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy80/MjY1LTVlZTBiNTJj/MmJmMjkwLjM0MDk2/NTQzLTViNDIxZjcx/NmRjZWUyMmM3N2Nh/YmYxZDZjZjA4NjFj/LmpwZw.webp",
+      "slate": 4265,
+      "cat": "DANCE"
+    },
+    {
+      "title": "Tant Que Tu Danses | Short Film",
+      "sub": "Julien Vallon\nSoixante Quinze",
+      "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/4125/ed14f379-1a13-11f0-bfce-022353abf6f5.mp4",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/fde135db-8878-4818-bcf5-fdc0851b5e46-1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/cEIukvtSK_KLivV0AYkROP8y7SJHEj5FTbU5QdLMwHE/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8x/NTkxODgzODAxNjg4/L3RhbnQtcXVlLXR1/LWRhbnNlczItMS5q/cGc.webp",
+      "slate": 4125,
+      "cat": "DANCE"
+    },
+    {
+      "title": "la cité de la danse",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1545422974-la-cite-cc-81-de-la-danse-422hq-1080x1920.1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/FvDL-nmS3WXpWwZd8c9qTxBQ1obL4zl5J4LsBjMdGaU/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8x/NTkxODkyMTkzNjc1/L2NhcHR1cmUtZC1l/Y3Jhbi0yMDIwLTA2/LTExLWEtMTguMTYu/MjktMi5wbmc.webp",
+      "slate": 1839,
+      "cat": "DANCE"
+    },
+    {
+      "title": "LVMH | 24 Sèvres",
+      "sub": "Julien Vallon",
+      "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1404/2beabe3a-1a18-11f0-bfce-022353abf6f5.mp4",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1545405996-47693966_web.1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/cpWxJcyliyYjw_fvBO5hcfOapUyjEoOm2v7uk1dmO5U/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy9s/dm1oLTI0LXNldnJl/cy1kYTgwNzZiMDlj/NWQ2M2Y4MjRlMjlm/ZjgxOGYxYjllOS5q/cGc.webp",
+      "slate": 1404,
+      "cat": "DANCE"
+    },
+    {
+      "title": "LVMH | Rose - 24 Sèvres | Egérie : Marie-Agnès Gillot",
+      "sub": "Julien Vallon",
+      "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/743/687ca27c-1a18-11f0-bfce-022353abf6f5.mp4",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1545379641-48202730_web.1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/SW7sYJqRPP4PTqzuzHfkOKwHTNAR4ZrXrXHVxSt2PTY/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy9y/b3NlLTI0LXNldnJl/cy01ZDBiY2UxNjQw/NDdhMmZjYWMxNGE5/ZWRkMDc1MjEyZC5q/cGc.webp",
+      "slate": 743,
+      "cat": "DANCE"
+    },
+    {
+      "title": "Terminal - Bande-annonce",
+      "sub": "Jamel Debbouze, Mohamed Hamidi\nQuad Drama",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/2d117adf-eb2f-4470-8704-576b0d64f93c-1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/BD37MMUmQcHMwNFAouYKjxR_40c8T3zS8wL_w_DP4c0/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy9i/Yjc0NTczMS1hZmI2/LTRkMjAtYTIyMy1k/MjkwZmM4ZDI5YTMv/Y2FwdHVyZS1kLWVj/cmFuLTIwMjQtMDUt/MTYtYS0xNy40MS4x/OC5wbmc.webp",
+      "slate": 8740,
+      "cat": "SERIE",
+      "featured": true,
+      "featuredOrder": 2
+    },
+    {
+      "title": "Theodosia - DOP mood",
+      "sub": "Matthias Hoene, Alex Jacob, Matt Bloom\nCottonwood",
+      "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/6440/9a79819d-1a12-11f0-bfce-022353abf6f5.mp4",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/9a034ce4-b72b-4318-a8e1-87dde6c820c9-1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/G-9D1w6zuIZiSrmTqLhZbFeYRwK5C4erY7kFnYGCgxQ/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy84/YWVmMjY3MS1mNTdm/LTQ5ZjUtYTRjYi01/MGM5NjNmZGY2N2Mv/dGhlb2Rvc2lhZG9w/bW9vZHMxLnBuZw.webp",
+      "slate": 6440,
+      "cat": "SERIE",
+      "featured": true,
+      "featuredOrder": 4
+    },
+    {
+      "title": "Partagé(e)s - ST",
+      "sub": "Julien Vallon",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/f254d0cc-c885-49ee-87fb-f4d9e7c77b35-1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/QN62iX8t2tg_j8_nAchEU2iP7H15947-HqVetiG6Z58/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy9l/Yjk1NTU3Ni04MGM5/LTQ2MzgtYmFmOC00/NWZjY2YyMTY3M2Yv/Y2FwdHVyZS1kLWVj/cmFuLTIwMjQtMDMt/MTUtYS0xNC4yMy40/Ni5wbmc.webp",
+      "slate": 8430,
+      "cat": "SHORT FILM",
+      "featured": true,
+      "featuredOrder": 9
+    },
+    {
+      "title": "Camera Obscura",
+      "sub": "Sonia SIeff, Marie Noelle Dana",
+      "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/8104/95fc2998-1a14-11f0-bfce-022353abf6f5.mp4",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/a7432140-6d2d-476a-b51f-844c21657bf2-1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/WByMxoak3I96j-riwKbU7HWafD5FIDxC5-tZ9OXnv10/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8w/ZmMwNjQwZS0wYWRm/LTRiZjYtOWYzMS1j/NmFjY2ExOTZiZTAv/Y2FwdHVyZS1kLWVj/cmFuLTIwMjMtMTIt/MDctYS0xOC4wOC41/OS5wbmc.webp",
+      "slate": 8104,
+      "cat": "SHORT FILM"
+    },
+    {
+      "title": "Le Contrat",
+      "sub": "Janicke Askevold\nFortlee",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/db24793a-c24d-4741-a3f8-39938e56d245-1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/NRBlzzw9fukYqrKoSLPbIgii7tl36Ljyy5swxqE8SBM/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy84/ZjI1ODQ2MC1hOWI0/LTQzM2ItOTM1Mi1i/NTY1YTlhODczNTYv/Y2FwdHVyZS1kLWVj/cmFuLTIwMjItMDEt/MjgtYS0xNi4zOS4w/My5qcGc.webp",
+      "slate": 5714,
+      "cat": "SHORT FILM"
+    },
+    {
+      "title": "Tant Que Tu Danses | Short Film",
+      "sub": "Julien Vallon\nSoixante Quinze",
+      "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/4125/ed14f379-1a13-11f0-bfce-022353abf6f5.mp4",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/fde135db-8878-4818-bcf5-fdc0851b5e46-1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/cEIukvtSK_KLivV0AYkROP8y7SJHEj5FTbU5QdLMwHE/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8x/NTkxODgzODAxNjg4/L3RhbnQtcXVlLXR1/LWRhbnNlczItMS5q/cGc.webp",
+      "slate": 4125,
+      "cat": "SHORT FILM"
+    },
+    {
+      "title": "Partagé.e",
+      "sub": "Julien Vallon",
+      "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/3673/22e2d6ee-1a14-11f0-bfce-022353abf6f5.mp4",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1564569143-partaga.e.1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/4LS9tcjh8wV_miRg3ajurIWJwt5Tj2MTuHf698SrNgE/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy9m/OTMwOWIxYi0yNTNm/LTQ1ZjctOThlNi1k/ZDM1NjlmOTMyZjgv/cGFydGFnYzNhOWUt/MS5qcGc.webp",
+      "slate": 3673,
+      "cat": "SHORT FILM"
+    },
+    {
+      "title": "Prequel",
+      "sub": "Julien Vallon",
+      "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/3044/c3abede1-1a1b-11f0-bfce-022353abf6f5.mp4",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1546940519-prequel.1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/aInBwFlIIKssMUpwMD6XwKcch2_u0PqXaTDXJZYKgwA/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy9w/cmVxdWVsLTQ4YmQz/NTMyYjllYTU3ZWNi/MmU5MWRkODkzMWE3/MTAxLmpwZw.webp",
+      "slate": 3044,
+      "cat": "SHORT FILM"
+    },
+    {
+      "title": "L'Instinct d'apres",
+      "sub": "Ida Techer\nStromboli Films",
+      "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1953/43eadf90-1a14-11f0-bfce-022353abf6f5.mp4",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1545428598-l-instinct-d-apres-422hq-1080x1920.1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/2Y2WejvVkEO5icbes6dD8DT2__bzDI9K8Mf7G7JqaZs/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8w/NTlkZjJiMS1hOGNl/LTQ3Y2ItODVkNC1i/NTFjMzU5ZTExNTkv/bC1pbnN0aW5jdC1k/LWFwcmVzMi1jb3B5/LmpwZw.webp",
+      "slate": 1953,
+      "cat": "SHORT FILM"
+    },
+    {
+      "title": "Emyun",
+      "sub": "Julien Vallon",
+      "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1933/d1b6b901-1a17-11f0-bfce-022353abf6f5.mp4",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1545427639-46474075_web.1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/BgI4fv9xMji2MwRJhUiFP-1C7D9NxRhNzRP1stNelMg/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8z/OWI2ZGZlZi1kYWMx/LTQ1OGQtYTVmMy0w/MzY4MTc4OTViZGEv/MjQwOTIwMTctZW15/dW4tMDYwMi5qcGc.webp",
+      "slate": 1933,
+      "cat": "SHORT FILM"
+    },
+    {
+      "title": "Two Women Vogue Italia | Short Film",
+      "sub": "Julien Vallon",
+      "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/277/f45cc321-1a17-11f0-bfce-022353abf6f5.mp4",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1545356212-33553840_web.1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/LFqppucqCPad8iuG3nHMNcnw9XPzsor9VU_zNsssueQ/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy85/MGE4MGEwOC1hYzgy/LTQxOWUtYTU5ZC1l/YjE5NzI2NDJmMGQv/MTY4NjIzOTczMzgw/My5qcGc.webp",
+      "slate": 277,
+      "cat": "SHORT FILM"
+    },
+    {
+      "title": "Cartier - La Panthere",
+      "sub": "Julien Vallon\nPhantasm",
+      "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/7701/a496cf0b-4cae-11ee-ade3-028f723623ff.mp4",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/d129cb3c-2985-421f-92a6-33e09064d869-1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/kwJd0Yd_NIqZ8Dj0Iu_h15uH5Dx4mbGcJEbQsA6crEo/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy9h/Y2RiNTE0YS0yNmU5/LTQ4NzMtODhlZi02/NDRmNGZkZWQyNmQv/Y2FwdHVyZS1kLWVj/cmFuLTIwMjMtMTIt/MDUtYS0xOC40Ni41/OC5wbmc.webp",
+      "slate": 7701,
+      "cat": "COMMERCIAL"
+    },
+    {
+      "title": "Cartier - Jungle",
+      "sub": "Julien Vallon\nPhantasm",
+      "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/7700/8acd7c54-4cae-11ee-ade3-028f723623ff.mp4",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/58f2a124-9424-4a46-b7aa-24955dc53cbb-1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/U15rEQ7QvpeaqB0QNuBGejXrNr7ynGcl4_HsyVqY3LE/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy83/ZTA4ZjQ3ZC0xZTdi/LTQ1MGItODJiYS0w/ODY2YjQ1ZDZiODAv/Y2FwdHVyZS1kLWVj/cmFuLTIwMjMtMDkt/MDYtYS0xNC4xMC4z/Mi5wbmc.webp",
+      "slate": 7700,
+      "cat": "COMMERCIAL",
+      "featured": true,
+      "featuredOrder": 3
+    },
+    {
+      "title": "JPG - Mixte",
+      "sub": "Julien Vallon\nStorm",
+      "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/6023/9d337259-e2b0-11ee-ade3-028f723623ff.mp4",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/0e8e5b6d-fe85-4f25-94d8-413ff57e90f9-1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/-KQwA8HU1VR16UcW6sxiB4F2_hqxbUU506PTnnK1dVo/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy80/ZGY1OTRjNi1jOGNm/LTQ1ZTAtOGI2OC02/MmFhNTE5YjMzMDEv/Y2FwdHVyZS1kLWVj/cmFuLTIwMjItMDkt/MTUtYS0xMC4xMC41/My5wbmc.webp",
+      "slate": 6023,
+      "cat": "COMMERCIAL",
+      "featured": true,
+      "featuredOrder": 5
+    },
+    {
+      "title": "Cartier - Sixième sens",
+      "sub": "Julien Vallon\nMazarine Image Design",
+      "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/5409/ac4d4882-1a14-11f0-bfce-022353abf6f5.mp4",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/300cef7e-13b4-4042-a5fc-be1af65e7313-1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/zAl1SX1OOBCe3jEEVYdMivbPRisXKXESpAqZ2IYgWuU/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy9j/ZDNjYjYzMS1mNzJj/LTRiNzEtODY2Ny02/ODBiY2E1ZGMxM2Qv/Y2FwdHVyZS1kLWVj/cmFuLTIwMjMtMTIt/MDYtYS0xMS4yMC40/NC5wbmc.webp",
+      "slate": 5409,
+      "cat": "COMMERCIAL",
+      "featured": true,
+      "featuredOrder": 6
+    },
+    {
+      "title": "Teaser France 5",
+      "sub": "Louis Delvas",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1545362211-seisme-def-3-prores-422-1080x1920.1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/KW3oKjb1S_ssJi4eLkqtTqirVB8g4nNaIrTsYx_s4qM/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy90/ZWFzZXItZnJhbmNl/LTUtMDhmOGE1MzM5/NGIyZWUwNzUwY2Iw/NTZiN2Y1ODY1Nzcu/anBn.webp",
+      "slate": 452,
+      "cat": "COMMERCIAL"
+    },
+    {
+      "title": "Tokyo",
+      "sub": "Florent Cassiani Ingoni",
+      "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/373/5735984d-1a1b-11f0-bfce-022353abf6f5.mp4",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1545358426-tokyo-sync-4444-1080x1920.1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/x3chHJ7O65GhUH3qyC3QU_jGiyuzpHwK4BIrs7Hi9oo/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy9h/NDIwYjI3Zi03YjMx/LTQwNDItYTE0ZC0y/ZWNlMjUxMzg5N2Qv/MTY4NjIzOTY1MTUw/My5qcGc.webp",
+      "slate": 373,
+      "cat": "COMMERCIAL"
+    },
+    {
+      "title": "Zero",
+      "sub": "Buff Company\nBuff Company",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1545345148-cokezero-h264-1080x1920.1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/raVG2DNPmiVupsPj_1S7Op1Xfzb-xyIbrz7A5VJOgO4/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8x/NTQ1MzQ1MTI3LzIz/NjQwODc5X2xhcmdl/LmpwZw.webp",
+      "slate": 118,
+      "cat": "COMMERCIAL"
+    },
+    {
+      "title": "Lujipeka",
+      "sub": "Julien Vallon\nSoixante Quinze",
+      "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/3996/ffec7963-1a19-11f0-bfce-022353abf6f5.mp4",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/462691fb-8596-4f47-8df1-e0a3c57d9e30-1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/FyCpte8umniQeMOxW-28LbKcMYcYHAcH8pAgDwGyD84/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8x/NTkxODk0MzMwNTk5/L2NhcHR1cmUtZC1l/Y3Jhbi0yMDIwLTA2/LTExLWEtMTguNTEu/MTktMi5wbmc.webp",
+      "slate": 3996,
+      "cat": "MUSIC VIDEO"
+    },
+    {
+      "title": "Rose \"Larmes à Paillettes\"",
+      "sub": "Benoit Chaslerie\nIpanema",
+      "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/3716/2e94ceb3-1a1a-11f0-bfce-022353abf6f5.mp4",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1568648519-rose-larmes-a-paillettes-benoit-chaslerie-ipanema.1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/rVjI2fPldwdT0AuUIVLjjJt3Wwj6rfn2kFvK-RcRbqY/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8w/ZWNkYzY0Yi01MWRi/LTRjZjEtYWMwZC1m/YzJkMTNkOGU1YTQv/Y2FwdHVyZS1kLWVj/cmFuLTIwMjItMDEt/MzEtYS0xNi40Mi41/Mi5qcGc.webp",
+      "slate": 3716,
+      "cat": "MUSIC VIDEO"
+    },
+    {
+      "title": "Rose / Kerosene | Trailer",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1554888892-rose-trailer-def-720p.1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/w8FahO3366JQMk7h6sApYmJ4YeNOKZII-T0GhIj9jJ4/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8x/NTkxODk0NjMxNjcy/L2NhcHR1cmUtZC1l/Y3Jhbi0yMDIwLTA2/LTExLWEtMTguNTcu/MDgtMi5wbmc.webp",
+      "slate": 3311,
+      "cat": "MUSIC VIDEO"
+    },
+    {
+      "title": "Lapsley \"Dancing\"",
+      "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/2647/d0122287-1a1a-11f0-bfce-022353abf6f5.mp4",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1545459009-23635186_web.1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/s_ycxL32yUiQ1hSubMeub1LdmGlUZKOEf4hJHMPPcxw/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy85/YmRjNGFiZC0yMmQz/LTQ2NTQtOTg0NC1l/NDk5Y2UzYWI1ODkv/MTc0NDI5NDIyMDI0/Mi5qcGc.webp",
+      "slate": 2647,
+      "cat": "MUSIC VIDEO"
+    },
+    {
+      "title": "Marine Kaye \"Homeless\"",
+      "sub": "Hugo Becker\nNouvelle Donne Production",
+      "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/2638/a1b3ce23-1a1a-11f0-bfce-022353abf6f5.mp4",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1545458830-23634523_web.1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/CMszxWoVGAEInE9X-cwNj3fzCtud85ESQ2mULd9oU4s/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8x/NTkxODk0NTI4NzQw/L2NhcHR1cmUtZC1l/Y3Jhbi0yMDIwLTA2/LTExLWEtMTguNTUu/MTMtMi5wbmc.webp",
+      "slate": 2638,
+      "cat": "MUSIC VIDEO"
+    },
+    {
+      "title": "Lia Paris \"Laos\"",
+      "sub": "Mary Rozzi",
+      "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1532/89d8f4d2-1a1e-11f0-bfce-022353abf6f5.mp4",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1545409763-46818545_web.1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/ouThLryrhkJ0eVreC5qWk9Pf8xxfj3jKGi4q61PWn0U/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy9h/YzhkNjNkNC1lNWFl/LTQwYWYtOGE2ZC00/NGQyOTlmODYxMzUv/bGlhLXBhcmlzLTAy/LmpwZw.webp",
+      "slate": 1532,
+      "cat": "MUSIC VIDEO"
+    },
+    {
+      "title": "Jour J | Feature Film Trailer",
+      "sub": "Reem Kherici\nMandarin",
+      "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/2847/e14512d9-1a12-11f0-bfce-022353abf6f5.mp4",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1545841658-40587702_web.1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/Iy8oNJpnrDdDzzS7-z-Hw4DSd9vH-B5APwGyvXtgeOY/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy9k/N2QyMjkxYS05MmE1/LTQ3M2YtOTA1Mi03/NTcxOWJmNWY0YjIv/MTc0OTU2Nzc5MjM5/MC5qcGc.webp",
+      "slate": 2847,
+      "cat": "FASHION"
+    },
+    {
+      "title": "Parisian Girls",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1554802731-parisian-girls-julien-vallon-onirim.1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/x0kltxkNZjbUiaXWgDLOfGny51TwPYGaGI4Aje2VIoc/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8x/NTkxODg5OTg5MTAw/L2NhcHR1cmUtZC1l/Y3Jhbi0yMDIwLTA2/LTExLWEtMTcuMzku/MjUtMi5wbmc.webp",
+      "slate": 3310,
+      "cat": "BEAUTY / FASHION"
+    },
+    {
+      "title": "Filorga",
+      "sub": "Sébastien Haddouk\nCarnibird",
+      "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/3065/8e8509b7-1a18-11f0-bfce-022353abf6f5.mp4",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1547458267-190110-filorga-1min-v7.1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/G280AEkEipmVJW4nrRSc2jI22en6MkQL4jJKK9BrQCc/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy9i/M2Q3N2Q2Yi01NTQx/LTQ1NjQtYjAxZi1i/NzY3YjMwMTQyMzUv/Zmlsb3JnYS5qcGc.webp",
+      "slate": 3065,
+      "cat": "BEAUTY / FASHION"
+    },
+    {
+      "title": "Nina Ricci | Autumn Winter",
+      "sub": "Tender Night",
+      "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/2476/a93325ff-1a19-11f0-bfce-022353abf6f5.mp4",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1545452081-34296741_web.1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/K37HKPUrSFFQcJ2mRkx4WxVGJUigvT6kotnnAHvWn2M/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy9h/YWYyMWM4OC1hNGYw/LTQ5NDktYTA5ZC0y/Y2RlNDdiNGM0Yzgv/bnIwMS5qcGc.webp",
+      "slate": 2476,
+      "cat": "BEAUTY / FASHION"
+    },
+    {
+      "title": "Dior | Jewels",
+      "sub": "Leyla Sassi\nTender Night",
+      "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/2397/364577eb-1a19-11f0-bfce-022353abf6f5.mp4",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1545448697-28303949_web.1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/Y5to_l3wp7_Wr4lJzUDPOAuBclpINXMtEefodLwDCl4/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy9i/aWpvdXgtYTdkNTRj/ODMzNGRlZjQ4NGU5/NGVkZWEwZTFjY2Y0/NWMuanBn.webp",
+      "slate": 2397,
+      "cat": "BEAUTY / FASHION"
+    },
+    {
+      "title": "Dior | Diorama Sunglasses",
+      "sub": "Tender Night",
+      "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/2099/42a78cfc-1a18-11f0-bfce-022353abf6f5.mp4",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1545435401-34141470_web.1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/Q0sw_H0jly13fM6Izsi6CL2IxddFpRsS4WbQv94A_cs/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy9j/MmJiNDFmMy1jMTVk/LTRjMjAtYTU0MC0x/MGRjNThlYjEwYTAv/ZHJhbWEwMi5qcGc.webp",
+      "slate": 2099,
+      "cat": "BEAUTY / FASHION"
+    },
+    {
+      "title": "Milla - London",
+      "sub": "Mary Rozzi",
+      "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1460/6ef8df43-1a19-11f0-bfce-022353abf6f5.mp4",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1545406831-myla-nb-4444-1080x1920.1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/xhudouQYtov3-mSHS6ZMpYE0lLeT5YZCVtkJ6GPvlKU/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8x/NTkxODg5ODYwMDk0/L2NhcHR1cmUtZC1l/Y3Jhbi0yMDIwLTA2/LTExLWEtMTcuMzcu/MTktMi5wbmc.webp",
+      "slate": 1460,
+      "cat": "BEAUTY / FASHION"
+    },
+    {
+      "title": "Dior | Umbrage Lunettes",
+      "sub": "Pierre-Hugues Galien\nTender Night",
+      "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1412/bc08a141-1a18-11f0-bfce-022353abf6f5.mp4",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1545406218-lunettes-diorumbrage-diortv.1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/yHrqVBLWWNvsA6dHL4o2oIzlp49rAgmT6EVkBJI6zlw/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy85/Zjk2NmJkNi1iZGRi/LTQ5MmMtYWExZi1i/MzM5YmUxMGEwOWEv/ZHJ1bWIwMy5qcGc.webp",
+      "slate": 1412,
+      "cat": "BEAUTY / FASHION"
+    },
+    {
+      "title": "LVMH | 24 Sèvres",
+      "sub": "Julien Vallon",
+      "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1404/2beabe3a-1a18-11f0-bfce-022353abf6f5.mp4",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1545405996-47693966_web.1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/cpWxJcyliyYjw_fvBO5hcfOapUyjEoOm2v7uk1dmO5U/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy9s/dm1oLTI0LXNldnJl/cy1kYTgwNzZiMDlj/NWQ2M2Y4MjRlMjlm/ZjgxOGYxYjllOS5q/cGc.webp",
+      "slate": 1404,
+      "cat": "BEAUTY / FASHION"
+    },
+    {
+      "title": "La Perla | Oriental Suite",
+      "sub": "Mary Rozzi",
+      "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1103/ee649eaf-1a18-11f0-bfce-022353abf6f5.mp4",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1545394189-la-perla-oriental-suite-ok-def-4444-1080x1920.1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/uCWTTnaa-yE3-gye_mKDW8VoAzdVwiwN-LCyJqoRDY0/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8x/OGNiOTA1Ni02ZmRk/LTQyMWItYTYyYy1j/M2EyYjRjMDkwM2Yv/bGEtcGVybGEtb3Jp/ZW50YWwtc3VpdGUy/LmpwZw.webp",
+      "slate": 1103,
+      "cat": "BEAUTY / FASHION"
+    },
+    {
+      "title": "La Perla | Ottocento",
+      "sub": "Mary Rozzi",
+      "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1094/155d72b8-1a19-11f0-bfce-022353abf6f5.mp4",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1545393525-laperla-ottocento-4444-1080x1920.1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/JmmJJnSkXetdsEoiawWVkkfE91W2HsTJ6rVG8kCT37Y/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy9h/MmQ4NWFjMi03MDVl/LTQ0OWMtOWRkZi0w/OGM0YWRiOWMyYTAv/bGEtcGVybGEtc2lj/aWx5Mi5qcGc.webp",
+      "slate": 1094,
+      "cat": "BEAUTY / FASHION"
+    },
+    {
+      "title": "LVMH | Rose - 24 Sèvres | Egérie : Marie-Agnès Gillot",
+      "sub": "Julien Vallon",
+      "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/743/687ca27c-1a18-11f0-bfce-022353abf6f5.mp4",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1545379641-48202730_web.1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/SW7sYJqRPP4PTqzuzHfkOKwHTNAR4ZrXrXHVxSt2PTY/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy9y/b3NlLTI0LXNldnJl/cy01ZDBiY2UxNjQw/NDdhMmZjYWMxNGE5/ZWRkMDc1MjEyZC5q/cGc.webp",
+      "slate": 743,
+      "cat": "BEAUTY / FASHION"
+    },
+    {
+      "title": "XAC",
+      "sub": "Mary Rozzi",
+      "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/147/ce97cff5-1a18-11f0-bfce-022353abf6f5.mp4",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1545350412-xac-4444-1080x1920.1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/NY8ehc2EUeYthYzTdn7deF0Oz12fEnHhJ1MhphUVKaI/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy9i/Yzk0ZWE5Ni0wNWU4/LTRmZjktYmM4Mi0y/YjdlODlmNjllMGQv/eGFjMS5qcGc.webp",
+      "slate": 147,
+      "cat": "BEAUTY / FASHION"
+    },
+    {
+      "title": "La Force de l'Âge | Documentary",
+      "sub": "Florent Cassiani Ingoni",
+      "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1826/3d03c6f3-1a1b-11f0-bfce-022353abf6f5.mp4",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1545422509-la-force-de-l-age-422hq-1080x1920.1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/_AUw2RmMcm3x9zR6lZ_a-6B5QrCVcemJDKDUjCleZK8/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8x/NTkxODg3ODY4MDg2/L2NhcHR1cmUtZC1l/Y3Jhbi0yMDIwLTA2/LTExLWEtMTcuMDQu/MDktMi5wbmc.webp",
+      "slate": 1826,
+      "cat": "DOCUMENTARY"
+    }
+  ]
+}
