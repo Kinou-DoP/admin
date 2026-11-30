@@ -95,8 +95,8 @@
   // Le montage est coupé par le robot (job « home » de tools/encodage.mjs) en UN petit fichier (1080p, sans son, à l'image près) que le site lit tel quel : fluide même en connexion faible.
   // sl.exp = { v: adresse du fichier, k: clé du montage exporté, at, mo } ; sl.expReq = demande en cours { path, k, at } (ou { err }) ; sl.hist = anciens montages (les 15 derniers).
   var slideCards = {}, expTimers = {};
-  function expKey(parts) { return parts.map(function (p) { return Math.round(p.s * 1000) + "-" + Math.round(p.d * 1000); }).join("_"); }
-  function partsOf(sl, D) { return sl.parts && sl.parts.length > 1 ? sl.parts : [{ s: sl.start || 0, d: D }]; }
+  function expKey(parts) { return parts.map(function (p) { return Math.round(p.s * 1000) + "-" + Math.round(p.d * 1000) + (p.c && p.c.z > 1 ? "c" + [p.c.z, p.c.x, p.c.y].map(function (v) { return Math.round(v * 10); }).join(".") : ""); }).join("_"); } // c = recadrage du bloc (montage, 30/11)
+  function partsOf(sl, D) { return sl.parts && (sl.parts.length > 1 || (sl.parts[0] && sl.parts[0].c)) ? sl.parts : [{ s: sl.start || 0, d: D }]; }
   function expState(sl, D) { // « ok » : le site lit le fichier exporté ; « old » : montage changé depuis ; « wait » : en cours ; « err » ; « none » : jamais exporté ; « » : pas de film complet
     if (sl.expReq && sl.expReq.err) return "err"; if (sl.expReq) return "wait"; if (!sl.full || sl.start === undefined) return "";
     return sl.exp && sl.exp.k === expKey(partsOf(sl, D)) ? "ok" : sl.exp ? "old" : "none";
@@ -116,7 +116,7 @@
     expTimers[sl.slate] = expTimers[sl.slate] || 1;
   }
   function requestExport(sl, setO, D) {
-    var parts = partsOf(sl, D).map(function (p) { return { s: p.s, d: p.d }; }), id = encId(), req = encFile("rapide", [{ id: id, kind: "home", src: sl.full, parts: parts }]);
+    var parts = partsOf(sl, D).map(function (p) { var o = { s: p.s, d: p.d }; if (p.c && p.c.z > 1) o.c = p.c; return o; }), id = encId(), req = encFile("rapide", [{ id: id, kind: "home", src: sl.full, parts: parts }]);
     return commit([req], "Accueil : export de l'extrait (admin, " + (user && user.login || "") + ")").then(function () {
       setO("expReq", { path: req.path, k: expKey(parts), at: new Date().toISOString() }); touch(); delete expTimers[sl.slate]; watchExport(sl, setO, D);
     });
@@ -144,7 +144,7 @@
           if (changed) pushHist(sl, setO, D);
           if (zz) { setO("zoom", zz.zoom > 1 ? Math.round(zz.zoom * 100) / 100 : undefined); setO("phoneZoom", zz.phoneZoom === undefined ? undefined : Math.round(zz.phoneZoom * 100) / 100);
             if (zz.zoomPos) setO("zoomPos", zz.zoomPos[0] === 50 && zz.zoomPos[1] === 50 ? undefined : zz.zoomPos[0] + "% " + zz.zoomPos[1] + "%"); }
-          setO("parts", parts.length > 1 ? parts : undefined); setO("start", parts[0].s); if (parts.length === 1) setO("phoneX", parts[0].x === 50 ? undefined : parts[0].x); touch();
+          setO("parts", parts.length > 1 || parts[0].c ? parts : undefined); setO("start", parts[0].s); if (parts.length === 1) setO("phoneX", parts[0].x === 50 ? undefined : parts[0].x); touch();
           if (doExport) requestExport(sl, setO, D).then(function () { refreshCard(sl); }, function (e) { alert("Export pas envoyé : " + e.message); }); } });
     });
     tv.addEventListener("error", function () { alert("La vidéo ne se lit pas : montage impossible."); done(); });

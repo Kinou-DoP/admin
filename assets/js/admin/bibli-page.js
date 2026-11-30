@@ -1195,7 +1195,7 @@
       function snipDraft() { if (it._snipTmp) return; it._snipSaved = it.snip ? JSON.parse(JSON.stringify(it.snip)) : undefined; it._snipTmp = true; snipMark(); }
       function snipDiscard() { if (!it._snipTmp) return; bi = -1; delete it._sel; if (it._snipSaved) it.snip = it._snipSaved; else delete it.snip; delete it._snipTmp; delete it._snipSaved; if (typeof draw === "function" && tl) draw(); }
       function snipCommit() { // extrait validé : l'ancien va dans l'historique, le nouveau est enregistré
-        var p0 = parts(); if (p0 && p0.length === 1) it.snip = { s: p0[0].s, d: p0[0].d }; // un seul bloc = extrait simple
+        var p0 = parts(); if (p0 && p0.length === 1 && !p0[0].c) it.snip = { s: p0[0].s, d: p0[0].d }; // un seul bloc = extrait simple
         delete it._sel; bi = -1; su = { l: [], i: -1 }; delete it._snipTmp; delete it._snipSaved; var x = it.snip ? JSON.stringify(it.snip) : null;
         if (lastSnip && lastSnip !== x) pushHist("snip", JSON.parse(lastSnip));
         lastSnip = x; it.edited = true; chg(); drawSnip(); drawHist(); snipLight();
@@ -1591,8 +1591,8 @@
           el("span", { class: "label", text: "Ou une image du film" }), thumbs, frameBtn(), histImgL, histImg, offImg]);
         var montBtn = el("button", { type: "button", class: "btn primary montbtn", text: "✂ Ouvrir la fenêtre de montage", title: "Régler l'extrait (30 s au plus) : blocs, zoom, image par image", on: { click: function () {
           if (!it.full && !src) return; var p0 = parts() || (it.snip ? [{ s: it.snip.s, d: it.snip.d }] : null);
-          montageWin([{ key: it.key, title: it.title || "Film", full: it.full || src, dur: dur }], { mode: "snip", max: MAXD, parts: p0 && p0.length ? p0.map(function (x) { return { s: x.s, d: x.d }; }) : undefined, name: it.title,
-            onSave: function (ps) { snipDraft(); it.snip = ps.length > 1 ? { s: ps[0].s, d: ps[0].d, parts: ps } : { s: ps[0].s, d: ps[0].d }; delete it._sel; bi = -1; snipMark(); snipCommit(); prevSnip(); playExtract(); } });
+          montageWin([{ key: it.key, title: it.title || "Film", full: it.full || src, dur: dur }], { mode: "snip", max: MAXD, parts: p0 && p0.length ? p0.map(function (x) { return x.c ? { s: x.s, d: x.d, c: x.c } : { s: x.s, d: x.d }; }) : undefined, name: it.title,
+            onSave: function (ps) { snipDraft(); it.snip = ps.length > 1 || ps[0].c ? { s: ps[0].s, d: ps[0].d, parts: ps } : { s: ps[0].s, d: ps[0].d }; delete it._sel; bi = -1; snipMark(); snipCommit(); prevSnip(); playExtract(); } });
         } } });
         snipPane = el("div", { class: "ppane", hidden: true }, [snipCur, exPrev, montBtn, snipLine, el("div", { class: "tlrow" }, [upBtn("⤒ Importer un mp4", vidUp, "video", doVid), vidUp]), histSnipL, histSnip, offSnip]);
         box.appendChild(el("div", { class: "bplay" }, [ptabs, el("span", { class: "hint", text: "Image par image avec les flèches ← → (Maj = 1 s) · espace = lecture / pause · Z ou J = à l'envers, K = pause, L = lecture · I / O = début / fin de l'extrait · Entrée = ajouter le bloc" }), player, tl, tools, thumbPane, snipPane, pout, offOut]));

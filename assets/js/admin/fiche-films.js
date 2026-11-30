@@ -779,7 +779,7 @@
           tv.addEventListener("loadedmetadata", function () {
             var dur = tv.duration || 0; tv.removeAttribute("src"); done(); if (!dur) { alert("Durée de la vidéo illisible."); return; }
             montageWin([{ key: "f" + c.slate, title: c.title || "Film", full: full0, dur: dur }], { mode: "snip", max: 30, name: c.title, onSave: function (ps) {
-              var sn = ps.length > 1 ? { s: ps[0].s, d: ps[0].d, parts: ps } : { s: ps[0].s, d: ps[0].d }, id = encId();
+              var sn = ps.length > 1 || ps[0].c ? { s: ps[0].s, d: ps[0].d, parts: ps } : { s: ps[0].s, d: ps[0].d }, id = encId();
               vcPatch(c.slate, { snip: sn }); paintMark(); cut.remove();
               encAsk("rapide", [{ id: id, kind: "snip", src: full0, s: sn.s, d: sn.d, parts: sn.parts }]).then(function (path) {
                 vcPatch(c.slate, { pend: Object.assign({}, vcOf(c).pend || {}, { snip: { path: path, id: id, s: sn.s, d: sn.d, pj: JSON.stringify(sn.parts || null), from: full0 } }) }); paintMark();

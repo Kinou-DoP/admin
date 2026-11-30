@@ -40,7 +40,7 @@ function montageWin(films, opt) {
   var SNIP = opt.mode === "snip", MAXT = SNIP ? (+opt.max || 30) : 0; // extrait d'une vidéo du video club : jusqu'à MAXT secondes (pas de durée exacte), sans le son
   var pool = films.filter(function (f) { return f.full && f.dur; }), uid = 0;
   if (!pool.length) { alert("Aucune vidéo encodée à assembler pour l'instant."); return; }
-  var blocks = SNIP && !(opt.parts && opt.parts.length) ? [] : opt.parts && opt.parts.length ? opt.parts.map(function (p) { return { id: ++uid, f: pool[0], s: p.s, d: p.d, x: p.x, hue: hueFor(uid) }; }) : pool.map(function (f) { return { id: ++uid, f: f, s: 0, d: f.dur }; });
+  var blocks = SNIP && !(opt.parts && opt.parts.length) ? [] : opt.parts && opt.parts.length ? opt.parts.map(function (p) { return { id: ++uid, f: pool[0], s: p.s, d: p.d, x: p.x, c: p.c ? { z: p.c.z, x: p.c.x, y: p.c.y } : undefined, hue: hueFor(uid) }; }) : pool.map(function (f) { return { id: ++uid, f: f, s: 0, d: f.dur }; });
   var sel = EX ? 0 : -1, src = (blocks[0] && blocks[0].f) || pool[0], selMem = {}, mode = "src", playing = false, cur = 0, loaded = "", quality = "original";
   var MIND = .2, zw = null, revOn = false, revRaf = 0; // zw : partie visible de la frise de la source (zoom Option + molette) ; revOn : lecture à l'envers
   function zwin() { return zw || [0, src.dur]; }
@@ -100,9 +100,9 @@ function montageWin(films, opt) {
 
   if (vid.requestVideoFrameCallback) { var lastMT = null, fcb = function (now, m) { if (lastMT !== null) { var d = Math.abs(m.mediaTime - lastMT); if (d > .008 && d < .06) { var f = 1 / d, best = FPS.reduce(function (a, c) { return Math.abs(c - f) < Math.abs(a - f) ? c : a; }, FPS[0]); if (Math.abs(best - f) / best < .12) FR = 1 / best; } } lastMT = m.mediaTime; if (ov.isConnected) vid.requestVideoFrameCallback(fcb); }; vid.requestVideoFrameCallback(fcb); }
   var hist = [], redoS = [];
-  function cap() { return { sel: sel, blocks: blocks.map(function (b) { return { id: b.id, f: b.f, s: b.s, d: b.d, x: b.x, hue: b.hue }; }) }; }
+  function cap() { return { sel: sel, blocks: blocks.map(function (b) { return { id: b.id, f: b.f, s: b.s, d: b.d, x: b.x, c: b.c ? { z: b.c.z, x: b.c.x, y: b.c.y } : undefined, hue: b.hue }; }) }; }
   function snap() { hist.push(cap()); if (hist.length > 100) hist.shift(); redoS = []; undoBtns(); }
-  function restore(st) { blocks = st.blocks.map(function (b) { return { id: b.id, f: b.f, s: b.s, d: b.d, x: b.x, hue: b.hue }; }); sel = st.sel < blocks.length ? st.sel : -1; loopI = -1; cur = clamp(cur, 0, Math.max(0, blocks.length - 1)); if (sel >= 0) { src = blocks[sel].f; load(src, blocks[sel].s, false); } drawBar(); undoBtns(); }
+  function restore(st) { blocks = st.blocks.map(function (b) { return { id: b.id, f: b.f, s: b.s, d: b.d, x: b.x, c: b.c ? { z: b.c.z, x: b.c.x, y: b.c.y } : undefined, hue: b.hue }; }); sel = st.sel < blocks.length ? st.sel : -1; loopI = -1; cur = clamp(cur, 0, Math.max(0, blocks.length - 1)); if (sel >= 0) { src = blocks[sel].f; load(src, blocks[sel].s, false); } drawBar(); undoBtns(); }
   function undo() { if (!hist.length) return; pause(); redoS.push(cap()); restore(hist.pop()); }
   function redo() { if (!redoS.length) return; pause(); hist.push(cap()); restore(redoS.pop()); }
   var undoB = el("button", { type: "button", class: "btn ghost hundo", text: "↶", title: "Annuler (Cmd / Ctrl + Z)", on: { click: undo } }), redoB = el("button", { type: "button", class: "btn ghost hundo", text: "↷", title: "Rétablir (Maj + Cmd / Ctrl + Z)", on: { click: redo } });
@@ -202,12 +202,54 @@ function montageWin(films, opt) {
     var b = blocks[cur]; ph.hidden = !(mode === "seq" && b && loaded === b.f.full); if (!ph.hidden) ph.style.left = (before(cur) + clamp(vid.currentTime - b.s, 0, b.d)) / total() * 100 + "%";
     tcur.textContent = (lvl ? (revOn ? "◀◀ ×" : "▶▶ ×") + TL_RATES[lvl - 1] + " · " : "") + (loaded === src.full ? fmt(vid.paused ? sn(vid.currentTime) : vid.currentTime) : "") + (mode === "seq" && b ? " · montage " + fmt(before(cur) + clamp(vid.currentTime - b.s, 0, b.d)) + " / " + fmt(total()) : "");
   }
+  // ---------- recadrage d'un bloc (Gus 30/11 : cacher des sous-titres) ----------
+  // b.c = { z, x, y } : agrandissement (1,01 à 2,5) et position du cadre (% comme le recadrage des fiches) ; exporté dans les parts (`c`), appliqué par le robot.
+  function cropIcon() { var x = document.createElementNS("http://www.w3.org/2000/svg", "svg"); x.setAttribute("viewBox", "0 0 24 24"); x.setAttribute("width", "12"); x.setAttribute("height", "12"); x.setAttribute("fill", "none"); x.setAttribute("stroke", "currentColor"); x.setAttribute("stroke-width", "2.2"); var r = document.createElementNS("http://www.w3.org/2000/svg", "rect"); r.setAttribute("x", "4"); r.setAttribute("y", "4"); r.setAttribute("width", "16"); r.setAttribute("height", "16"); r.setAttribute("rx", "1"); x.appendChild(r); return x; }
+  function withCrop(p, b) { if (b.c && b.c.z > 1) p.c = { z: Math.round(b.c.z * 100) / 100, x: Math.round(b.c.x * 10) / 10, y: Math.round(b.c.y * 10) / 10 }; return p; }
+  function cropBlock(i) {
+    var b = blocks[i]; if (!b) return; pause();
+    var c = b.c ? { z: b.c.z, x: b.c.x, y: b.c.y } : { z: 1, x: 50, y: 50 }, res = false;
+    var win = el("div", { class: "bmodal bcropblk" }), bx = el("div", { class: "bmbox" }), stage = el("div", { class: "bcbstage" }), cv = el("video", { playsinline: true, muted: true, preload: "auto" }), fr = el("i", { class: "bcbframe" });
+    cv.muted = true; cv.src = b.f.full; stage.appendChild(cv); stage.appendChild(fr);
+    var zr = el("input", { type: "range", min: "100", max: "250", step: "1", value: String(Math.round(c.z * 100)) }), zl = el("span", { class: "zval" });
+    var resCk = el("input", { type: "checkbox" });
+    function paint() {
+      var w = 100 / c.z, tr = res && c.z > 1;
+      cv.style.transform = tr ? "scale(" + c.z + ")" : ""; cv.style.transformOrigin = c.x + "% " + c.y + "%";
+      fr.hidden = res || c.z <= 1; fr.style.width = fr.style.height = w + "%"; fr.style.left = c.x * (100 - w) / 100 + "%"; fr.style.top = c.y * (100 - w) / 100 + "%";
+      zl.textContent = c.z > 1 ? "× " + c.z.toFixed(2).replace(".", ",") : "aucun recadrage";
+    }
+    zr.addEventListener("input", function () { var z0 = c.z, z1 = +zr.value / 100; // le cadre grandit / rétrécit autour de son centre
+      if (z0 > 1 && z1 > 1) { var w0 = 1 / z0, w1 = 1 / z1, k = function (n) { return Math.round(clamp(n, 0, 100) * 10) / 10; }; c.x = k(((c.x / 100 * (1 - w0) + w0 / 2) - w1 / 2) / (1 - w1) * 100); c.y = k(((c.y / 100 * (1 - w0) + w0 / 2) - w1 / 2) / (1 - w1) * 100); }
+      c.z = z1; paint(); });
+    resCk.addEventListener("change", function () { res = resCk.checked; paint(); });
+    var dr = null;
+    fr.addEventListener("pointerdown", function (e) { e.preventDefault(); fr.setPointerCapture(e.pointerId); var r = stage.getBoundingClientRect(); dr = { x: e.clientX, y: e.clientY, p: [c.x, c.y], sx: r.width * (1 - 1 / c.z) / 100, sy: r.height * (1 - 1 / c.z) / 100 }; });
+    fr.addEventListener("pointermove", function (e) { if (!dr) return; var k = function (n) { return Math.round(clamp(n, 0, 100) * 10) / 10; }; c.x = k(dr.p[0] + (e.clientX - dr.x) / dr.sx); c.y = k(dr.p[1] + (e.clientY - dr.y) / dr.sy); paint(); });
+    fr.addEventListener("pointerup", function () { dr = null; });
+    // lecture du bloc en boucle
+    cv.addEventListener("loadedmetadata", function () { cv.currentTime = b.s; var pr = cv.play(); if (pr && pr.catch) pr.catch(function () {}); });
+    cv.addEventListener("timeupdate", function () { if (cv.currentTime >= b.s + b.d - .02 || cv.currentTime < b.s - .3) cv.currentTime = b.s; });
+    function close2() { cv.pause(); cv.removeAttribute("src"); cv.load(); win.remove(); window.removeEventListener("keydown", esc2, true); }
+    function esc2(e) { if (e.key === "Escape") { e.stopPropagation(); close2(); } }
+    window.addEventListener("keydown", esc2, true);
+    bx.appendChild(el("span", { class: "label", text: "Recadrer le bloc " + (i + 1) + " (" + fmt(b.s) + " → " + fmt(b.s + b.d) + ")" }));
+    bx.appendChild(el("p", { class: "hint", text: "Le bloc joue en boucle. Choisis l'agrandissement et glisse le cadre rouge pour sortir ce qui gêne (sous-titres…) : seul ce bloc est recadré." }));
+    bx.appendChild(stage);
+    bx.appendChild(el("div", { class: "bcbrow" }, [el("label", { class: "hzl" }, [el("span", { text: "Recadrage" }), zr, zl]), el("label", { class: "bcck" }, [resCk, " Voir le résultat"])]));
+    bx.appendChild(el("div", { class: "fwbtns" }, [
+      el("button", { type: "button", class: "btn primary", text: "Appliquer", on: { click: function () { snap(); if (c.z > 1) b.c = { z: Math.round(c.z * 100) / 100, x: c.x, y: c.y }; else delete b.c; close2(); drawBar(); } } }),
+      b.c ? el("button", { type: "button", class: "btn ghost", text: "Retirer le recadrage de ce bloc", on: { click: function () { snap(); delete b.c; close2(); drawBar(); } } }) : null,
+      el("button", { type: "button", class: "btn ghost", text: "Annuler", on: { click: close2 } })]));
+    win.appendChild(bx); win.addEventListener("click", function (e) { if (e.target === win) close2(); }); document.body.appendChild(win); paint();
+  }
   // ---------- frise des blocs du montage ----------
   function drawBar() {
     bar.textContent = ""; var tot = total() || 1;
     blocks.forEach(function (b, i) {
-      var w = el("div", { class: "hb" + (i === sel ? " on" : ""), style: "flex:0 0 " + b.d / tot * 100 + "%", title: (b.f.title || "") + " · " + fmt(b.s) + " → " + fmt(b.s + b.d) + " · clique pour le modifier" }, [
+      var w = el("div", { class: "hb" + (i === sel ? " on" : "") + (b.c && b.c.z > 1 ? " cr" : ""), style: "flex:0 0 " + b.d / tot * 100 + "%", title: (b.f.title || "") + " · " + fmt(b.s) + " → " + fmt(b.s + b.d) + " · clique pour le modifier" }, [
         el("b", { text: String(i + 1) }), el("span", { text: (b.f.title || "").replace(/^.*? - /, "") }), el("small", { text: b.d.toFixed(1).replace(".", ",") + " s" }),
+        el("button", { type: "button", class: "hbc" + (b.c && b.c.z > 1 ? " on" : ""), title: b.c && b.c.z > 1 ? "Ce bloc est recadré (× " + b.c.z.toFixed(2).replace(".", ",") + ") : modifier" : "Recadrer ce bloc (ex. pour cacher des sous-titres)", on: { click: function (e) { e.stopPropagation(); cropBlock(i); } } }, [cropIcon()]),
         el("button", { type: "button", class: "hbp", text: "▶", title: "Voir ce bloc en boucle", on: { click: function (e) { e.stopPropagation(); loopI = i; showAt(blocks[i].s); drawDet(); playSeq(i); } } }),
         el("button", { type: "button", class: "hbx", text: "×", title: "Retirer ce bloc", on: { click: function (e) { e.stopPropagation(); removeAt(i); } } })]);
       w.style.setProperty("--hue", b.hue);
@@ -242,7 +284,7 @@ function montageWin(films, opt) {
     function inside(k) { var b = blocks[k]; return b && loaded === b.f.full && t > b.s + m && t < b.s + b.d - m; }
     if (sel >= 0 && inside(sel)) i = sel; else if (mode === "seq" && inside(cur)) i = cur; else for (var k = 0; k < blocks.length; k++) if (inside(k)) { i = k; break; }
     if (i < 0) return; snap(); var b = blocks[i];
-    var n = { id: ++uid, f: b.f, s: r3(t), d: r3(b.s + b.d - t), x: b.x, hue: hueFor(uid + 1) }; b.d = r3(t - b.s); blocks.splice(i + 1, 0, n);
+    var n = { id: ++uid, f: b.f, s: r3(t), d: r3(b.s + b.d - t), x: b.x, c: b.c ? { z: b.c.z, x: b.c.x, y: b.c.y } : undefined, hue: hueFor(uid + 1) }; b.d = r3(t - b.s); blocks.splice(i + 1, 0, n);
     if (sel > i) sel++; if (cur > i) cur++; loopI = -1; drawBar();
   }
   // ---------- vidéo source : frise entière, sélection (début / fin glissables), curseur ----------
@@ -350,7 +392,7 @@ function montageWin(films, opt) {
     var fill = el("button", { type: "button", class: "btn ghost", text: "Compléter avec le dernier bloc", title: "Rallonge (ou raccourcit) le dernier bloc pour tomber pile sur " + fr(EX) + " s", disabled: ok || !blocks.length ? true : null, on: { click: function () {
       var b = blocks[blocks.length - 1], d = r3(sn(b.s + b.d + diff) - b.s); if (d < MIND || b.s + d > b.f.dur + .001) { alert(diff > 0 ? "Le dernier bloc va déjà jusqu'à la fin de la vidéo : prends plutôt une sélection de plus." : "Le dernier bloc deviendrait trop court."); return; } snap(); b.d = d; drawBar(); } } });
     function saveNow(doExport) {
-      var parts = blocks.map(function (b) { return { s: r3(b.s), d: r3(b.d), x: b.x === undefined ? (opt.phoneX === undefined ? 50 : opt.phoneX) : b.x }; });
+      var parts = blocks.map(function (b) { return withCrop({ s: r3(b.s), d: r3(b.d), x: b.x === undefined ? (opt.phoneX === undefined ? 50 : opt.phoneX) : b.x }, b); });
       if (opt.onSave) opt.onSave(parts, { zoom: zm, phoneZoom: split ? zph : undefined, zoomPos: [Math.round(zpos[0] * 1000) / 10, Math.round(zpos[1] * 1000) / 10] }, !!doExport); close();
     }
     var save = el("button", { type: "button", class: "btn primary", text: "Exporter", title: "Enregistre le montage et demande au robot un petit fichier (fluide même en connexion faible) : la pastille de la carte devient verte quand il est prêt", disabled: ok ? null : true, on: { click: function () { saveNow(true); } } });
@@ -369,7 +411,7 @@ function montageWin(films, opt) {
     }
   }
   function restoreH(h) {
-    snap(); blocks = h.parts.map(function (p) { uid++; return { id: uid, f: pool[0], s: p.s, d: p.d, x: p.x, hue: hueFor(uid) }; });
+    snap(); blocks = h.parts.map(function (p) { uid++; return { id: uid, f: pool[0], s: p.s, d: p.d, x: p.x, c: p.c ? { z: p.c.z, x: p.c.x, y: p.c.y } : undefined, hue: hueFor(uid) }; });
     zm = h.zoom > 1 ? +h.zoom : 1; split = h.phoneZoom !== undefined && Math.abs(+h.phoneZoom - zm) > .001; zph = h.phoneZoom !== undefined ? Math.max(1, +h.phoneZoom) : zm;
     zpos = (/^([\d.]+)% ([\d.]+)%$/.exec(h.zoomPos || "") || [0, 50, 50]).slice(1).map(function (v) { return +v / 100; });
     sel = 0; loopI = -1; cur = 0; src = blocks[0].f; drawZoom(); applyZoom(); drawBar(); load(src, blocks[0].s, false);
@@ -379,7 +421,7 @@ function montageWin(films, opt) {
     exp.appendChild(nameI); nameI.classList.add("hxtitle"); exp.appendChild(el("span", { class: "label", text: "Extrait de la vidéo" }));
     exp.appendChild(el("p", { class: ok ? "hint bok" : "hint berr", text: tot ? fr(tot) + " s sur " + MAXT + " s au plus" + (ok ? "" : " : trop long") : "Aucun bloc." }));
     exp.appendChild(el("button", { type: "button", class: "btn primary", text: "Exporter", title: "Enregistre l'extrait et demande au robot de le fabriquer (≈ 1 minute) : rien d'autre à faire", disabled: ok ? null : true, on: { click: function () {
-      var parts = blocks.map(function (b) { return { s: r3(b.s), d: r3(b.d) }; }); if (opt.onSave) opt.onSave(parts); close(); } } }));
+      var parts = blocks.map(function (b) { return withCrop({ s: r3(b.s), d: r3(b.d) }, b); }); if (opt.onSave) opt.onSave(parts); close(); } } }));
     exp.appendChild(el("p", { class: "hint", text: "L'extrait est lu en boucle sur le site et dans les bandes, sans le son." }));
   }
   function drawExp() {
@@ -398,7 +440,7 @@ function montageWin(films, opt) {
   }
   function doExport(btn) {
     var name = nameI.value.trim() || "Montage", lab0 = btn.textContent; btn.disabled = true; btn.textContent = "Envoi au robot…";
-    var q = quality, id = encId(), by = user && user.login || "", parts = blocks.map(function (b) { var p = { s: r3(b.s), d: r3(b.d) }; if (q === "original") p.key = b.f.mkey; else p.src = b.f.full; return p; });
+    var q = quality, id = encId(), by = user && user.login || "", parts = blocks.map(function (b) { var p = withCrop({ s: r3(b.s), d: r3(b.d) }, b); if (q === "original") p.key = b.f.mkey; else p.src = b.f.full; return p; });
     var fail = function (e) { btn.disabled = false; btn.textContent = lab0; alert("Pas envoyé : " + e.message); };
     if (opt.mode === "version") { // nouvelle version de la même vidéo : le robot ne refait que le fichier (pas d'extrait ni de vignette), la demande est suivie dans la fiche
       var reqV = encFile("film", [{ id: id, kind: "edit", quality: q, web: true, parts: parts }]);
