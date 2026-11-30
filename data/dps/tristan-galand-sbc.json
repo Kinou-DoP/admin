@@ -2,7 +2,42 @@
   "slug": "tristan-galand-sbc",
   "name": "Tristan Galand, SBC",
   "hue": 0,
-  "overrides": {},
+  "overrides": {
+    "10909": {
+      "extras": [
+        {
+          "link": "https://kinou.slateapp.com/work/les-fraises-stills",
+          "title": "Les Fraises | Stills",
+          "stills": [
+            "https://images.slatecdn.net/Srk5Ha7S0N2fNK_zaZUoHvz37cILXGEIxn29vgf6AVg/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9pbGx1c3Ry/YXRpb24vODkzMzZj/MTMtMmY1Yi00NjFj/LWIzMTUtODA5YjJm/YjYxMTcwL2ZyYWlz/ZXMtMC1leHRyYWN0/cGljcy53ZWJw.webp",
+            "https://images.slatecdn.net/O0BBghvXW8kt0U4MliVIS2-aRXlgNZ7g-rfOrzT4SYs/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9pbGx1c3Ry/YXRpb24vZTdjMDFl/ZGQtM2Y0Yy00MDE5/LTllOGQtNTczMDhh/OWJkNmRhL2ZyYWlz/ZXMtMS1leHRyYWN0/cGljcy53ZWJw.webp",
+            "https://images.slatecdn.net/qFvGfbUFCVbvJEc604SP-e5GaUbTC00k0i5D15Dp7DY/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9pbGx1c3Ry/YXRpb24vOTdkN2Uw/YjctZTI2My00YzAz/LTkwMzAtOTY5OWEz/ZGZkMGM0L2ZyYWlz/ZXMtMi1leHRyYWN0/cGljcy53ZWJw.webp",
+            "https://images.slatecdn.net/d9kdtivptuL92XchKISabTdCDg9MauP5tJ8658SUAKw/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9pbGx1c3Ry/YXRpb24vMWY2OWNi/YWMtMzMxNC00MjA2/LTk3MDEtOWQ5MjIw/OTU5MjdkL2ZyYWlz/ZXMtMy1leHRyYWN0/cGljcy53ZWJw.webp",
+            "https://images.slatecdn.net/DFyfZgbvICQnyGgTbOIUpVd6Cw9DmlpDcnYal3lFF78/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9pbGx1c3Ry/YXRpb24vYjhhY2Fk/NTQtZjU5NS00MWY3/LTlkMDQtZjQ5YzY5/MWZjNTEwL2ZyYWlz/ZXMtNC1leHRyYWN0/cGljcy53ZWJw.webp",
+            "https://images.slatecdn.net/EoOEKYOmiAWTq3wW4ATF1FISWuOv3T4gAi9rjrMwH0U/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9pbGx1c3Ry/YXRpb24vOTYxOTcx/ZTktODJkZi00Zjc5/LWI0MzktYTc4YzUy/MGJiY2RhL2ZyYWlz/ZXMtNS1leHRyYWN0/cGljcy53ZWJw.webp",
+            "https://images.slatecdn.net/eCm7btGsM4soaA8HeiNu9clyky1X38QHfxsgJZsNMn0/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9pbGx1c3Ry/YXRpb24vYWRjMmVk/MzgtZWIyMS00MDA3/LWFlYzgtMTE2ODQ2/NjZiNzBmL2ZyYWlz/ZXMtNi1leHRyYWN0/cGljcy53ZWJw.webp",
+            "https://images.slatecdn.net/Jb3RQZMccRsZtEJob7rrFhIlepLK3SxWOoGt47yg_Eo/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9pbGx1c3Ry/YXRpb24vNTg5OTE5/OGMtMzhlOC00OGI5/LTgyOTQtZGYxMWZl/NmQzMTdmL2ZyYWlz/ZXMtNy1leHRyYWN0/cGljcy53ZWJw.webp",
+            "https://images.slatecdn.net/EuDkYZ1DDjigD0H06PGBFaFudOlv2utNb7wod06H4dk/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9pbGx1c3Ry/YXRpb24vNGMyMTFk/ZjItY2IxOC00MzQy/LWI1ODItNDJhZWU3/N2RlMDBlL2ZyYWlz/ZXMtOC1leHRyYWN0/cGljcy53ZWJw.webp",
+            "https://images.slatecdn.net/VLSVgoCBllIRFtYsdx1yrqoYcrl303amB5W7B4OVlFQ/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9pbGx1c3Ry/YXRpb24vMjU5ODU3/OWQtODMyZi00Yjhk/LTllOGMtNjc4N2Nh/OTM2MTU2L2ZyYWlz/ZXMtOS1leHRyYWN0/cGljcy53ZWJw.webp",
+            "https://images.slatecdn.net/libSLS_mQKYL14NDG9FgDY0K6unXx9CwvBXPIx_o4W0/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9pbGx1c3Ry/YXRpb24vZjM5NjRk/MGQtYmM1ZS00MzYw/LWJhYTctNTFjMmU0/MGU4MDk3L2ZyYWlz/ZXMtMTAtZXh0cmFj/dHBpY3Mud2VicA.webp"
+          ]
+        }
+      ],
+      "info": {
+        "year": "2027",
+        "starring": "Nisrin Erradi, Hajar Graigaa, Fatima Attif",
+        "synopsis": "Hasna et Meriem quittent pour la première fois le Maroc. Elles rejoignent l’Andalousie comme saisonnières dans les serres de fraises, pour offrir une vie meilleure à leurs familles. Très vite, elles sont confrontées à la dure réalité de leur situation. Ensemble, elles vont s’insurger contre tout un système d’exploitation – au risque de tout perdre.",
+        "awards": "Prix post-production (nom exact non vu), Festival international du film de Marrakech (Ateliers de l'Atlas) 2025\nOfficial selection, Festival du film francophone d'Angoulême 2026\nOfficial selection • Un certain regard, Festival de Cannes 2026",
+        "runtime": "101 min",
+        "camera": "Arri Alexa 35",
+        "awardsFrom": {
+          "38e9e1012a7f": "Prix post-production (nom exact non vu), Festival international du film de Marrakech (Ateliers de l'Atlas) 2025",
+          "1c86eae1c4a3": "Official selection, Festival du film francophone d'Angoulême 2026",
+          "56267d928ad3": "Official selection • Un certain regard, Festival de Cannes 2026"
+        }
+      }
+    }
+  },
   "about": {},
   "categories": [
     "FEATURED",
