@@ -2,7 +2,32 @@
   "slug": "fabien-faure-cinematographer",
   "name": "Fabien Faure",
   "hue": 0,
-  "overrides": {},
+  "overrides": {
+    "10363": {
+      "info": {
+        "awards": "Prix du public, Glasgow Film Festival 2026\nOfficial selection • Avant-première, Festival du Film d'Ostende 2026\nOfficial selection • Previews, Premiers Plans 2026\nOfficial selection • Horizons, Festival international du film de Marrakech 2025\nOfficial selection • Les grandes premières, Festival du film français d'Helvétie 2025",
+        "awardsFrom": {
+          "f84de1a396d3": "Prix du public, Glasgow Film Festival 2026",
+          "a0c4cd65a3dd": "Official selection • Avant-première, Festival du Film d'Ostende 2026",
+          "83ea76e98f4b": "Official selection • Previews, Premiers Plans 2026",
+          "187373f0aeb2": "Official selection • Horizons, Festival international du film de Marrakech 2025",
+          "c2ed47a27137": "Official selection • Les grandes premières, Festival du film français d'Helvétie 2025"
+        }
+      }
+    },
+    "11188": {
+      "info": {
+        "awards": "Official selection, Festival du film francophone d'Angoulême 2026\nValois du public, Festival du film francophone d'Angoulême 2026\nMention spéciale d'interprétation (Mélissa Guers, Ava Baya, Gabrielle Cohen), Festival du film francophone d'Angoulême 2026\nOfficial selection • Discovery, Toronto International Film Festival 2026\nMention spéciale pour les actrices, Festival du Film Francophone d'Angoulême 2026",
+        "awardsFrom": {
+          "551e907cbc45": "Official selection, Festival du film francophone d'Angoulême 2026",
+          "342f1d89ea42": "Valois du public, Festival du film francophone d'Angoulême 2026",
+          "9eb8e5db6fb2": "Mention spéciale d'interprétation (Mélissa Guers, Ava Baya, Gabrielle Cohen), Festival du film francophone d'Angoulême 2026",
+          "fe74f3d84513": "Official selection • Discovery, Toronto International Film Festival 2026",
+          "935cec1e161b": "Mention spéciale pour les actrices, Festival du Film Francophone d'Angoulême 2026"
+        }
+      }
+    }
+  },
   "about": {
     "website": "https://www.faurefabien.com/",
     "instagram": "https://www.instagram.com/fabfaure/",
