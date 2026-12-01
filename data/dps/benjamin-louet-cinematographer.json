@@ -1,0 +1,212 @@
+{
+  "slug": "benjamin-louet-cinematographer",
+  "name": "Benjamin Louet-Kammenos",
+  "hue": 102,
+  "bundle": "https://kinou.slateapp.com/bundles/6f75c18e-edb0-11f1-952e-02ffedfede17",
+  "open": 10557,
+  "overrides": {},
+  "about": {},
+  "categories": [
+    "FEATURED",
+    "NARRATIVE",
+    "COMMERCIAL",
+    "MUSIC VIDEO"
+  ],
+  "clips": [
+    {
+      "title": "Enchaînés",
+      "sub": "Laure de Butler\nTetra Media Fiction",
+      "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/10557/2091f4e6-1873-11f1-9ce3-0215583debcb.mp4",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/afe296c7-1cda-4ecd-873c-d5b00e4fe59b-0x1080.5000.mp4",
+      "img": "https://images.slatecdn.net/aG0GT6TA2G9xq7T6zZzDIoXgZLdHV3L_W-7QV7tWsJo/rs:fill:1440:810:1/q:80/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8w/YWIyYTViNi1iOTM4/LTRlYTItOTMwZC0y/M2EzNmE5MDYyMTAv/Y2FwdHVyZS1kLWVj/cmFuLTIwMjYtMDMt/MDUtYS0xMC4xMS4y/OC5wbmc?v=1&format=webp",
+      "cat": "NARRATIVE",
+      "slate": 10557,
+      "featured": true,
+      "featuredOrder": 1
+    },
+    {
+      "title": "The Signal - 149 kHz",
+      "sub": "Karim Ouaret, Slimane-Baptiste Berhoun\nGaumont Télévision, paramount",
+      "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/10364/f45e8a28-d21b-11f1-a349-0215583debcb.mp4",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/de7bbabb-5674-42fc-90b8-36d847547a19-1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/qsuoXQsIXYpenuMYXswcc_2o50txiF3DRo09f1uuS-c/rs:fill:1440:810:1/q:80/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy9k/ZjM0ODlkYi01ZDM5/LTRhMjQtODM4ZC01/OTczOTYwMDAzZmMv/Y2FwdHVyZS1kLWVj/cmFuLTIwMjYtMDEt/MTktYS0xNy41My4z/OC5wbmc?v=1&format=webp",
+      "cat": "NARRATIVE",
+      "slate": 10364,
+      "featured": true,
+      "featuredOrder": 2
+    },
+    {
+      "title": "37 Secondes - Bande-annonce",
+      "sub": "Laure de Butler\nArte",
+      "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/9561/73ba97da-096e-11f0-bfce-022353abf6f5.mp4",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/6f3d89b4-8a58-4657-9463-20255eb70ab4-1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/TnH_J7OXGjgg0K5aNHfS7erc7rwAgCD0SXbxjz70MjM/rs:fill:1440:810:1/q:80/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8z/YzY5YTdkZC1hZTI4/LTQ4ODYtOGEyZS00/NDVjMGJmYWY5OTIv/Y2FwdHVyZS1kLWVj/cmFuLTIwMjUtMDMt/MjUtYS0xMS4zOC4y/Ni5wbmc?v=1&format=webp",
+      "cat": "NARRATIVE",
+      "slate": 9561,
+      "featured": true,
+      "featuredOrder": 3
+    },
+    {
+      "title": "Sphinx | Extrait",
+      "sub": "Tito Gonzalez Garcia\nTamara Prod",
+      "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/9972/bfe86239-568b-11f0-bfce-022353abf6f5.mp4",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/3e0a907e-3e10-4884-9541-45a5fe935a9b-1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/Ko4ZRNyDxXHS1rO-bqDgy2T8MQzP153sIAanukE1tgc/rs:fill:1440:810:1/q:80/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy82/NWFjYzBlZC0zNGUx/LTQwYjAtOWFmMi1l/ZDY5NTQyMmNkOGQv/d2hhdHNhcHAtaW1h/Z2UtMjAyNS0wNy0w/MS1hdC0xNS41My41/NS0xLmpwZWc?v=1&format=webp",
+      "cat": "NARRATIVE",
+      "slate": 9972,
+      "featured": true,
+      "featuredOrder": 5
+    },
+    {
+      "title": "HPI 1",
+      "sub": "Vincent Jamain\nItinéraire et septembre production",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/cd096bc2-4ccb-4759-ac76-96a3773f6118-1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/hDYZo3q0InK56VhK8HcgsnkT2sKWyBjpHBEVSUvtsTk/rs:fill:1440:810:1/q:80/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy9k/M2I4N2M2NS1mN2Vk/LTRmNTgtYjMyZi1i/MWVmY2FkMzYwMGIv/Y2FwdHVyZS1kLWVj/cmFuLTIwMjMtMDQt/MjQtYS0xMS40Ny4w/My5wbmc?v=1&format=webp",
+      "cat": "NARRATIVE",
+      "slate": 7164
+    },
+    {
+      "title": "SYNDROME E GENERIQUE B",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/ebefd39e-f6ba-4976-a0b5-e8e1257de68c-1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/X1NcxD8vSQZJCB2mgJ5XyF6vvzk-g6Kx-CFjFSLV34c/rs:fill:1440:810:1/q:80/aHR0cHM6Ly9tZWRp/YS11cy13ZXN0c2xh/dGVhcHBjb20uczMu/dXMtd2VzdC0xLmFt/YXpvbmF3cy5jb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy83/MjgwLTY0NGEzNGVk/NWZjMjM0LjM0NDgy/NjM2LWViMGNhNWY1/MmU5NjQ2MmJlOGFk/Nzg3MTg4NGVkYzZk/LmpwZw?v=1&format=webp",
+      "cat": "NARRATIVE",
+      "slate": 7280,
+      "featured": true,
+      "featuredOrder": 4
+    },
+    {
+      "title": "Profilage 1",
+      "sub": "Julien Despaux\nBeaubourg audiovisuel",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/23890472-325c-4414-9f26-49bac9e8505a-1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/U49OKY5u4bHpglAHCX3NdbXFCWz1urpJsysgaN3XZfY/rs:fill:1440:810:1/q:80/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8y/YWY4OTNmYS03NzVh/LTRhNmItOTA1Yy00/M2ExNzNhMWEzMWIv/MTY4MjMzMDA5MTAz/MC5qcGc?v=1&format=webp",
+      "cat": "NARRATIVE",
+      "slate": 7166,
+      "featured": true,
+      "featuredOrder": 9
+    },
+    {
+      "title": "Le Grand Bazar 3",
+      "sub": "Baya Kasmi\nElephant Story",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/854609f4-eff5-48ab-abab-ee13d5de8cde-1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/ljqdrbAVDYMNTaVowuV6dCIPYmgllu66XLiI_KXiG8Y/rs:fill:1440:810:1/q:80/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy9j/ZjE1YTJiNS1iZWE0/LTRlY2QtODFmOS1l/OTBkZDMxOWQwODEv/Y2FwdHVyZS1kLWVj/cmFuLTIwMjMtMDQt/MjQtYS0xMi4wNS4y/Ny5wbmc?v=1&format=webp",
+      "cat": "NARRATIVE",
+      "slate": 7169,
+      "featured": true,
+      "featuredOrder": 7
+    },
+    {
+      "title": "LA PROMESSE 1",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/4631f10a-5a8d-4eb7-87bc-ed60e799c0e9-1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/66jLyRL8GT8lsgg3sO34QUS6oIUiarHteUUjiGxpt38/rs:fill:1440:810:1/q:80/aHR0cHM6Ly9tZWRp/YS11cy13ZXN0c2xh/dGVhcHBjb20uczMu/dXMtd2VzdC0xLmFt/YXpvbmF3cy5jb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy83/MjU4LTY0NGEzM2Q3/NDIxMzk0LjgwNDU4/MTc3LWMyMDMwZTg2/MGUwOTk2NzU2OTMw/YTZlZjEwNTljNTU5/LmpwZw?v=1&format=webp",
+      "cat": "NARRATIVE",
+      "slate": 7258,
+      "featured": true,
+      "featuredOrder": 6
+    },
+    {
+      "title": "L'homme que j'ai condamné",
+      "sub": "Laure de Butler\nBeaubourg stories",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/884b5196-de8e-4685-b4ac-f883c63dd050-1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/dCApgKifI4vtxB2pN5QXNLKleBbF34akx0oGnx1jKZ4/rs:fill:1440:810:1/q:80/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy9h/MTkzNGI1ZS1kOTIw/LTQxMjMtODk5OC04/NTVkMjk3Y2VlOGIv/MTY4MjMyOTk3NDU1/MS5qcGc?v=1&format=webp",
+      "cat": "NARRATIVE",
+      "slate": 7165
+    },
+    {
+      "title": "Face au Diable 6",
+      "sub": "Lionel Mougin\nMorgane production",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/3e56fd1e-a9a6-4729-8c75-82b18c83910a-1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/jijevmMGG3Zmr_JExgjF18T0kYvjQ2FPymWQOpCQOYI/rs:fill:1440:810:1/q:80/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8y/YTQxNzhhZi05MTUy/LTQ4YTUtYjU0ZS1l/YTZhYTM5ZjhjZWYv/Y2FwdHVyZS1kLWVj/cmFuLTIwMjMtMDQt/MjQtYS0xMS40My4y/Ni5wbmc?v=1&format=webp",
+      "cat": "NARRATIVE",
+      "slate": 7162
+    },
+    {
+      "title": "ROMEO ET JULIETTE extraits",
+      "sub": "David BOBEE, François Goetghebeur\nAxe Sud",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1d73b812-06c3-4d7a-8eec-399abf590b2a-1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/RCW8nkKBm0OY6bOAyesWu3Kw3oO2l0SgWFBKpjX_55c/rs:fill:1440:810:1/q:80/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy9h/OWFmMDRkNy03MGQz/LTQ4ZDQtODJiZi03/Yjg3NzY5NjViNzcv/Y2FwdHVyZS1kLWVj/cmFuLTIwMjMtMDQt/MjAtYS0xNy4wOC40/My5wbmc?v=1&format=webp",
+      "cat": "NARRATIVE",
+      "slate": 7145
+    },
+    {
+      "title": "MAAF 1",
+      "sub": "Sylvain Fusée\nElephant Story",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/98e0d739-ef08-48ef-9282-db9b4a24856f-1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/XRh3cWGoNStZvGF57ftgPFN6NgWxPnYFIKuu1ttzPCc/rs:fill:1440:810:1/q:80/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8w/NzU2NzY4Yi1lNDJj/LTRmM2YtYTYyMS0w/YmE0YzhjNGE2Y2Yv/Y2FwdHVyZS1kLWVj/cmFuLTIwMjMtMDQt/MjQtYS0xMi4wOS4x/OS5wbmc?v=1&format=webp",
+      "cat": "COMMERCIAL",
+      "slate": 7170
+    },
+    {
+      "title": "Bande-annonce des César 2022",
+      "sub": "Khalil Cherti\nLes Tisserands Production, Canal +",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/7e9ac1ca-3a9e-417f-9718-a531ec1dfd4c-1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/N8f9wo5bQ2kBmDE1DsNHXNLyA52r70AosknOTQ8QIDk/rs:fill:1440:810:1/q:80/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8y/NzdlM2EyNy01MTVj/LTRlOGUtOWVjMi1l/OWU0NjVhODdjY2Yv/Y2FwdHVyZS1kLWVj/cmFuLTIwMjMtMDQt/MjEtYS0xNi40NS4w/OS5wbmc?v=1&format=webp",
+      "cat": "COMMERCIAL",
+      "slate": 7160
+    },
+    {
+      "title": "NARCISO",
+      "sub": "Sébastien Glas\nMovida",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/097c2b26-a174-4055-8ed6-389e27fd818f-1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/hye-OCcKLPcK0lPp2SkhAG3nvzNHN_YHK0RP_vPwLvM/rs:fill:1440:810:1/q:80/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy85/MGI0NGVkZC03YWM3/LTQzMzgtODhjNC02/M2Q5NmQxNTg0YjYv/MTY4MjAwNDk1NDY4/Ni5qcGc?v=1&format=webp",
+      "cat": "COMMERCIAL",
+      "slate": 7151
+    },
+    {
+      "title": "Hennessy Paradis Imperial",
+      "sub": "Mathieu Robert",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/ed39bd50-ad49-4008-ae47-aa25d969323e-1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/DtJLzF5DnRXl7klvuV7sQ36olw6CuNjzOHMX6cke4QY/rs:fill:1440:810:1/q:80/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8z/M2JkMWEyYy03ZTE5/LTRkNjktOThlYy00/NDQ0Zjk0YTgyM2Iv/MTY4MjAwMTc3MTAz/NS5qcGc?v=1&format=webp",
+      "cat": "COMMERCIAL",
+      "slate": 7136
+    },
+    {
+      "title": "UBER",
+      "sub": "Bertrand Degove\nLa Générale",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/7b0639d2-b54e-4cb3-86b3-0a13aad38f28-1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/0AqOn8kt7O2jXXmny1flNiaDbqlh7vSCOpO6G6vwiw0/rs:fill:1440:810:1/q:80/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy9l/YzE5ZWY1MS1jNzVh/LTQxODUtOTM4MC1i/Njc2ZGRhZDg1N2Iv/MTY4MjAwMDkxODU2/Ny5qcGc?v=1&format=webp",
+      "cat": "COMMERCIAL",
+      "slate": 7131
+    },
+    {
+      "title": "TOULOUSE METROPOLE",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/96f9a3da-3bac-4957-a078-220ca706a66a-1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/5kNv_dOL5hfWHLKP19iXqXDhY4WUAYmumSIsBTGM6Pk/rs:fill:1440:810:1/q:80/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8x/OGY4MWE1NS05OGRh/LTRjZTQtYTJhZi03/MjFjNWI5ZTZhYWUv/Y2FwdHVyZS1kLWVj/cmFuLTIwMjMtMDQt/MjAtYS0xNi4yNC40/NS5wbmc?v=1&format=webp",
+      "cat": "COMMERCIAL",
+      "slate": 7130
+    },
+    {
+      "title": "MAAF - N°5",
+      "sub": "Sylvain Fusée\nElephant",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/509e28f1-0b01-46a7-bc1a-0008e4fe406d-1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/rWbOsIn6m5n51MaV2nZWvw64yJx1pGMnkU3t177DrO0/rs:fill:1440:810:1/q:80/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy9k/MDI5Nzg5Yi0xN2I1/LTRmODAtYWY1OS1k/OWU4MGQ0MjBmZWUv/MTY4MTk5NzE2NDY4/NS5qcGc?v=1&format=webp",
+      "cat": "COMMERCIAL",
+      "slate": 7117
+    },
+    {
+      "title": "Johnny Hallyday - J'en Parlerai Au Diable",
+      "sub": "François Goetghebeur\nBorn Rocker",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1d396d06-88f5-4818-a278-18dec74c32c3-1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/JqeRePxg3nO9Va9hsuBzbzSA9p2PZvWSsGzmN83TARY/rs:fill:1440:810:1/q:80/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy82/ZmFmM2U4ZS1iNDlk/LTRjODYtYjVmNS1j/NTgyYmFkYzkyYzQv/Y2FwdHVyZS1kLWVj/cmFuLTIwMjMtMDUt/MjMtYS0xNS4xMS4w/Ni5wbmc?v=1&format=webp",
+      "cat": "MUSIC VIDEO",
+      "slate": 7343
+    },
+    {
+      "title": "The Serpent - Sons",
+      "sub": "Laura Sicouri\nProdigiious",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/237a4e53-4163-42bf-b510-7a123d61bff7-1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/FY0unSBy6eiNgOhJt-JJFOPr-y8VrsZkd50C_F5gzOY/rs:fill:1440:810:1/q:80/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy85/NWJmZjQ2Yi00OGVi/LTQ2YWEtOGExZS1h/NjJjN2VkYWFmZTMv/Y2FwdHVyZS1kLWVj/cmFuLTIwMjMtMDUt/MjMtYS0xNS4yNS40/MS5wbmc?v=1&format=webp",
+      "cat": "MUSIC VIDEO",
+      "slate": 7344
+    },
+    {
+      "title": "FACE AU DIABLE",
+      "sub": "Lionel Mougin\nMorgane production",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/baa3bf80-9b41-486e-903d-865d4280e53a-1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/Aok88HIJYFdeOc-1C31b0m77d4q06-N6iAxT95R3ufE/rs:fill:1440:810:1/q:80/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy9j/ODNiMzRhMy05NDc5/LTRmZGYtYWZlNS04/MTA4YjFmNjMzYjcv/Y2FwdHVyZS1kLWVj/cmFuLTIwMjMtMDQt/MjAtYS0xNS40NC4z/Ny5wbmc?v=1&format=webp",
+      "cat": "",
+      "slate": 7122,
+      "featured": true,
+      "featuredOrder": 8
+    }
+  ]
+}
