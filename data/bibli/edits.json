@@ -4269,7 +4269,13 @@
         "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mx4lws9ez9vyyi/montage-19853-1669_15182-1919.mp4",
         "vf": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1545846594-l-e2-80-99ore-cc-81al-color-party.1280x720.2500.mp4"
       },
-      "pend": {}
+      "pend": {},
+      "crop": {
+        "z": 2.4,
+        "x": 50,
+        "y": 50,
+        "t": false
+      }
     },
     "s2726": {
       "img": "https://d3toxii6rvamjf.cloudfront.net/depot/ky8rxfy2twphbq4q9pt7/vignette.webp",
@@ -4305,6 +4311,34 @@
       "hist": {
         "img": [
           "https://images.slatecdn.net/4N10xDbmWT1xkizRnfunonC0K2ba3Ow43yr5oT6N1zY/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8x/NTQ1ODM2Mzg2LzQ5/ODQyMTAzX2xhcmdl/LmpwZw.webp"
+        ]
+      }
+    },
+    "s2722": {
+      "snip": {
+        "s": 10.68,
+        "d": 1,
+        "parts": [
+          {
+            "s": 10.68,
+            "d": 1
+          },
+          {
+            "s": 15.28,
+            "d": 0.76
+          },
+          {
+            "s": 25.36,
+            "d": 1.2
+          },
+          {
+            "s": 48.56,
+            "d": 2.08
+          },
+          {
+            "s": 52.04,
+            "d": 1.84
+          }
         ]
       }
     }
