@@ -3740,10 +3740,22 @@
         "Arnaud Stefani"
       ],
       "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mx4iqwtlja3cir/vignette-15277-800.webp",
+      "snip": {
+        "s": 12.6,
+        "d": 8.24
+      },
       "thumbT": 15.277,
       "hist": {
         "img": [
           "https://d3toxii6rvamjf.cloudfront.net/nous/mx4imh23ayr7me/vignette-800.webp"
+        ],
+        "snip": [
+          {
+            "s": 19.947,
+            "d": 5,
+            "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mx4imh23ayr7me/extrait-19947.mp4",
+            "vf": "https://d3toxii6rvamjf.cloudfront.net/nous/mx4imh23ayr7me/web.mp4"
+          }
         ]
       },
       "client": "Guhl",
