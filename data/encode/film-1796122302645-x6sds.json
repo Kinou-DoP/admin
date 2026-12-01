@@ -12,13 +12,18 @@
           "src": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1545404879-130518-dream-dc_dream-dircut-h264.1280x720.2500.mp4"
         }
       ],
-      "progress": {
-        "step": "web",
-        "pct": 99
+      "answer": {
+        "full": "https://d3toxii6rvamjf.cloudfront.net/nous/mx4kueglb17cc5/web.mp4",
+        "ws": 30859892,
+        "dur": 47.541,
+        "w": 1920,
+        "h": 1080,
+        "os": 0
       }
     }
   ],
   "at": "2026-12-01T10:51:42.645Z",
   "by": "Gurvan",
-  "startedAt": "2026-12-01T10:55:18.182Z"
+  "startedAt": "2026-12-01T10:55:18.182Z",
+  "doneAt": "2026-12-01T10:56:23.149Z"
 }
