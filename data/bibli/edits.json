@@ -6482,18 +6482,11 @@
     "s8541": {
       "snip": {
         "s": 0.72,
-        "d": 4.28
+        "d": 4.28,
+        "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mx4xun6riseatu/extrait-720.mp4",
+        "vf": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/3efb0768-3b09-4c99-b3af-a9954fd3ed98-0x1080.5000.mp4"
       },
-      "pend": {
-        "snip": {
-          "path": "data/encode/rapide-1796144148964-joxst.json",
-          "id": "mx4xun6riseatu",
-          "s": 0.72,
-          "d": 4.28,
-          "pj": "null",
-          "from": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/3efb0768-3b09-4c99-b3af-a9954fd3ed98-0x1080.5000.mp4"
-        }
-      }
+      "pend": {}
     }
   }
 }
