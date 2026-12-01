@@ -12,13 +12,18 @@
           "src": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1545406853-thermic_dircut_mix_140509_h264.1280x720.2500.mp4"
         }
       ],
-      "progress": {
-        "step": "web",
-        "pct": 99
+      "answer": {
+        "full": "https://d3toxii6rvamjf.cloudfront.net/nous/mx4zg6l9mpln9n/web.mp4",
+        "ws": 26864117,
+        "dur": 49.781,
+        "w": 1920,
+        "h": 1080,
+        "os": 0
       }
     }
   ],
   "at": "2026-12-01T17:40:33.501Z",
   "by": "Gurvan",
-  "startedAt": "2026-12-01T17:45:38.250Z"
+  "startedAt": "2026-12-01T17:45:38.250Z",
+  "doneAt": "2026-12-01T17:46:30.484Z"
 }
