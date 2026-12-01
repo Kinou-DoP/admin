@@ -4497,18 +4497,11 @@
             "s": 18.64,
             "d": 2.24
           }
-        ]
+        ],
+        "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mx4p5r858ria5y/montage-45120-520_46440-960_48760-920_18640-2240.mp4",
+        "vf": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1545836743-130115_garnier-edit-real1-65s-brigitte-h264.1280x720.2500.mp4"
       },
-      "pend": {
-        "snip": {
-          "path": "data/encode/rapide-1796129550870-sh5bk.json",
-          "id": "mx4p5r858ria5y",
-          "s": 45.12,
-          "d": 0.52,
-          "pj": "[{\"s\":45.12,\"d\":0.52},{\"s\":46.44,\"d\":0.96},{\"s\":48.76,\"d\":0.92},{\"s\":18.64,\"d\":2.24}]",
-          "from": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1545836743-130115_garnier-edit-real1-65s-brigitte-h264.1280x720.2500.mp4"
-        }
-      }
+      "pend": {}
     }
   }
 }
