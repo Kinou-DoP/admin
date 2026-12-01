@@ -1,0 +1,31 @@
+{
+  "jobs": [
+    {
+      "id": "mx4qv8if0wwu6g",
+      "kind": "snip",
+      "src": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1545406853-thermic_dircut_mix_140509_h264.1280x720.2500.mp4",
+      "s": 18.2,
+      "d": 1.8,
+      "parts": [
+        {
+          "s": 18.2,
+          "d": 1.8
+        },
+        {
+          "s": 20.28,
+          "d": 0.44
+        },
+        {
+          "s": 26.92,
+          "d": 1.24
+        },
+        {
+          "s": 28.24,
+          "d": 0.88
+        }
+      ]
+    }
+  ],
+  "at": "2026-12-01T13:40:19.287Z",
+  "by": "Gurvan"
+}
