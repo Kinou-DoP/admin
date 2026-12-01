@@ -1,0 +1,39 @@
+{
+  "jobs": [
+    {
+      "id": "mx4q0ceiilc4du",
+      "kind": "snip",
+      "src": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1545406554-120913_dircut-studioline-matte-messy-etal-def-h264.1280x720.2500.mp4",
+      "s": 22.52,
+      "d": 0.6,
+      "parts": [
+        {
+          "s": 22.52,
+          "d": 0.6
+        },
+        {
+          "s": 6.92,
+          "d": 0.84
+        },
+        {
+          "s": 24.48,
+          "d": 1
+        },
+        {
+          "s": 27.48,
+          "d": 0.52
+        },
+        {
+          "s": 29.84,
+          "d": 1.44
+        },
+        {
+          "s": 31.28,
+          "d": 0.52
+        }
+      ]
+    }
+  ],
+  "at": "2026-12-01T13:16:17.995Z",
+  "by": "Gurvan"
+}
