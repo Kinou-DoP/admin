@@ -4,61 +4,333 @@
   "hue": 0,
   "overrides": {
     "9510": {
-      "title": "Münster"
+      "title": "Münster",
+      "info": {
+        "year": "2016",
+        "runtime": "47",
+        "auto": [
+          "year",
+          "runtime"
+        ],
+        "autoSrc": [
+          "https://www.unifrance.org/film/42804/munster",
+          "https://ddabretagne.org/en/artists/martin-le-chevallier/artworks/munster",
+          "https://fidmarseille.org/en/?p=21057"
+        ]
+      }
     },
     "9511": {
-      "title": "Aissa"
+      "title": "Aissa",
+      "info": {
+        "year": "2014",
+        "runtime": "8",
+        "starring": "Manda Touré, Bernard Campan",
+        "auto": [
+          "year",
+          "runtime",
+          "starring"
+        ],
+        "autoSrc": [
+          "https://unifrance.org/film/38066/aissa",
+          "https://www.festival-cannes.com/en/f/aissa/",
+          "https://iffr.com/en/2015/films/a%25C3%25AFssa"
+        ]
+      }
     },
     "9512": {
-      "title": "Tapette"
+      "title": "Tapette",
+      "info": {
+        "year": "2016",
+        "runtime": "25",
+        "auto": [
+          "year",
+          "runtime"
+        ],
+        "autoSrc": [
+          "https://unifrance.org/film/43020/tapette",
+          "https://watch.plex.tv/movie/tapette"
+        ]
+      }
     },
     "9513": {
-      "title": "Les Serviteurs"
+      "title": "Les Serviteurs",
+      "info": {
+        "year": "2017",
+        "auto": [
+          "year"
+        ],
+        "autoSrc": [
+          "https://es.unifrance.org/pelicula/44878/les-serviteurs",
+          "https://www.dohafilm.com/en/contents/ff5bd442-4a08-4393-860d-baf2b2c7f9b0"
+        ]
+      }
     },
     "9514": {
-      "title": "L'Usine L'Autre Nuit"
+      "title": "L'Usine L'Autre Nuit",
+      "info": {
+        "year": "2014",
+        "runtime": "17",
+        "auto": [
+          "year",
+          "runtime"
+        ],
+        "autoSrc": [
+          "https://www.unifrance.org/film/36870/l-usine-l-autre-nuit",
+          "https://thetvdb.com/movies/the-other-night-factory"
+        ]
+      }
     },
     "9515": {
-      "title": "Mars Colony"
+      "title": "Mars Colony",
+      "info": {
+        "year": "2020",
+        "runtime": "35",
+        "starring": "Théo Van de Voorde, Philippe Rebbot, Jean-Benoît Ugeux, Gaspard Estève",
+        "auto": [
+          "year",
+          "runtime",
+          "starring"
+        ],
+        "autoSrc": [
+          "https://en.unifrance.org/movie/49538/mars-colony",
+          "https://mydylarama.org.uk/Q-A-with-Noel-Fuzellier-dir-Mars-Colony-ClermontFF-2020"
+        ]
+      }
     },
     "9516": {
-      "title": "Jusqu'à l'os"
+      "title": "Jusqu'à l'os",
+      "info": {
+        "starring": "Thomas Scimeca, Jonathan Capdevielle",
+        "auto": [
+          "starring"
+        ],
+        "autoSrc": [
+          "https://tv-programme.com/jusqu-a-l-os-film",
+          "https://clermont-filmfest.org/?p=30223"
+        ]
+      }
     },
     "9517": {
-      "title": "Visages Villages"
+      "title": "Visages Villages",
+      "info": {
+        "year": "2017",
+        "runtime": "89",
+        "auto": [
+          "year",
+          "runtime"
+        ],
+        "autoSrc": [
+          "https://www.unifrance.org/film/41881/visages-villages",
+          "https://www.hollywoodreporter.com//review/visages-villages-faces-places-review-1005799",
+          "https://www.screendaily.com/reviews/faces-places-visages-villages-cannes-review/5118156.article"
+        ]
+      }
     },
     "9518": {
-      "title": "Detroiters"
+      "title": "Detroiters",
+      "info": {
+        "year": "2022",
+        "runtime": "87",
+        "auto": [
+          "year",
+          "runtime"
+        ],
+        "autoSrc": [
+          "https://unifrance.org/film/48042/detroiters",
+          "https://www.allocine.fr/film/fichefilm_gen_cfilm=282266.html"
+        ]
+      }
     },
     "9519": {
-      "title": "Le Voyage au Groenland"
+      "title": "Le Voyage au Groenland",
+      "info": {
+        "year": "2016",
+        "ratio": "1.85",
+        "runtime": "98 min"
+      }
     },
     "9520": {
-      "title": "Jeunesse Sauvage"
+      "title": "Jeunesse Sauvage",
+      "info": {
+        "year": "2020",
+        "runtime": "82",
+        "starring": "Pablo Cobo, Darren Muselet, Antoine Piccarreta, Arame Diagne",
+        "auto": [
+          "year",
+          "runtime",
+          "starring"
+        ],
+        "autoSrc": [
+          "https://www.cnc.fr/professionnels/visas-et-classification/142572",
+          "https://www.grignoux.be//filmpdf/1106/jeunesse-sauvage",
+          "https://cineuropa.org/film/373935"
+        ],
+        "ratio": "2.39"
+      }
     },
     "9521": {
-      "title": "Maudit !"
+      "title": "Maudit !",
+      "info": {
+        "year": "2021",
+        "runtime": "75",
+        "starring": "Farouk Saïdi, Aldo Dolphin, Marie Lanfroy, Jean-Denis Dieusolage",
+        "auto": [
+          "year",
+          "runtime",
+          "starring"
+        ],
+        "autoSrc": [
+          "https://africultures.com/films?no=21604",
+          "https://www.cnc.fr/professionnels/visas-et-classification/149881",
+          "https://www.offi.fr/cinema/evenement/maudit-83019.html"
+        ]
+      }
     },
     "9522": {
-      "title": "Monsieur Le Maire"
+      "title": "Monsieur Le Maire",
+      "info": {
+        "ratio": "2.35",
+        "year": "2023",
+        "runtime": "102 min"
+      }
     },
     "9523": {
-      "title": "Tout fout le camp"
+      "title": "Tout fout le camp",
+      "info": {
+        "year": "2022",
+        "runtime": "94",
+        "starring": "Thomas Scimeca, Usé, Jonathan Capdevielle, Léonie Dahan-Lamort",
+        "auto": [
+          "year",
+          "runtime",
+          "starring"
+        ],
+        "autoSrc": [
+          "https://www.torinofilmfest.org/en/40-torino-film-festival/film/tout-fout-le-camp/48116/",
+          "https://www.unifrance.org/film/52900/tout-fout-le-camp",
+          "https://www.offi.fr/cinema/evenement/tout-fout-le-camp-88395.html"
+        ],
+        "ratio": "2.35"
+      }
     },
     "9536": {
-      "title": "Haut Les Mains"
+      "title": "Haut Les Mains",
+      "info": {
+        "year": "2025",
+        "runtime": "84",
+        "starring": "Émilie Caen, Vincent Elbaz, Tracy Gotoas, Gaspard Meier-Chaurand",
+        "auto": [
+          "year",
+          "starring"
+        ],
+        "autoSrc": [
+          "https://www.allocine.fr/film/fichefilm_gen_cfilm=321594.html",
+          "https://www.offi.fr/cinema/evenement/haut-les-mains-100138.html"
+        ],
+        "ratio": "2.35"
+      }
     },
     "9537": {
-      "title": "Mikado"
+      "title": "Mikado",
+      "info": {
+        "year": "2025",
+        "runtime": "94",
+        "starring": "Félix Moati, Vimala Pons, Ramzy Bedia, Patience Munchenbach, Saül Benchetrit",
+        "auto": [
+          "year",
+          "runtime",
+          "starring"
+        ],
+        "autoSrc": [
+          "https://www.offi.fr/cinema/evenement/mikado-98874.html"
+        ],
+        "ratio": "2.35"
+      }
     },
     "9541": {
-      "title": "Ulysse & Mona"
+      "title": "Ulysse & Mona",
+      "info": {
+        "year": "2019",
+        "runtime": "82",
+        "starring": "Eric Cantona, Manal Issa, Mathis Romani, Marie Vialle, Quentin Dolmaire",
+        "auto": [
+          "year",
+          "runtime",
+          "starring"
+        ],
+        "autoSrc": [
+          "https://www.unifrance.org/film/45588/ulysse-et-mona",
+          "https://www.offi.fr/cinema/evenement/ulysse-mona-71726.html"
+        ],
+        "ratio": "1.33"
+      }
+    },
+    "9557": {
+      "info": {
+        "year": "2023",
+        "runtime": "39",
+        "starring": "Valentine Verhague, Ferdinand Niquet-Rioux, Paul Moulin",
+        "auto": [
+          "year",
+          "runtime",
+          "starring"
+        ],
+        "autoSrc": [
+          "https://festivaltouscourts.com/?p=14607"
+        ]
+      }
+    },
+    "9558": {
+      "info": {
+        "year": "2020",
+        "runtime": "20",
+        "auto": [
+          "year",
+          "runtime"
+        ],
+        "autoSrc": [
+          "https://festivaltouscourts.com/film/partir-en-poussiere/"
+        ]
+      }
     },
     "10096": {
       "title": "Le parfum du bonheur"
     },
     "11020": {
-      "phoneX": 41.9
+      "phoneX": 41.9,
+      "info": {
+        "year": "2026",
+        "runtime": "92",
+        "starring": "Lionel Erdogan, Charles Berling, Metehan Aygün, Lubna Azabal, Maud Wyler",
+        "auto": [
+          "year",
+          "runtime",
+          "starring"
+        ],
+        "autoSrc": [
+          "https://paname-distribution.com/catalog/une-affaire-turque",
+          "https://www.offi.fr/cinema/evenement/une-affaire-turque-107233.html"
+        ],
+        "camera": "Sony CineAlta Venice",
+        "ratio": "2.39"
+      }
+    },
+    "imx4tp02u": {
+      "info": {
+        "year": "2020",
+        "runtime": "20",
+        "starring": "Madjiguene Seck, Khadim Sène, Rokhaya Touré",
+        "auto": [
+          "year",
+          "runtime",
+          "starring"
+        ],
+        "autoSrc": [
+          "https://www.unifrance.org/film/50182/les-tissus-blancs",
+          "https://cinando.com/en/Film/ser_bi_399952/Detail",
+          "https://mostradecinemasafricanos.com/acervo/tecidos-brancos"
+        ]
+      }
     }
   },
   "about": {
