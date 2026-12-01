@@ -4435,6 +4435,16 @@
             "d": 4.56
           }
         ]
+      },
+      "pend": {
+        "snip": {
+          "path": "data/encode/rapide-1796125282810-vc6ck.json",
+          "id": "mx4mm9yxn9ogic",
+          "s": 45.72,
+          "d": 2.2,
+          "pj": "[{\"s\":45.72,\"d\":2.2},{\"s\":41.4,\"d\":3.48},{\"s\":74.08,\"d\":4.56}]",
+          "from": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/4ac78d20-a3b3-430c-bae3-5bb6b180fe47-1280x720.2500.mp4"
+        }
       }
     }
   }
