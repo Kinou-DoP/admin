@@ -4591,18 +4591,11 @@
             "s": 1,
             "d": 1.28
           }
-        ]
+        ],
+        "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mx4psxw778to5z/montage-6360-2720_27520-2120_1000-1280.mp4",
+        "vf": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1545424259-loreal_skin_perfection_jpp.1280x720.2500.mp4"
       },
-      "pend": {
-        "snip": {
-          "path": "data/encode/rapide-1796130632600-d0rto.json",
-          "id": "mx4psxw778to5z",
-          "s": 6.36,
-          "d": 2.72,
-          "pj": "[{\"s\":6.36,\"d\":2.72},{\"s\":27.52,\"d\":2.12},{\"s\":1,\"d\":1.28}]",
-          "from": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1545424259-loreal_skin_perfection_jpp.1280x720.2500.mp4"
-        }
-      }
+      "pend": {}
     },
     "s1505": {
       "snip": {
