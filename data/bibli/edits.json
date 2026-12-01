@@ -4339,6 +4339,30 @@
         "vf": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1545836268-mood_ultrdoux_jpp_60sec.1280x720.2500.mp4"
       },
       "pend": {}
+    },
+    "s8141": {
+      "snip": {
+        "s": 7.88,
+        "d": 0.6,
+        "parts": [
+          {
+            "s": 7.88,
+            "d": 0.6
+          },
+          {
+            "s": 9.92,
+            "d": 1.2
+          },
+          {
+            "s": 17.72,
+            "d": 0.64
+          },
+          {
+            "s": 23.44,
+            "d": 1.04
+          }
+        ]
+      }
     }
   }
 }
