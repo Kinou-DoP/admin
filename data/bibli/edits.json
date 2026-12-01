@@ -4120,18 +4120,11 @@
             "s": 3.84,
             "d": 2.52
           }
-        ]
+        ],
+        "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mx4qkbidh4s9ek/montage-10200-840_11960-600_13360-1320_3840-2520.mp4",
+        "vf": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1569836194-25s-lineaire-bubble-ava-voagence-190806.1280x720.2500.mp4"
       },
-      "pend": {
-        "snip": {
-          "path": "data/encode/rapide-1796131909957-l2tbq.json",
-          "id": "mx4qkbidh4s9ek",
-          "s": 10.2,
-          "d": 0.84,
-          "pj": "[{\"s\":10.2,\"d\":0.84},{\"s\":11.96,\"d\":0.6},{\"s\":13.36,\"d\":1.32},{\"s\":3.84,\"d\":2.52}]",
-          "from": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1569836194-25s-lineaire-bubble-ava-voagence-190806.1280x720.2500.mp4"
-        }
-      }
+      "pend": {}
     },
     "s1464": {
       "img": "https://d3toxii6rvamjf.cloudfront.net/depot/98qxsqhrx5d5ubzb5d8d/vignette.webp",
