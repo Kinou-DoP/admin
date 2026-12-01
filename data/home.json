@@ -486,6 +486,32 @@
         }
       ],
       "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/7cc75f57-8767-4859-a3f7-46b03525b198-0x1080.5000.mp4"
+    },
+    {
+      "slate": 11521,
+      "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/11521/3dd2e6ee-dc6b-11f1-a349-0215583debcb.mp4",
+      "img": "https://images.slatecdn.net/ikDDmbEPn0NnZ0iB7QMZ2cbwW9BETy7I239VKJo1PNY/rs:fill:1440:810:1/q:80/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy9j/Njg0YTY4ZC0xZTJh/LTQ3MjUtYmE0Zi0z/NWZjNzAwNGIzY2Iv/MTc5NDI0ODgyMTM2/NS5qcGc?v=1&format=webp",
+      "src": {
+        "film": "Antonioli • Anima Noir",
+        "song": "",
+        "legend": "",
+        "dps": [
+          {
+            "name": "Julien Teissier",
+            "slug": "julien-teissier-cinematographer"
+          }
+        ]
+      },
+      "film": "Antonioli • Anima Noir",
+      "song": "",
+      "legend": "",
+      "dps": [
+        {
+          "name": "Julien Teissier",
+          "slug": "julien-teissier-cinematographer"
+        }
+      ],
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/2710ae7b-a9ee-4402-90f5-1b9b53b59353-0x1080.5000.mp4"
     }
   ]
 }
