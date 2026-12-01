@@ -4,7 +4,16 @@
   "hue": 102,
   "bundle": "https://kinou.slateapp.com/bundles/6f75c18e-edb0-11f1-952e-02ffedfede17",
   "open": 10557,
-  "overrides": {},
+  "overrides": {
+    "10557": {
+      "info": {
+        "awards": "Official selection • Compétition française, Séries Mania 2026",
+        "awardsFrom": {
+          "6e297bd73a57": "Official selection • Compétition française, Séries Mania 2026"
+        }
+      }
+    }
+  },
   "about": {},
   "categories": [
     "FEATURED",
