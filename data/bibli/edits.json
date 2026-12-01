@@ -6420,6 +6420,16 @@
       "snip": {
         "s": 5.8,
         "d": 7.2
+      },
+      "pend": {
+        "snip": {
+          "path": "data/encode/rapide-1796143046266-b0vib.json",
+          "id": "mx4x70cahleic0",
+          "s": 5.8,
+          "d": 7.2,
+          "pj": "null",
+          "from": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/6af2f7e4-12a1-4c24-886a-65a1deccdc80-1280x720.2500.mp4"
+        }
       }
     }
   }
