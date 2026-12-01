@@ -4081,6 +4081,16 @@
             "d": 1.08
           }
         ]
+      },
+      "pend": {
+        "snip": {
+          "path": "data/encode/rapide-1796131842306-r1j5i.json",
+          "id": "mx4qivb6kq4uvw",
+          "s": 2.48,
+          "d": 2.04,
+          "pj": "[{\"s\":2.48,\"d\":2.04},{\"s\":10.2,\"d\":2.16},{\"s\":18.36,\"d\":1.08},{\"s\":14.48,\"d\":1.08}]",
+          "from": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1569836192-25s-lineaire-speed-up-radian-voagence-190806.1280x720.2500.mp4"
+        }
       }
     },
     "s3735": {
