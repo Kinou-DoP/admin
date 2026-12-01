@@ -585,7 +585,22 @@
       },
       "platforms": [
         "Novo 19"
-      ]
+      ],
+      "info": {
+        "year": "2026",
+        "episodes": "6",
+        "starring": "Clotilde Hesme, Annabelle Lengronne, Grégory Montel",
+        "auto": [
+          "year",
+          "episodes",
+          "starring"
+        ],
+        "autoSrc": [
+          "https://www.crew-united.com/el/The-Signal-149-kHz__321838.html",
+          "https://www.gaumont.com/en/series/the-signal-149khz",
+          "https://senalnews.com/en/content/paramount-begins-filming-of-the-signal-its-first-french-original-drama"
+        ]
+      }
     },
     "10381": {
       "zoom": 1.05,
@@ -798,7 +813,24 @@
         "awards": "Official selection • Compétition française, Séries Mania 2026",
         "awardsFrom": {
           "6e297bd73a57": "Official selection • Compétition française, Séries Mania 2026"
-        }
+        },
+        "year": "2026",
+        "episodes": "6",
+        "runtime": "52",
+        "platforms": "France 2",
+        "starring": "Olivier Gourmet, Enzo Rose, Elsa Lepoivre, Éric Caravaca, Baptiste Carrion-Weiss",
+        "auto": [
+          "year",
+          "episodes",
+          "runtime",
+          "platforms",
+          "starring"
+        ],
+        "autoSrc": [
+          "https://www.francetvpro.fr/contenu-de-presse/74623321",
+          "https://www.crew-united.com/el/Unchained__343269.html",
+          "https://seriesmania.com/en/festival/fiche/unchained-2/"
+        ]
       }
     },
     "10584": {
