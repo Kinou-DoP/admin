@@ -1429,12 +1429,12 @@
     },
     "emwz0yuxx4b0zl1": {
       "title": "Garnier Ultra Doux",
-      "pend": {
-        "thumb": {
-          "path": "data/encode/rapide-1796119397991-ke2hf.json",
-          "id": "mx4j457rbz4q3c",
-          "t": 5.079
-        }
+      "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mx4j457rbz4q3c/vignette-5079-800.webp",
+      "thumbT": 5.079,
+      "hist": {
+        "img": [
+          "https://d3toxii6rvamjf.cloudfront.net/nous/mwz0yuxx4b0zl1/vignette-800.webp"
+        ]
       }
     },
     "emwz0yuxxiy3bmk": {
