@@ -4545,18 +4545,11 @@
             "s": 32.04,
             "d": 2.68
           }
-        ]
+        ],
+        "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mx4pevpc82it33/montage-10520-960_9560-960_24880-840_32040-2680.mp4",
+        "vf": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1545448241-mood-biotherm-ok.1280x720.2500.mp4"
       },
-      "pend": {
-        "snip": {
-          "path": "data/encode/rapide-1796129976577-b81qo.json",
-          "id": "mx4pevpc82it33",
-          "s": 10.52,
-          "d": 0.96,
-          "pj": "[{\"s\":10.52,\"d\":0.96},{\"s\":9.56,\"d\":0.96},{\"s\":24.88,\"d\":0.84},{\"s\":32.04,\"d\":2.68}]",
-          "from": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1545448241-mood-biotherm-ok.1280x720.2500.mp4"
-        }
-      }
+      "pend": {}
     }
   }
 }
