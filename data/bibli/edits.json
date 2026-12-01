@@ -6258,6 +6258,22 @@
           "from": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/2e624250-8ac2-4707-9314-730d191b2b3d-1280x720.2500.mp4"
         }
       }
+    },
+    "s7255": {
+      "snip": {
+        "s": 7.84,
+        "d": 1.04,
+        "parts": [
+          {
+            "s": 7.84,
+            "d": 1.04
+          },
+          {
+            "s": 17.4,
+            "d": 1.08
+          }
+        ]
+      }
     }
   }
 }
