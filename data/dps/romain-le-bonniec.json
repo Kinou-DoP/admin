@@ -294,7 +294,15 @@
       }
     },
     "10096": {
-      "title": "Le parfum du bonheur"
+      "title": "Le parfum du bonheur",
+      "info": {
+        "year": "2025",
+        "runtime": "52 min",
+        "starring": "Caroline Anglade, Michèle Bernier, Michel Boujenah",
+        "synopsis": "Pauline, 38 ans, refuse de faire le deuil de son couple et de tirer un trait sur ses dix ans de mariage avec Ben. Persuadée qu’il est l’homme de sa vie, Pauline va tout faire pour le reconquérir, entre tentatives folles et absurdes et évocation émouvante de leurs souvenirs. Sourde aux inquiétudes de sa famille et de ses amis, elle se fixe la fin de l’été pour y parvenir. Que s’est-il passé entre leur rencontre drôle et poétique et la fin a priori inexplicable de leur mariage ? En revenant sur les moments fondateurs de sa relation avec Ben, Pauline est amenée à interroger sa propre histoire et à déterrer les non-dits familiaux. \n\nD'après l'oeuvre de Virginie Grimaldi \"Le parfum du bonheur est plus fort sous la pluie\".",
+        "platforms": "France TV",
+        "episodes": "4"
+      }
     },
     "11020": {
       "phoneX": 41.9,
