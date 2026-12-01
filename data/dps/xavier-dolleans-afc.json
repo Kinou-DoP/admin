@@ -61,7 +61,18 @@
     "bioEn": [
       "Xavier Dolléans is a French cinematographer specializing in narrative fiction, including TV series and feature films.",
       "His work focuses on building visual worlds that serve the story: every lighting choice, every frame, and every shadow exists for a reason."
-    ]
+    ],
+    "website": "https://www.xavierdolleans.com/",
+    "instagram": "https://www.instagram.com/xavier_dolleans/",
+    "links": [
+      {
+        "label": "IMDb",
+        "url": "https://www.imdb.com/fr/name/nm1805247/"
+      }
+    ],
+    "pos": "21% 27%",
+    "img": "img/xavier-dolleans-afc.webp",
+    "og": "img/xavier-dolleans-afc-og-1796138875508.jpg"
   },
   "categories": [
     "FEATURED",
