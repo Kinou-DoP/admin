@@ -4053,6 +4053,12 @@
         "img": [
           "https://images.slatecdn.net/l5nLJj4OqT3I4JeT0Ou5mSUAtZu4pkMq9CIqpFjHF80/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8x/NTk1ODY1Njk1MjU3/L3JvY2hlLWJvYm9p/czIuanBn.webp"
         ]
+      },
+      "crop": {
+        "z": 1.41,
+        "x": 50,
+        "y": 50,
+        "t": false
       }
     },
     "s3735": {
