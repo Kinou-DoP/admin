@@ -91,6 +91,16 @@
     "8472": {
       "title": "Bigflo & Oli - Les Promesses"
     },
+    "8474": {
+      "extras": [
+        {
+          "title": "Camp Claude \"Swimming Lessons\" | Intro & Outro",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1545439756-56270873_web.1280x720.2500.mp4",
+          "img": "https://images.slatecdn.net/-rS8m5TTKf5Da-Ehxpdp2boyjTpt1XzO_N1kaOlyTPc/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8x/NTk3MTM3ODMxMDA2/L3N3aW1taW5nLWxl/c3Nvbi5qcGc.webp",
+          "key": "s2207"
+        }
+      ]
+    },
     "8485": {
       "zoom": 2.15,
       "zoomThumb": true,
@@ -124,7 +134,21 @@
     },
     "8541": {
       "zoom": 1.36,
-      "zoomThumb": true
+      "zoomThumb": true,
+      "extras": [
+        {
+          "title": "YSL",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/e2c21fad-acb8-4d43-aa3c-e7dcf64579d3-0x1080.5000.mp4",
+          "img": "https://images.slatecdn.net/uhH1jeY2fB5sNyFn35txbccSAaKU2qsRdlNVOoczbFo/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy9l/NmRjOGFhZS1mYTkw/LTQ3ZWEtODI4Yi00/ZjkwNzMzYmViNDAv/Y2FwdHVyZS1kLWVj/cmFuLTIwMjQtMDQt/MDItYS0xMS41Mi4x/OC5wbmc.webp",
+          "key": "s8540"
+        },
+        {
+          "title": "YSL",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/2b363184-51d2-40a9-a7f7-c0a656ab0ee3-0x1080.5000.mp4",
+          "img": "https://images.slatecdn.net/rLkKezHMCkcWBLYjbRvNvS76hEYWhtqcMu3E4VXQWWk/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy9k/MmM4NDIyMC00NzVi/LTQ4MzItYmQyNC02/NzBkZjVhNDMwNzMv/Y2FwdHVyZS1kLWVj/cmFuLTIwMjQtMDQt/MDItYS0xMS41MS4z/Ny5wbmc.webp",
+          "key": "s8539"
+        }
+      ]
     },
     "8563": {
       "title": "Eleven Twelve"
@@ -143,10 +167,88 @@
       "title": "El Rio"
     },
     "10594": {
-      "title": "Boucheron"
+      "title": "Boucheron",
+      "extras": [
+        {
+          "title": "Boucheron - film 1",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/4419cabe-7b95-4718-83a1-8b4877b27481-0x1080.5000.mp4",
+          "img": "https://images.slatecdn.net/N60-wEJXp6AygyseU-jXoCXAoEBSCjYNmJps-1BjlXg/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy82/NjM0NGM3ZS1iNTRi/LTQ2YTktYTM3Yi0y/MWNlNjViZDU5Zjcv/MTc3MzMzNTExMzgx/NC5qcGc.webp",
+          "key": "s10574"
+        },
+        {
+          "title": "Boucheron - film 2",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/8a612df4-175c-44bb-b99e-bf47466d0591-0x1080.5000.mp4",
+          "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/10575/2e601220-2377-11f1-9ce3-0215583debcb.mp4",
+          "img": "https://images.slatecdn.net/TFe3pA58UKKacjZKPZYRMU43oXsHDtxI6GPAn_9M-xY/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy9h/ODgzMjAzMi1kZWUx/LTQ3ZDktODIwNy1i/ZjUzODQ0NzJkNGMv/MTc3MzkxMjk4NjQ4/NC5qcGc.webp",
+          "key": "s10575"
+        },
+        {
+          "title": "Boucheron - film 3",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/c0e72a0f-1690-43b8-9199-114567b94abe-0x1080.5000.mp4",
+          "img": "https://images.slatecdn.net/XEO2O8hB3km5S-yd0Xjbsblacs_hfQTfG15akZ365n8/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy9j/M2E0MTRiZS1hZmQ3/LTQyNzYtYWY3Ny05/N2MyMjA1MjRjNTkv/MTc3MzMzNTEzNTU0/Ni5qcGc.webp",
+          "key": "s10576"
+        },
+        {
+          "title": "Boucheron - film 4",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/93d069dd-63a3-4748-aa0c-7349ce5a700c-0x1080.5000.mp4",
+          "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/10577/614231e7-2377-11f1-9ce3-0215583debcb.mp4",
+          "img": "https://images.slatecdn.net/zGKDQAiC5mC3kCMaPS7LSGtLwxcSyJCumPlrecA_LBk/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy82/ZDE4ODgzMi0xOTNj/LTQzMTUtYjhhMy00/MzI4ZjAwZWIzNmQv/MTc3MzkxMzA4Mzkx/OC5qcGc.webp",
+          "key": "s10577"
+        },
+        {
+          "title": "Boucheron - film 5",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/73e9d212-3625-4087-999d-aa42b5f84141-0x1080.5000.mp4",
+          "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/10579/d611d109-2375-11f1-9ce3-0215583debcb.mp4",
+          "img": "https://images.slatecdn.net/5cu9KMiQiyl9iNZGki2FLII5h1DG6uLD2u2-GvOVEvI/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy9m/OGFmOGM5Ny1kNDcx/LTQxNGUtOGRiNy03/ZjIxZmJlODE3NDMv/MTc3MzkxMjQwOTYy/MS5qcGc.webp",
+          "key": "s10579"
+        },
+        {
+          "title": "Boucheron - film 6",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/42084906-25f7-4e23-aade-84f95b4d87d8-0x1080.5000.mp4",
+          "img": "https://images.slatecdn.net/b5QjaQsRmycqw8yilKHgfXgiISd44oF57uNDZRfKQAg/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8z/MTA0NTg0OC1kYjlk/LTQzMzQtYmJjMi01/ZGYzNTdiMDEyZjkv/MTc3MzMzNTE4MzM2/MS5qcGc.webp",
+          "key": "s10578"
+        },
+        {
+          "title": "Boucheron - film 7",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/450dd0b0-e3aa-48aa-a661-6d52a8274814-0x1080.5000.mp4",
+          "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/10590/ca046f50-2377-11f1-9ce3-0215583debcb.mp4",
+          "img": "https://images.slatecdn.net/eKc7wJitSGpuzamszsN1MaVe5wZJIX4mYlvbfHlT2Bk/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy9j/NTJmZDZjMy05ZGQ0/LTRiZDQtOGUzYS01/OTg2ZTA1ZmFhYzMv/MTc3MzkxMzIxMjIy/NC5qcGc.webp",
+          "key": "s10590"
+        },
+        {
+          "title": "Boucheron - film 8",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/14229e39-2fae-4448-8f11-9ad050bdfebc-0x1080.5000.mp4",
+          "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/10591/0b5cd6aa-2378-11f1-9ce3-0215583debcb.mp4",
+          "img": "https://images.slatecdn.net/mlIpSAyaHtv6PPjIBMP4CZ5xsaHG6tMBAcozW8N0XwI/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy81/YWQxYTA2ZS1iNzdh/LTQzZTItODc3ZC0w/ODAwNWYxYmZjMmYv/MTc3MzkxMzM2NDQz/Ni5qcGc.webp",
+          "key": "s10591"
+        },
+        {
+          "title": "Boucheron - film 9",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/da7525fe-7cc3-4605-a0e5-98d940738056-0x1080.5000.mp4",
+          "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/10592/a9cdd85a-2379-11f1-9ce3-0215583debcb.mp4",
+          "img": "https://images.slatecdn.net/NKBDpiBL8cI2W3QrO9TQ-QvkqRfxIzEfMB_Ce7TYObA/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8x/ZmMxYTU1NS05NDVl/LTQ2ZmUtYTQzOC02/ZTRkNjRlYzgyZDQv/MTc3MzkxNDA2NjQ5/OC5qcGc.webp",
+          "key": "s10592"
+        },
+        {
+          "title": "Boucheron - film 10",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/7d4bd3a7-bccb-4c97-a87b-64cb1927cbff-0x1080.5000.mp4",
+          "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/10593/ca1ae7f5-2379-11f1-9ce3-0215583debcb.mp4",
+          "img": "https://images.slatecdn.net/DTWdmaP18kAAAuY1RWy1_uExOmqAi7FZR_zSc93AiVw/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy9h/ZmQ0NmYzYy1hZDJh/LTQ5MmEtYTY3My1i/NzViMWM3N2IwY2Mv/MTc3MzkxNDEyNTU5/MS5qcGc.webp",
+          "key": "s10593"
+        }
+      ]
     },
     "10596": {
-      "title": "L'Oréal - Infallible Powder"
+      "title": "L'Oréal - Infallible Powder",
+      "extras": [
+        {
+          "title": "L'Oréal Paris - Flawless made easy!",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/2440198b-a4ce-4112-993a-81e2339015df-0x1080.5000.mp4",
+          "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/10581/986fe281-1e36-11f1-9ce3-0215583debcb.mp4",
+          "img": "https://images.slatecdn.net/GlPb9J348cZC_dtf9aI66lYjieZrfNBBcNtnOr8rRlw/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy9j/MDFhMjNmMC0wYTYw/LTRiMjctOTIxYy1j/ODA5NGQ4NjYzZWIv/MTc3MzMzNTQ1Nzg0/NC5qcGc.webp",
+          "key": "s10581"
+        }
+      ]
     },
     "10600": {
       "title": "Bourjois - Little Round Pot Blush"
