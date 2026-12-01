@@ -3739,10 +3739,15 @@
       "dops": [
         "Arnaud Stefani"
       ],
-      "client": "Guhl",
-      "cshow": false,
       "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mx4iqwtlja3cir/vignette-15277-800.webp",
-      "thumbT": 15.277
+      "thumbT": 15.277,
+      "hist": {
+        "img": [
+          "https://d3toxii6rvamjf.cloudfront.net/nous/mx4imh23ayr7me/vignette-800.webp"
+        ]
+      },
+      "client": "Guhl",
+      "cshow": false
     }
   }
 }
