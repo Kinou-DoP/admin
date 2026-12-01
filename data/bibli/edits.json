@@ -372,7 +372,20 @@
         "img": [
           "https://images.slatecdn.net/KoaD7bRLjonYLmpG4aYm6BiVvEpviJDxqR6m4gAKSAU/rs:fill:1440:810:1/q:80/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy9m/NWI5YjkxOC1kOWZm/LTQwMzYtOWQ1MC00/ZTRiY2Y3NTg2NDQv/MTc1Mzk2MDgwNDgw/Ny5qcGc?v=1&format=webp"
         ]
-      }
+      },
+      "extras": [
+        {
+          "title": "Stills",
+          "stills": [
+            "https://d3toxii6rvamjf.cloudfront.net/depot/het4fd4up6j5vaac8uy9/002.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/het4fd4up6j5vaac8uy9/004.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/het4fd4up6j5vaac8uy9/005.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/het4fd4up6j5vaac8uy9/001.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/het4fd4up6j5vaac8uy9/003.webp"
+          ],
+          "up": true
+        }
+      ]
     },
     "s10024": {
       "img": "https://raw.githubusercontent.com/Kinou-DoP/admin/main/data/bibli/img/b/mwwcmzqeq57o.webp",
