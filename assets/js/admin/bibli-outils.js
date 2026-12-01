@@ -72,6 +72,8 @@
     ov.addEventListener("click", function (e) { if (e.target === ov || e.target.classList.contains("bpwrap")) close(); });
     draw(); document.body.appendChild(ov);
   }
+  // Noms de chefs op : « Louet - Kammenos » (espaces autour du tiret) = « Louet-Kammenos » (Gus 01/12 : un doublon dans les filtres).
+  function bibNameFix(n) { return String(n || "").replace(/\s+[-–]\s+/g, "-"); }
   function bnrm(t) { return String(t || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/ł/g, "l").replace(/\s+/g, " ").trim(); }
   // Une seule lecture à la fois (Gus 26/11 : le bouton « edit » d'une fiche mettait du temps) : la page d'un chef op la lance en avance, le bouton « edit » la réutilise.
   var bibPend = null;
@@ -97,7 +99,7 @@
       ['size', 'ws', 'os', 'dur', 'w', 'h', 'by', 'mkey', 'montage', 'src'].forEach(function (x) { if (f[x] !== undefined && o[x] === undefined) o[x] = f[x]; }); // fichier : poids, durée, taille, qui l'a importé
       if (f.grp && !o.grp) { o.grp = f.grp; o.gi = f.gi || 0; } // vidéos importées ensemble
       if (f.enc && !o.full) o.enc = f.enc; // film envoyé depuis l'ordinateur, encodage pas encore terminé
-      (f.dops || []).forEach(function (d) { d = rcBase(d); if (d && !o.dops.some(function (x) { return bnrm(x) === bnrm(d); })) o.dops.push(d); });
+      (f.dops || []).forEach(function (d) { d = bibNameFix(rcBase(d)); if (d && !o.dops.some(function (x) { return bnrm(x) === bnrm(d); })) o.dops.push(d); });
       (f.cats || []).forEach(function (c) { c = String(c || "").trim(); if (c && !/^featured$/i.test(c) && !o.cats.some(function (x) { return bnrm(x) === bnrm(c); })) o.cats.push(c); });
       (f.types || []).forEach(function (c) { c = String(c || "").trim(); if (c && !o.types.some(function (x) { return bnrm(x) === bnrm(c); })) o.types.push(c); });
       if (from && !o.pages.some(function (p) { return p.slug === from.slug; })) o.pages.push(from);
