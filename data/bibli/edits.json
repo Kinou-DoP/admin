@@ -5457,6 +5457,16 @@
       "snip": {
         "s": 15.08,
         "d": 2.56
+      },
+      "pend": {
+        "snip": {
+          "path": "data/encode/rapide-1796136584988-mqq98.json",
+          "id": "mx4tciscrfkz7j",
+          "s": 15.08,
+          "d": 2.56,
+          "pj": "null",
+          "from": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/361b9e3c-4b6d-4619-a079-b183cb2435ff-1280x720.2500.mp4"
+        }
       }
     }
   }
