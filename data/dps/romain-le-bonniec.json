@@ -2,7 +2,11 @@
   "slug": "romain-le-bonniec",
   "name": "Romain Le Bonniec",
   "hue": 0,
-  "overrides": {},
+  "overrides": {
+    "11020": {
+      "phoneX": 41.9
+    }
+  },
   "about": {
     "instagram": "https://www.instagram.com/le.bonniec.romain.dop/",
     "links": [
