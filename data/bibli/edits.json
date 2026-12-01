@@ -4685,18 +4685,11 @@
             "s": 31.28,
             "d": 0.52
           }
-        ]
+        ],
+        "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mx4q0ceiilc4du/montage-22520-600_6920-840_24480-1000_27480-520_29840-1440_31280-520.mp4",
+        "vf": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1545406554-120913_dircut-studioline-matte-messy-etal-def-h264.1280x720.2500.mp4"
       },
-      "pend": {
-        "snip": {
-          "path": "data/encode/rapide-1796130977995-u1hd5.json",
-          "id": "mx4q0ceiilc4du",
-          "s": 22.52,
-          "d": 0.6,
-          "pj": "[{\"s\":22.52,\"d\":0.6},{\"s\":6.92,\"d\":0.84},{\"s\":24.48,\"d\":1},{\"s\":27.48,\"d\":0.52},{\"s\":29.84,\"d\":1.44},{\"s\":31.28,\"d\":0.52}]",
-          "from": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1545406554-120913_dircut-studioline-matte-messy-etal-def-h264.1280x720.2500.mp4"
-        }
-      }
+      "pend": {}
     },
     "s1360": {
       "snip": {
