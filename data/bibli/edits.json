@@ -4580,6 +4580,26 @@
           "from": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1545847359-yasmin-le-bon-7c-white-interview__70sec_dc_v08.1280x720.2500.mp4"
         }
       }
+    },
+    "s1872": {
+      "snip": {
+        "s": 6.36,
+        "d": 2.72,
+        "parts": [
+          {
+            "s": 6.36,
+            "d": 2.72
+          },
+          {
+            "s": 27.52,
+            "d": 2.12
+          },
+          {
+            "s": 1,
+            "d": 1.28
+          }
+        ]
+      }
     }
   }
 }
