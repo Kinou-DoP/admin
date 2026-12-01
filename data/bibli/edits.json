@@ -3884,12 +3884,13 @@
             }
           ],
           "quality": "web",
-          "enc": {
-            "path": "data/encode/film-1796120911855-ky4b9.json",
-            "id": "mx4k0lbjqc9pdj"
-          },
           "at": "2026-12-01T10:28:36.546Z",
-          "by": "Gurvan"
+          "by": "Gurvan",
+          "full": "https://d3toxii6rvamjf.cloudfront.net/nous/mx4k0lbjqc9pdj/web.mp4",
+          "ws": 25879152,
+          "dur": 44.021,
+          "w": 1920,
+          "h": 1080
         }
       ]
     },
