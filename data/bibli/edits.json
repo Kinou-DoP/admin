@@ -1440,6 +1440,13 @@
     "emwz0yuxxiy3bmk": {
       "title": "Guhl",
       "dir": "Joe Roman",
+      "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mx4j5x81pnvjqf/vignette-1141-800.webp",
+      "thumbT": 1.141,
+      "hist": {
+        "img": [
+          "https://d3toxii6rvamjf.cloudfront.net/nous/mwz0yuxxiy3bmk/vignette-800.webp"
+        ]
+      },
       "extras": [
         {
           "title": "Guhl",
@@ -1449,13 +1456,6 @@
           "key": "emx4imh23ayr7me"
         }
       ],
-      "pend": {
-        "thumb": {
-          "path": "data/encode/rapide-1796119480946-29vnq.json",
-          "id": "mx4j5x81pnvjqf",
-          "t": 1.141
-        }
-      },
       "client": "Guhl",
       "cshow": false
     },
