@@ -3,6 +3,9 @@
   "name": "Fabien Faure",
   "hue": 0,
   "overrides": {
+    "7520": {
+      "title": "Tomorrow is gonna be ok"
+    },
     "7523": {
       "extras": [
         {
@@ -34,7 +37,8 @@
           "img": "https://images.slatecdn.net/g3VvHC_j9ao1YMxrsP_kEqNnwLUe2C_BfVBQRbulEcY/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy9i/MzU1NDg1Zi1jOGFi/LTQzY2ItYWYzYy0y/MGU2ZmFlMTJhYjEv/Y2FwdHVyZS1kLWVj/cmFuLTIwMjMtMDct/MjUtYS0xMi41NC41/OC5wbmc.webp",
           "key": "s7518"
         }
-      ]
+      ],
+      "title": "Quelques secondes"
     },
     "7555": {
       "extras": [
@@ -74,7 +78,11 @@
           "img": "https://images.slatecdn.net/4l_t0iHBIR-RdpXwGUXDn7NjR9zyonGzn9fss26rQOk/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8z/ZmZkNzJlZC0yZDRm/LTQ3ODAtYjIzOS1k/ZGY0NGYxNzgzNDYv/Y2FwdHVyZS1kLWVj/cmFuLTIwMjMtMDct/MjUtYS0xNy4zNS41/NC5wbmc.webp",
           "key": "s7565"
         }
-      ]
+      ],
+      "title": "Un Entretien - Saison 2"
+    },
+    "7855": {
+      "title": "LT-21"
     },
     "7976": {
       "extras": [
@@ -98,6 +106,12 @@
         }
       ]
     },
+    "8730": {
+      "title": "Jardin Noir"
+    },
+    "8954": {
+      "title": "À l'ancienne"
+    },
     "10363": {
       "info": {
         "awards": "Prix du public, Glasgow Film Festival 2026\nOfficial selection • Avant-première, Festival du Film d'Ostende 2026\nOfficial selection • Previews, Premiers Plans 2026\nOfficial selection • Horizons, Festival international du film de Marrakech 2025\nOfficial selection • Les grandes premières, Festival du film français d'Helvétie 2025",
@@ -109,6 +123,9 @@
           "c2ed47a27137": "Official selection • Les grandes premières, Festival du film français d'Helvétie 2025"
         }
       }
+    },
+    "10387": {
+      "title": "Chez Alfred"
     },
     "11188": {
       "info": {
