@@ -5,6 +5,58 @@
   "bundle": "https://kinou.slateapp.com/bundles/6f75c18e-edb0-11f1-952e-02ffedfede17",
   "open": 10557,
   "overrides": {
+    "7162": {
+      "info": {
+        "episodes": "10",
+        "runtime": "7",
+        "starring": "Olivier Chantreau, Adèle Simphal, Henri Guybet",
+        "auto": [
+          "episodes",
+          "runtime",
+          "starring"
+        ],
+        "autoSrc": [
+          "https://scriptoclap.fr/?p=16830",
+          "https://watch.mewayz.com/show/133009"
+        ]
+      }
+    },
+    "7165": {
+      "info": {
+        "year": "2021",
+        "runtime": "52",
+        "platforms": "M6",
+        "auto": [
+          "year",
+          "runtime",
+          "platforms"
+        ],
+        "autoSrc": [
+          "https://thetvdb.com/series/lhomme-que-jai-condamne/episodes/8303434"
+        ]
+      }
+    },
+    "7258": {
+      "info": {
+        "year": "2020",
+        "episodes": "6",
+        "runtime": "52",
+        "platforms": "TF1",
+        "starring": "Sofia Essaïdi, Olivier Marchal, Lorànt Deutsch",
+        "auto": [
+          "year",
+          "episodes",
+          "runtime",
+          "platforms",
+          "starring"
+        ],
+        "autoSrc": [
+          "https://www.francetvpro.fr/contenu-de-presse/46258901",
+          "https://cineuropa.org/fr/film/423011",
+          "https://s.media-imdb.com/title/tt13588522/fullcredits"
+        ]
+      }
+    },
     "9561": {
       "title": "37 Secondes",
       "extras": [
@@ -99,14 +151,81 @@
           "img": "https://images.slatecdn.net/Pwzhs8yts1f5z6cgz5a9oZ7X4zA220ru8UlssoEIGhI/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy9m/ZTc2NjU5ZC1lNWZj/LTRiOGMtYjgzMy00/YjU2OTdiZDIyNjEv/Y2FwdHVyZS1kLWVj/cmFuLTIwMjYtMDEt/MjAtYS0xNS4zOC41/My5wbmc.webp",
           "key": "s10374"
         }
-      ]
+      ],
+      "info": {
+        "year": "2025",
+        "episodes": "6",
+        "runtime": "52",
+        "platforms": "Arte",
+        "starring": "Nina Meurisse, Mathieu Demy, Jonas Bloquet",
+        "auto": [
+          "year",
+          "episodes",
+          "runtime",
+          "platforms",
+          "starring"
+        ],
+        "autoSrc": [
+          "https://www.cnc.fr/series-tv/actualites/les-coulisses-de-37secondes-serie-retracant-laffaire-du-bugaled-breizh_2369672",
+          "https://leclaireur.fnac.com/article/585727-37-secondes-la-serie-diffusee-ce-soir-sur-arte-est-elle-une-histoire-vraie/",
+          "https://www.afcinema.com/Benjamin-Louet-nous-parle-de-son-travail-sur-la-mini-serie-37-secondes-realisee-par-Laure-de-Butler.html?lang=fr"
+        ]
+      }
+    },
+    "9972": {
+      "info": {
+        "year": "2021",
+        "runtime": "29",
+        "auto": [
+          "year",
+          "runtime"
+        ],
+        "autoSrc": [
+          "https://www.unifrance.org/film/51482/sphinx",
+          "https://es.unifrance.org/pelicula/51482/sphinx"
+        ]
+      }
+    },
+    "10364": {
+      "info": {
+        "year": "2026",
+        "episodes": "6",
+        "starring": "Clotilde Hesme, Annabelle Lengronne, Grégory Montel",
+        "auto": [
+          "year",
+          "episodes",
+          "starring"
+        ],
+        "autoSrc": [
+          "https://www.crew-united.com/el/The-Signal-149-kHz__321838.html",
+          "https://www.gaumont.com/en/series/the-signal-149khz",
+          "https://senalnews.com/en/content/paramount-begins-filming-of-the-signal-its-first-french-original-drama"
+        ]
+      }
     },
     "10557": {
       "info": {
         "awards": "Official selection • Compétition française, Séries Mania 2026",
         "awardsFrom": {
           "6e297bd73a57": "Official selection • Compétition française, Séries Mania 2026"
-        }
+        },
+        "year": "2026",
+        "episodes": "6",
+        "runtime": "52",
+        "platforms": "France 2",
+        "starring": "Olivier Gourmet, Enzo Rose, Elsa Lepoivre, Éric Caravaca, Baptiste Carrion-Weiss",
+        "auto": [
+          "year",
+          "episodes",
+          "runtime",
+          "platforms",
+          "starring"
+        ],
+        "autoSrc": [
+          "https://www.francetvpro.fr/contenu-de-presse/74623321",
+          "https://www.crew-united.com/el/Unchained__343269.html",
+          "https://seriesmania.com/en/festival/fiche/unchained-2/"
+        ]
       }
     }
   },
