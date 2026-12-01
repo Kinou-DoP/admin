@@ -12,13 +12,18 @@
           "src": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1545836268-mood_ultrdoux_jpp_60sec.1280x720.2500.mp4"
         }
       ],
-      "progress": {
-        "step": "web",
-        "pct": 99
+      "answer": {
+        "full": "https://d3toxii6rvamjf.cloudfront.net/nous/mx4zbr19tpy1wz/web.mp4",
+        "ws": 47126493,
+        "dur": 60.035,
+        "w": 1920,
+        "h": 1080,
+        "os": 0
       }
     }
   ],
   "at": "2026-12-01T17:37:06.718Z",
   "by": "Gurvan",
-  "startedAt": "2026-12-01T17:43:16.570Z"
+  "startedAt": "2026-12-01T17:43:16.570Z",
+  "doneAt": "2026-12-01T17:44:43.222Z"
 }
