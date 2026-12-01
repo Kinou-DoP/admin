@@ -4270,12 +4270,7 @@
         "vf": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1545846594-l-e2-80-99ore-cc-81al-color-party.1280x720.2500.mp4"
       },
       "pend": {},
-      "crop": {
-        "z": 2.4,
-        "x": 50,
-        "y": 50,
-        "t": false
-      }
+      "crop": null
     },
     "s2726": {
       "img": "https://d3toxii6rvamjf.cloudfront.net/depot/ky8rxfy2twphbq4q9pt7/vignette.webp",
