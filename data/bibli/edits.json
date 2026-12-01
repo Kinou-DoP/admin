@@ -3589,7 +3589,6 @@
           "https://images.slatecdn.net/hG5dd6GgoSbpRT-Q5evUuHkcvOa6Z-7CsbpLFgzHw9w/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy9l/MWY0ZWRmNS05YWFj/LTQ2YWQtYmQxOC0w/YTc3NzdiZWIyZWIv/Y2FwdHVyZS1kLWVj/cmFuLTIwMjQtMDIt/MjItYS0xMC4zOS4z/OS5wbmc.webp"
         ]
       },
-      "pend": {},
       "crop": {
         "z": 1.08,
         "x": 50.8,
@@ -3618,7 +3617,6 @@
         "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mx3igumafqt6jw/montage-45480-3240_56040-2200_72040-5400.mp4",
         "vf": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1d646ddd-5687-494f-9b0e-90856a915529-1280x720.2500.mp4"
       },
-      "pend": {},
       "crop": {
         "z": 1.11,
         "x": 50,
@@ -3741,15 +3739,10 @@
       "dops": [
         "Arnaud Stefani"
       ],
-      "pend": {
-        "thumb": {
-          "path": "data/encode/rapide-1796118780585-rsqrm.json",
-          "id": "mx4iqwtlja3cir",
-          "t": 15.277
-        }
-      },
       "client": "Guhl",
-      "cshow": false
+      "cshow": false,
+      "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mx4iqwtlja3cir/vignette-15277-800.webp",
+      "thumbT": 15.277
     }
   }
 }
