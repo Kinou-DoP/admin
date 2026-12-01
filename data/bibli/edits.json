@@ -4509,16 +4509,17 @@
     },
     "emx4imh23ayr7me": {
       "title": "Guhl",
-      "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mx4iqwtlja3cir/vignette-15277-800.webp",
+      "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mx4z5ykieunhuz/vignette-13272-800.webp",
       "snip": {
         "s": 12.6,
         "d": 8.24,
         "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mx4isq2lfllifr/extrait-12600.mp4",
         "vf": "https://d3toxii6rvamjf.cloudfront.net/nous/mx4imh23ayr7me/web.mp4"
       },
-      "thumbT": 15.277,
+      "thumbT": 13.272,
       "hist": {
         "img": [
+          "https://d3toxii6rvamjf.cloudfront.net/nous/mx4iqwtlja3cir/vignette-15277-800.webp",
           "https://d3toxii6rvamjf.cloudfront.net/nous/mx4imh23ayr7me/vignette-800.webp"
         ],
         "snip": [
@@ -4535,13 +4536,6 @@
         "x": 50,
         "y": 50,
         "t": true
-      },
-      "pend": {
-        "thumb": {
-          "path": "data/encode/rapide-1796146356546-5cdyy.json",
-          "id": "mx4z5ykieunhuz",
-          "t": 13.272
-        }
       },
       "client": "Guhl",
       "cshow": false
