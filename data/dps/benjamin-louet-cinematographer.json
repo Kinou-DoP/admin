@@ -14,7 +14,15 @@
       }
     }
   },
-  "about": {},
+  "about": {
+    "links": [
+      {
+        "label": "IMDb",
+        "url": "https://www.imdb.com/fr/name/nm1604263/?ref_=ext_shr_lnk"
+      }
+    ],
+    "instagram": "https://www.instagram.com/benjamin.louet/"
+  },
   "categories": [
     "FEATURED",
     "NARRATIVE",
