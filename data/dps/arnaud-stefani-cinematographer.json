@@ -125,7 +125,9 @@
       "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1545450384-31884991_web.1280x720.2500.mp4",
       "img": "https://images.slatecdn.net/Ms3mpfZteTWsBmUum0d7gXZtNY5OpynXsEPqYXFJ83w/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8x/NTkwNDAxMzcwNDU1/L2NhcHR1cmUtZC1l/Y3Jhbi0yMDIwLTA1/LTI1LWEtMTIuMDku/MjYtMi5wbmc.webp",
       "slate": 2431,
-      "cat": "HAIR"
+      "cat": "HAIR",
+      "featured": true,
+      "featuredOrder": 9
     },
     {
       "title": "Fructis - hairdance",
