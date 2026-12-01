@@ -3737,7 +3737,11 @@
     },
     "emx4imh23ayr7me": {
       "title": "Guhl",
-      "dir": "Joe Roman"
+      "dir": "Joe Roman",
+      "dops": [
+        "Arnaud Stefani"
+      ],
+      "client": "Guh"
     }
   }
 }
