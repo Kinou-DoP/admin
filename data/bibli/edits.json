@@ -4946,18 +4946,11 @@
             "s": 163.68,
             "d": 2.72
           }
-        ]
+        ],
+        "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mx4r5st36ng2i9/montage-22560-1520_48720-2080_54920-2160_159880-3360_163680-2720.mp4",
+        "vf": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1545431244-cocoon_16mm_marcetsophie_sofilms.1280x720.2500.mp4"
       },
-      "pend": {
-        "snip": {
-          "path": "data/encode/rapide-1796132912151-fdjvj.json",
-          "id": "mx4r5st36ng2i9",
-          "s": 22.56,
-          "d": 1.52,
-          "pj": "[{\"s\":22.56,\"d\":1.52},{\"s\":48.72,\"d\":2.08},{\"s\":54.92,\"d\":2.16},{\"s\":159.88,\"d\":3.36},{\"s\":163.68,\"d\":2.72}]",
-          "from": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1545431244-cocoon_16mm_marcetsophie_sofilms.1280x720.2500.mp4"
-        }
-      }
+      "pend": {}
     }
   }
 }
