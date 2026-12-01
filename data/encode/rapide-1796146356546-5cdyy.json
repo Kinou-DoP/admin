@@ -4,9 +4,15 @@
       "id": "mx4z5ykieunhuz",
       "kind": "thumb",
       "src": "https://d3toxii6rvamjf.cloudfront.net/nous/mx4imh23ayr7me/web.mp4",
-      "t": 13.272
+      "t": 13.272,
+      "answer": {
+        "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mx4z5ykieunhuz/vignette-13272-800.webp",
+        "img1600": "https://d3toxii6rvamjf.cloudfront.net/nous/mx4z5ykieunhuz/vignette-13272-1600.webp",
+        "thumbT": 13.272
+      }
     }
   ],
   "at": "2026-12-01T17:32:36.546Z",
-  "by": "Gurvan"
+  "by": "Gurvan",
+  "doneAt": "2026-12-01T17:36:33.620Z"
 }
