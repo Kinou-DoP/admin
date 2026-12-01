@@ -6553,6 +6553,7 @@
       }
     },
     "s2313": {
+      "full": "https://d3toxii6rvamjf.cloudfront.net/nous/mx4zcvcnkdm2fl/web.mp4",
       "versions": [
         {
           "id": "vmx4zcvcnkdm2fl",
@@ -6572,7 +6573,9 @@
           "w": 1920,
           "h": 1080
         }
-      ]
+      ],
+      "vsel": "vmx4zcvcnkdm2fl",
+      "vbase": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1545444772-27389645_web.1280x720.2500.mp4"
     }
   }
 }
