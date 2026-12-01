@@ -4150,6 +4150,16 @@
             "d": 3.24
           }
         ]
+      },
+      "pend": {
+        "snip": {
+          "path": "data/encode/rapide-1796131159875-7vlzu.json",
+          "id": "mx4q48qrak6w5y",
+          "s": 16.68,
+          "d": 0.88,
+          "pj": "[{\"s\":16.68,\"d\":0.88},{\"s\":14.44,\"d\":0.56},{\"s\":20.2,\"d\":0.64},{\"s\":18.24,\"d\":0.44},{\"s\":24.2,\"d\":3.24}]",
+          "from": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1545404879-130518-dream-dc_dream-dircut-h264.1280x720.2500.mp4"
+        }
       }
     },
     "s2431": {
