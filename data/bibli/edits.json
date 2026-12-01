@@ -3999,18 +3999,11 @@
             "s": 9.76,
             "d": 0.72
           }
-        ]
+        ],
+        "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mx4p8vrux2nnu2/montage-13760-1120_8960-800_9760-720.mp4",
+        "vf": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1545836613-garnier_oil_therapy_jpphilippot_tempesta.1280x720.2500.mp4"
       },
-      "pend": {
-        "snip": {
-          "path": "data/encode/rapide-1796129696730-k0rwi.json",
-          "id": "mx4p8vrux2nnu2",
-          "s": 13.76,
-          "d": 1.12,
-          "pj": "[{\"s\":13.76,\"d\":1.12},{\"s\":8.96,\"d\":0.8},{\"s\":9.76,\"d\":0.72}]",
-          "from": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1545836613-garnier_oil_therapy_jpphilippot_tempesta.1280x720.2500.mp4"
-        }
-      }
+      "pend": {}
     },
     "s1359": {
       "full": "https://d3toxii6rvamjf.cloudfront.net/nous/mx4k0lbjqc9pdj/web.mp4",
