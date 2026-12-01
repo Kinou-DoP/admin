@@ -5042,6 +5042,12 @@
         "img": [
           "https://images.slatecdn.net/tRnvCL8R9kAPV45LjzJRcb0zooId8fbe2SZXvvEqDWI/w:1440/q:100/aHR0cHM6Ly9tZWRp/YS11cy13ZXN0c2xh/dGVhcHBjb20uczMu/dXMtd2VzdC0xLmFt/YXpvbmF3cy5jb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy80/ODMzLTYwNGI0ZjFh/Yjc3MzUyLjY2NjQ0/OTkzLTI2ZmEzNzlm/MmJkYjc5YTQ2ZDAx/MGZjZDg1MDczMjMz/LmpwZw.webp"
         ]
+      },
+      "crop": {
+        "z": 1.16,
+        "x": 50,
+        "y": 50,
+        "t": false
       }
     },
     "s3994": {
