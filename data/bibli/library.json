@@ -453,12 +453,12 @@
       "src": "upload",
       "enc": {
         "path": "data/encode/film-1796118573531-0x7an.json",
-        "id": "mx4imh23ayr7me",
-        "sending": true
+        "id": "mx4imh23ayr7me"
       },
       "size": 45186261,
       "at": "2026-12-01T09:49:33.530Z",
-      "by": "Gurvan"
+      "by": "Gurvan",
+      "mkey": "depot/cd87j8vxbc9we788xpna/200310_01_Edit_Guhl_DC_30_DC.mp4"
     }
   ]
 }
