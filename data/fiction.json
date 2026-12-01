@@ -1140,7 +1140,23 @@
       "thumbCrop": {
         "y": 65.6
       },
-      "autoPast": true
+      "autoPast": true,
+      "info": {
+        "year": "2026",
+        "runtime": "92",
+        "starring": "Lionel Erdogan, Charles Berling, Metehan Aygün, Lubna Azabal, Maud Wyler",
+        "auto": [
+          "year",
+          "runtime",
+          "starring"
+        ],
+        "autoSrc": [
+          "https://paname-distribution.com/catalog/une-affaire-turque",
+          "https://www.offi.fr/cinema/evenement/une-affaire-turque-107233.html"
+        ],
+        "camera": "Sony CineAlta Venice",
+        "ratio": "2.39"
+      }
     },
     "11143": {
       "zoom": 1.09,
