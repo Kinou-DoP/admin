@@ -3875,7 +3875,35 @@
         "x": 50,
         "y": 50,
         "t": true
-      }
+      },
+      "extras": [
+        {
+          "title": "Stills",
+          "stills": [
+            "https://d3toxii6rvamjf.cloudfront.net/depot/uwk7meaic49fymtmzwq2/001.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/uwk7meaic49fymtmzwq2/002.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/uwk7meaic49fymtmzwq2/003.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/uwk7meaic49fymtmzwq2/004.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/uwk7meaic49fymtmzwq2/005.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/uwk7meaic49fymtmzwq2/006.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/uwk7meaic49fymtmzwq2/007.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/uwk7meaic49fymtmzwq2/008.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/uwk7meaic49fymtmzwq2/009.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/uwk7meaic49fymtmzwq2/010.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/uwk7meaic49fymtmzwq2/011.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/uwk7meaic49fymtmzwq2/012.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/uwk7meaic49fymtmzwq2/013.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/uwk7meaic49fymtmzwq2/014.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/uwk7meaic49fymtmzwq2/015.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/uwk7meaic49fymtmzwq2/016.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/uwk7meaic49fymtmzwq2/017.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/uwk7meaic49fymtmzwq2/018.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/uwk7meaic49fymtmzwq2/019.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/uwk7meaic49fymtmzwq2/020.webp"
+          ],
+          "up": true
+        }
+      ]
     },
     "s9514": {
       "crop": {
