@@ -1418,19 +1418,13 @@
       "title": "Garnier Fructis",
       "dir": "Thomas Kelly",
       "prod": "DOWNTOWN PARIS",
-      "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mwz12ma5nkgw5h/vignette-56381-800.webp",
-      "thumbT": 56.381,
+      "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mx4jfz61eb1x7q/vignette-12233-800.webp",
+      "thumbT": 12.233,
       "hist": {
         "img": [
+          "https://d3toxii6rvamjf.cloudfront.net/nous/mwz12ma5nkgw5h/vignette-56381-800.webp",
           "https://d3toxii6rvamjf.cloudfront.net/nous/mwz0yuxwxipr04/vignette-800.webp"
         ]
-      },
-      "pend": {
-        "thumb": {
-          "path": "data/encode/rapide-1796119950025-kb78r.json",
-          "id": "mx4jfz61eb1x7q",
-          "t": 12.233
-        }
       },
       "client": "Garnier",
       "cshow": false
