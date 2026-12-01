@@ -1,0 +1,35 @@
+{
+  "jobs": [
+    {
+      "id": "mx4q48qrak6w5y",
+      "kind": "snip",
+      "src": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1545404879-130518-dream-dc_dream-dircut-h264.1280x720.2500.mp4",
+      "s": 16.68,
+      "d": 0.88,
+      "parts": [
+        {
+          "s": 16.68,
+          "d": 0.88
+        },
+        {
+          "s": 14.44,
+          "d": 0.56
+        },
+        {
+          "s": 20.2,
+          "d": 0.64
+        },
+        {
+          "s": 18.24,
+          "d": 0.44
+        },
+        {
+          "s": 24.2,
+          "d": 3.24
+        }
+      ]
+    }
+  ],
+  "at": "2026-12-01T13:19:19.875Z",
+  "by": "Gurvan"
+}
