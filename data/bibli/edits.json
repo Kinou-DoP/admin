@@ -3761,10 +3761,10 @@
         ]
       },
       "crop": {
-        "z": 1.24,
+        "z": 1.25,
         "x": 50,
         "y": 50,
-        "t": false
+        "t": true
       },
       "client": "Guhl",
       "cshow": false
