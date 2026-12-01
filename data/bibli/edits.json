@@ -3452,7 +3452,23 @@
             "https://d3toxii6rvamjf.cloudfront.net/depot/crnqbkdjpaj39s57ynqs/035.webp",
             "https://d3toxii6rvamjf.cloudfront.net/depot/crnqbkdjpaj39s57ynqs/036.webp"
           ],
-          "up": true
+          "up": true,
+          "crop": {
+            "w": 1,
+            "h": 0.6670405052264807,
+            "l": 0,
+            "t": 0.16575566202090591,
+            "ar": 2.399,
+            "per": {
+              "https://d3toxii6rvamjf.cloudfront.net/depot/crnqbkdjpaj39s57ynqs/001.webp": {
+                "w": 1,
+                "h": 1,
+                "l": 0,
+                "t": 0,
+                "ar": 2.402
+              }
+            }
+          }
         }
       ]
     },
