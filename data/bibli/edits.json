@@ -4697,6 +4697,22 @@
           "from": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1545406554-120913_dircut-studioline-matte-messy-etal-def-h264.1280x720.2500.mp4"
         }
       }
+    },
+    "s1360": {
+      "snip": {
+        "s": 10.2,
+        "d": 1.24,
+        "parts": [
+          {
+            "s": 10.2,
+            "d": 1.24
+          },
+          {
+            "s": 12.04,
+            "d": 7.08
+          }
+        ]
+      }
     }
   }
 }
