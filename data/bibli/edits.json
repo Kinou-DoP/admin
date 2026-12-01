@@ -274,7 +274,49 @@
         "x": 50,
         "y": 50,
         "t": false
-      }
+      },
+      "extras": [
+        {
+          "link": "https://kinou.slateapp.com/work/prosper-extrait-1",
+          "title": "Prosper - Extrait 1",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/44234e66-3268-41e0-8e45-5197d7fcd5b3-1280x720.2500.mp4",
+          "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/10001/c5e99bf2-670a-11f0-bfce-022353abf6f5.mp4",
+          "img": "https://images.slatecdn.net/3tnl3vILdBOnLRvtikJV3s72lKbRadZs8LxnK76wGEI/w:1440/q:100/aHR0cHM6Ly9tZWRp/YS11cy13ZXN0c2xh/dGVhcHBjb20uczMu/dXMtd2VzdC0xLmFt/YXpvbmF3cy5jb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8x/MDAwMS02ODc4YjQ4/NGM0MDFkMy4zNTE5/Mzg2MC0yMjViYWNl/MjhkYzg2NDMwMmRj/MTBmZjIwMzhhNDkx/My5qcGc.webp",
+          "cols": {
+            "d": 3,
+            "m": 1
+          }
+        },
+        {
+          "link": "https://kinou.slateapp.com/work/prosper-extrait-2",
+          "title": "Prosper - Extrait 2",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/7f65a5c5-3c34-474d-9ff9-fc7bc95bf913-1280x720.2500.mp4",
+          "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/10002/f2d40e4c-670a-11f0-bfce-022353abf6f5.mp4",
+          "img": "https://images.slatecdn.net/lJXm_023B6sXRZTGhZPlAyKMsf4UqA0fLKB18jIQHfg/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy81/YWQwYzI2MC1kNzc4/LTQ0ODktOGI0NS01/ZWRmMDIwZjJmMTIv/MTc1Mjc2MDE0MDgw/NS5qcGc.webp"
+        },
+        {
+          "link": "https://kinou.slateapp.com/work/prosper-extrait-3",
+          "title": "Prosper - Extrait 3",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/961994cd-d628-458c-9cea-5cc3f27256b2-1280x720.2500.mp4",
+          "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/10003/9abc9ed2-6713-11f0-bfce-022353abf6f5.mp4",
+          "img": "https://images.slatecdn.net/4NneIkIbS0VWJIK8DOCs2JDHP3vgOZHr2CXixcRLkYE/w:1440/q:100/aHR0cHM6Ly9tZWRp/YS11cy13ZXN0c2xh/dGVhcHBjb20uczMu/dXMtd2VzdC0xLmFt/YXpvbmF3cy5jb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8x/MDAwMy02ODc4YjQ4/NGNmNTA2Ny41NDk2/ODc2Mi0wYmFiYTNi/NWE3MjhjOTIyNjk4/YjFiODcyMzY2MzVk/Yy5qcGc.webp"
+        },
+        {
+          "title": "Stills",
+          "stills": [
+            "https://d3toxii6rvamjf.cloudfront.net/depot/hbmp646qzc8k6edc6jmq/001.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/hbmp646qzc8k6edc6jmq/002.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/hbmp646qzc8k6edc6jmq/003.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/hbmp646qzc8k6edc6jmq/004.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/hbmp646qzc8k6edc6jmq/005.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/hbmp646qzc8k6edc6jmq/006.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/hbmp646qzc8k6edc6jmq/007.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/hbmp646qzc8k6edc6jmq/008.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/hbmp646qzc8k6edc6jmq/009.webp"
+          ],
+          "up": true
+        }
+      ]
     },
     "s10004": {
       "img": "https://raw.githubusercontent.com/Kinou-DoP/admin/main/data/bibli/img/b/mwwcfdok0suo.webp",
