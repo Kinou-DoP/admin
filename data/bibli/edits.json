@@ -4475,6 +4475,30 @@
         "vf": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1545836932-confo_garnier_ambre-solaire_dc_the_touch_190314.1280x720.2500.mp4"
       },
       "pend": {}
+    },
+    "s2733": {
+      "snip": {
+        "s": 45.12,
+        "d": 0.52,
+        "parts": [
+          {
+            "s": 45.12,
+            "d": 0.52
+          },
+          {
+            "s": 46.44,
+            "d": 0.96
+          },
+          {
+            "s": 48.76,
+            "d": 0.92
+          },
+          {
+            "s": 18.64,
+            "d": 2.24
+          }
+        ]
+      }
     }
   }
 }
