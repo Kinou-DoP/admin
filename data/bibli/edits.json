@@ -5645,7 +5645,11 @@
     },
     "imx4tp02u": {
       "title": "Les Tissus Blancs",
-      "dir": "Moly Kane"
+      "dir": "Moly Kane",
+      "prod": "Les Films Grand Huit",
+      "dops": [
+        "Romain Le Bonniec"
+      ]
     }
   }
 }
