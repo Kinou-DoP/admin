@@ -5082,6 +5082,14 @@
         "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mx4ri3t8mtle18/montage-1560-840_3560-1040_8480-840_9480-960_10440-680_11120-640.mp4",
         "vf": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/de265064-06f4-4b91-a777-2cdf87f19993-0x1080.5000.mp4"
       }
+    },
+    "s11188": {
+      "crop": {
+        "z": 1.37,
+        "x": 50,
+        "y": 50,
+        "t": false
+      }
     }
   }
 }
