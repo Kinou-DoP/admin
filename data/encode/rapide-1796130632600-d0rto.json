@@ -1,0 +1,27 @@
+{
+  "jobs": [
+    {
+      "id": "mx4psxw778to5z",
+      "kind": "snip",
+      "src": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1545424259-loreal_skin_perfection_jpp.1280x720.2500.mp4",
+      "s": 6.36,
+      "d": 2.72,
+      "parts": [
+        {
+          "s": 6.36,
+          "d": 2.72
+        },
+        {
+          "s": 27.52,
+          "d": 2.12
+        },
+        {
+          "s": 1,
+          "d": 1.28
+        }
+      ]
+    }
+  ],
+  "at": "2026-12-01T13:10:32.600Z",
+  "by": "Gurvan"
+}
