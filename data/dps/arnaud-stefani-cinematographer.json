@@ -278,15 +278,6 @@
       "cat": "HAIR"
     },
     {
-      "title": "Big Eyes • Maybelline",
-      "sub": "Jean Pierre Philippot\nTempesta",
-      "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/11490/c7a1d399-d6d2-11f1-a349-0215583debcb.mp4",
-      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/dbecc02b-d4c7-40e9-a5f7-083d7fc73d78-0x1080.5000.mp4",
-      "img": "https://images.slatecdn.net/9iGXfMpF5R8TgqH1SNbVai5j7Y3slFz9lcHwJ3ff9P4/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy83/ZDBjNzJkYy0yYmE0/LTRmYWEtYTI5YS00/Mzk2MTg4YTRmYTUv/MTc5MzYzMzU4Njc3/Ny5qcGc.webp",
-      "slate": 11490,
-      "cat": "SKINCARE / MAKEUP"
-    },
-    {
       "title": "Garnier • Ambre Solaire",
       "sub": "The Masons\nBirdhouse NYC",
       "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/11359/400a572d-cc6a-11f1-a349-0215583debcb.mp4",
@@ -486,6 +477,15 @@
       "cat": "SKINCARE / MAKEUP",
       "featured": true,
       "featuredOrder": 5
+    },
+    {
+      "title": "Big Eyes • Maybelline",
+      "sub": "Jean Pierre Philippot\nTempesta",
+      "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/11490/c7a1d399-d6d2-11f1-a349-0215583debcb.mp4",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/dbecc02b-d4c7-40e9-a5f7-083d7fc73d78-0x1080.5000.mp4",
+      "img": "https://images.slatecdn.net/9iGXfMpF5R8TgqH1SNbVai5j7Y3slFz9lcHwJ3ff9P4/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy83/ZDBjNzJkYy0yYmE0/LTRmYWEtYTI5YS00/Mzk2MTg4YTRmYTUv/MTc5MzYzMzU4Njc3/Ny5qcGc.webp",
+      "slate": 11490,
+      "cat": "SKINCARE / MAKEUP"
     },
     {
       "title": "L'Oréal Color Riche",
