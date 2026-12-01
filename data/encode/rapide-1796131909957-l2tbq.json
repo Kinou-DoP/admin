@@ -1,0 +1,31 @@
+{
+  "jobs": [
+    {
+      "id": "mx4qkbidh4s9ek",
+      "kind": "snip",
+      "src": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1569836194-25s-lineaire-bubble-ava-voagence-190806.1280x720.2500.mp4",
+      "s": 10.2,
+      "d": 0.84,
+      "parts": [
+        {
+          "s": 10.2,
+          "d": 0.84
+        },
+        {
+          "s": 11.96,
+          "d": 0.6
+        },
+        {
+          "s": 13.36,
+          "d": 1.32
+        },
+        {
+          "s": 3.84,
+          "d": 2.52
+        }
+      ]
+    }
+  ],
+  "at": "2026-12-01T13:31:49.957Z",
+  "by": "Gurvan"
+}
