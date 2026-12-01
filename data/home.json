@@ -1,6 +1,5 @@
 {
   "duration": 7000,
-  "reel": "https://kinou.slateapp.com/showreel/view/6ad78dd81ace6",
   "overrides": {
     "9459": {
       "song": "Season 2 (Episodes 1 to 6​)",
@@ -108,91 +107,6 @@
   },
   "slides": [
     {
-      "slate": 11358,
-      "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/11358/f6b90e48-c9a0-11f1-a349-0215583debcb.mp4",
-      "img": "https://images.slatecdn.net/NZFb6IczqlU0rWGB7FZIIi3PFV3SlYmNHHe-JCQaeVE/rs:fill:1440:810:1/q:80/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy81/ZGM2NmFmZS00NTQ4/LTRhNTctOTU0NC1j/MjM2MDU4YzYzOTAv/Y2FwdHVyZS1kLWVj/cmFuLTIwMjYtMTAt/MTUtYS0xMi4yMC41/Ni5wbmc?v=1&format=webp",
-      "src": {
-        "film": "Sacrifice",
-        "song": "Trailer",
-        "legend": "Romain Gavras\nIconoclast USA",
-        "dps": [
-          {
-            "name": "Matias Boucard, AFC",
-            "slug": "matias-boucard-afc-cinematographer"
-          }
-        ]
-      },
-      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/d31c837f-7b95-4402-aae9-5b9f70d01409-0x1080.5000.mp4",
-      "film": "Sacrifice",
-      "song": "Netflix",
-      "legend": "Romain Gavras\nIconoclast USA",
-      "dps": [
-        {
-          "name": "Matias Boucard, AFC",
-          "slug": "matias-boucard-afc-cinematographer"
-        }
-      ],
-      "zoom": 1.35,
-      "phoneX": 50.8,
-      "start": 15.8
-    },
-    {
-      "slate": 11186,
-      "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/11186/3ee8478f-a073-11f1-a349-0215583debcb.mp4",
-      "img": "https://images.slatecdn.net/tI8z-QVLyLp_xcqfcy6nt91whQLSflBUM9ubzCzbxnQ/rs:fill:1440:810:1/q:80/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy9i/YzY1NTA3Ny04MjQ5/LTRlOWYtOWEzNC1l/NjMzY2VjNjQyODIv/Y2FwdHVyZS1kLWVj/cmFuLTIwMjYtMDYt/MTYtYS0xNi41Ni40/MC5wbmc?v=1&format=webp",
-      "src": {
-        "film": "Notre Salut",
-        "song": "Bande Annonce • Prix du scénario, Cannes Film Festival 2026",
-        "legend": "Emmanuel Marre\nKidam, Michigan Films",
-        "dps": [
-          {
-            "name": "Olivier Boonjing, SBC",
-            "slug": "olivier-boonjing-sbc-cinematographer"
-          }
-        ]
-      },
-      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/b781d048-89d7-4de4-ac84-03f33207123d-0x1080.5000.mp4",
-      "film": "Notre Salut",
-      "song": "",
-      "legend": "Emmanuel Marre\nKidam, Michigan Films",
-      "dps": [
-        {
-          "name": "Olivier Boonjing, SBC",
-          "slug": "olivier-boonjing"
-        }
-      ],
-      "start": 98.5,
-      "phoneX": 50.8
-    },
-    {
-      "slate": 11226,
-      "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/11226/3012e170-ac49-11f1-a349-0215583debcb.mp4",
-      "img": "https://images.slatecdn.net/zaDKmrlsAObv5lwtJjeJl_s4p54Rg4KHSyAGgVdQ9bQ/rs:fill:1440:810:1/q:80/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy82/NjE3MTljZC1mZDRj/LTRjNzAtYTE3NC0w/YTA0YjRkMjkxNDYv/aHZ0LXN0aWxsczAw/MDkwMDAwLnBuZw?v=1&format=webp",
-      "src": {
-        "film": "High Value Target",
-        "song": "Trailer",
-        "legend": "Leslie Greif\nBig Dreams Entertainment",
-        "dps": [
-          {
-            "name": "Xavier Dolléans, AFC",
-            "slug": "xavier-dolleans-afc"
-          }
-        ]
-      },
-      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/56165467-6a94-4077-99f9-7156089f2f1f-0x1080.5000.mp4",
-      "film": "High Value Target",
-      "song": "HBO max",
-      "legend": "Leslie Greif\nBig Dreams Entertainment",
-      "dps": [
-        {
-          "name": "Xavier Dolléans, AFC",
-          "slug": "xavier-dolleans-afc"
-        }
-      ],
-      "zoom": 1.35,
-      "start": 66.9
-    },
-    {
       "slate": 11199,
       "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/11199/56cbd98b-a77d-11f1-a349-0215583debcb.mp4",
       "img": "https://images.slatecdn.net/YrDJLUBrPaHjUYALsIZ9VoW4M6etvQoZ9oSlBJuwIJE/rs:fill:1440:810:1/q:80/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8w/ZGFiM2M5MC1hNTNi/LTQ1ZWQtOTA1ZS0y/NjBjNzllNjM0NzUv/Y2FwdHVyZS1kLWVj/cmFuLTIwMjYtMDkt/MDMtYS0xMS40MS4w/NC5wbmc?v=1&format=webp",
@@ -271,6 +185,32 @@
       }
     },
     {
+      "slate": 11559,
+      "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/11559/8c04dcc8-e362-11f1-952e-02ffedfede17.mp4",
+      "img": "https://images.slatecdn.net/bzUgE8cseToGQvl3L4F6FqnW1-XI6nU_eIroFYfL0d4/rs:fill:1440:810:1/q:80/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8y/MDE4MGFmMy0zNGQx/LTQ4NGQtOWMxZC01/NjQxODYxMzA4MDQv/MTc5NTAxNDY1OTEy/My5qcGc?v=1&format=webp",
+      "src": {
+        "film": "SDM - IN INFINITUM - Teaser",
+        "song": "",
+        "legend": "",
+        "dps": [
+          {
+            "name": "Julien Lascar",
+            "slug": "julien-lascar-cinematographer"
+          }
+        ]
+      },
+      "film": "SDM - IN INFINITUM - Teaser",
+      "song": "",
+      "legend": "",
+      "dps": [
+        {
+          "name": "Julien Lascar",
+          "slug": "julien-lascar-cinematographer"
+        }
+      ],
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/712574c0-e041-4302-bde0-42bca63c03b9-0x1080.5000.mp4"
+    },
+    {
       "slate": 10717,
       "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/10717/1b3a2be9-c707-11f1-a349-0215583debcb.mp4",
       "img": "https://images.slatecdn.net/9UEDgR9KAzeYvSlWAREPvLRQtW18_Ivcz0pNDdZDSAY/rs:fill:1440:810:1/q:80/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy9l/ZDcwYTJkMi05ZWJh/LTQwZGQtYmVhMC1i/MmZhZWM5NDNlMWMv/c3RpbGxzLXN0b3Jt/LWpwZWctMDAwOTAw/MDMuanBn?v=1&format=webp",
@@ -307,6 +247,86 @@
       "start": 375.9
     },
     {
+      "slate": 10415,
+      "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/10415/5c0bb0f3-e825-11f1-952e-02ffedfede17.mp4",
+      "img": "https://images.slatecdn.net/PRkavVT8HcBHr6D-jDjGT1z2Oc3t9m9B6vQOkXLiiRI/rs:fill:1440:810:1/q:80/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy85/MWRhY2MyNC1mZGYx/LTRjN2EtYWU1ZS02/NTJjZGU4YjAzYTkv/Y2FwdHVyZS1kLWVj/cmFuLTIwMjYtMDIt/MTItYS0xMS41NC4x/OC5wbmc?v=1&format=webp",
+      "src": {
+        "film": "Paradise",
+        "song": "",
+        "legend": "",
+        "dps": [
+          {
+            "name": "Olivier Gossot",
+            "slug": "olivier-gossot"
+          }
+        ]
+      },
+      "film": "Paradise",
+      "song": "",
+      "legend": "",
+      "dps": [
+        {
+          "name": "Olivier Gossot",
+          "slug": "olivier-gossot"
+        }
+      ],
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/ff7dfcdf-c815-46f5-bcda-11954efdc057-1280x720.2500.mp4"
+    },
+    {
+      "slate": 11226,
+      "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/11226/3012e170-ac49-11f1-a349-0215583debcb.mp4",
+      "img": "https://images.slatecdn.net/zaDKmrlsAObv5lwtJjeJl_s4p54Rg4KHSyAGgVdQ9bQ/rs:fill:1440:810:1/q:80/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy82/NjE3MTljZC1mZDRj/LTRjNzAtYTE3NC0w/YTA0YjRkMjkxNDYv/aHZ0LXN0aWxsczAw/MDkwMDAwLnBuZw?v=1&format=webp",
+      "src": {
+        "film": "High Value Target",
+        "song": "Trailer",
+        "legend": "Leslie Greif\nBig Dreams Entertainment",
+        "dps": [
+          {
+            "name": "Xavier Dolléans, AFC",
+            "slug": "xavier-dolleans-afc"
+          }
+        ]
+      },
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/56165467-6a94-4077-99f9-7156089f2f1f-0x1080.5000.mp4",
+      "film": "High Value Target",
+      "song": "HBO max",
+      "legend": "Leslie Greif\nBig Dreams Entertainment",
+      "dps": [
+        {
+          "name": "Xavier Dolléans, AFC",
+          "slug": "xavier-dolleans-afc"
+        }
+      ],
+      "zoom": 1.35,
+      "start": 66.9
+    },
+    {
+      "slate": 11187,
+      "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/11187/7c87f602-a163-11f1-a349-0215583debcb.mp4",
+      "img": "https://images.slatecdn.net/p3BqRNHf1V8QcbPJvNZAMokhnCFGZfoaey1W6jIS6es/rs:fill:1440:810:1/q:80/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy9i/ZWJkZTU5OS05MGFj/LTQ3OWMtYWJhMS02/MjQ3MWU5NzdmY2Qv/c3RpbGxzLWdob3N0/c29sZGllci0wMDA4/NjQzMy5wbmc?v=1&format=webp",
+      "src": {
+        "film": "Ghost Soldier",
+        "song": "",
+        "legend": "",
+        "dps": [
+          {
+            "name": "Agustín Claramunt, SCU",
+            "slug": "agustin-claramunt-scu-cinematographer"
+          }
+        ]
+      },
+      "film": "Ghost Soldier",
+      "song": "",
+      "legend": "",
+      "dps": [
+        {
+          "name": "Agustín Claramunt, SCU",
+          "slug": "agustin-claramunt-scu-cinematographer"
+        }
+      ],
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/956897d8-9021-4bf8-aca9-d75658870944-0x1080.5000.mp4"
+    },
+    {
       "slate": 10664,
       "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/10664/f66c3aaa-3715-11f1-a349-0215583debcb.mp4",
       "img": "https://images.slatecdn.net/q1SwaC0Qhov1YOVoOGhdPDAum_-JnSSi4p2ZvV4UxWE/rs:fill:1440:810:1/q:80/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy80/YzE3MWVlZC1hZDVm/LTRlNjctYWZkNi02/YmQwMzVjYzU1NTMv/MTc3Njc4MzM2ODM1/Mi5qcGc?v=1&format=webp",
@@ -334,119 +354,58 @@
       "start": 27.2
     },
     {
-      "slate": 10665,
-      "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/10665/5990fb90-3724-11f1-a349-0215583debcb.mp4",
-      "img": "https://images.slatecdn.net/k0NKWKHJn58pKTTnhVp_67AFRZil3gxRMIRPP1M3ysA/rs:fill:1440:810:1/q:80/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8y/MWI2MzA0OC1mODgz/LTQzZjktODgwYS1l/YzVmNzUzZDRmYzkv/Y2FwdHVyZS1kLWVj/cmFuLTIwMjYtMDQt/MjEtYS0xNy4zNi4w/My5wbmc?v=1&format=webp",
+      "slate": 11186,
+      "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/11186/3ee8478f-a073-11f1-a349-0215583debcb.mp4",
+      "img": "https://images.slatecdn.net/tI8z-QVLyLp_xcqfcy6nt91whQLSflBUM9ubzCzbxnQ/rs:fill:1440:810:1/q:80/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy9i/YzY1NTA3Ny04MjQ5/LTRlOWYtOWEzNC1l/NjMzY2VjNjQyODIv/Y2FwdHVyZS1kLWVj/cmFuLTIwMjYtMDYt/MTYtYS0xNi41Ni40/MC5wbmc?v=1&format=webp",
       "src": {
-        "film": "Anyma X Lisa",
-        "song": "Bad Angel",
-        "legend": "Gianluigi Carella\nIncendie Films, SixTwentySix",
+        "film": "Notre Salut",
+        "song": "Bande Annonce • Prix du scénario, Cannes Film Festival 2026",
+        "legend": "Emmanuel Marre\nKidam, Michigan Films",
         "dps": [
           {
-            "name": "Daniel Lindholm, FSC",
-            "slug": "daniel-lindholm-fsc-cinematographer"
+            "name": "Olivier Boonjing, SBC",
+            "slug": "olivier-boonjing-sbc-cinematographer"
           }
         ]
       },
-      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/b522da81-7746-4759-ab01-ee76fef627d9-0x1080.5000.mp4",
-      "film": "Anyma X Lisa • Bad Angel",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/b781d048-89d7-4de4-ac84-03f33207123d-0x1080.5000.mp4",
+      "film": "Notre Salut",
       "song": "",
-      "legend": "Gianluigi Carella\nIncendie Films, SixTwentySix",
+      "legend": "Emmanuel Marre\nKidam, Michigan Films",
       "dps": [
         {
-          "name": "Daniel Lindholm, FSC",
-          "slug": "daniel-lindholm"
+          "name": "Olivier Boonjing, SBC",
+          "slug": "olivier-boonjing"
         }
       ],
-      "zoom": 1.37,
-      "phoneX": 53.5,
-      "start": 31.9
+      "start": 98.5,
+      "phoneX": 50.8
     },
     {
-      "slate": 10586,
-      "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/10586/d61a1f9c-cd6b-11f1-a349-0215583debcb.mp4",
-      "img": "https://images.slatecdn.net/EOZagn8hDerfJXsHmARtgegsq2uB1OG6RAIVnBIA3Nk/rs:fill:1440:810:1/q:80/aHR0cHM6Ly9tZWRp/YS11cy13ZXN0c2xh/dGVhcHBjb20uczMu/dXMtd2VzdC0xLmFt/YXpvbmF3cy5jb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8x/MDU4Ni02OWI5NTU4/MGFiNjBhMi45OTQ3/ODIzMi1iNzBjOWRk/OGEyYTBkZWUyMDE5/ODg5YTgwYmEzMDdj/Zi5qcGc?v=1&format=webp",
+      "slate": 10862,
+      "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/10862/a01961fe-5447-11f1-a349-0215583debcb.mp4",
+      "img": "https://images.slatecdn.net/Q2RYG1nNhwu25sT9DJwdlxGWv4awpw-V4pytKesvNGo/rs:fill:1920:1080:1/q:80/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8z/NTkwZDZmZi05NmIz/LTQwODUtYWY1ZC0x/MWE1YzhiYWU0Zjkv/MTc3OTI4MDEzMDU5/MS5qcGc?v=1&format=webp",
       "src": {
-        "film": "Juste Une Illusion",
-        "song": "bande-annonce",
-        "legend": "Eric Toledano, Olivier Nakache\nQuad",
-        "dps": [
-          {
-            "name": "Augustin Barbaroux",
-            "slug": "augustin-barbaroux-cinematographer"
-          }
-        ]
-      },
-      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/d8c2e756-993f-43c1-a8d3-79028abd631b-0x1080.5000.mp4",
-      "film": "Juste Une Illusion",
-      "song": "",
-      "legend": "Eric Toledano, Olivier Nakache\nQuad",
-      "dps": [
-        {
-          "name": "Augustin Barbaroux",
-          "slug": "augustin-barbaroux-cinematographer"
-        }
-      ],
-      "zoom": 1.08,
-      "phoneX": 40,
-      "start": 78.9
-    },
-    {
-      "slate": 10552,
-      "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/10552/8c98b33a-12fc-11f1-9ce3-0215583debcb.mp4",
-      "img": "https://images.slatecdn.net/tzxTpezfqCZEyLyvGzdhL4TJQ7mvID43Z14XBVYpikg/rs:fill:1440:810:1/q:80/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy80/ZDc0NTJiZC0xYzM5/LTRiMzEtYWFmYi1l/OWIxMzE5MTAyOTEv/MTc3MjEwMTEwOTYx/OC5qcGc?v=1&format=webp",
-      "src": {
-        "film": "Outsiders Club",
+        "film": "YSL - Myself",
         "song": "",
-        "legend": "Jules Danod-Danesi",
+        "legend": "",
         "dps": [
           {
-            "name": "Julien Teissier",
-            "slug": "julien-teissier-cinematographer"
+            "name": "Matias Boucard, AFC",
+            "slug": "matias-boucard-afc-cinematographer"
           }
         ]
       },
-      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/0056c6b0-a0a7-4f20-b9c9-3b735fa47654-0x1080.5000.mp4",
-      "film": "Outsiders Club",
+      "film": "YSL - Myself",
       "song": "",
-      "legend": "Jules Dalod-Danesi",
+      "legend": "",
       "dps": [
         {
-          "name": "Julien Teissier",
-          "slug": "julien-teissier-cinematographer"
+          "name": "Matias Boucard, AFC",
+          "slug": "matias-boucard-afc-cinematographer"
         }
       ],
-      "phoneX": 59.1,
-      "start": 65.3
-    },
-    {
-      "slate": 9459,
-      "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/9459/39f3c5ed-f35e-11ef-bfce-022353abf6f5.mp4",
-      "img": "https://images.slatecdn.net/F9Szs-xKjqF50uzGClOeDKAG5p5IMXs9HAIZghicYoU/rs:fill:1440:810:1/q:80/aHR0cHM6Ly9tZWRp/YS11cy13ZXN0c2xh/dGVhcHBjb20uczMu/dXMtd2VzdC0xLmFt/YXpvbmF3cy5jb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy85/NDU5LTY3YmNiMGVj/OTNhYmY4LjIyNDM2/MDI2LTFiOTgyNmU5/Y2Q4OGUxZDg0ODRl/MjgyOWQyNDc2Yzk0/LmpwZw?v=1&format=webp",
-      "src": {
-        "film": "Star Wars",
-        "song": "Andor Season 2 - Trailer (Episodes 1 to 6​)",
-        "legend": "Ariel Kleiman",
-        "dps": [
-          {
-            "name": "Christophe Nuyens, SBC",
-            "slug": "christophe-nuyens-sbc-cinematographer"
-          }
-        ]
-      },
-      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/e2ef0b81-0efa-4e96-bff7-d3a82c61f6a8-1280x720.2500.mp4",
-      "film": "Star Wars • Andor",
-      "song": "Season 2 (Episodes 1 to 6​)",
-      "legend": "Ariel Kleiman",
-      "dps": [
-        {
-          "name": "Christophe Nuyens, SBC",
-          "slug": "christophe-nuyens-sbc-cinematographer"
-        }
-      ],
-      "zoom": 1.35,
-      "zoomPos": "39.4% 48.3%",
-      "start": 8.6
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/7cc75f57-8767-4859-a3f7-46b03525b198-0x1080.5000.mp4"
     }
   ]
 }
