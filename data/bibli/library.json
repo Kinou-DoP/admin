@@ -451,14 +451,26 @@
       "dops": [],
       "cats": [],
       "src": "upload",
-      "enc": {
-        "path": "data/encode/film-1796118573531-0x7an.json",
-        "id": "mx4imh23ayr7me"
-      },
       "size": 45186261,
       "at": "2026-12-01T09:49:33.530Z",
       "by": "Gurvan",
-      "mkey": "depot/cd87j8vxbc9we788xpna/200310_01_Edit_Guhl_DC_30_DC.mp4"
+      "mkey": "depot/cd87j8vxbc9we788xpna/200310_01_Edit_Guhl_DC_30_DC.mp4",
+      "full": "https://d3toxii6rvamjf.cloudfront.net/nous/mx4imh23ayr7me/web.mp4",
+      "video": "https://d3toxii6rvamjf.cloudfront.net/nous/mx4imh23ayr7me/extrait-19947.mp4",
+      "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mx4imh23ayr7me/vignette-800.webp",
+      "img1600": "https://d3toxii6rvamjf.cloudfront.net/nous/mx4imh23ayr7me/vignette-1600.webp",
+      "thumbT": 20.947,
+      "snip": {
+        "s": 19.947,
+        "d": 5,
+        "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mx4imh23ayr7me/extrait-19947.mp4",
+        "vf": "https://d3toxii6rvamjf.cloudfront.net/nous/mx4imh23ayr7me/web.mp4"
+      },
+      "dur": 29.92,
+      "w": 1920,
+      "h": 1080,
+      "ws": 20407515,
+      "os": 45186261
     }
   ]
 }
