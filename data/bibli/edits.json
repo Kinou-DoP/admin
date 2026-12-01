@@ -6428,6 +6428,22 @@
           "from": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/bb13e29d-3b42-457f-837b-e14e65c29d79-1280x720.2500.mp4"
         }
       }
+    },
+    "s10600": {
+      "snip": {
+        "s": 10.72,
+        "d": 1.08,
+        "parts": [
+          {
+            "s": 10.72,
+            "d": 1.08
+          },
+          {
+            "s": 14.8,
+            "d": 4.24
+          }
+        ]
+      }
     }
   }
 }
