@@ -2,7 +2,16 @@
   "slug": "david-nissen-afc",
   "name": "David Nissen, AFC",
   "hue": 0,
-  "overrides": {},
+  "overrides": {
+    "11328": {
+      "info": {
+        "awards": "Official selection • Première belge, Love International Film Festival de Mons 2026",
+        "awardsFrom": {
+          "10d287057517": "Official selection • Première belge, Love International Film Festival de Mons 2026"
+        }
+      }
+    }
+  },
   "about": {
     "bioEn": [
       "After studying photography, music and drawing at a Fine Arts school, David Nissen changed direction and turned to cinema, where he works as a director of photography on feature films and advertising projects, without ever losing his passion for photography.",
