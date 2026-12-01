@@ -6316,6 +6316,22 @@
           "from": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/dc6ca059-acfd-45d4-9e59-aa89f5cdf870-1280x720.2500.mp4"
         }
       }
+    },
+    "s9345": {
+      "snip": {
+        "s": 18.12,
+        "d": 0.72,
+        "parts": [
+          {
+            "s": 18.12,
+            "d": 0.72
+          },
+          {
+            "s": 20.16,
+            "d": 4.04
+          }
+        ]
+      }
     }
   }
 }
