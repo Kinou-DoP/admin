@@ -1,0 +1,31 @@
+{
+  "jobs": [
+    {
+      "id": "mx4pevpc82it33",
+      "kind": "snip",
+      "src": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1545448241-mood-biotherm-ok.1280x720.2500.mp4",
+      "s": 10.52,
+      "d": 0.96,
+      "parts": [
+        {
+          "s": 10.52,
+          "d": 0.96
+        },
+        {
+          "s": 9.56,
+          "d": 0.96
+        },
+        {
+          "s": 24.88,
+          "d": 0.84
+        },
+        {
+          "s": 32.04,
+          "d": 2.68
+        }
+      ]
+    }
+  ],
+  "at": "2026-12-01T12:59:36.577Z",
+  "by": "Gurvan"
+}
