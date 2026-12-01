@@ -3850,6 +3850,24 @@
         "img": [
           "https://images.slatecdn.net/SmRqVB6DE_2rgI1Z6M28t_oUkWb28WppS5iNV9-S0lc/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy83/YjBmNTBmMi05ODky/LTQ5YWMtOTVhMi0y/MDUyNzAxNjlmM2Yv/Y2FwdHVyZS1kLWVj/cmFuLTIwMjMtMTAt/MjctYS0xNS4wNS4w/NS5wbmc.webp"
         ]
+      },
+      "snip": {
+        "s": 1.76,
+        "d": 0.76,
+        "parts": [
+          {
+            "s": 1.76,
+            "d": 0.76
+          },
+          {
+            "s": 5.8,
+            "d": 0.92
+          },
+          {
+            "s": 14.4,
+            "d": 1.6
+          }
+        ]
       }
     },
     "s3984": {
