@@ -4951,6 +4951,26 @@
         "vf": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1545431244-cocoon_16mm_marcetsophie_sofilms.1280x720.2500.mp4"
       },
       "pend": {}
+    },
+    "s1952": {
+      "snip": {
+        "s": 207.36,
+        "d": 1.36,
+        "parts": [
+          {
+            "s": 207.36,
+            "d": 1.36
+          },
+          {
+            "s": 222.28,
+            "d": 1.08
+          },
+          {
+            "s": 213.8,
+            "d": 1.04
+          }
+        ]
+      }
     }
   }
 }
