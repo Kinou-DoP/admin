@@ -4516,10 +4516,6 @@
     },
     "emx4imh23ayr7me": {
       "title": "Guhl",
-      "dir": "Joe Roman",
-      "dops": [
-        "Arnaud Stefani"
-      ],
       "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mx4iqwtlja3cir/vignette-15277-800.webp",
       "snip": {
         "s": 12.6,
@@ -4546,6 +4542,13 @@
         "x": 50,
         "y": 50,
         "t": true
+      },
+      "pend": {
+        "thumb": {
+          "path": "data/encode/rapide-1796146356546-5cdyy.json",
+          "id": "mx4z5ykieunhuz",
+          "t": 13.272
+        }
       },
       "client": "Guhl",
       "cshow": false
