@@ -1016,8 +1016,7 @@
         "d": 2.36,
         "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mx4xnzxszinqo0/extrait-12600.mp4",
         "vf": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/42efdd78-9852-4039-9ca9-45ba923f0cec-1280x720.2500.mp4"
-      },
-      "pend": {}
+      }
     },
     "emwxgq59hr9ay73": {
       "title": "Camille Lellouche • Minuit",
@@ -6316,8 +6315,7 @@
         ],
         "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mx4w5brxrr5jvi/montage-7840-1040_17400-1080.mp4",
         "vf": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/aa585a83-610e-4b3b-b631-a66c98130d1c-1280x720.2500.mp4"
-      },
-      "pend": {}
+      }
     },
     "s8102": {
       "snip": {
@@ -6325,8 +6323,7 @@
         "d": 5.76,
         "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mx4wtjr58hyobb/extrait-4000.mp4",
         "vf": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/413ae0cc-6a74-47fa-bcd6-489de3dc5da0-1280x720.2500.mp4"
-      },
-      "pend": {}
+      }
     },
     "s7210": {
       "snip": {
@@ -6344,8 +6341,7 @@
         ],
         "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mx4ww17lhmratd/montage-13320-600_15720-6160.mp4",
         "vf": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/b6c29281-59f5-4b16-bf5d-5aebf7912bec-1280x720.2500.mp4"
-      },
-      "pend": {}
+      }
     },
     "s7874": {
       "snip": {
@@ -6353,8 +6349,7 @@
         "d": 5.233,
         "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mx4wwpqtveick0/extrait-7433.mp4",
         "vf": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/bb1f3a0d-ed3d-4d7e-a990-f26c47e14e52-1280x720.2500.mp4"
-      },
-      "pend": {}
+      }
     },
     "s9349": {
       "snip": {
@@ -6362,8 +6357,7 @@
         "d": 9.76,
         "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mx4wxow36ejvum/extrait-3280.mp4",
         "vf": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/15730003-8489-4ead-9cdd-02eb69e3b360-1280x720.2500.mp4"
-      },
-      "pend": {}
+      }
     },
     "s7174": {
       "snip": {
@@ -6371,8 +6365,7 @@
         "d": 7.6,
         "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mx4x0jfbiun3oq/extrait-10680.mp4",
         "vf": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/dc6ca059-acfd-45d4-9e59-aa89f5cdf870-1280x720.2500.mp4"
-      },
-      "pend": {}
+      }
     },
     "s9345": {
       "snip": {
@@ -6390,8 +6383,7 @@
         ],
         "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mx4x1sddsz6cqe/montage-18120-720_20160-4040.mp4",
         "vf": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/2c217af7-d3dd-4b04-8b2f-e7a9eda173fe-1280x720.2500.mp4"
-      },
-      "pend": {}
+      }
     },
     "s7233": {
       "snip": {
@@ -6399,8 +6391,7 @@
         "d": 7.76,
         "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mx4x2md07fcwlb/extrait-7160.mp4",
         "vf": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/d2354855-7215-4cd6-a22e-fbd53f3db960-1280x720.2500.mp4"
-      },
-      "pend": {}
+      }
     },
     "s7249": {
       "snip": {
@@ -6422,8 +6413,7 @@
         ],
         "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mx4x3sb7dka91o/montage-6000-1200_2240-680_9600-1080.mp4",
         "vf": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/620be817-715b-4b51-8c94-d84d6791d96c-1280x720.2500.mp4"
-      },
-      "pend": {}
+      }
     },
     "s7195": {
       "snip": {
@@ -6462,17 +6452,9 @@
     "s9384": {
       "snip": {
         "s": 21.08,
-        "d": 4.08
-      },
-      "pend": {
-        "snip": {
-          "path": "data/encode/rapide-1796143122032-1gp7z.json",
-          "id": "mx4x8mswa9d7ww",
-          "s": 21.08,
-          "d": 4.08,
-          "pj": "null",
-          "from": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/bb13e29d-3b42-457f-837b-e14e65c29d79-1280x720.2500.mp4"
-        }
+        "d": 4.08,
+        "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mx4x8mswa9d7ww/extrait-21080.mp4",
+        "vf": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/bb13e29d-3b42-457f-837b-e14e65c29d79-1280x720.2500.mp4"
       }
     },
     "s10600": {
@@ -6491,8 +6473,7 @@
         ],
         "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mx4xps2k6iv910/montage-10720-1080_14800-4240.mp4",
         "vf": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/3cc64a26-3c74-4627-9e74-0773435d9fb6-0x1080.5000.mp4"
-      },
-      "pend": {}
+      }
     },
     "s10613": {
       "crop": {
@@ -6532,8 +6513,7 @@
         "d": 4.28,
         "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mx4xun6riseatu/extrait-720.mp4",
         "vf": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/3efb0768-3b09-4c99-b3af-a9954fd3ed98-0x1080.5000.mp4"
-      },
-      "pend": {}
+      }
     }
   }
 }
