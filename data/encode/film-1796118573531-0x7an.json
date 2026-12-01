@@ -3,9 +3,14 @@
     {
       "id": "mx4imh23ayr7me",
       "kind": "film",
-      "key": "depot/cd87j8vxbc9we788xpna/200310_01_Edit_Guhl_DC_30_DC.mp4"
+      "key": "depot/cd87j8vxbc9we788xpna/200310_01_Edit_Guhl_DC_30_DC.mp4",
+      "progress": {
+        "step": "lecture",
+        "pct": 0
+      }
     }
   ],
   "at": "2026-12-01T09:49:39.797Z",
-  "by": "Gurvan"
+  "by": "Gurvan",
+  "startedAt": "2026-12-01T09:50:17.651Z"
 }
