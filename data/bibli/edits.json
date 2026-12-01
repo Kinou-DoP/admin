@@ -4837,6 +4837,7 @@
       "vbase": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1545408347-dircut-colorriche-extra-88s.1280x720.2500.mp4"
     },
     "s1363": {
+      "full": "https://d3toxii6rvamjf.cloudfront.net/nous/mx4kueglb17cc5/web.mp4",
       "snip": {
         "s": 16.68,
         "d": 0.88,
@@ -4863,7 +4864,7 @@
           }
         ],
         "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mx4q48qrak6w5y/montage-16680-880_14440-560_20200-640_18240-500_24200-3240.mp4",
-        "vf": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1545404879-130518-dream-dc_dream-dircut-h264.1280x720.2500.mp4"
+        "vf": "https://d3toxii6rvamjf.cloudfront.net/nous/mx4kueglb17cc5/web.mp4"
       },
       "versions": [
         {
@@ -4884,7 +4885,9 @@
           "w": 1920,
           "h": 1080
         }
-      ]
+      ],
+      "vsel": "vmx4kueglb17cc5",
+      "vbase": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1545404879-130518-dream-dc_dream-dircut-h264.1280x720.2500.mp4"
     },
     "s2431": {
       "snip": {
