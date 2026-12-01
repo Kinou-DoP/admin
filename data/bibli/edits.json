@@ -4272,6 +4272,7 @@
       "pend": {}
     },
     "s2726": {
+      "img": "https://d3toxii6rvamjf.cloudfront.net/depot/ky8rxfy2twphbq4q9pt7/vignette.webp",
       "snip": {
         "s": 19,
         "d": 0.96,
@@ -4299,6 +4300,12 @@
         ],
         "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mx4lzesnprpzbs/montage-19000-960_0-760_3040-1000_21440-560_24200-1320.mp4",
         "vf": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1545836424-49842103_web.1280x720.2500.mp4"
+      },
+      "thumbT": 25.065,
+      "hist": {
+        "img": [
+          "https://images.slatecdn.net/4N10xDbmWT1xkizRnfunonC0K2ba3Ow43yr5oT6N1zY/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8x/NTQ1ODM2Mzg2LzQ5/ODQyMTAzX2xhcmdl/LmpwZw.webp"
+        ]
       }
     }
   }
