@@ -156,9 +156,9 @@
   "categories": [
     "FEATURED",
     "FEATURE FILM",
-    "SERIE",
     "DOCUMENTARY",
     "SHORT FILM",
+    "SERIE",
     "COMMERCIAL",
     "MUSIC VIDEO"
   ],
@@ -195,31 +195,6 @@
       "cat": "FEATURE FILM",
       "featured": true,
       "featuredOrder": 8
-    },
-    {
-      "title": "LT-21 - trailer",
-      "sub": "Mélisa Godet\nTrésor Films",
-      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/819bc8bd-f68d-4529-8ce3-f6dbcabf82c9-1280x720.2500.mp4",
-      "img": "https://images.slatecdn.net/umvbfdueIp7ySeF_6CRSVo2E96VrPoTgzCjE3JmohS8/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy9j/MDc1YjIyMS1hYzI4/LTQ5NzItYWUxNC03/NmRhMmU0MDA1ZTMv/bHQtMjEtb2NzLXVu/ZS1maWxsZS1wcm9k/Y3Rpb25zLXgtdHJl/c29yLWZpbG1zLTku/cG5n.webp",
-      "slate": 7855,
-      "cat": "SERIE"
-    },
-    {
-      "title": "Un Entretien - Saison 2 (Bande-anonce)",
-      "sub": "Julien Patry\nControl Films, Canal+",
-      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/0eba2928-fb11-4559-b47a-ff63ab40f365-1280x720.2500.mp4",
-      "img": "https://images.slatecdn.net/94LAptBBTPNbQcWXStHfgWHi8UYkmNEATr17I5073f0/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy82/ZGVjYjJiOC0xMDJj/LTQwMGYtODU0Zi0y/NzYyYmQ3YmE4NWYv/Y2FwdHVyZS1kLWVj/cmFuLTIwMjMtMDct/MjUtYS0xNy4zNC40/NC5wbmc.webp",
-      "slate": 7564,
-      "cat": "SERIE"
-    },
-    {
-      "title": "Loulou Episode 01",
-      "sub": "Anne-Claire Jaulin\nLa Onda",
-      "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/7557/24f56249-2afd-11ee-ade3-028f723623ff.mp4",
-      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/87179fca-df54-4dd7-a36a-717c59133a3e-1280x720.2500.mp4",
-      "img": "https://images.slatecdn.net/lIW-VpxIPz8-HocraH4FsdVpQTh4rOwXKVA94G2hmqI/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy9i/YmJmNzgwOC03MGI1/LTQzMWYtYjE4OC1j/MGFjNzY1MGMwMzMv/Y2FwdHVyZS1kLWVj/cmFuLTIwMjMtMDct/MjUtYS0xNy4wNy4x/OS5wbmc.webp",
-      "slate": 7557,
-      "cat": "SERIE"
     },
     {
       "title": "Jardin Noir - trailer",
@@ -383,6 +358,31 @@
       "img": "https://images.slatecdn.net/N-gwoJ50ojvdMftJCh49s1hwMQv9wSRX3p9ggVpT4n0/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy9j/MWYzNjlmNC1mNGU1/LTQ4ZjEtYTAwMS1k/ZWRkMjc4MmU5ZTAv/Y2FwdHVyZS1kLWVj/cmFuLTIwMjMtMDct/MjUtYS0xMi40OS4x/NC5wbmc.webp",
       "slate": 7517,
       "cat": "SHORT FILM"
+    },
+    {
+      "title": "LT-21 - trailer",
+      "sub": "Mélisa Godet\nTrésor Films",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/819bc8bd-f68d-4529-8ce3-f6dbcabf82c9-1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/umvbfdueIp7ySeF_6CRSVo2E96VrPoTgzCjE3JmohS8/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy9j/MDc1YjIyMS1hYzI4/LTQ5NzItYWUxNC03/NmRhMmU0MDA1ZTMv/bHQtMjEtb2NzLXVu/ZS1maWxsZS1wcm9k/Y3Rpb25zLXgtdHJl/c29yLWZpbG1zLTku/cG5n.webp",
+      "slate": 7855,
+      "cat": "SERIE"
+    },
+    {
+      "title": "Un Entretien - Saison 2 (Bande-anonce)",
+      "sub": "Julien Patry\nControl Films, Canal+",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/0eba2928-fb11-4559-b47a-ff63ab40f365-1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/94LAptBBTPNbQcWXStHfgWHi8UYkmNEATr17I5073f0/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy82/ZGVjYjJiOC0xMDJj/LTQwMGYtODU0Zi0y/NzYyYmQ3YmE4NWYv/Y2FwdHVyZS1kLWVj/cmFuLTIwMjMtMDct/MjUtYS0xNy4zNC40/NC5wbmc.webp",
+      "slate": 7564,
+      "cat": "SERIE"
+    },
+    {
+      "title": "Loulou Episode 01",
+      "sub": "Anne-Claire Jaulin\nLa Onda",
+      "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/7557/24f56249-2afd-11ee-ade3-028f723623ff.mp4",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/87179fca-df54-4dd7-a36a-717c59133a3e-1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/lIW-VpxIPz8-HocraH4FsdVpQTh4rOwXKVA94G2hmqI/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy9i/YmJmNzgwOC03MGI1/LTQzMWYtYjE4OC1j/MGFjNzY1MGMwMzMv/Y2FwdHVyZS1kLWVj/cmFuLTIwMjMtMDct/MjUtYS0xNy4wNy4x/OS5wbmc.webp",
+      "slate": 7557,
+      "cat": "SERIE"
     },
     {
       "title": "Ashpool x 19m \" Figure libre\"",
