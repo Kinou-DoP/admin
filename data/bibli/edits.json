@@ -1045,9 +1045,9 @@
         "vf": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/8fc40745-317d-4cba-b0d4-75a506ca92ce-1280x720.2500.mp4"
       },
       "crop": {
-        "z": 1.13,
-        "x": 69.3,
-        "y": 100,
+        "z": 1.2,
+        "x": 63.3,
+        "y": 84.5,
         "t": true
       }
     },
