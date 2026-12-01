@@ -12,13 +12,18 @@
           "src": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1545404826-130518-lashliner-mood_lashliner-mood-jpp-h264.1280x720.2500.mp4"
         }
       ],
-      "progress": {
-        "step": "web",
-        "pct": 99
+      "answer": {
+        "full": "https://d3toxii6rvamjf.cloudfront.net/nous/mx4k0lbjqc9pdj/web.mp4",
+        "ws": 25879152,
+        "dur": 44.021,
+        "w": 1920,
+        "h": 1080,
+        "os": 0
       }
     }
   ],
   "at": "2026-12-01T10:28:31.855Z",
   "by": "Gurvan",
-  "startedAt": "2026-12-01T10:29:29.036Z"
+  "startedAt": "2026-12-01T10:29:29.036Z",
+  "doneAt": "2026-12-01T10:30:18.209Z"
 }
