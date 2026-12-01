@@ -11,9 +11,14 @@
           "d": 47.52,
           "src": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1545404879-130518-dream-dc_dream-dircut-h264.1280x720.2500.mp4"
         }
-      ]
+      ],
+      "progress": {
+        "step": "lecture",
+        "pct": 0
+      }
     }
   ],
   "at": "2026-12-01T10:51:42.645Z",
-  "by": "Gurvan"
+  "by": "Gurvan",
+  "startedAt": "2026-12-01T10:55:18.182Z"
 }
