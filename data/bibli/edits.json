@@ -4599,6 +4599,16 @@
             "d": 1.28
           }
         ]
+      },
+      "pend": {
+        "snip": {
+          "path": "data/encode/rapide-1796130632600-d0rto.json",
+          "id": "mx4psxw778to5z",
+          "s": 6.36,
+          "d": 2.72,
+          "pj": "[{\"s\":6.36,\"d\":2.72},{\"s\":27.52,\"d\":2.12},{\"s\":1,\"d\":1.28}]",
+          "from": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1545424259-loreal_skin_perfection_jpp.1280x720.2500.mp4"
+        }
       }
     }
   }
