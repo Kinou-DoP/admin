@@ -9,7 +9,13 @@
   var dirty = false;
   function touch() {
     if (!canWeb) { status("Lecture seule : tu peux tout regarder, mais pas modifier le site.", "warn"); return; }
-    dirty = true; status("Modifications non publiées : cliquez sur « Publier » pour les mettre en ligne.", "warn"); record(); }
+    dirty = true; status("Modifications non publiées : cliquez sur « Publier » pour les mettre en ligne.", "warn"); record(); draftSoon(); }
+  // Brouillon de sécurité de la fiche (Gus 01/12 : une publication restée bloquée aurait fait perdre les modifications) : la fiche en cours est gardée dans ce navigateur
+  // (localStorage) à chaque modification ; à la réouverture, si elle diffère de la version en ligne, on propose de la reprendre. Effacé dès que la publication réussit.
+  var draftT = 0;
+  function draftKey(slug) { return "kinou-fdraft:" + (slug || "?"); }
+  function draftSoon() { clearTimeout(draftT); draftT = setTimeout(function () { try { if (state && state.slug) localStorage.setItem(draftKey(origSlug || state.slug), JSON.stringify({ at: Date.now(), by: user && user.login || "", state: state })); } catch (e) {} }, 700); }
+  function draftDrop(slug) { clearTimeout(draftT); try { localStorage.removeItem(draftKey(slug)); } catch (e) {} }
 
   // ---------- Annuler / Rétablir ----------
   // Instantanés de la page ouverte (fiche, accueil ou contact), pris à chaque modification (saisie regroupée :
@@ -101,7 +107,13 @@
       var entry = slug && index.dps.filter(function (d) { return d.slug === slug; })[0];
       isNew = !r[1]; listed = !!entry; pending = {}; origSlug = listed || !isNew ? slug : null; // adresse actuelle
       state = r[1] || { slug: slug || "", name: entry ? entry.name : "", hue: 0, overrides: {}, about: {} };
-      state.overrides = state.overrides || {}; state.about = state.about || {}; dirty = false; histReset(); ovBase = sharedSnap(state.overrides); notesFor = null; // notes relues à chaque ouverture
+      state.overrides = state.overrides || {}; state.about = state.about || {};
+      if (slug && r[1]) { var dr = null; try { dr = JSON.parse(localStorage.getItem(draftKey(slug)) || "null"); } catch (e) {}
+        if (dr && dr.state && JSON.stringify(dr.state) !== JSON.stringify(state)) {
+          var when = new Date(dr.at).toLocaleString("fr-FR", { day: "numeric", month: "long", hour: "2-digit", minute: "2-digit" });
+          if (window.confirm("Des modifications de cette fiche, pas encore publiées, ont été retrouvées dans ce navigateur (" + when + (dr.by ? ", " + dr.by : "") + "). Les reprendre ?\n\nOK = les reprendre (puis « Publier »), Annuler = les oublier.")) { state = dr.state; state.overrides = state.overrides || {}; state.about = state.about || {}; setTimeout(function () { touch(); }, 0); } else draftDrop(slug);
+        } else if (dr) draftDrop(slug); }
+      dirty = false; histReset(); ovBase = sharedSnap(state.overrides); notesFor = null; // notes relues à chaque ouverture
       slate = state.clips ? { name: state.name, categories: state.categories || [], clips: state.clips } : null;
       if (slate) vcHeal(slate.clips);
       curCat = null;

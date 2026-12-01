@@ -187,8 +187,12 @@
     if (opts.method && opts.method !== "GET" && !opts.untracked) { var o2 = Object.assign({}, opts, { untracked: true }); return track(gh(path, o2), true); }
     var headers = { Authorization: "Bearer " + token, Accept: opts.raw ? "application/vnd.github.raw+json" : "application/vnd.github+json" };
     if (opts.body) headers["Content-Type"] = "application/json";
-    return fetch("https://api.github.com" + path, { method: opts.method || "GET", headers: headers, body: opts.body ? JSON.stringify(opts.body) : undefined, cache: "no-store" })
-      .then(function (r) {
+    // Délai maximum (Gus 01/11 : l'enregistrement tournait en boucle, une requête restée sans réponse bloquait toute la file des publications) : 75 s, puis l'erreur est
+    // renvoyée comme une erreur de réseau (la publication réessaie).
+    var ac = window.AbortController ? new AbortController() : null, to = ac ? setTimeout(function () { ac.abort(); }, 75000) : 0;
+    return fetch("https://api.github.com" + path, { method: opts.method || "GET", headers: headers, body: opts.body ? JSON.stringify(opts.body) : undefined, cache: "no-store", signal: ac ? ac.signal : undefined })
+      .catch(function (e) { clearTimeout(to); if (e && e.name === "AbortError") throw new Error("GitHub : délai dépassé (Failed to fetch : connexion trop lente)"); throw e; })
+      .then(function (r) { clearTimeout(to);
         if (r.status === 404 && opts.allow404) return null;
         if (!r.ok) return r.text().then(function (t) { throw new Error("GitHub " + r.status + " : " + t.slice(0, 160)); });
         return opts.raw ? r.text() : r.json();
@@ -206,7 +210,8 @@
   var commitQ = Promise.resolve();
   function commit(files, message, tries) {
     if (tries === undefined) {
-      var run = commitQ.then(function () { return imgWait(); }).then(function () { return commit(files, message, 0); });
+      // Jamais bloqué pour toujours (Gus 01/12) : un enregistrement qui ne se termine pas au bout de 5 min est abandonné avec un message, et la file continue.
+      var run = commitQ.then(function () { return Promise.race([imgWait().then(function () { return commit(files, message, 0); }), new Promise(function (ok, ko) { setTimeout(function () { ko(new Error("Enregistrement trop long (connexion ou envoi d'image bloqué) : rien n'a été perdu à l'écran, réessaie dans un instant.")); }, 300000); })]); });
       commitQ = run.catch(function () {});
       return track(run, true);
     }

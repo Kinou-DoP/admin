@@ -310,7 +310,7 @@
         robotFrom(out, d); if (!dirty) render();
         status(waitRobot ? "Le robot a ajouté les films complets : le site est à jour." : "Le robot a relu Slate : le site est à jour.", "ok");
       });
-      index.dps = dps; pending = {}; isNew = false; listed = true; state = out; dirty = false; origSlug = out.slug; histReset(); ovBase = sharedSnap(out.overrides);
+      draftDrop(origSlug); draftDrop(out.slug); index.dps = dps; pending = {}; isNew = false; listed = true; state = out; dirty = false; origSlug = out.slug; histReset(); ovBase = sharedSnap(out.overrides);
       if (homeData && home) home = null; // l'accueil sera relu (liens mis à jour)
       flash = from ? "Publié à la nouvelle adresse kinou.fr/" + out.slug + "." : waitRobot ? "Publié. Le robot ajoute les films complets des vidéos (environ 1 minute)…" : "Publié. Le site sera à jour dans une minute environ.";
       if (wasNew || from) location.hash = "#/dp/" + out.slug; else render();
