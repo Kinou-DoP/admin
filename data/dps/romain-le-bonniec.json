@@ -26,7 +26,7 @@
   "categories": [
     "FEATURED",
     "FEATURE FILM",
-    "TV",
+    "TV SERIES",
     "DOCUMENTARY",
     "SHORT FILM"
   ],
@@ -132,7 +132,7 @@
       "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/361b9e3c-4b6d-4619-a079-b183cb2435ff-1280x720.2500.mp4",
       "img": "https://images.slatecdn.net/-XFOD_hXSixoagKMdp0Q8aPZyIEJXWgAaVue53090Vo/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8w/ZTc1N2Y2ZS0xY2Rj/LTQyODEtYjkxMy0w/ZjcxZWQ5ZTZkMDMv/Mi5qcGc.webp",
       "slate": 10096,
-      "cat": "TV",
+      "cat": "TV SERIES",
       "featured": true,
       "featuredOrder": 2
     },
