@@ -12,13 +12,18 @@
           "src": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1545408347-dircut-colorriche-extra-88s.1280x720.2500.mp4"
         }
       ],
-      "progress": {
-        "step": "web",
-        "pct": 99
+      "answer": {
+        "full": "https://d3toxii6rvamjf.cloudfront.net/nous/mx4ksvwgx1bvlf/web.mp4",
+        "ws": 45196649,
+        "dur": 89.157,
+        "w": 1920,
+        "h": 1080,
+        "os": 0
       }
     }
   ],
   "at": "2026-12-01T10:50:31.936Z",
   "by": "Gurvan",
-  "startedAt": "2026-12-01T10:51:03.388Z"
+  "startedAt": "2026-12-01T10:51:03.388Z",
+  "doneAt": "2026-12-01T10:52:46.752Z"
 }
