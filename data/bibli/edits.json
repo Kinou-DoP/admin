@@ -4470,18 +4470,11 @@
             "s": 40.24,
             "d": 3.48
           }
-        ]
+        ],
+        "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mx4mt80pz5hptq/montage-4880-1440_11320-1160_28000-1080_34200-920_25360-720_40240-3480.mp4",
+        "vf": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1545836932-confo_garnier_ambre-solaire_dc_the_touch_190314.1280x720.2500.mp4"
       },
-      "pend": {
-        "snip": {
-          "path": "data/encode/rapide-1796125606873-ohbrx.json",
-          "id": "mx4mt80pz5hptq",
-          "s": 4.88,
-          "d": 1.44,
-          "pj": "[{\"s\":4.88,\"d\":1.44},{\"s\":11.32,\"d\":1.16},{\"s\":28,\"d\":1.08},{\"s\":34.2,\"d\":0.92},{\"s\":25.36,\"d\":0.72},{\"s\":40.24,\"d\":3.48}]",
-          "from": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1545836932-confo_garnier_ambre-solaire_dc_the_touch_190314.1280x720.2500.mp4"
-        }
-      }
+      "pend": {}
     }
   }
 }
