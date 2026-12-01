@@ -3741,8 +3741,13 @@
       "dops": [
         "Arnaud Stefani"
       ],
-      "full": "https://d3toxii6rvamjf.cloudfront.net/nous/mx4imh23ayr7me/web.mp4",
-      "enc": null,
+      "pend": {
+        "thumb": {
+          "path": "data/encode/rapide-1796118780585-rsqrm.json",
+          "id": "mx4iqwtlja3cir",
+          "t": 15.277
+        }
+      },
       "client": "Guhl",
       "cshow": false
     }
