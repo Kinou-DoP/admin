@@ -6454,6 +6454,14 @@
           "from": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/3cc64a26-3c74-4627-9e74-0773435d9fb6-0x1080.5000.mp4"
         }
       }
+    },
+    "s10613": {
+      "crop": {
+        "z": 1.5,
+        "x": 50,
+        "y": 50,
+        "t": false
+      }
     }
   }
 }
