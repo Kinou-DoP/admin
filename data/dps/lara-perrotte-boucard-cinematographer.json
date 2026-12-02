@@ -692,6 +692,15 @@
       "slate": 6454
     },
     {
+      "title": "Maserati • GranTurismo",
+      "sub": "Rob Chiu\nThink Cattleya",
+      "video": "https://d3toxii6rvamjf.cloudfront.net/nous/mx6dx9ynz8v5fi/extrait-52044.mp4",
+      "full": "https://d3toxii6rvamjf.cloudfront.net/nous/mx6dx9ynz8v5fi/web.mp4",
+      "img": "https://d3toxii6rvamjf.cloudfront.net/depot/66aqmyr3qidgma3ceqsc/vignette.webp",
+      "slate": "emx6dx9ynz8v5fi",
+      "cat": "COMMERCIAL"
+    },
+    {
       "title": "DAMAC",
       "sub": "Gonzalo Oliverio\nDéjà vu Dubaï",
       "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/11515/883e144c-d865-11f1-a349-0215583debcb.mp4",
@@ -1011,7 +1020,9 @@
       "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/81dc75fe-c2db-4f25-9786-f9e0cd51da41-0x1080.5000.mp4",
       "img": "https://images.slatecdn.net/1fFDShxJE1d2GKrg3f_X0sZJp-vQX4wyq1ttDAN7sTY/rs:fill:1440:810:1/q:80/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy9l/NmI4Y2U3My05YTY0/LTQ3MWUtYjYwNS0w/MjA2MTJhNzI1ZTYv/MTc4MjI0MDU5NzEx/OS5qcGc?v=1&format=webp",
       "cat": "FASHION",
-      "slate": 11007
+      "slate": 11007,
+      "featured": true,
+      "featuredOrder": 2
     },
     {
       "title": "Rabanne",
@@ -1020,7 +1031,9 @@
       "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/979451ad-1c8d-49a7-abbc-58c0062eab4a-0x1080.5000.mp4",
       "img": "https://images.slatecdn.net/vL2ZKu6AuMgTMllDDDVVv0rnVost1hk-Dt3S_qXphfY/rs:fill:1440:810:1/q:80/aHR0cHM6Ly9tZWRp/YS11cy13ZXN0c2xh/dGVhcHBjb20uczMu/dXMtd2VzdC0xLmFt/YXpvbmF3cy5jb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8x/MDgzNi02YTE1NjM2/MGExMDAzMy41NzE0/NTM4MC02MzVmMTA4/MjhlZWRmMDMyNzVl/M2ZiNGQxMmYzYjJh/MS5qcGc?v=1&format=webp",
       "cat": "FASHION",
-      "slate": 10836
+      "slate": 10836,
+      "featured": true,
+      "featuredOrder": 4
     },
     {
       "title": "Nike",
@@ -1029,7 +1042,9 @@
       "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/346dff89-2799-4468-8cae-153bf68ff1c3-1280x720.2500.mp4",
       "img": "https://images.slatecdn.net/WfzjI7lJ-bxH13bmom0oSGMM_z8vYTapmLqYeehezSY/rs:fill:1440:810:1/q:80/aHR0cHM6Ly9tZWRp/YS11cy13ZXN0c2xh/dGVhcHBjb20uczMu/dXMtd2VzdC0xLmFt/YXpvbmF3cy5jb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8x/MDQxMS02OThjNmE4/ZWIxNWMwOS41OTgx/NjI3Ny01YmI0NmVl/YzkwOThhZDRkYzgx/MzBkYzA1ZGExYzM1/My5qcGc?v=1&format=webp",
       "cat": "FASHION",
-      "slate": 10411
+      "slate": 10411,
+      "featured": true,
+      "featuredOrder": 5
     },
     {
       "title": "Chanel x Angele - Take A Chance",
@@ -1047,7 +1062,9 @@
       "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/3d041462-5e6a-4385-a111-739f0d5cede4-1280x720.2500.mp4",
       "img": "https://images.slatecdn.net/lH2N19lv3sU3VhZTLsMFWrbKeFhWTzWoy-EgF66qeiA/rs:fill:1440:810:1/q:80/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy9l/MWI3NjBkZi00ZTll/LTQ0MDUtOWU3Ny04/YWVhMDM4ODAxZjkv/MTc2MTgyMjAzODc3/OS5qcGc?v=1&format=webp",
       "cat": "FASHION",
-      "slate": 10203
+      "slate": 10203,
+      "featured": true,
+      "featuredOrder": 7
     },
     {
       "title": "APC",
