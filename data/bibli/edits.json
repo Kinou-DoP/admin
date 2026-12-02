@@ -6710,7 +6710,14 @@
             "https://d3toxii6rvamjf.cloudfront.net/depot/mhw7ci3grbvdccgkg2wh/007.webp",
             "https://d3toxii6rvamjf.cloudfront.net/depot/mhw7ci3grbvdccgkg2wh/008.webp"
           ],
-          "up": true
+          "up": true,
+          "crop": {
+            "w": 1,
+            "h": 0.9600512243878061,
+            "l": 0,
+            "t": 0.017850449775112444,
+            "ar": 1.852
+          }
         }
       ]
     },
