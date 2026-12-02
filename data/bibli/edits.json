@@ -1794,7 +1794,14 @@
             "https://d3toxii6rvamjf.cloudfront.net/depot/6vhqc2eq976pb8sv4f9p/023.webp",
             "https://d3toxii6rvamjf.cloudfront.net/depot/6vhqc2eq976pb8sv4f9p/024.webp"
           ],
-          "up": true
+          "up": true,
+          "crop": {
+            "w": 1,
+            "h": 0.7459187073130102,
+            "l": 0,
+            "t": 0.12545289855072464,
+            "ar": 2.383
+          }
         }
       ]
     },
