@@ -137,7 +137,7 @@
     (f0.films || []).forEach(function (f) {
       var o = ov[f.slate] || {}, st = o.status || "past";
       if (!(st === "soon" || (st === "new" && o.date && o.date > today))) return;
-      var t = ficTitle(f.title), hits = (so.releases || []).filter(function (r) { return r.date && (String(r.slate || "") === String(f.slate) || sortSame(t, r.title) || (r.project && (byProj[r.project] || []).indexOf("s" + f.slate) > -1)); });
+      var t = ficTitle(f.title), hits = (so.releases || []).filter(function (r) { return r.date && (String(r.slate || "") === String(f.slate) || sortSame(t, r.title) || (r.project && (byProj[r.project] || []).indexOf(vcKey(f.slate)) > -1)); });
       if (!hits.length) return;
       hits.sort(function (a, b) { return ((a.country || "France") === "France" ? 0 : 1) - ((b.country || "France") === "France" ? 0 : 1) || (a.date < b.date ? -1 : 1); });
       // Plusieurs sources (TMDB, Wikidata, AlloCiné… Gus 23/11) : alerte pour la 1re date qui n'est ni la nôtre ni déjà refusée

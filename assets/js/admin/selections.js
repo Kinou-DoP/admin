@@ -109,7 +109,7 @@
   }
   function awFor(x, f, page, fiction) {
     if (x.links && x.links.length) return x.links.some(function (l) { return l.page === page && String(l.slate) === String(f.id); });
-    if (awProjFilms(x).indexOf("s" + f.id) > -1) return true;
+    if (awProjFilms(x).indexOf(vcKey(f.id)) > -1) return true;
     return !!f.title && awHit(x, f.title) && (!fiction || !f.dops.length || sortDop(f.dops, x.dops));
   }
   function awFile(text, items, fiction, page) {

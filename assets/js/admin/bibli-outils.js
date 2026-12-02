@@ -310,6 +310,9 @@
   // Rôles du video club (cadreur, 2e équipe…) : quand les chefs op / rôles d'un film changent dans edits.json, une demande est déposée dans notes
   // (`bibli/roles-demande.json`) ; le robot « Rôles du video club » (notes, roles.yml) les reporte aussitôt sur Nos sélections. Pas d'envoi si rien n'a changé
   // (signature gardée dans ce navigateur) ; une erreur ne gêne jamais l'enregistrement du video club. Appelé par commit() après chaque enregistrement d'edits.json.
+  // Clé d'un film du video club (celle d'edits.json et du champ `films` des projets) : « s<numéro> » pour un film de la liste Slate, la clé telle quelle
+  // pour un import (ex. emx6dx9ynz8v5fi, `slate` d'une page).
+  function vcKey(id) { return /^\d+$/.test(String(id)) ? "s" + id : String(id); }
   var rolesT = 0;
   function rolesPing() {
     clearTimeout(rolesT);
