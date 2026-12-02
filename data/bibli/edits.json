@@ -6935,7 +6935,10 @@
       "pend": {}
     },
     "s10439": {
-      "title": "Lucky Luke"
+      "title": "Lucky Luke",
+      "roles": {
+        "Maxime Cointe": "Cinematographer (episode 8)"
+      }
     }
   }
 }
