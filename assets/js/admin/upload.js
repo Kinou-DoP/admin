@@ -16,19 +16,31 @@
   // envois en cours avant d'écrire les données qui les citent (imgWait). 3 essais, puis alerte.
   var NOUS_CDN = "https://d3toxii6rvamjf.cloudfront.net/", imgUps = [];
   function imgDir() { var a = new Uint8Array(20); crypto.getRandomValues(a); return [].map.call(a, function (x) { return "abcdefghijkmnpqrstuvwxyz23456789"[x % 32]; }).join(""); }
-  function imgPut(name, base64, preview, dir) {
-    var key = "depot/" + (dir || imgDir()) + "/" + name, url = NOUS_CDN + key, type = /\.png$/i.test(name) ? "image/png" : /\.jpe?g$/i.test(name) ? "image/jpeg" : "image/webp";
+  // Image envoyée chez Amazon. orig (fichier de l'ordinateur, Gus 02/12) : l'original est gardé à côté de la version WebP, sous le même nom
+  // + l'extension d'origine (001.jpg) ; le nom du WebP (001_o-jpg.webp) dit où est l'original, sans rien noter d'autre : la page des bandes
+  // le retrouve toute seule pour les téléchargements.
+  function imgPut(name, base64, preview, dir, orig) {
+    var d = dir || imgDir(), ext = orig && ((/\.([a-z0-9]{2,5})$/i.exec(orig.name || "") || [])[1] || "").toLowerCase();
+    if (orig && !ext) ext = /png/.test(orig.type) ? "png" : /gif/.test(orig.type) ? "gif" : /webp/.test(orig.type) ? "webp" : "jpg";
+    var base = name.replace(/\.webp$/i, "");
+    if (orig) name = base + "_o-" + ext + ".webp";
+    var key = "depot/" + d + "/" + name, url = NOUS_CDN + key, type = /\.png$/i.test(name) ? "image/png" : /\.jpe?g$/i.test(name) ? "image/jpeg" : "image/webp";
     if (preview) imgLocal[url] = preview;
     var bin = atob(base64), bytes = new Uint8Array(bin.length); for (var i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
     var body = new Blob([bytes], { type: type });
-    function once() {
-      return depot({ op: "img", key: key }).then(function (d) {
-        return fetch(d.url, { method: "PUT", body: body, headers: { "Content-Type": type, "Cache-Control": "public, max-age=31536000, immutable" } })
-          .then(function (r) { if (!r.ok) throw new Error("Amazon " + r.status); });
-      });
+    function put(k, bd, tp) {
+      function once() {
+        return depot({ op: "img", key: k }).then(function (r) {
+          return fetch(r.url, { method: "PUT", body: bd, headers: { "Content-Type": tp, "Cache-Control": "public, max-age=31536000, immutable" } })
+            .then(function (x) { if (!x.ok) throw new Error("Amazon " + x.status); });
+        });
+      }
+      return once().catch(function () { return new Promise(function (r) { setTimeout(r, 1500); }).then(once); })
+        .catch(function () { return new Promise(function (r) { setTimeout(r, 4000); }).then(once); });
     }
-    var p = track(once().catch(function () { return new Promise(function (r) { setTimeout(r, 1500); }).then(once); })
-      .catch(function () { return new Promise(function (r) { setTimeout(r, 4000); }).then(once); }), true);
+    var all = [put(key, body, type)];
+    if (orig) all.push(put("depot/" + d + "/" + base + "." + ext, orig, orig.type || "application/octet-stream").catch(function () {})); // l'original manquant n'empêche pas l'image
+    var p = track(Promise.all(all), true);
     imgUps.push(p);
     p.then(function () { imgUps = imgUps.filter(function (x) { return x !== p; }); }, function (e) { imgUps = imgUps.filter(function (x) { return x !== p; }); alert("Image pas envoyée chez Amazon (" + name + ") : " + e.message); });
     return url;

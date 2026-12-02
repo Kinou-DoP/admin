@@ -1421,7 +1421,7 @@
         if (!g) { g = { title: "Stills", stills: [], up: true }; (it.extras = it.extras || []).push(g); }
         var dir = imgDir(), n = 0;
         l.reduce(function (p, f) { return p.then(function () { return compress(f).then(function (c) {
-          g.stills.push(imgPut(String(++n).padStart(3, "0") + ".webp", c.base64, c.preview, dir));
+          g.stills.push(imgPut(String(++n).padStart(3, "0") + ".webp", c.base64, c.preview, dir, c.file));
         }); }); }, Promise.resolve()).then(function () { exOut.textContent = n + " image" + (n > 1 ? "s" : "") + " ajoutée" + (n > 1 ? "s" : "") + "."; it.edited = true; chg(); drawEx(); },
           function (e) { exOut.textContent = e.message; drawEx(); });
       }
@@ -2115,7 +2115,7 @@
         if (!canWeb) { out.textContent = "Lecture seule : cette clé ne peut pas ajouter au video club."; return; }
         if (!files.length) return;
         go.disabled = true; out.className = "hint bwait"; out.textContent = "Envoi des images chez Amazon…"; bar.hidden = false; bar.max = files.length; bar.value = 0;
-        var id = Date.now().toString(36), dir = imgDir(), urls = files.map(function (c, i) { return imgPut(String(i + 1).padStart(3, "0") + ".webp", c.base64, c.preview, dir); });
+        var id = Date.now().toString(36), dir = imgDir(), urls = files.map(function (c, i) { return imgPut(String(i + 1).padStart(3, "0") + ".webp", c.base64, c.preview, dir, c.file); });
         var tickI = setInterval(function () { var left = Math.min(files.length, imgUps.length); bar.value = files.length - left; out.textContent = "Envoi des images chez Amazon : " + (files.length - left) + " / " + files.length + "…"; }, 400);
         var guess = String(names[0] || "").replace(/\.[a-z0-9]+$/i, "").replace(/[\s_.-]*\d+$/, "").replace(/[_]+/g, " ").trim() || "Images";
         var it = { key: "i" + id, kind: "images", title: guess, dops: [], cats: ["Stills"], images: urls, img: urls[0], src: "upload", at: new Date().toISOString(), by: user && user.login || "" };

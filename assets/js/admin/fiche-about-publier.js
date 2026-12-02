@@ -161,7 +161,7 @@
         c.toBlob(function (b) {
           if (!b) return ko(new Error("Compression impossible"));
           var fr = new FileReader();
-          fr.onload = function () { ok({ base64: fr.result.split(",")[1], size: b.size, preview: URL.createObjectURL(b) }); };
+          fr.onload = function () { ok({ base64: fr.result.split(",")[1], size: b.size, preview: URL.createObjectURL(b), file: file }); };
           fr.readAsDataURL(b);
         }, "image/webp", 0.82);
       };
