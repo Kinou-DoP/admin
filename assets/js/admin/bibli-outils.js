@@ -128,7 +128,8 @@
     return Promise.all([loadIndex(), raw("fiction.json"), raw("spotlight.json"), raw("home.json"), rd(BIB_LIB), raw(BIB_META), rd(BIB_EDITS),
       // Tous les films de Slate (Gus 25/11), y compris ceux qui ne sont sur aucune page : liste privée du dépôt notes
       // (bibli/slate.json : titres, crédits, clients, adresses ; jamais dans ce dépôt public). Sans accès à notes : pages seules.
-      gh("/repos/" + NOTES_REPO + "/contents/" + BIB_SLATE, { raw: true, allow404: true }).then(function (t) { return t ? JSON.parse(t) : null; }).catch(function () { bad++; return null; })]).then(function (r) {
+      gh("/repos/" + NOTES_REPO + "/contents/" + BIB_SLATE, { raw: true, allow404: true }).then(function (t) { return t ? JSON.parse(t) : null; }).catch(function () { bad++; return null; }),
+      gh("/repos/" + NOTES_REPO + "/contents/bibli/originaux.json", { raw: true, allow404: true }).then(function (t) { return t ? JSON.parse(t) : null; }).catch(function () { return null; })]).then(function (r) {
       var idx = r[0], lib = r[4], meta = (r[5] && r[5].films) || {}, edits = (r[6] && r[6].films) || {};
       ((lib && lib.items) || []).slice().reverse().forEach(function (it) { add(it, null); });
       return Promise.all((idx.dps || []).map(function (d) { return raw("dps/" + d.slug + ".json").then(function (f) { return [d, f]; }); })).then(function (fs) {
@@ -182,6 +183,7 @@
           bibProds(f).forEach(function (x) { put("prod", x); }); put("client", f.client); f.types.forEach(function (c) { put("type", c); }); f.cats.forEach(function (c) { put("cat", c); });
         });
         var nImg = order.filter(bibIsImg).length; if (nImg) sug["type|" + bnrm(BIB_IMG)] = { type: "type", value: BIB_IMG, n: nImg };
+        origs = (r[8] && r[8].films) || {};
         var res = { films: order, sug: Object.keys(sug).map(function (k) { return sug[k]; }), lib: lib || { items: [] }, pages: pages };
         if (!bad) bibCache = res; else res.partial = true; // lecture incomplète : pas gardée
         return res;
@@ -225,6 +227,10 @@
   }
   // Extrait en cours de réglage pas encore validé (Gus 22/11 : « Valider ») : jamais enregistré, on garde l'extrait validé.
   function snipOk(x, c) { if (x._snipTmp) { if (x._snipSaved) c.snip = x._snipSaved; else delete c.snip; } return c; }
+  // Fichiers ORIGINAUX pour les boutons Download des bandes (Gus 02/12) : films de Slate = chemin de l'original (notes/bibli/originaux.json, privé) ; films envoyés depuis l'ordinateur = leur master (mkey).
+  var origs = {};
+  function bibOrigOf(f) { if (f.mkey) return NOUS_CDN + f.mkey; var k = f.slate && origs[String(f.slate)]; return k ? NOUS_CDN + k : ""; }
+  function bibOrigForItem(it) { var f = bibCache && bibCache.films.filter(function (x) { return x.key === it.key; })[0]; return it.orig || bibOrigOf(f || it); } // film du video club retrouvé par sa clé (mkey), sinon par son id Slate
   function bibDirs(f) { return String(f.dir || "").split(/\s*,\s*|\s+&\s+/).filter(Boolean); }
   function bibProds(f) { return String(f.prod || "").split(/\s*,\s*/).filter(Boolean); } // plusieurs prods = séparées par une virgule
   var BIB_T = { dop: "Chef op", dir: "Réal", prod: "Prod", client: "Client", type: "Type de contenu", cat: "Catégorie" };
@@ -253,6 +259,7 @@
   }
   function bandItem(f) { // copie d'un film dans la bande : la bande ne dépend plus de la bibliothèque (retouches propres à la bande)
     var o = { key: f.key, slate: f.slate, title: f.title, dir: f.dir, prod: f.prod, dops: f.dops.slice(), cats: f.cats.slice(), types: (f.types || []).slice(), video: f.video, full: f.full, img: f.img };
+    var og = bibOrigOf(f); if (og && f.full) o.orig = og; // fichier original (téléchargement de la bande)
     if (f.images && f.images.length && (f.ihide || []).indexOf("club") < 0) o.images = f.images.slice();
     if (f.extras && f.extras.length) o.extras = JSON.parse(JSON.stringify(f.extras)).filter(function (x) { return !xHidden(x, "club") && !x.self; }).map(function (x) { delete x.hide; return x; }); // lignes masquées dans le video club : pas dans les bandes
     if (f.awards) o.awards = f.awards;

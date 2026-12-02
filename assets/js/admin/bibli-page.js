@@ -263,6 +263,7 @@
     function sharePayload(it, dl) {
       var c = {}; Object.keys(it).forEach(function (k) { if (k.charAt(0) !== "_" && k !== "key" && k !== "hist" && k !== "pend" && k !== "pages" && k !== "hay" && k !== "libEdited") c[k] = it[k]; }); snipOk(it, c);
       c.dops = (c.dops || []).filter(Boolean);
+      if (!c.orig && c.full) { var og = bibOrigForItem(it); if (og) c.orig = og; }
       if (!(c.client && c.cshow !== false)) delete c.client; delete c.cshow; // le client ne part que s'il est affiché
       if (c.extras) { c.extras = c.extras.filter(function (x) { return !xHidden(x, "club") && !x.self; }).map(function (x) { x = Object.assign({}, x); delete x.hide; return x; }); if (!c.extras.length) delete c.extras; }
       return { single: true, title: c.title || "", artists: [], cols: 1, hide: {}, download: !!dl, items: [c], at: new Date().toISOString() };
@@ -390,7 +391,7 @@
       save.busy = true; save.again = null; if (b === band) setState("busy");
       var isNew = !b.code; if (isNew) b.code = bandCode();
       var now = new Date().toISOString(), artists = artistsOf(b);
-      var items = b.items.map(function (x) { var c = {}; Object.keys(x).forEach(function (k) { if (k.charAt(0) !== "_" && k !== "key" && k !== "hist") c[k] = x[k]; }); return snipOk(x, c); }); // page publique : sans l'historique
+      var items = b.items.map(function (x) { var c = {}; Object.keys(x).forEach(function (k) { if (k.charAt(0) !== "_" && k !== "key" && k !== "hist") c[k] = x[k]; }); if (!c.orig && c.full) { var og = bibOrigForItem(x); if (og) c.orig = og; } return snipOk(x, c); }); // page publique : sans l'historique ; orig = fichier original (Download)
       var srcItems = b.items.map(function (x) { var c = {}; Object.keys(x).forEach(function (k) { if (k.charAt(0) !== "_") c[k] = x[k]; }); return snipOk(x, c); });
       var pub = { title: b.title.trim() || "Bande", description: (b.description || "").trim(), artists: artists, cols: b.cols, layout: b.layout || "grid", hide: b.hide, download: !!b.download, items: items, at: now };
       var files = save.files.splice(0);
