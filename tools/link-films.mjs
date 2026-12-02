@@ -19,6 +19,50 @@ const idsOf = (d) => new Set([...(d && (d.films || d.clips) || [])].map((c) => S
 const pick = (o) => { const r = {}; for (const k of SHARED) if (o && o[k] !== undefined) r[k] = o[k]; return r; };
 const same = (a, b) => JSON.stringify(a) === JSON.stringify(b);
 
+// Quitter Slate (Gus 02/12) : ce qu'on recopie d'une page à l'autre ne doit plus contenir d'adresse Slate. Chaque adresse est remplacée par NOTRE copie
+// (même chemin sur notre CloudFront : films `d1ko11x0ybxl0h…` → `d3toxii6rvamjf…`, images `images.slatecdn.net/…` → `thumbs/<chemin>-1600.webp`) si elle existe
+// vraiment (HEAD) ; sinon l'adresse d'origine reste (repli, jamais d'adresse cassée). Les liens vers des pages Slate (`link`, `stillsLink`) ne sont pas recopiés.
+const OLD = "https://d1ko11x0ybxl0h.cloudfront.net/", NEW = "https://d3toxii6rvamjf.cloudfront.net/", okUrl = new Map();
+async function exists(u) {
+  if (okUrl.has(u)) return okUrl.get(u);
+  let ok = false;
+  try { const r = await fetch(u, { method: "HEAD", signal: AbortSignal.timeout(15000) }); ok = r.ok; } catch { /* hors ligne : on garde l'adresse d'origine */ }
+  okUrl.set(u, ok); return ok;
+}
+function slateImgPath(u) { // chemin d'origine (kinou/production/…) lu dans l'adresse signée : base64 découpé par « / » après les options
+  try {
+    const parts = u.split("images.slatecdn.net/")[1].split("/"), i = parts.findIndex((s) => s.startsWith("aHR0"));
+    if (i < 0) return "";
+    const b = parts.slice(i).join("").replace(/\.[a-z0-9]+$/i, "");
+    const s = Buffer.from(b + "=".repeat((4 - (b.length % 4)) % 4), "base64url").toString("latin1").replace(/[^\x20-\x7e]/g, "");
+    const m = /(kinou\/production\/.+?)\.(jpg|jpeg|png|webp|gif)(?=\/|$|\?)/i.exec(s);
+    return m ? m[1] : "";
+  } catch { return ""; }
+}
+async function ours(u) {
+  if (typeof u !== "string") return u;
+  if (u.startsWith(OLD)) { const n = NEW + u.slice(OLD.length); return (await exists(n)) ? n : u; }
+  if (/^https:\/\/images\.slatecdn\.net\//.test(u)) { const p = slateImgPath(u); if (!p) return u; const n = NEW + "thumbs/" + p + "-1600.webp"; return (await exists(n)) ? n : u; }
+  return u;
+}
+async function oursExtras(v) {
+  if (!Array.isArray(v)) return v;
+  return Promise.all(v.map(async (e) => {
+    const n = Object.assign({}, e);
+    for (const k of ["video", "full", "img"]) if (n[k]) n[k] = await ours(n[k]);
+    if (Array.isArray(n.stills)) n.stills = await Promise.all(n.stills.map(ours));
+    if (typeof n.link === "string" && /slateapp\.com/.test(n.link)) delete n.link;
+    return n;
+  }));
+}
+async function oursShared(p) { // un patch ou une série de champs partagés → même chose sans adresse Slate
+  const r = Object.assign({}, p);
+  if (r.extras !== undefined) r.extras = await oursExtras(r.extras);
+  if (Array.isArray(r.stills)) r.stills = await Promise.all(r.stills.map(ours));
+  if (typeof r.stillsLink === "string" && /slateapp\.com/.test(r.stillsLink)) delete r.stillsLink;
+  return r;
+}
+
 // Changement d'un film dans un fichier = « patch » : clés d'`info` changées (nouvelle valeur, ou null si effacée) et autres champs
 // partagés changés (valeur entière). Seul ce qui a changé est recopié : les infos saisies ailleurs (ex. synopsis sur la fiche,
 // prix sur la fiction) ne sont pas effacées.
@@ -81,7 +125,7 @@ const cache = {};
 for (const [id, list] of Object.entries(wants)) {
   // Changé différemment sur deux pages dans la même publication : on ne choisit pas.
   if (list.some((x) => !same(x.patch, list[0].patch))) { skipped++; console.log(`Film ${id} : changé différemment sur ${list.map((x) => x.file).join(", ")}, pas recopié.`); continue; }
-  const patch = list[0].patch, from = list.map((x) => x.file);
+  const patch = await oursShared(list[0].patch), from = list.map((x) => x.file);
   for (const f of files) {
     if (from.includes(f)) continue;
     const d = cache[f] || (cache[f] = read(f));
@@ -111,6 +155,7 @@ for (const f of ALL ? [] : changed) {
       for (const k of SHARED) if (k !== "info" && src[k] === undefined && o[k] !== undefined && !(Array.isArray(o[k]) && !o[k].length)) src[k] = o[k];
     }
     now.overrides = now.overrides || {};
+    await oursShared(src).then((s) => { for (const k of Object.keys(src)) delete src[k]; Object.assign(src, s); });
     const cur = now.overrides[id] || {}, o = Object.assign({}, cur); let ch = false;
     for (const [k, v] of Object.entries(src)) if (cur[k] === undefined || (Array.isArray(cur[k]) && !cur[k].length)) { o[k] = v; ch = true; }
     const ci = Object.assign({}, cur.info || {});
