@@ -14,7 +14,7 @@
   var RC_CAT = { PUB: "pub", CLIP: "clip", LM: "long", TVF: "long", STV: "serie", CM: "court", MM: "moyen", DOC: "doc" };
   var RC_URG = { relance: "relance prévue", red: "+3 mois", yellow: "+1 mois" };
   var proj = null, projSha = null, rcGender = {};
-  var rcState = { q: "", st: "", types: [], dop: "", ag: true, n: 150, tab: "all", mode: "film", sort: "count", urg: "", fic: false };
+  var rcState = { q: "", st: "", types: [], dop: "", ag: true, n: 150, tab: "all", mode: "film", sort: "count", urg: "", fic: false, vc: false };
   // Types : [] = non-fiction (arrivée, et quand tout est décoché) ; "all" = tous ; "nf" = non-fiction (pub + clip) ; sinon familles cochées.
   function rcNF(p) { var c = RC_CAT[p.type]; return c === "pub" || c === "clip"; }
   function rcTypeOk(p) {
@@ -33,7 +33,17 @@
     tries = tries || 0;
     return projRead().then(function () {
       var by = {}; changed.forEach(function (p) { by[p.id] = p; });
-      proj.projects = proj.projects.map(function (p) { return by[p.id] || p; });
+      // Champs écrits par les robots (`films` : lien avec le video club, `roles`) : repris de la dernière version du fichier, sauf si cette page
+      // vient de relier / délier un film (`_fl`) ; sinon un enregistrement fait avec une copie plus ancienne les effacerait.
+      proj.projects = proj.projects.map(function (p) {
+        var n = by[p.id]; if (!n) return p;
+        var o = Object.assign({}, n);
+        ["films", "filmsBy", "filmsAmbigu", "roles"].forEach(function (k) {
+          if (k === "roles" || !n._fl) { if (p[k] === undefined) delete o[k]; else o[k] = p[k]; }
+          else if (k === "filmsAmbigu") { if (p[k] === undefined) delete o[k]; else o[k] = p[k]; }
+        });
+        delete o._fl; return o;
+      });
       return gh(PROJ_PATH, { method: "PUT", body: { message: msg + " (admin, " + (user && user.login || "") + ")", content: b64enc(JSON.stringify(proj, null, 2) + "\n"), sha: projSha } });
     }).then(function (r) { projSha = r.content.sha; }, function (e) {
       if (tries < 2 && /GitHub (409|422)/.test(e.message)) return projSave(changed, msg, tries + 1);
@@ -42,9 +52,16 @@
   }
   function rcSaveLog(before, after, label) {
     var b = JSON.parse(JSON.stringify(before)), a = JSON.parse(JSON.stringify(after));
+    if (a.some(function (x) { return x._fl; })) b.forEach(function (x) { x._fl = true; });
     return projSave(a, "Récupération : " + label).then(function () {
       immPush({ label: label, undo: function () { return projSave(b, "Récupération : annulé — " + label); }, redo: function () { return projSave(a, "Récupération : rétabli — " + label); } });
     });
+  }
+  // Lien avec le video club (`p.films`, rempli par le robot « Rôles et liens du video club » ou corrigé à la main) : le texte de la ligne.
+  function rcVcTxt(p, s) {
+    var n = (p.films || []).length;
+    if (n) return n + " film" + (n > 1 ? "s" : "") + " au video club";
+    return s === "Récupéré" ? "pas encore au video club" : (p.filmsAmbigu || []).length ? "film à choisir" : "";
   }
   function rcNorm(t) { return String(t || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase(); }
   function rcBase(d) { return d.replace(/,? (AFC|SCU|SBC|SASC|FSC|ASK)\b.*$/, ""); }
@@ -147,6 +164,7 @@
       else [["", "Tous"], ["red", "+3 mois sans réponse"], ["yellow", "+1 mois"], ["relance", "Relances prévues"]].forEach(function (x) {
         chips.appendChild(el("button", { type: "button", class: "chip" + (x[0] ? " u-" + x[0] : "") + (rcState.urg === x[0] ? " on" : ""), text: x[1], on: { click: function () { rcState.urg = x[0]; rcState.n = 150; draw(); } } }));
       });
+      if (rcState.tab === "all") chips.appendChild(el("button", { type: "button", class: "chip" + (rcState.vc ? " on" : ""), title: "Projets au statut Récupéré qui n'ont encore aucun film relié dans le video club", text: "Récupérés, pas encore au video club", on: { click: function () { rcState.vc = !rcState.vc; rcState.n = 150; draw(); } } }));
       c.appendChild(chips);
       // Types : liste déroulante à cases (plusieurs à la fois).
       var dd = el("details", { class: "rcdd" }), sum = el("summary", { class: "nodirty" });
@@ -191,6 +209,7 @@
         if (rcState.tab === "todo") { var u = rcUrg(p); if (!u || (rcState.urg && u !== rcState.urg)) return false; }
         else if (rcState.st && rcSt(p) !== rcState.st) return false;
         if (!rcTypeOk(p)) return false;
+        if (rcState.vc && !(rcSt(p) === "Récupéré" && !(p.films || []).length)) return false;
         if (rcState.dop && rcDop(p).split(", ").indexOf(rcState.dop) < 0) return false;
         var h = rcNorm([p.title, (p.aka || []).join(" "), p.prod, (p.directors || []).join(" "), (p.dops || []).join(" ")].join(" "));
         return h.indexOf(w.join(" ")) > -1;
@@ -289,13 +308,39 @@
       var s = rcSt(p), u = rcUrg(p), r = p.recup || {};
       var d = el("div", { class: "rcrow" + (u ? " u-" + u : ""), "data-id": p.id }, [
         el("span", { class: "rcst " + RC_CLS[s], text: RC_LBL[s] }),
-        el("div", { class: "rctitle" }, [el("strong", { text: p.title || "Sans titre" }), el("span", { text: [rcType(p), p.prod, (p.directors || []).join(", ")].filter(Boolean).join(" · ") })]),
+        el("div", { class: "rctitle" }, [el("strong", { text: p.title || "Sans titre" }), el("span", { text: [rcType(p), p.prod, (p.directors || []).join(", "), rcVcTxt(p, s)].filter(Boolean).join(" · ") })]),
         el("span", { class: "rcdop", text: rcDop(p) }),
         el("span", { class: "rcwhen", text: p.start ? fdate(p.start).replace(/^\d+ /, "") : r.annee || "" }),
         el("span", { class: "rclast" }, [urgTag(u), r.dernierContact ? "contact " + fdate(r.dernierContact) : r.relance ? "relance " + fdate(r.relance) : s === "En cours" ? "jamais relancé" : ""])
       ]);
       d.addEventListener("click", function () { open(d, p); });
       return d;
+    }
+    // Films du video club reliés à ce projet : voir / retirer / ajouter à la main (Gus 03/12). Une correction à la main (`filmsBy: "human"`) n'est plus
+    // touchée par le robot ; `_fl` prévient projSave que cette page a changé le lien.
+    function vcBlock(q) {
+      var list = el("div", { class: "fchips" }), titles = {};
+      function name(k) { return titles[k] || k; }
+      function touch() { q.filmsBy = "human"; q._fl = true; }
+      function add(k) { q.films = (q.films || []).filter(function (x) { return x !== k; }).concat(k); touch(); draw(); }
+      function draw() {
+        list.textContent = "";
+        (q.films || []).forEach(function (k) {
+          list.appendChild(el("span", { class: "chip on" }, [name(k) + " ", el("button", { type: "button", title: "Retirer ce film", text: "×", on: { click: function (e) { e.stopPropagation(); q.films = q.films.filter(function (x) { return x !== k; }); touch(); draw(); } } })]));
+        });
+        if (!(q.films || []).length) {
+          var am = q.filmsAmbigu || [];
+          list.appendChild(el("small", { class: "hint", text: am.length ? "Plusieurs films possibles, choisis : " : rcSt(q) === "Récupéré" ? "Aucun film relié : récupéré, mais pas encore dans le video club." : "Aucun film relié." }));
+          am.forEach(function (k) { list.appendChild(el("button", { type: "button", class: "chip", text: name(k), on: { click: function () { add(k); } } })); });
+        }
+      }
+      draw();
+      if (typeof bibLoad === "function") bibLoad().then(function (data) { (data.films || []).forEach(function (f) { titles[f.key] = f.title || f.key; }); draw(); }, function () {});
+      return el("div", { class: "field" }, [el("span", { class: "label", text: "Films du video club" }), list,
+        el("div", { class: "fwbtns" }, [el("button", { type: "button", class: "btn", text: "+ Relier un film", on: { click: function () {
+          if (typeof bibPicker === "function") bibPicker("Relier un film du video club à « " + (q.title || "ce projet") + " »", function (f) { add(f.key); }, { dop: rcBase((q.dops || [])[0] || "") });
+        } } })]),
+        el("p", { class: "hint", text: "Relié tout seul d'après le titre et le chef op. Corrigé ici, le lien n'est plus modifié par le robot ; « Enregistrer » pour le garder." })]);
     }
     function open(d, p) {
       var nx = d.nextElementSibling; if (nx && nx.classList.contains("rcedit")) { nx.remove(); return; }
@@ -311,6 +356,7 @@
         p.start && "Tournage : " + fdate(p.start) + (p.end && p.end !== p.start ? " → " + fdate(p.end) : ""), (p.aka || []).length && "Aussi appelé : " + p.aka.join(", "), p.agency && "Géré par une autre agence"].filter(Boolean).join(" · ");
       var box2 = el("div", { class: "rcedit" }, [el("p", { class: "hint", text: info }), st,
         el("div", { class: "fgrid" }, [dt("dernierContact", "Dernier contact"), dt("relance", "Relance programmée"), dt("sortiePrevue", "Sortie prévue")]),
+        vcBlock(q),
         el("label", { class: "field" }, [el("span", { class: "label", text: "E-mail de la production" }), em]),
         el("label", { class: "field" }, [el("span", { class: "label", text: "Notes" }), no]),
         el("div", { class: "fwbtns" }, [

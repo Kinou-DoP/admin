@@ -101,8 +101,15 @@
   // Applique les trouvailles confirmées à un fichier du site (fiche d'un chef op, ou page fiction) ; null = rien à changer.
   // Liens faits à la main dans Nos sélections (Gus 22/11) : `x.links = [{ page: "fiction" | <adresse du chef op>, slate, title }]`.
   // Une trouvaille reliée ne va QUE sur ces films-là (plus de rapprochement par le titre).
+  // Lien projet ↔ films du video club (`films` du projet de projets.json, clés « s<numéro> », rempli par le robot ou corrigé dans « récupération ») :
+  // le prix va aussi sur les films reliés à son projet, même si le titre est écrit autrement (Gus 03/12).
+  function awProjFilms(x) {
+    var p = proj && proj.projects && proj.projects.filter(function (q) { return q.id === x.project; })[0];
+    return (p && p.films) || [];
+  }
   function awFor(x, f, page, fiction) {
     if (x.links && x.links.length) return x.links.some(function (l) { return l.page === page && String(l.slate) === String(f.id); });
+    if (awProjFilms(x).indexOf("s" + f.id) > -1) return true;
     return !!f.title && awHit(x, f.title) && (!fiction || !f.dops.length || sortDop(f.dops, x.dops));
   }
   function awFile(text, items, fiction, page) {
@@ -177,6 +184,8 @@
     function placed(x) {
       if (x.links && x.links.length) return true;
       if (!bib) return null;
+      var pf = awProjFilms(x); // film du video club relié au projet et présent sur une page du site
+      if (pf.length && bib.films.some(function (f) { return pf.indexOf(f.key) > -1 && linkPages(f).length; })) return true;
       var k = x.id + "|" + x.title + "|" + (x.dops || []).join(",");
       if (plc[k] !== undefined) return plc[k];
       if (!bibT) bibT = bib.films.filter(function (f) { return f.slate && linkPages(f).length; }).map(function (f) {

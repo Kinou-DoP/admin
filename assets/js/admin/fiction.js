@@ -10,7 +10,7 @@
   function showFic() {
     bar.hidden = true; editing = false; view.textContent = "";
     view.appendChild(el("p", { class: "status", text: "Chargement…" }));
-    Promise.all([readFile("data/fiction.json"), sortRead().catch(function () { return null; })]).then(function (r) {
+    Promise.all([readFile("data/fiction.json"), sortRead().catch(function () { return null; }), (proj ? Promise.resolve() : projRead()).catch(function () {})]).then(function (r) {
       var s = r[0]; ficSort = r[1];
       fic = s || { reel: "", overrides: {}, films: [] }; fic.overrides = fic.overrides || {};
       ficAutoOut();
@@ -132,10 +132,12 @@
   function ficAlerts(f0, so) {
     if (!f0 || !so) return [];
     var ov = f0.overrides || {}, out = [], today = sortIso(new Date());
+    // Lien projet ↔ films du video club (`films` du projet) : une sortie rattachée à un projet vaut pour les films reliés à ce projet.
+    var byProj = {}; ((proj && proj.projects) || []).forEach(function (q) { if (q.films && q.films.length) byProj[q.id] = q.films; });
     (f0.films || []).forEach(function (f) {
       var o = ov[f.slate] || {}, st = o.status || "past";
       if (!(st === "soon" || (st === "new" && o.date && o.date > today))) return;
-      var t = ficTitle(f.title), hits = (so.releases || []).filter(function (r) { return r.date && (String(r.slate || "") === String(f.slate) || sortSame(t, r.title)); });
+      var t = ficTitle(f.title), hits = (so.releases || []).filter(function (r) { return r.date && (String(r.slate || "") === String(f.slate) || sortSame(t, r.title) || (r.project && (byProj[r.project] || []).indexOf("s" + f.slate) > -1)); });
       if (!hits.length) return;
       hits.sort(function (a, b) { return ((a.country || "France") === "France" ? 0 : 1) - ((b.country || "France") === "France" ? 0 : 1) || (a.date < b.date ? -1 : 1); });
       // Plusieurs sources (TMDB, Wikidata, AlloCiné… Gus 23/11) : alerte pour la 1re date qui n'est ni la nôtre ni déjà refusée
@@ -157,7 +159,7 @@
     });
   }
   function ficBadgeLoad() {
-    Promise.all([readFile("data/fiction.json"), sortRead()]).then(function (r) { if (!fic) fic = r[0]; ficSort = r[1]; ficBadge(); sortBadge(); }, function () {});
+    Promise.all([readFile("data/fiction.json"), sortRead(), (proj ? Promise.resolve() : projRead()).catch(function () {})]).then(function (r) { if (!fic) fic = r[0]; ficSort = r[1]; ficBadge(); sortBadge(); }, function () {});
   }
   function ficDateWarn(c) {
     var a = ficAlerts(fic, ficSort).filter(function (x) { return String(x.slate) === String(c.slate); })[0];
