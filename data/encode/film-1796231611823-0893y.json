@@ -4,13 +4,26 @@
       "id": "mx6dx9ynz8v5fi",
       "kind": "film",
       "key": "depot/3nk5b9gz6c2sdinuppnw/Maserati-Presents-The-New-Maserati-GranTurismo-GranCabrio-Grecale.mp4",
-      "progress": {
-        "step": "vignette",
-        "pct": 0
+      "answer": {
+        "full": "https://d3toxii6rvamjf.cloudfront.net/nous/mx6dx9ynz8v5fi/web.mp4",
+        "ws": 59842831,
+        "video": "https://d3toxii6rvamjf.cloudfront.net/nous/mx6dx9ynz8v5fi/extrait-52044.mp4",
+        "snip": {
+          "s": 52.044,
+          "d": 5
+        },
+        "thumbT": 53.044,
+        "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mx6dx9ynz8v5fi/vignette-800.webp",
+        "img1600": "https://d3toxii6rvamjf.cloudfront.net/nous/mx6dx9ynz8v5fi/vignette-1600.webp",
+        "dur": 78.065,
+        "w": 3840,
+        "h": 2160,
+        "os": 96199901
       }
     }
   ],
   "at": "2026-12-02T17:13:37.046Z",
   "by": "Gurvan",
-  "startedAt": "2026-12-02T17:14:08.593Z"
+  "startedAt": "2026-12-02T17:14:08.593Z",
+  "doneAt": "2026-12-02T17:16:31.280Z"
 }
