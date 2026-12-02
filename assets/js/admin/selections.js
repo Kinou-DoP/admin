@@ -102,7 +102,7 @@
   // Liens faits à la main dans Nos sélections (Gus 22/11) : `x.links = [{ page: "fiction" | <adresse du chef op>, slate, title }]`.
   // Une trouvaille reliée ne va QUE sur ces films-là (plus de rapprochement par le titre).
   // Lien projet ↔ films du video club (`films` du projet de projets.json, clés « s<numéro> », rempli par le robot ou corrigé dans « récupération ») :
-  // le prix va aussi sur les films reliés à son projet, même si le titre est écrit autrement (Gus 03/12).
+  // le prix va aussi sur les films reliés à son projet, même si le titre est écrit autrement (Gus 02/12).
   function awProjFilms(x) {
     var p = proj && proj.projects && proj.projects.filter(function (q) { return q.id === x.project; })[0];
     return (p && p.films) || [];

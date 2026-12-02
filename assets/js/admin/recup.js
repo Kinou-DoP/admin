@@ -331,7 +331,7 @@
       d.addEventListener("click", function () { open(d, p); });
       return d;
     }
-    // Films du video club reliés à ce projet : voir / retirer / ajouter à la main (Gus 03/12). Une correction à la main (`filmsBy: "human"`) n'est plus
+    // Films du video club reliés à ce projet : voir / retirer / ajouter à la main (Gus 02/12). Une correction à la main (`filmsBy: "human"`) n'est plus
     // touchée par le robot ; `_fl` prévient projSave que cette page a changé le lien.
     function vcBlock(q) {
       var list = el("div", { class: "fchips" }), titles = {};
