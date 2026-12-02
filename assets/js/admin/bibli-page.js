@@ -1451,7 +1451,7 @@
           function (e) { exGo.disabled = false; exOut.textContent = "Lecture impossible : " + (e.message || "Slate ne répond pas"); });
       } } });
       var exFind = el("button", { type: "button", class: "btn ghost bplus", text: "🔍", title: "Chercher un film dans le video club et l'ajouter sous ce film", on: { click: function () {
-        bibPicker("Ajouter sous le film", function (f) { it.extras = it.extras || []; it.extras.push(extraFromFilm(f)); it.edited = true; chg(); drawEx(); });
+        bibPicker("Ajouter sous le film", function (f) { it.extras = it.extras || []; it.extras.push(extraFromFilm(f)); it.edited = true; chg(); drawEx(); }, { dop: (it.dops || [])[0], exclude: function (f) { return f.key === it.key || (it.extras || []).some(function (x) { return x.key && x.key === f.key; }); } });
       } } });
       exIn.addEventListener("keydown", function (e) { if (e.key === "Enter") exGo.click(); });
       drawEx();

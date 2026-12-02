@@ -102,7 +102,7 @@
           listEl.appendChild(el("div", { class: "selitem" }, [th, el("div", { class: "seltxt" }, [el("b", { class: "simtitle", text: f.title || "(sans titre)", on: { click: function () { preview(f); } } }),
             el("small", { text: [(f.dops || []).join(", "), f.dir, f.prod, f.client].filter(Boolean).join(" · ") }), el("small", { class: "simwhy", text: x.why })]),
             el("button", { type: "button", class: "btn ghost", text: "Ignorer", title: "Ne plus proposer ce film pour ce chef op", on: { click: function () { simIgnore([f.slate || f.key]); cands = cands.filter(function (y) { return y !== x; }); upd(); } } }),
-            el("button", { type: "button", class: "btn", text: "+", title: "Ajouter sous le film", on: { click: function () { close(); add(f); } } })]));
+            el("button", { type: "button", class: "btn", text: "+", title: "Ajouter sous le film", on: { click: function () { add(f); cands = cands.filter(function (y) { return y !== x; }); if (cands.length) upd(); else close(); } } })]));
         });
       }
       // Aperçu avec la vidéo et les crédits (navPlayer, comme dans le video club) ; « + » y ajoute le film sous celui de la fiche.

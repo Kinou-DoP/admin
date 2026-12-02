@@ -265,9 +265,10 @@
   // Recherche dans le video club (Gus 26/11) : fenêtre au centre, mêmes suggestions et filtres que le video club (chef op, réal, prod, client,
   // type, catégorie) ; clic = ajouter (la fenêtre reste ouverte pour en ajouter plusieurs), ou glisser un film vers la liste derrière.
   // Se ferme avec « Fermer », Échap ou un clic sur le fond.
-  function bibPicker(title, pick) {
+  // opt (facultatif) : { dop } = chef op déjà en filtre à l'ouverture ; { exclude(f) } = films à ne pas proposer (le film principal et ceux déjà dessous) — Gus 02/12.
+  function bibPicker(title, pick, opt) {
     var old = document.querySelector(".bpickm"); if (old) old.remove();
-    var chips = [], inp = el("input", { type: "search", class: "find", placeholder: "Chef op, réal, prod, client, type, catégorie, titre…", autocomplete: "off" }), sugBox = el("div", { class: "bibsug", hidden: true }), chipsBox = el("div", { class: "bibchips" });
+    var chips = opt && opt.dop ? [{ type: "dop", value: opt.dop }] : [], inp = el("input", { type: "search", class: "find", placeholder: "Chef op, réal, prod, client, type, catégorie, titre…", autocomplete: "off" }), sugBox = el("div", { class: "bibsug", hidden: true }), chipsBox = el("div", { class: "bibchips" });
     var list = el("div", { class: "bpl" }), info = el("p", { class: "hint", text: "Chargement du video club…" }), data = null, si = -1;
     var ov = el("div", { class: "bmodal bpickm" }), box = el("div", { class: "bmbox" }, [el("span", { class: "label", text: title || "Rechercher dans le video club" }), el("div", { class: "bpwrap2" }, [inp, sugBox]), chipsBox, info, list,
       el("div", { class: "fwbtns" }, [el("button", { type: "button", class: "btn ghost", text: "Fermer", on: { click: close } })])]);
@@ -276,7 +277,7 @@
     document.addEventListener("keydown", esc, true);
     ov.addEventListener("click", function (e) { if (e.target === ov) close(); });
     ov.appendChild(box); document.body.appendChild(ov);
-    function shown() { var words = bnrm(inp.value).split(/\s+/).filter(Boolean); return data.films.filter(function (f) { return (typeof bibChipsOk === "function" ? bibChipsOk(f, chips) : chips.every(function (c) { return bibMatch(f, c); })) && words.every(function (w) { return f.hay.indexOf(w) > -1; }); }); }
+    function shown() { var words = bnrm(inp.value).split(/\s+/).filter(Boolean); return data.films.filter(function (f) { return !(opt && opt.exclude && opt.exclude(f)) && (typeof bibChipsOk === "function" ? bibChipsOk(f, chips) : chips.every(function (c) { return bibMatch(f, c); })) && words.every(function (w) { return f.hay.indexOf(w) > -1; }); }); }
     function suggest() {
       sugBox.textContent = ""; si = -1; var v = bnrm(inp.value); if (!data || !v) { sugBox.hidden = true; return; }
       var words = v.split(/\s+/), per = {};
@@ -313,7 +314,7 @@
     // Vidéo principale dans la liste (Gus 30/11) : une ligne `{ main: true }` marque la place du film de la fiche parmi les stills et vidéos de dessous
     // (opt.main = la carte a une vidéo). Elle se déplace comme les autres lignes ; en 1re place (par défaut) elle n'est pas enregistrée.
     function save(list) { if (list[0] && list[0].main) list = list.slice(1); set(list); touch(); draw(); }
-    function cur() { var l = extrasOf(get()).filter(function (x) { return opt && opt.main ? true : !x.main; }); if (opt && opt.main && !l.some(function (x) { return x.main; })) l.unshift({ main: true }); return l; }
+    function curList() { var l = extrasOf(get()).filter(function (x) { return opt && opt.main ? true : !x.main; }); if (opt && opt.main && !l.some(function (x) { return x.main; })) l.unshift({ main: true }); return l; }
     function kind(x) { return x.stills ? "Stills · " + x.stills.length : x.full || x.video ? "Vidéo" : "Vidéo · à publier"; }
     function row(x, i, list) {
       if (x && x.main) {
@@ -344,9 +345,9 @@
       input.addEventListener("keydown", function (e) { if (e.key === "Enter") load(true); });
       if (!x) {
         var find = el("button", { type: "button", class: "xbtn xfind", title: "Chercher un film dans le video club et l'ajouter", text: "🔍 Rechercher", on: { click: function () {
-          bibPicker("Ajouter sous le film", function (f) { list.push(extraFromFilm(f)); save(list); });
+          bibPicker("Ajouter sous le film", function (f) { var l = curList(); l.push(extraFromFilm(f)); save(l); }, opt && opt.picker ? { dop: opt.picker.dop, exclude: function (f) { return opt.picker.exclude(f) || curList().some(function (x) { return x.key && x.key === f.key; }); } } : undefined);
         } } });
-        return el("div", { class: "xrow add" }, [el("div", { class: "xline" }, [input, find, opt && opt.sim && typeof simPill === "function" ? simPill(opt.sim, list, function (f) { list.push(extraFromFilm(f)); save(list); }) : ""]), st]);
+        return el("div", { class: "xrow add" }, [el("div", { class: "xline" }, [input, find, opt && opt.sim && typeof simPill === "function" ? simPill(opt.sim, list, function (f) { var l = curList(); l.push(extraFromFilm(f)); save(l); }) : ""]), st]);
       }
       function move(k) { var j = i + k; if (j < 0 || j >= list.length) return; list.splice(j, 0, list.splice(i, 1)[0]); save(list); }
       var up = el("button", { type: "button", class: "xbtn", title: "Monter", text: "↑", on: { click: function () { move(-1); } } });
@@ -386,12 +387,12 @@
     }
     function draw() {
       box.textContent = "";
-      var list = cur();
+      var list = curList();
       list.forEach(function (x, i) { box.appendChild(row(x, i, list)); });
       box.appendChild(row(null, list.length, list));
     }
-    xDropZone(box, function (from, to) { var l = cur(); l.splice(to, 0, l.splice(from, 1)[0]); save(l); }, function (key, at) {
-      bibLoad().then(function (d) { var f = d.films.filter(function (y) { return y.key === key; })[0]; if (!f) return; var l = cur(); l.splice(at, 0, extraFromFilm(f)); save(l); });
+    xDropZone(box, function (from, to) { var l = curList(); l.splice(to, 0, l.splice(from, 1)[0]); save(l); }, function (key, at) {
+      bibLoad().then(function (d) { var f = d.films.filter(function (y) { return y.key === key; })[0]; if (!f) return; var l = curList(); l.splice(at, 0, extraFromFilm(f)); save(l); });
     });
     draw();
     return box;
