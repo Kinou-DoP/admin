@@ -6992,6 +6992,17 @@
           "key": "s9164"
         }
       ]
+    },
+    "s8831": {
+      "extras": [
+        {
+          "title": "HBO MAX",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/5ea4036b-5088-4a8b-8891-27fa4b99a3a5-1280x720.2500.mp4",
+          "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/8830/6e3b871e-93e3-11f0-9ce3-0215583debcb.mp4",
+          "img": "https://images.slatecdn.net/SuYNc-9JmGq0VnTnoGZ0roagN4Rwcu6GBp7beQxSf8g/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8w/MTA5ODQxMC0zYzFi/LTQxYzctYmFkZC1k/MWRiY2Q1MDgxYWIv/Y2FwdHVyZS1kLWVj/cmFuLTIwMjQtMDYt/MTgtYS0xNC4xNi4w/NS5wbmc.webp",
+          "key": "s8830"
+        }
+      ]
     }
   }
 }
