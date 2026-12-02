@@ -98,7 +98,8 @@
           "16baba350461": "Nominated, Meilleure série comique, International Emmy Awards 2025",
           "4728cf947ad4": "Official selection • International Series Competition, Geneva International Film Festival 2024"
         }
-      }
+      },
+      "title": "Iris"
     },
     "9370": {
       "info": {
@@ -111,7 +112,8 @@
           "f57ba63c8021": "Nominated, Best Score, Glowflare Short Film Festival 2025",
           "03d2c0daf6e3": "Official selection • Official Selection, Glow International Film Festival 2026"
         }
-      }
+      },
+      "title": "Confession"
     },
     "9526": {
       "info": {
@@ -121,7 +123,8 @@
           "d3de97c317a9": "Official selection • Venice Classics, Mostra de Venise 2022",
           "f7048de8cf87": "Official selection, Tallinn Black Nights Film Festival 2022"
         }
-      }
+      },
+      "title": "BONNIE"
     },
     "10440": {
       "info": {
@@ -159,7 +162,8 @@
     "og": "img/steeven-petitteville-afc-cinematographer-og-1795790613183.jpg",
     "bioEn": [
       "French cinematographer based Paris and Los Angeles"
-    ]
+    ],
+    "cv": "cv/CV-Steeven-Petitteville.pdf"
   },
   "categories": [
     "FEATURED",
