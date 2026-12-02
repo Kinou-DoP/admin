@@ -6966,6 +6966,12 @@
       "title": "Uber Eats • MALIKA PRIME • A MON EPOQUE"
     },
     "s9162": {
+      "crop": {
+        "z": 1.14,
+        "x": 50,
+        "y": 0,
+        "t": true
+      },
       "extras": [
         {
           "title": "Uber Eats • LEO PRIME • ARMANDE",
