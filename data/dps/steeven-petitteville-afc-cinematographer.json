@@ -26,11 +26,45 @@
         }
       }
     },
+    "7684": {
+      "info": {
+        "awards": "Nominated, Best Short Comedy Film, Cinequest Film & VR Festival 2017\nNominated, Jury Award, Palm Springs International ShortFest 2017\nNominated, Best International Director, Kinsale Shark Awards 2016\nNominated, Best Short Film, Kinsale Shark Awards 2016\nNominated, SuperShorts, Savannah Film Festival\nNominated, Jury Prize, Raindance Film Festival\nNominated, Festival Prize • Best Short Film, Aesthetica Short Film Festival",
+        "awardsFrom": {
+          "3c11b7e90f4e": "Nominated, Best Short Comedy Film, Cinequest Film & VR Festival 2017",
+          "dbdd3eda4abe": "Nominated, Jury Award, Palm Springs International ShortFest 2017",
+          "83f5e7aab7b9": "Nominated, Best International Director, Kinsale Shark Awards 2016",
+          "afbfeeabe727": "Nominated, Best Short Film, Kinsale Shark Awards 2016",
+          "c8fc9bca59c6": "Nominated, SuperShorts, Savannah Film Festival",
+          "92107de9fd83": "Nominated, Jury Prize, Raindance Film Festival",
+          "ca62d4509340": "Nominated, Festival Prize • Best Short Film, Aesthetica Short Film Festival"
+        }
+      }
+    },
     "7685": {
-      "title": "Point and Shoot"
+      "title": "Point and Shoot",
+      "info": {
+        "awards": "Nominated, Best Short Comedy Film, Cinequest Film & VR Festival 2017\nNominated, Jury Award, Palm Springs International ShortFest 2017\nNominated, Best International Director, Kinsale Shark Awards 2016\nNominated, Best Short Film, Kinsale Shark Awards 2016\nNominated, SuperShorts, Savannah Film Festival\nNominated, Jury Prize, Raindance Film Festival\nNominated, Festival Prize • Best Short Film, Aesthetica Short Film Festival",
+        "awardsFrom": {
+          "3c11b7e90f4e": "Nominated, Best Short Comedy Film, Cinequest Film & VR Festival 2017",
+          "dbdd3eda4abe": "Nominated, Jury Award, Palm Springs International ShortFest 2017",
+          "83f5e7aab7b9": "Nominated, Best International Director, Kinsale Shark Awards 2016",
+          "afbfeeabe727": "Nominated, Best Short Film, Kinsale Shark Awards 2016",
+          "c8fc9bca59c6": "Nominated, SuperShorts, Savannah Film Festival",
+          "92107de9fd83": "Nominated, Jury Prize, Raindance Film Festival",
+          "ca62d4509340": "Nominated, Festival Prize • Best Short Film, Aesthetica Short Film Festival"
+        }
+      }
     },
     "7697": {
       "title": "VVild"
+    },
+    "7702": {
+      "info": {
+        "awards": "Prix d'interprétation masculine (Raphaël Personnaz), Festival du film de Sarlat 2012",
+        "awardsFrom": {
+          "efeccc57511b": "Prix d'interprétation masculine (Raphaël Personnaz), Festival du film de Sarlat 2012"
+        }
+      }
     },
     "7825": {
       "info": {
@@ -53,6 +87,16 @@
         }
       }
     },
+    "9233": {
+      "info": {
+        "awards": "Meilleure série de 26 min, Festival de la fiction de La Rochelle 2024\nNominated, Meilleure série comique, International Emmy Awards 2025\nOfficial selection • International Series Competition, Geneva International Film Festival 2024",
+        "awardsFrom": {
+          "fb52fa36a9b9": "Meilleure série de 26 min, Festival de la fiction de La Rochelle 2024",
+          "16baba350461": "Nominated, Meilleure série comique, International Emmy Awards 2025",
+          "4728cf947ad4": "Official selection • International Series Competition, Geneva International Film Festival 2024"
+        }
+      }
+    },
     "9526": {
       "info": {
         "awards": "Nominated, American Doc Stories, Festival du cinéma américain de Deauville 2022\nOfficial selection • Venice Classics, Mostra de Venise 2022\nOfficial selection, Tallinn Black Nights Film Festival 2022",
@@ -71,6 +115,18 @@
         }
       },
       "title": "Lucky Luke"
+    },
+    "11312": {
+      "info": {
+        "awards": "Best Black&White Music Video, Europe Music Video Awards Season 26\nBest Music Video, Florence Film Awards October 2026\nJury Prize, East Village New York Film Festival October 2026\nGold Award, Milan Gold Awards October 2026\nHonorable Mention • Best Art Music Video, IMV Awards October 2026",
+        "awardsFrom": {
+          "a8a8be012833": "Best Black&White Music Video, Europe Music Video Awards Season 26",
+          "0dc2f58aae79": "Best Music Video, Florence Film Awards October 2026",
+          "0fd1a84a34e1": "Jury Prize, East Village New York Film Festival October 2026",
+          "069feaa83f13": "Gold Award, Milan Gold Awards October 2026",
+          "d2665d059be5": "Honorable Mention • Best Art Music Video, IMV Awards October 2026"
+        }
+      }
     }
   },
   "about": {
