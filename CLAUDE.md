@@ -8,6 +8,7 @@ en le tutoyant, simplement.
 - **Slate ne sert qu'en tout dernier recours.** Le contrat peut s'arrêter sans préavis : tout ce qui dépend encore de Slate disparaîtra ce jour-là.
 - **Toujours NOS copies d'abord** : notre CloudFront `d3toxii6rvamjf.cloudfront.net` (originaux `kinou/production/…` au même chemin que chez Slate, vignettes `thumbs/…-800|1600.webp`, films encodés `nous/…`). Slate (`images.slatecdn.net`, `d1ko11x0ybxl0h.cloudfront.net`, `kinou.slateapp.com`) seulement en **repli**, jamais comme seule source.
 - **Aucune nouvelle fonction qui exige Slate.** N'écrire aucune nouvelle adresse Slate dans les données ; retrouver la copie chez nous (même chemin) plutôt que lire chez Slate. Avant d'ajouter une lecture chez Slate, demander à Gus.
+- **Les adresses Slate DÉJÀ présentes dans les données restent (Gus 02/12) : ne jamais les supprimer ni les « nettoyer ».** Elles servent au sélecteur de source de l'admin (cinematographers : vidéos Amazon / Slate / Cloudflare bientôt) et de secours. On n'en ajoute pas de nouvelles ; le site, lui, lit nos copies d'abord.
 - Quand on voit du Slate dans le code ou les données : le signaler à Gus et le noter dans `notes/FEUILLE-DE-ROUTE.md` (section « Quitter Slate ») au lieu de l'ignorer.
 
 ## Notes par tâche (ne lire que celle de ta tâche, et seulement le passage utile)
