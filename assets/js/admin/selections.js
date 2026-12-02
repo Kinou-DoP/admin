@@ -77,6 +77,16 @@
     ov[id] = Object.assign({}, o, { info: info });
     return true;
   }
+  // « DoP Nom » ; un rôle connu (`x.roles[nom]`, ex. « Camera operator » : cadreur, pas chef op) s'affiche à la place : « Cadreur Nom ».
+  function dopLine(x) {
+    var r = x.roles || {}, d = [], o = [];
+    (x.dops || []).forEach(function (n) {
+      var ro = r[n];
+      if (!ro) { d.push(rcBase(n)); return; }
+      o.push((/camera operator|cadreur/i.test(ro) ? "Cadreur" : /2nd unit|second unit/i.test(ro) ? "DoP 2e équipe" : ro) + " " + rcBase(n));
+    });
+    return (d.length ? ["DoP " + d.join(", ")] : []).concat(o).join(" · ");
+  }
   function awTitles(x) {
     var p = proj && proj.projects && proj.projects.filter(function (q) { return q.id === x.project; })[0];
     return [x.title].concat(p ? [p.title].concat(p.aka || []) : []).filter(Boolean);
@@ -364,7 +374,7 @@
       var x0 = l[0], msg = el("span", { class: "fmsg" });
       var b = el("article", { class: "selcard new" }, [el("div", { class: "selhead" }, [
         el("div", {}, [el("h3", {}, [l.some(function (x) { return placed(x) === false; }) ? tri(l.filter(function (x) { return placed(x) === false; })[0]) : null, x0.title || "Sans titre"]),
-          el("p", { class: "fwhere", text: [typeOf(x0), (x0.directors || []).length && "réal. " + x0.directors.join(", "), "DoP " + (x0.dops || []).map(rcBase).join(", ")].filter(Boolean).join(" · ") }),
+          el("p", { class: "fwhere", text: [typeOf(x0), (x0.directors || []).length && "réal. " + x0.directors.join(", "), dopLine(x0)].filter(Boolean).join(" · ") }),
           linkTitles(x0).length ? el("p", { class: "sellinks", text: "Relié à : " + linkTitles(x0).join(", ") }) : null]),
         el("div", { class: "fwbtns" }, [linkBtn(l, function () { return b.firstChild; }),
           el("button", { type: "button", class: "btn primary", text: "Tout confirmer", on: { click: function (e) { all(e, "ok", "tout confirmé"); } } }),
@@ -397,7 +407,7 @@
     function line(x) {
       var r = el("div", { class: "selrow ok" + (x.status === "no" ? " no" : "") }, [badge(x),
         el("div", { class: "selwhat" }, [el("strong", {}, [tri(x), x.title || "Sans titre"]), el("span", { text: festLine(x) + (what(x) ? " — " + what(x) : "") }),
-          el("small", { text: [typeOf(x), (x.directors || []).length && "réal. " + x.directors.join(", "), "DoP " + (x.dops || []).map(rcBase).join(", ")].filter(Boolean).join(" · ") }),
+          el("small", { text: [typeOf(x), (x.directors || []).length && "réal. " + x.directors.join(", "), dopLine(x)].filter(Boolean).join(" · ") }),
           linkTitles(x).length ? el("small", { class: "sellinks", text: "Relié à : " + linkTitles(x).join(", ") }) : null,
           x.status === "no" && x.dupOf ? el("small", { class: "sellinks", text: dupText(x) }) : null]),
         el("div", { class: "selsrc" }, (x.urls || []).slice(0, 1).map(function (u) { return el("a", { href: u, target: "_blank", rel: "noopener", text: "source ↗" }); })),
