@@ -6843,18 +6843,11 @@
             "s": 386.511,
             "d": 9.009
           }
-        ]
+        ],
+        "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mx625cmpiew15p/montage-242534-3504_386511-9009.mp4",
+        "vf": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/2e5d0dfd-f0bb-48a3-8b95-0c8178a0ba33-1280x720.2500.mp4"
       },
-      "pend": {
-        "snip": {
-          "path": "data/encode/rapide-1796211833137-5f0bh.json",
-          "id": "mx625cmpiew15p",
-          "s": 242.534,
-          "d": 3.504,
-          "pj": "[{\"s\":242.534,\"d\":3.504},{\"s\":386.511,\"d\":9.009}]",
-          "from": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/2e5d0dfd-f0bb-48a3-8b95-0c8178a0ba33-1280x720.2500.mp4"
-        }
-      }
+      "pend": {}
     }
   }
 }
