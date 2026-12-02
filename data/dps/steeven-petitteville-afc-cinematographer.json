@@ -4,7 +4,16 @@
   "hue": 0,
   "overrides": {
     "7650": {
-      "title": "Terror On The Prairie"
+      "title": "Terror On The Prairie",
+      "info": {
+        "synopsis": "Une famille de pionniers se bat contre une bande de hors-la-loi qui les terrorise dans leur ferme nouvellement construite dans les plaines du Montana.",
+        "synopsisEn": "On the Montana plains, a frontier woman must protect herself against a ruthless gang of outlaws hell-bent on revenge.",
+        "year": "2022",
+        "runtime": "107 min",
+        "ratio": "2.35",
+        "camera": "Arri Alexa XT & Arri Alexa Mini",
+        "starring": "Gina Carano, Samaire Armstrong, Nick Searcy"
+      }
     },
     "7672": {
       "title": "Loco"
@@ -66,7 +75,13 @@
         "autoSrc": [
           "https://en.wikipedia.com/wiki/The_Veil_(2016_film)",
           "https://www.boxofficemojo.com/title/tt3533916"
-        ]
+        ],
+        "synopsisEn": "Twenty-five years after members of a religious cult committed mass suicide, the lone survivor returns to the scene of the tragedy with a documentary crew in tow.",
+        "synopsis": "30 ans après le meurtre de toute sa famille, la seule rescapée, âgée de 5 ans à l'époque, retourne sur les lieux pour les besoins d'un documentaire. Elle y découvre une vérité bien plus terrifiante que ce qu'elle imaginait.",
+        "runtime": "93 min",
+        "ratio": "2.39",
+        "lenses": "Kowa Prominar & Angenieux Optimo Lenses",
+        "camera": "Arri Alexa XT (and for some shots Bolex Camera & Canon XL-1)"
       }
     },
     "7697": {
@@ -93,7 +108,12 @@
           "https://www.allocine.fr/film/fichefilm_gen_cfilm=200055.html",
           "https://en.wikipedia.org/wiki/The_Stroller_Strategy",
           "https://cineuropa.org/en/film/305482"
-        ]
+        ],
+        "synopsisEn": "Parisian Thomas Platz is suddenly made the guardian of a baby - then pretends to be its real father in order to win back Marie, the girlfriend who dumped him a year before. Stuck between staying a man-child forever, and proving he is ready to take the next steps of marriage and family with the love of his life, Thomas goes on an unexpectedly hilarious adventure getting the girl of his dreams to believe he has changed.",
+        "synopsis": "Thomas a laissé partir Marie, à force de ne pas s'engager.\n\nUn an plus tard, toujours inconsolable, il se retrouve avec un bébé sur les bras.\n\nIl va se servir de cet enfant pour reconquérir la femme de sa vie...",
+        "ratio": "2.35",
+        "camera": "Arri Alexa",
+        "lenses": "Panavision Primo Lenses"
       }
     },
     "7825": {
@@ -114,7 +134,11 @@
         "autoSrc": [
           "https://www.boxofficemojo.com/title/tt23642744/credits",
           "https://www.heavenofhorror.com/reviews/night-of-the-hunted-shudder/"
-        ]
+        ],
+        "synopsisEn": "A woman stops at a remote gas station in the middle of the night and becomes the target of a sociopathic sniper with a secret vendetta.",
+        "synopsis": "Alors qu’elle s’arrête dans une station-service éloignée en pleine nuit, une femme devient la proie d'un tireur d'élite sociopathe avec une vendetta secrète. Pour survivre, elle doit non seulement échapper à ses tirs et se battre pour sa vie, mais aussi découvrir qui veut sa mort et pourquoi...",
+        "ratio": "2.35",
+        "camera": "RED V-Raptor"
       }
     },
     "8420": {
@@ -140,7 +164,9 @@
           "https://www.pathe.fr/en/films/une-affaire-de-principe-37937",
           "https://www.ugc.fr/film.html?id=16091",
           "https://www.rtbf.be/article/bouli-lanners-devient-jose-bove-dans-une-affaire-de-principe-tire-d-une-histoire-vraie-11365641"
-        ]
+        ],
+        "synopsisEn": "Brussels, 2012. After the Health Commissioner's abrupt dismissal shrouded in secrecy, MEP José Bové and his team launch an investigation into the matter.",
+        "synopsis": "Bruxelles, 2012. Quand le commissaire à la santé est limogé du jour au lendemain, dans la plus grande opacité, le député européen José Bové et ses assistants parlementaires décident de mener l’enquête.\n\nIls vont alors découvrir un véritable complot menaçant de déstabiliser les instances européennes, jusqu’à leur sommet.\n\nTiré de faits réels."
       }
     },
     "9233": {
