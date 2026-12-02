@@ -922,7 +922,7 @@
       var dragC = null;
       pv.addEventListener("pointerdown", function (e) { if (!it.crop) return; e.preventDefault(); pv.setPointerCapture(e.pointerId); dragC = { x: e.clientX, y: e.clientY, cx: it.crop.x, cy: it.crop.y, w: pv.clientWidth, h: pv.clientHeight }; });
       pv.addEventListener("pointermove", function (e) {
-        if (!dragC) return; var k = Math.min(400, 100 / (it.crop.z - 1));
+        if (!dragC) return; if (e.pointerType === "mouse" && e.buttons === 0) { dragC = null; return; } var k = Math.min(400, 100 / (it.crop.z - 1));
         it.crop.x = Math.round(Math.max(0, Math.min(100, dragC.cx - (e.clientX - dragC.x) / dragC.w * k)));
         it.crop.y = Math.round(Math.max(0, Math.min(100, dragC.cy - (e.clientY - dragC.y) / dragC.h * k)));
         prevImg();
@@ -1050,8 +1050,8 @@
         function drag(elm, onMove, onUp) {
           elm.addEventListener("pointerdown", function (e) {
             e.preventDefault(); e.stopPropagation(); elm.setPointerCapture(e.pointerId); onMove(e);
-            function mv(ev) { onMove(ev); } function up() { elm.removeEventListener("pointermove", mv); elm.removeEventListener("pointerup", up); if (onUp) onUp(); }
-            elm.addEventListener("pointermove", mv); elm.addEventListener("pointerup", up);
+            function mv(ev) { if (ev.pointerType === "mouse" && ev.buttons === 0) { up(); return; } onMove(ev); } var ended = false; function up() { if (ended) return; ended = true; elm.removeEventListener("pointermove", mv); elm.removeEventListener("pointerup", up); elm.removeEventListener("pointercancel", up); elm.removeEventListener("lostpointercapture", up); if (onUp) onUp(); }
+            elm.addEventListener("pointermove", mv); elm.addEventListener("pointerup", up); elm.addEventListener("pointercancel", up); elm.addEventListener("lostpointercapture", up);
           });
         }
         var tAt = function (e, box, a, b) { var r = box.getBoundingClientRect(); return a + Math.max(0, Math.min(1, (e.clientX - r.left) / r.width)) * (b - a); };
@@ -1757,7 +1757,7 @@
       var dr = null;
       rc.addEventListener("pointerdown", function (e) { e.preventDefault(); e.stopPropagation(); rc.setPointerCapture(e.pointerId); var b = im.getBoundingClientRect(); dr = { m: e.target.dataset.m || "move", px: e.clientX, py: e.clientY, r: Object.assign({}, rect()), W: b.width, H: b.height }; });
       rc.addEventListener("pointermove", function (e) {
-        if (!dr) return; var dx = (e.clientX - dr.px) / dr.W, dy = (e.clientY - dr.py) / dr.H, o = dr.r, m = dr.m, MIN = .03, L = o.l, T = o.t, R = o.l + o.w, B = o.t + o.h;
+        if (!dr) return; if (e.pointerType === "mouse" && e.buttons === 0) { dr = null; return; } var dx = (e.clientX - dr.px) / dr.W, dy = (e.clientY - dr.py) / dr.H, o = dr.r, m = dr.m, MIN = .03, L = o.l, T = o.t, R = o.l + o.w, B = o.t + o.h;
         if (m === "move") { L = Math.max(0, Math.min(1 - o.w, o.l + dx)); T = Math.max(0, Math.min(1 - o.h, o.t + dy)); R = L + o.w; B = T + o.h; }
         else {
           if (m.indexOf("w") > -1) L = Math.max(0, Math.min(R - MIN, o.l + dx)); if (m.indexOf("e") > -1) R = Math.min(1, Math.max(L + MIN, o.l + o.w + dx));

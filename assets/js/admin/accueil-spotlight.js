@@ -35,6 +35,7 @@
     if (f.full) sl.full = f.full; else if (prev && prev.full) sl.full = prev.full;
     var o = home.overrides[f.slate] || {};
     ["film", "song", "legend", "dps", "zoom", "zoomPos", "phoneX", "phoneZoom", "start", "parts", "exp", "expReq", "hist", "stills", "stillsLink", "extras"].forEach(function (k) { sl[k] = o[k] !== undefined ? o[k] : src[k]; });
+    if (o.legend !== undefined) sl.legendOwn = true; // légende écrite à la main sur l'accueil : gardée (sinon le site prend les crédits du film sur les fiches / le video club)
     return sl;
   }
   function showHome() {
@@ -161,6 +162,7 @@
       sl[k] = v;
       if (JSON.stringify(v) === JSON.stringify(sl.src[k])) delete o[k]; else o[k] = v;
       if (Object.keys(o).length) home.overrides[sl.slate] = o; else delete home.overrides[sl.slate];
+      if (k === "legend") { if (o.legend !== undefined) sl.legendOwn = true; else delete sl.legendOwn; } // légende écrite à la main : le site ne la remplace plus par les crédits de la fiche
       reset.hidden = !home.overrides[sl.slate];
     }
     var film = el("input", { type: "text", value: sl.film || "", placeholder: "Titre" });
@@ -191,7 +193,7 @@
     reset.hidden = !home.overrides[sl.slate];
     reset.addEventListener("click", function () {
       delete home.overrides[sl.slate];
-      ["film", "song", "legend", "dps", "zoom", "zoomPos", "phoneX", "phoneZoom", "start", "parts", "exp", "expReq", "hist", "stills", "stillsLink", "extras"].forEach(function (k) { sl[k] = sl.src[k]; });
+      ["film", "song", "legend", "dps", "zoom", "zoomPos", "phoneX", "phoneZoom", "start", "parts", "exp", "expReq", "hist", "stills", "stillsLink", "extras"].forEach(function (k) { sl[k] = sl.src[k]; }); delete sl.legendOwn;
       card.replaceWith(slideCard(sl)); touch();
     });
     card.appendChild(thumb);

@@ -121,6 +121,17 @@
   }
   // Sorties connues (page fiction du site + sorties.json) et films sans date (projets.json) : calendrier et accueil de l'admin.
     // Toutes les sorties connues + films sans date ; infos (réal, chef op, prod) complétées par projets.json et la page fiction.
+  // Rôle d'un chef op sur un film quand on l'a (Gus 02/12 : Stanisław Cuske n'est pas chef op sur Fatherland, il est cadreur) : lu dans le video club (roles : « Camera operator »,
+  // « 2nd unit DoP »…), retrouvé par le titre du film sans « (Camera Operator) » ni « | Stills ». Affiché entre parenthèses derrière le nom.
+  var sortRoles = {};
+  function sortRoleKey(t) { return sortNrm(String(t || "").replace(/\s*[\(\[].*?[\)\]]/g, " ").replace(/\s*[|•–-]\s*(stills?|images?)\b.*$/i, "")); }
+  function sortRolesLoad() {
+    return bibLoad().then(function (d) {
+      var m = {}; d.films.forEach(function (f) { var ro = f.roles; if (!ro) return; var k = sortRoleKey(f.title); if (!k) return; Object.keys(ro).forEach(function (n) { if (ro[n]) (m[k] = m[k] || {})[sortNrm(rcBase(n))] = ro[n]; }); });
+      sortRoles = m;
+    }, function () {});
+  }
+  function sortDops(x) { var ro = sortRoles[sortRoleKey(x.title)] || {}; return (x.dops || []).map(function (d) { var r = ro[sortNrm(rcBase(d))]; return rcBase(d) + (r ? " (" + r.toLowerCase() + ")" : ""); }); }
   function sortBuild(fic, proj, sorties) {
       var nrm = sortNrm, events = [], noDate = [], ficEv = [], ficAll = [];
       var byTitle = {}, projs = ((proj && proj.projects) || []).filter(function (p) { return /^(LM|TVF|STV)$/.test(p.type) && p.title && !p.workTitle; }); // autres agences comprises (Gus 18/11)
@@ -168,7 +179,7 @@
     view.appendChild(box); immInit(function () { build(); draw(); });
     var fic = null, st = { mode: "month", at: today(), q: "", openNoDate: false };
     Promise.all([sortRead(), readFile("data/fiction.json").catch(function () { return null; }), projRead().catch(function () { return null; })]).then(function (r) {
-      fic = r[1]; build(); draw();
+      fic = r[1]; build(); draw(); sortRolesLoad().then(function () { draw(); });
     }, function (e) { box.textContent = ""; box.appendChild(el("p", { class: "hint", text: "Indisponible : " + e.message })); });
     function nrm(t) { return sortNrm(t); }
     function iso(d) { return sortIso(d); }
@@ -283,7 +294,7 @@
         // Jours grisés du mois d'avant / d'après : pas de sortie (sinon un film du 30 septembre apparaît aussi en octobre, Gus 17/11).
         if (!out) l.filter(function (x) { return x.date === k; }).forEach(function (x) {
           var ev = el("button", { type: "button", class: "calev " + (x.kind || "cinema") + (x.series ? " series" : "") }, [el("strong", { text: x.title }),
-            el("small", { text: [(x.platforms || []).join(", ") || SK[x.kind || "cinema"], (x.dops || []).map(rcBase).join(", ")].filter(Boolean).join(" · ") })]);
+            el("small", { text: [(x.platforms || []).join(", ") || SK[x.kind || "cinema"], sortDops(x).join(", ")].filter(Boolean).join(" · ") })]);
           ev.addEventListener("click", function () { detail(x, ev); });
           cell.appendChild(ev);
         });
@@ -343,7 +354,7 @@
         nod ? el("span", { class: "selk", text: "Sans date" }) : el("span", { class: "selk " + (x.kind === "cinema" ? "prize" : "nom"), text: fdate(x.date) }),
         el("div", { class: "selwhat" }, [el("strong", { text: x.title + (x.series ? " (série)" : "") }),
           el("span", { text: nod ? (x.start ? "Tourné en " + x.start.slice(0, 4) : "") : [SK[x.kind || "cinema"], (x.platforms || []).join(", "), x.country].filter(Boolean).join(" · ") }),
-          el("small", { text: [(x.directors || []).length && "réal. " + x.directors.join(", "), (x.dops || []).length && "DoP " + x.dops.map(rcBase).join(", "), x.prod].filter(Boolean).join(" · ") })]),
+          el("small", { text: [(x.directors || []).length && "réal. " + x.directors.join(", "), (x.dops || []).length && "DoP " + sortDops(x).join(", "), x.prod].filter(Boolean).join(" · ") })]),
         el("div", { class: "selsrc" }, x.url ? [el("a", { href: x.url, target: "_blank", rel: "noopener", text: /imdb\.com/.test(x.url) ? "IMDb ↗" : "source ↗" })] : []),
         el("div", { class: "fwbtns" }, nod ? [el("button", { type: "button", class: "btn ghost", text: "+ Ajouter une date", on: { click: function () { form({ title: x.title, project: x.project, kind: x.series ? "platform" : "cinema" }, r, true); } } }), hideBtn(x)]
           : [el("button", { type: "button", class: "btn ghost", text: "Voir", on: { click: function () { st.at = dOf(x.date); draw(); var cb = box.querySelector(".calbar"); if (cb) window.scrollTo({ top: cb.getBoundingClientRect().top + window.scrollY - 140, behavior: "smooth" }); } } })])]);
@@ -361,7 +372,7 @@
       var d = el("div", { class: "caldetail fcard" }, [
         el("h3", { text: x.title + (x.series ? " (série)" : "") }),
         el("p", { class: "fwhere", text: [fdate(x.date), SK[x.kind || "cinema"], (x.platforms || []).join(", "), x.country].filter(Boolean).join(" · ") }),
-        el("p", { class: "hint", text: [(x.directors || []).length && "Réalisation : " + x.directors.join(", "), (x.dops || []).length && "Image : " + x.dops.map(rcBase).join(", "), x.prod && "Production : " + x.prod].filter(Boolean).join(" · ") }),
+        el("p", { class: "hint", text: [(x.directors || []).length && "Réalisation : " + x.directors.join(", "), (x.dops || []).length && "Image : " + sortDops(x).join(", "), x.prod && "Production : " + x.prod].filter(Boolean).join(" · ") }),
         el("p", { class: "hint", text: "Source : " + (srcs[x.source] || x.source || "") }),
         (function () { // bandes-annonces du film (robot)
           var tl = ((sorties && sorties.trailers) || []).filter(function (t) { return t.key === nrm(x.title) || sortSame(t.title, x.title); });

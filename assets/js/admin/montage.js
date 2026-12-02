@@ -21,6 +21,7 @@ function tlNav(get, set, dur) {
     if (!edge && e.target !== th) { a0 = (e.clientX - r.left) / r.width * D - (w[1] - w[0]) / 2; move(a0); }
     try { nv.setPointerCapture(e.pointerId); } catch (x) {}
     function mv(ev) {
+      if (ev.pointerType === "mouse" && ev.buttons === 0) { up(); return; }
       var t = Math.max(0, Math.min(D, (ev.clientX - r.left) / r.width * D)), mn = Math.min(1, D);
       if (edge === "l") { var a = Math.min(t, w[1] - mn); set(a <= .001 && w[1] >= D - .001 ? null : [Math.max(0, a), w[1]]); }
       else if (edge === "r") { var b = Math.max(t, w[0] + mn); set(w[0] <= .001 && b >= D - .001 ? null : [w[0], Math.min(D, b)]); }
@@ -112,7 +113,7 @@ function montageWin(films, opt) {
   }
   vid.addEventListener("pointerdown", function (e) { // vidéo agrandie : on la fait glisser pour choisir la partie gardée (point de cadrage)
     if (!EX || zm <= 1 || e.button) return; e.preventDefault(); var r = vid.parentNode.getBoundingClientRect(), x0 = e.clientX, y0 = e.clientY, p0 = zpos.slice(); try { vid.setPointerCapture(e.pointerId); } catch (x) {}
-    function mv(ev) { zpos = [clamp(p0[0] - (ev.clientX - x0) / r.width / (zm - 1), 0, 1), clamp(p0[1] - (ev.clientY - y0) / r.height / (zm - 1), 0, 1)]; applyZoom(); }
+    function mv(ev) { if (ev.pointerType === "mouse" && ev.buttons === 0) { up(); return; } zpos = [clamp(p0[0] - (ev.clientX - x0) / r.width / (zm - 1), 0, 1), clamp(p0[1] - (ev.clientY - y0) / r.height / (zm - 1), 0, 1)]; applyZoom(); }
     function up() { vid.removeEventListener("pointermove", mv); vid.removeEventListener("pointerup", up); }
     vid.addEventListener("pointermove", mv); vid.addEventListener("pointerup", up);
   });
@@ -236,7 +237,7 @@ function montageWin(films, opt) {
   pband.addEventListener("pointerdown", function (e) {
     var b = phoneBlock(); if (!b) return; e.preventDefault(); pband.setPointerCapture(e.pointerId);
     var x0 = e.clientX, p0 = phoneX(b), w = pband.parentNode.getBoundingClientRect().width * zm;
-    function mv(ev) { var cbw = cropOf(b) ? cropOf(b).bw : 1; b.x = Math.round(clamp(p0 + (ev.clientX - x0) / w / cbw * VID_A / (VID_A - PHONE_A) * 100, 0, 100) * 10) / 10; drawPhone(); }
+    function mv(ev) { if (ev.pointerType === "mouse" && ev.buttons === 0) { up(); return; } var cbw = cropOf(b) ? cropOf(b).bw : 1; b.x = Math.round(clamp(p0 + (ev.clientX - x0) / w / cbw * VID_A / (VID_A - PHONE_A) * 100, 0, 100) * 10) / 10; drawPhone(); }
     function up() { pband.removeEventListener("pointermove", mv); pband.removeEventListener("pointerup", up); }
     pband.addEventListener("pointermove", mv); pband.addEventListener("pointerup", up);
   });
@@ -270,7 +271,7 @@ function montageWin(films, opt) {
     resCk.addEventListener("change", function () { res = resCk.checked; paint(); });
     var dr = null;
     fr.addEventListener("pointerdown", function (e) { e.preventDefault(); fr.setPointerCapture(e.pointerId); var r = stage.getBoundingClientRect(); dr = { x: e.clientX, y: e.clientY, p: [c.x, c.y], sx: r.width * (1 - 1 / c.z) / 100, sy: r.height * (1 - 1 / c.z) / 100 }; });
-    fr.addEventListener("pointermove", function (e) { if (!dr) return; var k = function (n) { return Math.round(clamp(n, 0, 100) * 10) / 10; }; c.x = k(dr.p[0] + (e.clientX - dr.x) / dr.sx); c.y = k(dr.p[1] + (e.clientY - dr.y) / dr.sy); paint(); });
+    fr.addEventListener("pointermove", function (e) { if (!dr) return; if (e.pointerType === "mouse" && e.buttons === 0) { dr = null; return; } var k = function (n) { return Math.round(clamp(n, 0, 100) * 10) / 10; }; c.x = k(dr.p[0] + (e.clientX - dr.x) / dr.sx); c.y = k(dr.p[1] + (e.clientY - dr.y) / dr.sy); paint(); });
     fr.addEventListener("pointerup", function () { dr = null; });
     // lecture du bloc en boucle
     cv.addEventListener("loadedmetadata", function () { cv.currentTime = b.s; var pr = cv.play(); if (pr && pr.catch) pr.catch(function () {}); });
@@ -384,7 +385,7 @@ function montageWin(films, opt) {
   function dragH(h, which) {
     h.addEventListener("pointerdown", function (e) {
       e.preventDefault(); e.stopPropagation(); try { h.setPointerCapture(e.pointerId); } catch (x) {} pause(); mode = "src"; if (sel >= 0) snap();
-      function mv(ev) {
+      function mv(ev) { if (ev.pointerType === "mouse" && ev.buttons === 0) { up(); return; }
         if (EX && sel < 0 && room() < MIND) return; // montage plein : raccourcir un bloc d'abord
         var a = act(), t = tOf(ev, dTrack, zwin()[0], zwin()[1]), end = a.s + a.d;
         if (which === "in") { t = Math.min(t, end - MIND); a.s = r3(Math.max(0, t)); a.d = r3(end - a.s); if (a.d > room()) { a.d = room(); a.s = r3(end - a.d); } } else { t = Math.max(t, a.s + MIND); a.d = r3(Math.min(src.dur, t) - a.s); if (a.d > room()) a.d = room(); }
@@ -405,8 +406,8 @@ function montageWin(films, opt) {
   function scrubber(track, onSeek, skip) {
     track.addEventListener("pointerdown", function (e) {
       if (skip && skip(e)) return; if (e.button) return; pause(); onSeek(e); try { track.setPointerCapture(e.pointerId); } catch (x) {}
-      function mv(ev) { onSeek(ev); } function up() { track.removeEventListener("pointermove", mv); track.removeEventListener("pointerup", up); }
-      track.addEventListener("pointermove", mv); track.addEventListener("pointerup", up);
+      function mv(ev) { if (ev.pointerType === "mouse" && ev.buttons === 0) { up(); return; } onSeek(ev); } function up() { track.removeEventListener("pointermove", mv); track.removeEventListener("pointerup", up); track.removeEventListener("pointercancel", up); track.removeEventListener("lostpointercapture", up); }
+      track.addEventListener("pointermove", mv); track.addEventListener("pointerup", up); track.addEventListener("pointercancel", up); track.addEventListener("lostpointercapture", up);
     });
   }
   hoverCursor(dTrack, function (e) { return tOf(e, dTrack, zwin()[0], zwin()[1]); });
@@ -535,7 +536,7 @@ function montageWin(films, opt) {
       e.preventDefault(); e.stopPropagation(); e.stopImmediatePropagation(); if (loaded !== src.full || (EX && sel < 0 && room() < MIND)) return; var t = sn(vid.currentTime), a = act(), end = a.s + a.d; if (sel >= 0) snap();
       if (/i/i.test(k)) { a.s = r3(clamp(t, 0, src.dur - MIND)); a.d = r3(Math.max(MIND, (t > end - MIND ? Math.min(src.dur, t + 1) : end) - a.s)); }
       else { var e1 = Math.min(src.dur, t + FR); a.d = r3(Math.max(MIND, e1 - a.s)); if (e1 < a.s + MIND) { a.s = r3(Math.max(0, e1 - MIND)); a.d = MIND; } } // sortie : l'image sous le curseur est comprise (le bloc va jusqu'au trait de l'image d'après, comme dans un logiciel de montage)
-      if (a.d > room()) a.d = r3(Math.max(MIND, room()));
+      if (a.d > room()) { var rm = r3(Math.max(MIND, room())); if (/o/i.test(k)) a.s = r3(Math.max(0, a.s + a.d - rm)); a.d = rm; } // sortie au-delà de la durée permise : c'est l'ENTRÉE qui avance, la sortie reste sur l'image voulue (Gus 02/12)
       drawBar(); return;
     }
     if (k === "ArrowLeft" || k === "ArrowRight") { e.preventDefault(); e.stopPropagation(); e.stopImmediatePropagation(); stepF(k === "ArrowLeft" ? -1 : 1, e.shiftKey); }
