@@ -113,7 +113,16 @@
           "03d2c0daf6e3": "Official selection • Official Selection, Glow International Film Festival 2026"
         }
       },
-      "title": "Confession"
+      "title": "Confession",
+      "extras": [
+        {
+          "title": "Confession Teaser",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/b21f64f3-42c8-445d-85be-d44f63853f77-1280x720.2500.mp4",
+          "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/9369/77029a60-d328-11ef-bfce-022353abf6f5.mp4",
+          "img": "https://images.slatecdn.net/b1yGnf8lsI3X9QkWRpQJCL4TOHwLl3qK0g9kmzWGGb4/w:1440/q:100/aHR0cHM6Ly9tZWRp/YS11cy13ZXN0c2xh/dGVhcHBjb20uczMu/dXMtd2VzdC0xLmFt/YXpvbmF3cy5jb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy85/MzY5LTY3ODc4YTE1/YTcyZDE0LjExMzQ3/MTg1LTFlZmQ0YWYw/OTg2MzI1YjYyYzA0/NmM1YWZlNjRlNDFm/LmpwZw.webp",
+          "key": "s9369"
+        }
+      ]
     },
     "9526": {
       "info": {
@@ -134,6 +143,31 @@
         }
       },
       "title": "Lucky Luke"
+    },
+    "10649": {
+      "extras": [
+        {
+          "title": "Parfums de Marly - Film 01 16:9",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/31869abe-4645-432a-89d3-e35182e95c60-0x1080.5000.mp4",
+          "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/10622/5bf388ad-2926-11f1-a349-0215583debcb.mp4",
+          "img": "https://images.slatecdn.net/AwuzcemESnDbhEAIEPvOovynKXJ2kTNxHFr1G57mgBc/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy9j/NjIwNzFlNy1hZmI1/LTQ5ZjQtYWM0Mi03/MzYwN2YxN2JjZDMv/MTc3NDUzODAwMjc4/Mi5qcGc.webp",
+          "key": "s10622"
+        },
+        {
+          "title": "Parfums de Marly - Film 02 16:9",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/bbd72eaf-d453-4b2d-9830-e0b306b10e53-0x1080.5000.mp4",
+          "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/10625/84c036ab-2926-11f1-a349-0215583debcb.mp4",
+          "img": "https://images.slatecdn.net/7rgjA9UyQSrf2yL34pVbPgoZaR_zYs_gG_fRPwGk7go/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8y/NGU1M2EzNC1mNzJh/LTQ1ZDUtYTgwNi04/Yjg5ODlmMDU3NzAv/MTc3NDUzODA2ODk4/MC5qcGc.webp",
+          "key": "s10625"
+        },
+        {
+          "title": "Parfums de Marly - Film 03 16:9",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/9c670ffc-fd86-4729-9751-be3e5f3dcf07-0x1080.5000.mp4",
+          "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/10626/acc333a8-2926-11f1-a349-0215583debcb.mp4",
+          "img": "https://images.slatecdn.net/v6TBQZ8-0C1J46YPsg0OSd4d_Uj-J7v3xn1a7fKbojY/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy9i/MTU3NTIxOC1iODY3/LTQzYTYtYmRiMS1i/NTU1Zjg5NzlkMWYv/MTc3NDUzODEyODAz/Ny5qcGc.webp",
+          "key": "s10626"
+        }
+      ]
     },
     "11312": {
       "info": {
