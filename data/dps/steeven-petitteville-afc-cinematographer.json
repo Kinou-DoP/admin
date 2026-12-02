@@ -55,6 +55,20 @@
         }
       }
     },
+    "7696": {
+      "info": {
+        "year": "2016",
+        "starring": "Jessica Alba, Thomas Jane, Lily Rabe",
+        "auto": [
+          "year",
+          "starring"
+        ],
+        "autoSrc": [
+          "https://en.wikipedia.com/wiki/The_Veil_(2016_film)",
+          "https://www.boxofficemojo.com/title/tt3533916"
+        ]
+      }
+    },
     "7697": {
       "title": "VVild"
     },
@@ -66,7 +80,20 @@
         "awards": "Prix d'interprétation masculine (Raphaël Personnaz), Festival du film de Sarlat 2012",
         "awardsFrom": {
           "efeccc57511b": "Prix d'interprétation masculine (Raphaël Personnaz), Festival du film de Sarlat 2012"
-        }
+        },
+        "year": "2013",
+        "runtime": "90",
+        "starring": "Raphaël Personnaz, Charlotte Le Bon, Jérôme Commandeur, Camélia Jordana, Julie Ferrier",
+        "auto": [
+          "year",
+          "runtime",
+          "starring"
+        ],
+        "autoSrc": [
+          "https://www.allocine.fr/film/fichefilm_gen_cfilm=200055.html",
+          "https://en.wikipedia.org/wiki/The_Stroller_Strategy",
+          "https://cineuropa.org/en/film/305482"
+        ]
       }
     },
     "7825": {
@@ -75,7 +102,19 @@
         "awardsFrom": {
           "9d0b927c27c0": "Nominated, Best Film, Sitges - Festival international du film de Catalogne 2023",
           "8ad0a7fda7ab": "Official selection • Première mondiale, Beyond Fest 2023"
-        }
+        },
+        "year": "2023",
+        "runtime": "95",
+        "starring": "Camille Rowe, Jeremy Scippio, J. John Bieler, Aleksandar Popovic",
+        "auto": [
+          "year",
+          "runtime",
+          "starring"
+        ],
+        "autoSrc": [
+          "https://www.boxofficemojo.com/title/tt23642744/credits",
+          "https://www.heavenofhorror.com/reviews/night-of-the-hunted-shudder/"
+        ]
       }
     },
     "8420": {
@@ -87,7 +126,21 @@
           "e16f0477fae5": "Official selection • Ineditos, Colombia French Film Festival 2025",
           "42295bc9aa3e": "Official selection, Rencontres du Sud (Avignon) 2024",
           "20dedf0a42ca": "Official selection, Festival du film européen de Meyzieu 2024"
-        }
+        },
+        "year": "2024",
+        "runtime": "96",
+        "starring": "Bouli Lanners, Thomas VDB, Céleste Brunnquell, Lisa Loven Kongsli",
+        "auto": [
+          "year",
+          "runtime",
+          "starring"
+        ],
+        "autoSrc": [
+          "https://www.allocine.fr/film/fichefilm-311445/casting/",
+          "https://www.pathe.fr/en/films/une-affaire-de-principe-37937",
+          "https://www.ugc.fr/film.html?id=16091",
+          "https://www.rtbf.be/article/bouli-lanners-devient-jose-bove-dans-une-affaire-de-principe-tire-d-une-histoire-vraie-11365641"
+        ]
       }
     },
     "9233": {
@@ -97,7 +150,14 @@
           "fb52fa36a9b9": "Meilleure série de 26 min, Festival de la fiction de La Rochelle 2024",
           "16baba350461": "Nominated, Meilleure série comique, International Emmy Awards 2025",
           "4728cf947ad4": "Official selection • International Series Competition, Geneva International Film Festival 2024"
-        }
+        },
+        "synopsisEn": "Iris struggles with relationships till she meets a man she connects with, only to learn his wife is her editor, the sole person championing Iris' writing ambitions.",
+        "year": "2024",
+        "episodes": "6",
+        "camera": "RED DIGITAL CINEMA KOMODO 6K",
+        "platforms": "Canal+",
+        "synopsis": "Comme tout le monde, Iris a une tête. Seulement sa tête... n’est pas exactement comme celle de tout le monde. Et sa bouche non plus, qui dit des choses que les autres bouches ne disent pas. Son petit-ami, sa cousine, un caviste, un gardien de musée... La liste de ceux qu’elle pousse à bout s’allonge chaque jour. Mais finalement, la première à en pâtir, c’est Iris. Et l’amour ? Quand on ne fait rien comme les autres, on le trouve loin des clichés...",
+        "starring": "Doria Tillier, François Morel, Jeanne Balibar"
       },
       "title": "Iris"
     },
@@ -140,7 +200,14 @@
         "awards": "Official selection • Séances spéciales (première mondiale, hors compétition), Séries Mania 2026",
         "awardsFrom": {
           "b6a2cac757e9": "Official selection • Séances spéciales (première mondiale, hors compétition), Séries Mania 2026"
-        }
+        },
+        "synopsisEn": "Lucky Luke must help Louise find her mother, who mysteriously disappeared, while foiling a plot that could change the course of American history.",
+        "year": "2026",
+        "runtime": "35 min",
+        "synopsis": "Lucky Luke, le légendaire cow-boy solitaire, doit aider Louise, une jeune fille de 18 ans… aussi piquante qu’un cactus et plus imprévisible qu’un coyote enragé. Ensemble, ils se lancent dans une quête à travers l’Ouest sauvage pour retrouver la mère de Louise, mystérieusement disparue, tout en déjouant un complot qui pourrait changer le cours de l’Histoire des États-Unis. Une aventure palpitante qui explore aussi bien le passé que l’avenir du héros qui tire plus vite que son ombre. Entre duels, courses-poursuites, furieux coups de boule et alliances inattendues avec les Dalton, Billy the Kid ou Calamity Jane, notre improbable duo découvrira que le plus grand défi n’est pas de sauver l’Amérique… mais bien de faire équipe ! \n\nLibrement inspirée des bandes dessinées de Morris et Goscinny.",
+        "episodes": "8",
+        "platforms": "Disney+",
+        "starring": "Alban Lenoir, Billie Blain, Alice Taglioni"
       },
       "title": "Lucky Luke"
     },
