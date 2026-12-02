@@ -213,6 +213,8 @@
       // Jamais bloqué pour toujours (Gus 01/12) : un enregistrement qui ne se termine pas au bout de 5 min est abandonné avec un message, et la file continue.
       var run = commitQ.then(function () { return Promise.race([imgWait().then(function () { return commit(files, message, 0); }), new Promise(function (ok, ko) { setTimeout(function () { ko(new Error("Enregistrement trop long (connexion ou envoi d'image bloqué) : rien n'a été perdu à l'écran, réessaie dans un instant.")); }, 300000); })]); });
       commitQ = run.catch(function () {});
+      // Rôles du video club : un enregistrement d'edits.json peut changer un rôle → demande au robot de notes (bibli-outils.js, rolesPing).
+      run.then(function () { if (typeof rolesPing === "function" && files.some(function (f) { return f.path === BIB_EDITS; })) rolesPing(); }, function () {});
       return track(run, true);
     }
     tries = tries || 0;

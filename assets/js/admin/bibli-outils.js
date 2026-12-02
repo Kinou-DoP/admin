@@ -307,6 +307,24 @@
         return nGet(path).then(function () { return nPut(path, text, msg, (tries || 0) + 1); });
       });
   }
+  // Rôles du video club (cadreur, 2e équipe…) : quand les chefs op / rôles d'un film changent dans edits.json, une demande est déposée dans notes
+  // (`bibli/roles-demande.json`) ; le robot « Rôles du video club » (notes, roles.yml) les reporte aussitôt sur Nos sélections. Pas d'envoi si rien n'a changé
+  // (signature gardée dans ce navigateur) ; une erreur ne gêne jamais l'enregistrement du video club. Appelé par commit() après chaque enregistrement d'edits.json.
+  var rolesT = 0;
+  function rolesPing() {
+    clearTimeout(rolesT);
+    rolesT = setTimeout(function () {
+      readFile(BIB_EDITS).then(function (o) {
+        var films = (o && o.films) || {}, sig = {};
+        Object.keys(films).forEach(function (k) { var e = films[k]; if (e && (e.roles || e.dops)) sig[k] = [e.dops || null, e.roles || null]; });
+        sig = JSON.stringify(sig);
+        var last = null; try { last = localStorage.getItem("kinou-roles-sig"); } catch (e) {}
+        if (last === sig) return;
+        return nPut("bibli/roles-demande.json", JSON.stringify({ at: new Date().toISOString(), by: (user && user.login) || "" }, null, 2) + "\n",
+          "Rôles du video club : demande (admin, " + ((user && user.login) || "?") + ")").then(function () { try { localStorage.setItem("kinou-roles-sig", sig); } catch (e) {} });
+      }).catch(function (e) { if (window.console) console.warn("Rôles du video club : demande non envoyée", e); });
+    }, 4000);
+  }
   function nEdit(path, fn, msg, tries) { // relit puis modifie (liste des bandes : plusieurs personnes)
     if (tries === undefined) return track(nEdit(path, fn, msg, 0), true);
     return nGet(path).then(function (t) {
