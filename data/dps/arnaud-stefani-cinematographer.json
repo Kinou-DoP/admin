@@ -90,8 +90,7 @@
     "FEATURED",
     "HAIR",
     "SKINCARE / MAKEUP",
-    "COMMERCIAL",
-    "MUSIC VIDEO / ARTWORK"
+    "COMMERCIAL"
   ],
   "clips": [
     {
@@ -591,6 +590,15 @@
       "cat": "COMMERCIAL"
     },
     {
+      "title": "ID Magazine - A-Z of Beauty",
+      "sub": "Daniel Sannwald\nSlowdance",
+      "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1756/c0de63d7-d6d3-11f1-a349-0215583debcb.mp4",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1545419504-a-z-of-beauty-daniel-sannwald-slowdance.1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/__feieZPhgrd4pr9Z2H-sv-S57kGy3tnUqcfJRSG7nI/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy9p/ZC1tYWdhemluZS1h/LXotb2YtYmVhdXR5/LWUyYTgwZjMxOTkx/MWJmOGI2ZTUyMmZj/ZGM4ZDQxOThhLmpw/Zw.webp",
+      "slate": 1756,
+      "cat": "COMMERCIAL"
+    },
+    {
       "title": "Roche Bobois 2",
       "sub": "Jean Pierre Philippot\nSuperette",
       "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1569836192-25s-lineaire-speed-up-radian-voagence-190806.1280x720.2500.mp4",
@@ -642,63 +650,6 @@
       "cat": "COMMERCIAL",
       "featured": true,
       "featuredOrder": 6
-    },
-    {
-      "title": "Project 0-DK",
-      "sub": "Arnaud Stefani",
-      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/08ded24b-de21-43ce-9465-92bcb1e649d9-1280x720.2500.mp4",
-      "img": "https://images.slatecdn.net/WVKcBRkox7SCGuq6G2FejSZVstvyxP6k6Sj8LpsWYII/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy83/NjU5YTY1YS1hYTdl/LTRkODUtOGM1NC0z/MjVjZWRmODUwMjYv/Y2FwdHVyZS1kLWVj/cmFuLTIwMjEtMDYt/MjUtYS0xNy40Mi4y/Ni5wbmc.webp",
-      "slate": 4204,
-      "cat": "MUSIC VIDEO / ARTWORK"
-    },
-    {
-      "title": "À Bouche Que Veux-Tu?",
-      "sub": "Aurélie Saada\nPsycho",
-      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1545456023-778eec935e10ae0b10049f4257699881.1280x720.2500.mp4",
-      "img": "https://images.slatecdn.net/kRCvkePwF7JKiQBSWfk79W7k8uddSi8fT6TKq0mv0XQ/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8x/NTk1OTI4NDk2OTE3/L2EtYm91Y2hlLmpw/Zw.webp",
-      "slate": 2578,
-      "cat": "MUSIC VIDEO / ARTWORK"
-    },
-    {
-      "title": "Ray Of Life",
-      "sub": "Asa Mader\nPsycho",
-      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1545387709-6467900_web.1280x720.2500.mp4",
-      "img": "https://images.slatecdn.net/0Oyd0kn5255sCYiWnHTgDGnDV7pjpF4V9RzVyanhXGU/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy9y/YXktb2YtbGlmZS0x/YmIxZTVkZjMyOWEy/ZTM0NWJiNWZmMzFk/NjBiMDVlMi5qcGc.webp",
-      "slate": 882,
-      "cat": "MUSIC VIDEO / ARTWORK"
-    },
-    {
-      "title": "Cocoon",
-      "sub": "Marc et Sophie\nSo Films",
-      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1545431244-cocoon_16mm_marcetsophie_sofilms.1280x720.2500.mp4",
-      "img": "https://images.slatecdn.net/UzL2IR637C-Orid5_-4TRQEZWErYwxghQG5fbvQhJVQ/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8x/NTk1OTI5MDYxMTAw/L2NvY29vbi5qcGc.webp",
-      "slate": 2030,
-      "cat": "MUSIC VIDEO / ARTWORK"
-    },
-    {
-      "title": "ID Magazine - A-Z of Beauty",
-      "sub": "Daniel Sannwald\nSlowdance",
-      "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1756/c0de63d7-d6d3-11f1-a349-0215583debcb.mp4",
-      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1545419504-a-z-of-beauty-daniel-sannwald-slowdance.1280x720.2500.mp4",
-      "img": "https://images.slatecdn.net/__feieZPhgrd4pr9Z2H-sv-S57kGy3tnUqcfJRSG7nI/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy9p/ZC1tYWdhemluZS1h/LXotb2YtYmVhdXR5/LWUyYTgwZjMxOTkx/MWJmOGI2ZTUyMmZj/ZGM4ZDQxOThhLmpw/Zw.webp",
-      "slate": 1756,
-      "cat": "MUSIC VIDEO / ARTWORK"
-    },
-    {
-      "title": "H-Burns \"Red\"",
-      "sub": "Sophie Levy\nSo Films",
-      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1545428576-175150543.1280x720.2500.mp4",
-      "img": "https://images.slatecdn.net/Z46F1b2G6sFtgBaq4mBsjdb90ruja2ruMQB6mhXq6nM/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8x/NTk1OTI5NjE4Mzk2/L2gtYnVybnMtcmVk/LmpwZw.webp",
-      "slate": 1952,
-      "cat": "MUSIC VIDEO / ARTWORK"
-    },
-    {
-      "title": "Lancome / Clive Owen",
-      "sub": "Frederic_Guelaff\n---",
-      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1545419815-6467893_web.1280x720.2500.mp4",
-      "img": "https://images.slatecdn.net/haE-SPRef9M-jxnGJ8iFNFyfkXYB2LN5uUse2ivss1g/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8x/NTQ1NDE5NTUxLzY0/Njc4OTNfbGFyZ2Uu/anBn.webp",
-      "slate": 1761,
-      "cat": "MUSIC VIDEO / ARTWORK"
     },
     {
       "title": "Garnier Fructis Cucumber",
