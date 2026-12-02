@@ -1288,11 +1288,29 @@
         ]
       },
       "crop": {
-        "z": 1.41,
-        "x": 49,
-        "y": 46.7,
-        "t": true
+        "z": 1.29,
+        "x": 32.1,
+        "y": 49.5,
+        "t": false
       },
+      "extras": [
+        {
+          "title": "Stills",
+          "stills": [
+            "https://d3toxii6rvamjf.cloudfront.net/depot/z877kp2i8i5f8cb7r9xk/001.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/z877kp2i8i5f8cb7r9xk/002.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/z877kp2i8i5f8cb7r9xk/003.webp"
+          ],
+          "up": true,
+          "crop": {
+            "w": 1,
+            "h": 0.8096689895470383,
+            "l": 0,
+            "t": 0.09702864885791715,
+            "ar": 2.196
+          }
+        }
+      ],
       "versions": [
         {
           "id": "vmx4kd40tdmucxb",
