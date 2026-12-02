@@ -16,7 +16,26 @@
       "title": "VVild"
     },
     "8420": {
-      "title": "Une Affaire de Principe"
+      "title": "Une Affaire de Principe",
+      "info": {
+        "awards": "Official selection • Extra, French Film Festival UK 2025\nOfficial selection • Ineditos, Colombia French Film Festival 2025\nOfficial selection, Rencontres du Sud (Avignon) 2024\nOfficial selection, Festival du film européen de Meyzieu 2024",
+        "awardsFrom": {
+          "00b57f1a58ea": "Official selection • Extra, French Film Festival UK 2025",
+          "e16f0477fae5": "Official selection • Ineditos, Colombia French Film Festival 2025",
+          "42295bc9aa3e": "Official selection, Rencontres du Sud (Avignon) 2024",
+          "20dedf0a42ca": "Official selection, Festival du film européen de Meyzieu 2024"
+        }
+      }
+    },
+    "9526": {
+      "info": {
+        "awards": "Nominated, American Doc Stories, Festival du cinéma américain de Deauville 2022\nOfficial selection • Venice Classics, Mostra de Venise 2022\nOfficial selection, Tallinn Black Nights Film Festival 2022",
+        "awardsFrom": {
+          "268f4b82219e": "Nominated, American Doc Stories, Festival du cinéma américain de Deauville 2022",
+          "d3de97c317a9": "Official selection • Venice Classics, Mostra de Venise 2022",
+          "f7048de8cf87": "Official selection, Tallinn Black Nights Film Festival 2022"
+        }
+      }
     },
     "10440": {
       "info": {
