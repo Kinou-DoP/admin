@@ -7151,10 +7151,36 @@
         "Commercial",
         "car"
       ],
-      "full": "https://d3toxii6rvamjf.cloudfront.net/nous/mx6dx9ynz8v5fi/web.mp4",
       "img": "https://d3toxii6rvamjf.cloudfront.net/depot/66aqmyr3qidgma3ceqsc/vignette.webp",
+      "snip": {
+        "s": 68.12,
+        "d": 0.84,
+        "parts": [
+          {
+            "s": 68.12,
+            "d": 0.84
+          },
+          {
+            "s": 63.84,
+            "d": 0.52
+          },
+          {
+            "s": 56.56,
+            "d": 5.28
+          }
+        ]
+      },
       "thumbT": 68.338,
-      "enc": null,
+      "hist": {
+        "snip": [
+          {
+            "s": 52.044,
+            "d": 5,
+            "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mx6dx9ynz8v5fi/extrait-52044.mp4",
+            "vf": "https://d3toxii6rvamjf.cloudfront.net/nous/mx6dx9ynz8v5fi/web.mp4"
+          }
+        ]
+      },
       "client": "Maserati"
     }
   }
