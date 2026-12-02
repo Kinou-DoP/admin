@@ -529,6 +529,7 @@ body.vedit-on { overflow: hidden; }
 .rclist { margin-top: 14px; border-top: 1px solid var(--faint); }
 .rcrow { display: grid; grid-template-columns: 104px 1fr 190px 86px 130px; gap: 14px; align-items: center; padding: 12px 0 12px 12px; border-bottom: 1px solid var(--faint); border-left: 2px solid transparent; cursor: pointer; transition: background .15s; }
 .rcrow:hover { background: var(--soft); }
+.rcquick { margin: 6px 0 0; padding: 3px 10px; font-size: 12px; max-width: 100%; text-align: left; white-space: normal; }
 .rcrow.u-red { border-left-color: var(--err); } .rcrow.u-yellow { border-left-color: var(--warn); } .rcrow.u-relance { border-left-color: #fff; }
 .rctitle { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
 .rctitle strong { font-family: var(--kinou-sans); font-weight: 600; font-size: 15px; letter-spacing: -0.01em; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }

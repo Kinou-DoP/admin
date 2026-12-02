@@ -38,9 +38,9 @@
       proj.projects = proj.projects.map(function (p) {
         var n = by[p.id]; if (!n) return p;
         var o = Object.assign({}, n);
-        ["films", "filmsBy", "filmsAmbigu", "roles"].forEach(function (k) {
-          if (k === "roles" || !n._fl) { if (p[k] === undefined) delete o[k]; else o[k] = p[k]; }
-          else if (k === "filmsAmbigu") { if (p[k] === undefined) delete o[k]; else o[k] = p[k]; }
+        ["films", "filmsBy", "filmsProches", "filmsAmbigu", "roles"].forEach(function (k) {
+          // `films`, `filmsBy`, `filmsProches` : ceux de cette page seulement si elle vient de relier / délier un film (`_fl`) ; le reste vient toujours du fichier.
+          if (k === "filmsAmbigu" || k === "roles" || !n._fl) { if (p[k] === undefined) delete o[k]; else o[k] = p[k]; }
         });
         delete o._fl; return o;
       });
@@ -57,10 +57,17 @@
       immPush({ label: label, undo: function () { return projSave(b, "Récupération : annulé — " + label); }, redo: function () { return projSave(a, "Récupération : rétabli — " + label); } });
     });
   }
+  // Relier un projet à un film du video club en un clic (suggestion `filmsProches` du robot ou choix dans `filmsAmbigu`) : lien « à la main » (`filmsBy: human`).
+  function rcLinkFilm(p, key, title) {
+    var q = JSON.parse(JSON.stringify(p));
+    q.films = (q.films || []).filter(function (x) { return x !== key; }).concat(key); q.filmsBy = "human"; delete q.filmsProches; q._fl = true;
+    return rcSaveLog([p], [q], (q.title || q.id) + " ↔ " + (title || key));
+  }
   // Lien avec le video club (`p.films`, rempli par le robot « Rôles et liens du video club » ou corrigé à la main) : le texte de la ligne.
   function rcVcTxt(p, s) {
     var n = (p.films || []).length;
     if (n) return n + " film" + (n > 1 ? "s" : "") + " au video club";
+    if ((p.filmsProches || []).length) return "film proche à vérifier";
     return s === "Récupéré" ? "pas encore au video club" : (p.filmsAmbigu || []).length ? "film à choisir" : "";
   }
   function rcNorm(t) { return String(t || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase(); }
@@ -304,11 +311,19 @@
       gen();
       after.after(box2);
     }
+    // Bouton « Relier « film proche » » sur la ligne d'un projet sans film (le plus proche d'abord) : un clic, enregistré tout de suite, annulable.
+    function quick(p) {
+      var c = !(p.films || []).length && (p.filmsProches || [])[0]; if (!c) return null;
+      var more = p.filmsProches.length > 1 ? " (+" + (p.filmsProches.length - 1) + ")" : "";
+      var b = el("button", { type: "button", class: "btn ghost rcquick", title: "Relier ce projet au film du video club « " + c.t + " »" + (more ? " ; les autres films proches sont dans la fiche du projet" : ""), text: "Relier « " + (c.t.length > 38 ? c.t.slice(0, 37) + "…" : c.t) + " »" + more });
+      b.addEventListener("click", function (e) { e.stopPropagation(); b.disabled = true; rcLinkFilm(p, c.k, c.t).then(draw, function (er) { b.disabled = false; status("Pas enregistré : " + er.message, "err"); }); });
+      return b;
+    }
     function row(p) {
       var s = rcSt(p), u = rcUrg(p), r = p.recup || {};
       var d = el("div", { class: "rcrow" + (u ? " u-" + u : ""), "data-id": p.id }, [
         el("span", { class: "rcst " + RC_CLS[s], text: RC_LBL[s] }),
-        el("div", { class: "rctitle" }, [el("strong", { text: p.title || "Sans titre" }), el("span", { text: [rcType(p), p.prod, (p.directors || []).join(", "), rcVcTxt(p, s)].filter(Boolean).join(" · ") })]),
+        el("div", { class: "rctitle" }, [el("strong", { text: p.title || "Sans titre" }), el("span", { text: [rcType(p), p.prod, (p.directors || []).join(", "), rcVcTxt(p, s)].filter(Boolean).join(" · ") }), quick(p)]),
         el("span", { class: "rcdop", text: rcDop(p) }),
         el("span", { class: "rcwhen", text: p.start ? fdate(p.start).replace(/^\d+ /, "") : r.annee || "" }),
         el("span", { class: "rclast" }, [urgTag(u), r.dernierContact ? "contact " + fdate(r.dernierContact) : r.relance ? "relance " + fdate(r.relance) : s === "En cours" ? "jamais relancé" : ""])
@@ -329,8 +344,13 @@
           list.appendChild(el("span", { class: "chip on" }, [name(k) + " ", el("button", { type: "button", title: "Retirer ce film", text: "×", on: { click: function (e) { e.stopPropagation(); q.films = q.films.filter(function (x) { return x !== k; }); touch(); draw(); } } })]));
         });
         if (!(q.films || []).length) {
+          var pr = q.filmsProches || [];
+          if (pr.length) {
+            list.appendChild(el("small", { class: "hint", text: "Films proches, à vérifier : " }));
+            pr.forEach(function (c) { titles[c.k] = titles[c.k] || c.t; list.appendChild(el("button", { type: "button", class: "chip", title: "Relier ce film", text: c.t, on: { click: function () { delete q.filmsProches; add(c.k); } } })); });
+          }
           var am = q.filmsAmbigu || [];
-          list.appendChild(el("small", { class: "hint", text: am.length ? "Plusieurs films possibles, choisis : " : rcSt(q) === "Récupéré" ? "Aucun film relié : récupéré, mais pas encore dans le video club." : "Aucun film relié." }));
+          list.appendChild(el("small", { class: "hint", text: am.length ? "Plusieurs films possibles, choisis : " : pr.length ? "" : rcSt(q) === "Récupéré" ? "Aucun film relié : récupéré, mais pas encore dans le video club." : "Aucun film relié." }));
           am.forEach(function (k) { list.appendChild(el("button", { type: "button", class: "chip", text: name(k), on: { click: function () { add(k); } } })); });
         }
       }
