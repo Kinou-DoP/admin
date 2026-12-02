@@ -104,7 +104,13 @@
       "title": "Amara Terra Mia"
     },
     "9799": {
-      "title": "Zonz"
+      "title": "Zonz",
+      "info": {
+        "awards": "Official selection • International Spotlight, SeriesFest 2026",
+        "awardsFrom": {
+          "5de281a41418": "Official selection • International Spotlight, SeriesFest 2026"
+        }
+      }
     },
     "10333": {
       "zoom": 1.22,
