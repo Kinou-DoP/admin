@@ -103,6 +103,13 @@
   // Une trouvaille reliée ne va QUE sur ces films-là (plus de rapprochement par le titre).
   // Lien projet ↔ films du video club (`films` du projet de projets.json, clés « s<numéro> », rempli par le robot ou corrigé dans « récupération ») :
   // le prix va aussi sur les films reliés à son projet, même si le titre est écrit autrement (Gus 02/12).
+  // Récupération + video club d'un projet (Gus 02/12), montrés quand on rattache un prix à un projet ou à un film : « récupération : Récupéré · 2 films au video club ».
+  function selProj(x) { return ((proj && proj.projects) || []).filter(function (q) { return q.id === x.project; })[0] || null; }
+  function selProjInfo(p) {
+    if (!p) return "";
+    var s = typeof rcSt === "function" ? rcSt(p) : "";
+    return [s && typeof RC_LBL !== "undefined" && RC_LBL[s] ? "récupération : " + RC_LBL[s] : "", typeof rcVcTxt === "function" ? rcVcTxt(p, s) : ""].filter(Boolean).join(" · ");
+  }
   function awProjFilms(x) {
     var p = proj && proj.projects && proj.projects.filter(function (q) { return q.id === x.project; })[0];
     return (p && p.films) || [];
@@ -224,6 +231,19 @@
       var res = el("div", { class: "selres" }), pick = el("div", { class: "sellinked" }), msg = el("span", { class: "fmsg" });
       function films() { return bib.films.filter(function (f) { return f.slate && linkPages(f).length; }); }
       function where(f) { return linkPages(f).map(function (p) { return p.slug === "fiction" ? "page fiction" : "fiche " + p.name; }).join(", "); }
+      var projBy = {}; ((proj && proj.projects) || []).forEach(function (p) { (p.films || []).forEach(function (k) { if (!projBy[k]) projBy[k] = p; }); });
+      // Le projet de cette trouvaille : où il en est (récupération) et ses films du video club, à choisir en un clic.
+      var p0 = selProj(x0), pbox = null;
+      if (p0) {
+        var pchips = el("div", { class: "fchips" }), vf = (p0.films || []).map(function (k) { return bib.films.filter(function (g) { return g.key === k; })[0]; }).filter(Boolean);
+        vf.forEach(function (f) {
+          if (!linkPages(f).length) { pchips.appendChild(el("small", { class: "hint", text: f.title + " : au video club, mais sur aucune fiche ni la page fiction. " })); return; }
+          if (!f.slate) { pchips.appendChild(el("small", { class: "hint", text: f.title + " (" + where(f) + ") : relié au projet, le prix s'y pose tout seul. " })); return; }
+          pchips.appendChild(el("button", { type: "button", class: "chip", title: "Ajouter ce film aux films choisis", text: f.title + " · " + where(f), on: { click: function () { choose(f, true); drawPick(); search(); } } }));
+        });
+        if (!vf.length) pchips.appendChild(el("small", { class: "hint", text: (p0.filmsProches || []).length ? "Aucun film relié à ce projet. Films proches : " + p0.filmsProches.map(function (c) { return c.t; }).join(" / ") + " (à relier dans « récupération »)." : "Aucun film du video club relié à ce projet (page « récupération »)." }));
+        pbox = el("div", { class: "field" }, [el("span", { class: "label", text: "Projet « " + (p0.title || "") + " » · " + (selProjInfo(p0) || "récupération : —") }), pchips]);
+      }
       function drawPick() {
         pick.textContent = "";
         if (!order.length) { pick.appendChild(el("p", { class: "hint", text: "Aucun film choisi." })); return; }
@@ -241,7 +261,7 @@
         if (!l.length) res.appendChild(el("p", { class: "hint", text: "Aucun film du video club ne correspond." }));
         l.slice(0, 10).forEach(function (f) {
           res.appendChild(el("button", { type: "button", class: "selpick" + (chosen[f.key] ? " on" : ""), on: { click: function () { choose(f, !chosen[f.key]); drawPick(); search(); } } },
-            [el("strong", { text: (chosen[f.key] ? "✓ " : "") + f.title }), el("small", { text: [f.dir, f.dops.join(", "), where(f)].filter(Boolean).join(" · ") })]));
+            [el("strong", { text: (chosen[f.key] ? "✓ " : "") + f.title }), el("small", { text: [f.dir, f.dops.join(", "), where(f), projBy[f.key] ? "projet « " + projBy[f.key].title + " » (" + (selProjInfo(projBy[f.key]) || "récupération") + ")" : ""].filter(Boolean).join(" · ") })]));
         });
       }
       q.addEventListener("input", search);
@@ -253,6 +273,7 @@
         "Relier aussi les " + sibs.length + " autre" + (sibs.length > 1 ? "s" : "") + " sélection" + (sibs.length > 1 ? "s" : "") + " ou prix de « " + (x0.title || "") + " »"]) : null;
       var form2 = el("article", { class: "fcard fedit seladd" }, [
         el("label", { class: "field" }, [el("span", { class: "label", text: "Relier « " + label + " » à un ou plusieurs films de notre video club" }), q, res]),
+        pbox,
         el("p", { class: "hint", text: "Le prix ira sur ces films (fiche du chef op, page fiction), au lieu d'être rapproché par le titre." }),
         pick, also,
         el("div", { class: "fwbtns" }, [el("button", { type: "button", class: "btn primary", text: "Enregistrer", on: { click: function (e) {
@@ -437,7 +458,7 @@
         if (!w.length) return;
         projs.filter(function (p) { var h = nrm([p.title, (p.directors || []).join(" "), (p.dops || []).join(" ")].join(" ")); return w.every(function (v) { return h.indexOf(v) > -1; }); }).slice(0, 8).forEach(function (p) {
           res.appendChild(el("button", { type: "button", class: "selpick", on: { click: function () { chosen = p; q.value = p.title; res.textContent = ""; res.appendChild(el("p", { class: "hint", text: typeOf(p) + " · DoP " + rcDop(p) })); } } },
-            [el("strong", { text: p.title }), el("small", { text: [typeOf(p), (p.directors || []).join(", "), rcDop(p), p.start ? p.start.slice(0, 4) : ""].filter(Boolean).join(" · ") })]));
+            [el("strong", { text: p.title }), el("small", { text: [typeOf(p), (p.directors || []).join(", "), rcDop(p), p.start ? p.start.slice(0, 4) : "", selProjInfo(p)].filter(Boolean).join(" · ") })]));
         });
       });
       var names = {}; ((fest && fest.festivals) || []).forEach(function (f) { names[f.name] = 1; }); sel.found.forEach(function (y) { names[y.festName] = 1; });
