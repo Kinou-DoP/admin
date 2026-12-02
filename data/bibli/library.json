@@ -532,12 +532,12 @@
       "src": "upload",
       "enc": {
         "path": "data/encode/film-1796231611823-0893y.json",
-        "id": "mx6dx9ynz8v5fi",
-        "sending": true
+        "id": "mx6dx9ynz8v5fi"
       },
       "size": 96199901,
       "at": "2026-12-02T17:13:31.822Z",
-      "by": "Gurvan"
+      "by": "Gurvan",
+      "mkey": "depot/3nk5b9gz6c2sdinuppnw/Maserati-Presents-The-New-Maserati-GranTurismo-GranCabrio-Grecale.mp4"
     }
   ]
 }
