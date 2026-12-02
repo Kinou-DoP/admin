@@ -713,12 +713,14 @@
         "y": 39.7
       },
       "info": {
-        "awards": "Official selection, International Film Festival Rotterdam 2026\nOfficial selection • Critics' Picks, Tallinn Black Nights Film Festival 2025\nOfficial selection, Les Arcs Film Festival 2025\nOfficial selection • Sélection officielle, Palić Film Festival",
+        "awards": "Official selection, International Film Festival Rotterdam 2026\nOfficial selection • Critics' Picks, Tallinn Black Nights Film Festival 2025\nOfficial selection, Les Arcs Film Festival 2025\nOfficial selection • Sélection officielle, Palić Film Festival\nOfficial selection, RamDam Festival 2026\nOfficial selection • Compétition Choix des critiques, Tallinn Black Nights Film Festival 2025",
         "awardsFrom": {
           "833c008caad9": "Official selection, International Film Festival Rotterdam 2026",
           "2ee83938bf8a": "Official selection • Critics' Picks, Tallinn Black Nights Film Festival 2025",
           "68c39466026a": "Official selection, Les Arcs Film Festival 2025",
-          "ebda4cc35fb7": "Official selection • Sélection officielle, Palić Film Festival"
+          "ebda4cc35fb7": "Official selection • Sélection officielle, Palić Film Festival",
+          "9ae9752383b1": "Official selection, RamDam Festival 2026",
+          "8ac6a5c8fd48": "Official selection • Compétition Choix des critiques, Tallinn Black Nights Film Festival 2025"
         }
       }
     },
@@ -1020,13 +1022,14 @@
         "year": "2027",
         "starring": "Nisrin Erradi, Hajar Graigaa, Fatima Attif",
         "synopsis": "Hasna et Meriem quittent pour la première fois le Maroc. Elles rejoignent l’Andalousie comme saisonnières dans les serres de fraises, pour offrir une vie meilleure à leurs familles. Très vite, elles sont confrontées à la dure réalité de leur situation. Ensemble, elles vont s’insurger contre tout un système d’exploitation – au risque de tout perdre.",
-        "awards": "Prix post-production (nom exact non vu), Festival international du film de Marrakech (Ateliers de l'Atlas) 2025\nOfficial selection, Festival du film francophone d'Angoulême 2026\nOfficial selection • Un certain regard, Festival de Cannes 2026",
+        "awards": "Prix post-production (nom exact non vu), Festival international du film de Marrakech (Ateliers de l'Atlas) 2025\nOfficial selection, Festival du film francophone d'Angoulême 2026\nOfficial selection • Un certain regard, Festival de Cannes 2026\nOfficial selection, Les Arcs Film Festival 2026",
         "runtime": "101 min",
         "camera": "Arri Alexa 35",
         "awardsFrom": {
           "38e9e1012a7f": "Prix post-production (nom exact non vu), Festival international du film de Marrakech (Ateliers de l'Atlas) 2025",
           "1c86eae1c4a3": "Official selection, Festival du film francophone d'Angoulême 2026",
-          "56267d928ad3": "Official selection • Un certain regard, Festival de Cannes 2026"
+          "56267d928ad3": "Official selection • Un certain regard, Festival de Cannes 2026",
+          "152f9c41b2f7": "Official selection, Les Arcs Film Festival 2026"
         }
       },
       "thumbCrop": {
