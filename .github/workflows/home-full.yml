@@ -1,6 +1,6 @@
-# Après chaque publication de l'accueil, du spotlight ou d'une fiche (spotlight : lecture de toute la bande) : ajoute le film complet qui manque (slides de l'accueil,
-# vidéos ajoutées sous un film, images des projets en images seulement), lu sur Slate (tools/fill-home.mjs). Gratuit (dépôt public), aucune mise en ligne Netlify.
-name: Films complets (accueil et vidéos sous un film)
+# Après chaque publication de l'accueil, du spotlight, de la fiction ou d'une fiche : `link-films` recopie d'une page à l'autre ce qui a changé pour un même film (infos, stills et vidéos sous le film ;
+# nos copies CloudFront, jamais d'adresse Slate). L'ancienne lecture de Slate (`fill-home.mjs`) est retirée (Gus 02/12 : on upload via le video club). Gratuit (dépôt public), aucune mise en ligne Netlify.
+name: Films reliés (infos et stills partagés entre pages)
 on:
   push:
     branches: [main]
@@ -21,11 +21,6 @@ jobs:
           node-version: 20
       # Films reliés (même id Slate sur une fiche, la fiction, le spotlight) : infos et stills / vidéos changés recopiés sur les autres pages.
       - run: CHANGED="$(git diff --name-only HEAD~1 HEAD || true)" node tools/link-films.mjs
-      # Publication : fiches modifiées par ce commit ; lancement manuel : toutes les fiches.
-      # Lecture de Slate débranchée le 26/11 (Slate bloque GitHub) : fill-home.mjs s'arrête tout de suite sauf SLATE=1.
-      - run: CHANGED="$(git diff --name-only HEAD~1 HEAD || true)" node tools/fill-home.mjs
-        env:
-          ALL: ${{ github.event_name == 'workflow_dispatch' && '1' || '' }}
       - name: Enregistrer
         run: |
           if ! git diff --quiet; then
