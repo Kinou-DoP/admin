@@ -1990,7 +1990,14 @@
       ]
     },
     "s11497": {
-      "title": "Seeker | Stills"
+      "title": "Seeker | Stills",
+      "scrop": {
+        "w": 1,
+        "h": 0.9630637824235385,
+        "l": 0,
+        "t": 0.018437862950058073,
+        "ar": 1.846
+      }
     },
     "s11496": {
       "title": "Ne Pas Partager | Seeker"
