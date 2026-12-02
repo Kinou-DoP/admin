@@ -7181,6 +7181,22 @@
           }
         ]
       },
+      "crop": {
+        "z": 1.25,
+        "x": 50,
+        "y": 50,
+        "t": true
+      },
+      "pend": {
+        "snip": {
+          "path": "data/encode/rapide-1796231909640-a4l9g.json",
+          "id": "mx6e3nrc65uauf",
+          "s": 68.12,
+          "d": 0.84,
+          "pj": "[{\"s\":68.12,\"d\":0.84},{\"s\":63.84,\"d\":0.52},{\"s\":56.56,\"d\":5.28}]",
+          "from": "https://d3toxii6rvamjf.cloudfront.net/nous/mx6dx9ynz8v5fi/web.mp4"
+        }
+      },
       "client": "Maserati"
     }
   }
