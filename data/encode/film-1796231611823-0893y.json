@@ -3,9 +3,14 @@
     {
       "id": "mx6dx9ynz8v5fi",
       "kind": "film",
-      "key": "depot/3nk5b9gz6c2sdinuppnw/Maserati-Presents-The-New-Maserati-GranTurismo-GranCabrio-Grecale.mp4"
+      "key": "depot/3nk5b9gz6c2sdinuppnw/Maserati-Presents-The-New-Maserati-GranTurismo-GranCabrio-Grecale.mp4",
+      "progress": {
+        "step": "lecture",
+        "pct": 0
+      }
     }
   ],
   "at": "2026-12-02T17:13:37.046Z",
-  "by": "Gurvan"
+  "by": "Gurvan",
+  "startedAt": "2026-12-02T17:14:08.593Z"
 }
