@@ -7146,7 +7146,12 @@
       "prod": "Think Cattleya",
       "dops": [
         "Lara Perrotte Boucard"
-      ]
+      ],
+      "types": [
+        "Commercial",
+        "car"
+      ],
+      "client": "maserat"
     }
   }
 }
