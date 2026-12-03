@@ -6984,6 +6984,12 @@
         ],
         "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mx625cmpiew15p/montage-242534-3504_386511-9009.mp4",
         "vf": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/2e5d0dfd-f0bb-48a3-8b95-0c8178a0ba33-1280x720.2500.mp4"
+      },
+      "crop": {
+        "z": 1.35,
+        "x": 50,
+        "y": 50,
+        "t": false
       }
     },
     "s10439": {
