@@ -7858,7 +7858,13 @@
           "https://images.slatecdn.net/FZJvKW3SnrIsE0TVjtwMG8d2RUpP-cCKeyT5ag8SUUE/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8z/MzA1MTU2OC1kODlm/LTRiMjYtYjMwNi01/ZjE3N2ZiYjdiNTEv/MTc0MTc4MDY0MTUy/OS5qcGc.webp"
         ]
       },
-      "pend": {}
+      "pend": {},
+      "crop": {
+        "z": 1.12,
+        "x": 50,
+        "y": 50,
+        "t": false
+      }
     },
     "s9233": {
       "crop": {
