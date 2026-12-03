@@ -7224,6 +7224,7 @@
       "client": "Maserati"
     },
     "s7656": {
+      "img": "https://d3toxii6rvamjf.cloudfront.net/depot/2quytcdk69rmmvdgf3rs/vignette.webp",
       "snip": {
         "s": 499.416,
         "d": 4.254,
@@ -7240,13 +7241,19 @@
         "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mx7df0avblpj1e/montage-499416-4254_505964-3962.mp4",
         "vf": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/4bd89ac5-fe48-4517-b926-45d8918fee1f-1280x720.2500.mp4"
       },
-      "pend": {},
+      "thumbT": 499.813,
+      "hist": {
+        "img": [
+          "https://images.slatecdn.net/g4f3bt2FUJjMgCTgPzVl5BicR2L7a-IJERImhvvVIc4/w:1440/q:100/aHR0cHM6Ly9tZWRp/YS11cy13ZXN0c2xh/dGVhcHBjb20uczMu/dXMtd2VzdC0xLmFt/YXpvbmF3cy5jb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy83/NjU2LTY0Zjg0NDhh/NGJiMjE5LjE5ODM0/NzM3LTZhNGVlNDQw/OTYxN2EyMzk0M2Q3/OTY1OThkNDc0NGMy/LmpwZw.webp"
+        ]
+      },
       "crop": {
         "z": 1.34,
         "x": 50,
         "y": 50,
         "t": true
-      }
+      },
+      "pend": {}
     },
     "s11164": {
       "snip": {
