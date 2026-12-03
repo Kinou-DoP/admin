@@ -8108,12 +8108,12 @@
       "dops": [
         "Julien Teissier"
       ],
-      "pend": {
-        "thumb": {
-          "path": "data/encode/rapide-1796320450592-nw4uj.json",
-          "id": "mx7utee8z2z77t",
-          "t": 39.236
-        }
+      "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mx7utee8z2z77t/vignette-39236-800.webp",
+      "thumbT": 39.236,
+      "hist": {
+        "img": [
+          "https://d3toxii6rvamjf.cloudfront.net/nous/mx7um6c9oz6dzq/vignette-800.webp"
+        ]
       }
     }
   }
