@@ -128,11 +128,33 @@
       "title": "Vas-y Casse toi",
       "types": [
         "Narrative"
+      ],
+      "extras": [
+        {
+          "title": "Vas-Y Casse-Toi - Trailer",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1559125342-vas-y-casse-toi-trailer.1280x720.2500.mp4",
+          "img": "https://images.slatecdn.net/YQbNL0rrOxgTKPuiMslkBVS0wJPDX6YL3KZz_K_csWM/w:1440/q:100/aHR0cHM6Ly9tZWRp/YS11cy13ZXN0c2xh/dGVhcHBjb20uczMu/dXMtd2VzdC0xLmFt/YXpvbmF3cy5jb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy92/YXMteS1jYXNzZS10/b2ktdHJhaWxlci04/Yzg1Y2YyOTM2ZWQ3/OWJjMTAwMjJhMjUw/ZTFjYWQ1Zi5qcGc.webp",
+          "key": "s3429"
+        },
+        {
+          "main": true
+        }
       ]
     },
     "3389": {
       "types": [
         "Short fim"
+      ],
+      "extras": [
+        {
+          "title": "Une Seconde - Trailer",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1559123283-une-seconde-trailer-16mm.1280x720.2500.mp4",
+          "img": "https://images.slatecdn.net/hJM4LULGaRJe-FaiFYg0lsw7znd1VqdooirYwfg8lu4/w:1440/q:100/aHR0cHM6Ly9tZWRp/YS11cy13ZXN0c2xh/dGVhcHBjb20uczMu/dXMtd2VzdC0xLmFt/YXpvbmF3cy5jb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy91/bmUtc2Vjb25kZS10/cmFpbGVyLTkwZDA2/YjRiNGE1ZTc0YTZh/N2RiZjZhMGEwOGE0/NGEzLmpwZw.webp",
+          "key": "s3428"
+        },
+        {
+          "main": true
+        }
       ]
     },
     "3453": {
@@ -264,6 +286,17 @@
         "Fiction",
         "Experimental",
         "Artwork"
+      ],
+      "extras": [
+        {
+          "title": "Emptiness | Trailer",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1557752873-emptiness-trailer.1280x720.2500.mp4",
+          "img": "https://images.slatecdn.net/xec6cJKa04uA8sC-TKbPv36rz_bdr97ezB6X8pTP9mY/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8x/NTk5NzUyNTM3Mzc5/L3VudGl0bGVkLTEu/MS4yNC50LmpwZw.webp",
+          "key": "s3370"
+        },
+        {
+          "main": true
+        }
       ]
     },
     "4193": {
@@ -302,10 +335,9 @@
       ],
       "info": {
         "year": "2020",
-        "runtime": "4",
+        "runtime": "4 min",
         "auto": [
-          "year",
-          "runtime"
+          "year"
         ],
         "autoSrc": [
           "https://en.unifrance.org/movie/51936/warren",
@@ -741,12 +773,11 @@
       "info": {
         "year": "2022",
         "episodes": "10",
-        "runtime": "25",
+        "runtime": "25 min",
         "platforms": "France tv Slash",
         "auto": [
           "year",
           "episodes",
-          "runtime",
           "platforms"
         ],
         "autoSrc": [
@@ -808,11 +839,10 @@
       ],
       "info": {
         "year": "2020",
-        "runtime": "23",
+        "runtime": "23 min",
         "starring": "Gradi Beinz, Louise Grinberg, Théo Askolovitch",
         "auto": [
           "year",
-          "runtime",
           "starring"
         ],
         "autoSrc": [
@@ -906,12 +936,11 @@
       ],
       "info": {
         "year": "2022",
-        "runtime": "20",
+        "runtime": "20 min",
         "ratio": "1.55",
         "starring": "Cyrille Mairesse, Olivier Rabourdin, Léon Durieux",
         "auto": [
           "year",
-          "runtime",
           "ratio",
           "starring"
         ],
@@ -963,10 +992,9 @@
       ],
       "info": {
         "year": "2022",
-        "runtime": "13",
+        "runtime": "13 min",
         "auto": [
-          "year",
-          "runtime"
+          "year"
         ],
         "autoSrc": [
           "https://www.cinemajove.com/en/pelicula/la-canicule/"
@@ -1051,10 +1079,9 @@
         "narrative"
       ],
       "info": {
-        "runtime": "17",
+        "runtime": "17 min",
         "starring": "Victor Bonnel, Mélodie Adda, Bénédicte Roy",
         "auto": [
-          "runtime",
           "starring"
         ],
         "autoSrc": [
@@ -1224,10 +1251,9 @@
       ],
       "info": {
         "year": "2023",
-        "runtime": "9",
+        "runtime": "10 min",
         "auto": [
-          "year",
-          "runtime"
+          "year"
         ],
         "autoSrc": [
           "https://www.thisiscolossal.com/2023/05/killian-lassabliere-kukeri/",
@@ -1272,6 +1298,16 @@
     "7833": {
       "title": "L'invulnérable",
       "extras": [
+        {
+          "title": "L'invulnérable - Teaser",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/88b098c2-3945-45b1-a3e7-16e08f11c25e-1280x720.2500.mp4",
+          "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/9466/2d94bb0a-cf17-11f1-a349-0215583debcb.mp4",
+          "img": "https://images.slatecdn.net/iASU0KBhLBMeOvefz7Ze5Z_NII8CkJes24ftxY2zORY/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy83/NTc2MTNjOC1mYmFj/LTQ3OTQtYTNmZC02/YjFhMWU0NWZhZTAv/aW52dWxuZXJhYmxl/LnBuZw.webp",
+          "key": "s9466"
+        },
+        {
+          "main": true
+        },
         {
           "link": "https://kinou.slateapp.com/work/linvulnerable-stills",
           "title": "L'invulnérable | Stills",
@@ -1339,11 +1375,10 @@
       ],
       "info": {
         "year": "2025",
-        "runtime": "25",
+        "runtime": "25 min",
         "starring": "Bakary Diombera, Moussa Mansaly, Lucie Charles-Alfred, Mickaël Zindel",
         "auto": [
           "year",
-          "runtime",
           "starring"
         ],
         "autoSrc": [
@@ -1396,11 +1431,10 @@
       ],
       "info": {
         "year": "2024",
-        "runtime": "74",
+        "runtime": "74 min",
         "starring": "Flore Babled, Inas Chanti, Hugo Dillon, Raphaël Quenard",
         "auto": [
           "year",
-          "runtime",
           "starring"
         ],
         "autoSrc": [
@@ -1517,11 +1551,10 @@
       ],
       "info": {
         "year": "2024",
-        "runtime": "10",
+        "runtime": "10 min",
         "starring": "Pauline Colon, Sylvain Lablée, Andranic Manet, Anthony Martin",
         "auto": [
           "year",
-          "runtime",
           "starring"
         ],
         "autoSrc": [
@@ -1549,13 +1582,12 @@
       "info": {
         "year": "2024",
         "episodes": "6",
-        "runtime": "52",
+        "runtime": "52 min",
         "platforms": "TF1",
         "starring": "Stéphane De Groodt, Valérie Karsenti, Chine Thybaud, Nolann Duriez, Théo Augier",
         "auto": [
           "year",
           "episodes",
-          "runtime",
           "platforms",
           "starring"
         ],
@@ -1612,6 +1644,13 @@
             "https://images.slatecdn.net/sJt7mgT4iyWqJDp36O5TiiG8S7rs_uSbUV8xKRmpdeI/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9pbGx1c3Ry/YXRpb24vYjQzZmQx/Y2QtYWEzNS00NDQ3/LThkNzctZmQ4MWFi/NjQxYmI2LzJiZTMt/MS53ZWJw.webp",
             "https://images.slatecdn.net/CNzVqZ1n8VXeZYAF-2P73ugiZkRJ0OXPMlLtW3k4FpY/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9pbGx1c3Ry/YXRpb24vZjI5OWI0/ZTgtNTY2OS00Zjgx/LWEyNDUtODQ1MDRh/ZDM5ZWE5LzJiZTMt/Mi53ZWJw.webp"
           ]
+        },
+        {
+          "title": "Culte 2be3 • Concert Extract",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/ae9c5016-bf72-40d6-9f96-4a3d8bc16e2c-0x1080.5000.mp4",
+          "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/11357/d77d797d-c969-11f1-a349-0215583debcb.mp4",
+          "img": "https://images.slatecdn.net/IPTc3Kck2fioz0mXIV8tlZ1X_r8kM7beXKW7ZicFpA4/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy83/MTM4NDc3Ni0zYTc4/LTQ0NWYtOWI0Yy03/YmIzNWE0ZmFlMjMv/MTc5MjE1OTE2OTYy/OC5qcGc.webp",
+          "key": "s11357"
         }
       ],
       "title": "Culte – 2Be3",
@@ -1748,13 +1787,12 @@
       "info": {
         "year": "2023",
         "episodes": "6",
-        "runtime": "52",
+        "runtime": "52 min",
         "platforms": "RTS1",
         "starring": "Marie Gillain, Noémie Schmidt, Assa Sylla, Arcadi Radeff",
         "auto": [
           "year",
           "episodes",
-          "runtime",
           "platforms",
           "starring"
         ],
