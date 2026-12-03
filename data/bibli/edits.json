@@ -7820,7 +7820,13 @@
         "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mx7gjott8gvwpr/montage-3921-1001_7090-835_24483-2544_55055-1585.mp4",
         "vf": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/239bdb7a-550b-48f5-b692-a191ba591f51-1280x720.2500.mp4"
       },
-      "pend": {}
+      "pend": {},
+      "crop": {
+        "z": 1.5,
+        "x": 50,
+        "y": 50,
+        "t": false
+      }
     },
     "s9526": {
       "img": "https://d3toxii6rvamjf.cloudfront.net/depot/tqbbxpa9wfmsmtgdvs5r/vignette.webp",
