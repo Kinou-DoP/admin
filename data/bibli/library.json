@@ -560,12 +560,12 @@
       "src": "upload",
       "enc": {
         "path": "data/encode/film-1796320113561-03pg6.json",
-        "id": "mx7um6c9oz6dzq",
-        "sending": true
+        "id": "mx7um6c9oz6dzq"
       },
       "size": 96118015,
       "at": "2026-12-03T17:48:33.561Z",
-      "by": "Gurvan"
+      "by": "Gurvan",
+      "mkey": "depot/ab2dc88i8g9rcq84pykm/V3_Trailer.mp4"
     }
   ]
 }
