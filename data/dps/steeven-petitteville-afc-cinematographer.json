@@ -410,7 +410,9 @@
       "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/4e7d8803-1385-4d2b-9190-3582a1e23a09-1280x720.2500.mp4",
       "img": "https://images.slatecdn.net/2BeN5j3H4fRSrhnjBMWYvAnvywDbHPPKUxb9G_VhRoU/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8z/NTJiNzQ3OS01Mjcz/LTQwYjgtODRjNy1l/YWFlMDM3ZjcyMTAv/cHMzLnBuZw.webp",
       "slate": 7684,
-      "cat": "SHORT FILM"
+      "cat": "SHORT FILM",
+      "featured": true,
+      "featuredOrder": 6
     },
     {
       "title": "Morning Vegas",
@@ -690,16 +692,6 @@
       "img": "https://images.slatecdn.net/FZJvKW3SnrIsE0TVjtwMG8d2RUpP-cCKeyT5ag8SUUE/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8z/MzA1MTU2OC1kODlm/LTRiMjYtYjMwNi01/ZjE3N2ZiYjdiNTEv/MTc0MTc4MDY0MTUy/OS5qcGc.webp",
       "slate": 9526,
       "cat": "DOCUMENTARY"
-    },
-    {
-      "title": "POINT AND SHOOT TRAILER",
-      "sub": "Thomas Leisten Schneider\nKiss & Kill",
-      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1ccf5262-8da8-406b-8257-9589ef96647a-1280x720.2500.mp4",
-      "img": "https://images.slatecdn.net/c5U9MLeR8qzaXns6DLIsQPyA9zjNooWUuuu62GWDXeQ/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy9i/NWE4NWE4YS1iZjg5/LTQzZDEtYTZlMC1l/NGM4NDYzMTNhOTkv/cHMyLnBuZw.webp",
-      "slate": 7685,
-      "cat": "",
-      "featured": true,
-      "featuredOrder": 6
     },
     {
       "title": "LOCO TRAILER",
