@@ -37,7 +37,8 @@
     var seen = {};
     var list = slate.clips.filter(function (c) {
       if (curCat === "ALL") { if (seen[c.slate]) return false; seen[c.slate] = true; return true; }
-      return curCat === "FEATURED" ? c.featured : c.cat === curCat;
+      if (curCat === "FEATURED") { if (!c.featured || seen[c.slate]) return false; seen[c.slate] = true; return true; } // un film n'apparaît qu'une fois dans FEATURED, même s'il est dans plusieurs onglets (Gus 03/12)
+      return c.cat === curCat;
     });
     if (curCat === "FEATURED") list.sort(function (a, b) { return a.featuredOrder - b.featuredOrder; });
     var grid = el("div", { class: "films" });
@@ -342,7 +343,8 @@
       }
       tabs.forEach(function (t) { if (t.name !== "FEATURED") t.ids.forEach(function (id) { var c = clipFor(id); c.cat = t.name; clips.push(c); }); });
       feat.forEach(function (id) { if (!clips.some(function (c) { return c.slate === id; })) { var c = clipFor(id); c.cat = ""; clips.push(c); } });
-      clips.forEach(function (c) { var k = feat.indexOf(c.slate); if (k > -1) { c.featured = true; c.featuredOrder = k + 1; } });
+      var featDone = {}; // un film dans plusieurs onglets : seule sa 1re copie est « featured » (une seule fois dans FEATURED, Gus 03/12)
+      clips.forEach(function (c) { var k = feat.indexOf(c.slate); if (k > -1 && !featDone[c.slate]) { featDone[c.slate] = 1; c.featured = true; c.featuredOrder = k + 1; } });
       slate = { name: base.name || state.name, categories: tabs.map(function (t) { return t.name; }), clips: clips };
       if (state.showcase) { state.showcase = state.showcase.filter(function (c) { return slate.categories.indexOf(c) > -1; }); if (!state.showcase.length) delete state.showcase; }
       if (state.open && !clips.some(function (c) { return c.slate === state.open; })) state.open = feat[0] || (clips[0] && clips[0].slate);
