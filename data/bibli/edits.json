@@ -7732,6 +7732,14 @@
           "from": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/c34b585e-6718-4838-bc6f-5935982dd11c-1280x720.2500.mp4"
         }
       }
+    },
+    "s9233": {
+      "crop": {
+        "z": 1.15,
+        "x": 50,
+        "y": 50,
+        "t": false
+      }
     }
   }
 }
