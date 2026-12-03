@@ -4,13 +4,26 @@
       "id": "mx7um6c9oz6dzq",
       "kind": "film",
       "key": "depot/ab2dc88i8g9rcq84pykm/V3_Trailer.mp4",
-      "progress": {
-        "step": "vignette",
-        "pct": 0
+      "answer": {
+        "full": "https://d3toxii6rvamjf.cloudfront.net/nous/mx7um6c9oz6dzq/web.mp4",
+        "ws": 29539950,
+        "video": "https://d3toxii6rvamjf.cloudfront.net/nous/mx7um6c9oz6dzq/extrait-45212.mp4",
+        "snip": {
+          "s": 45.212,
+          "d": 5
+        },
+        "thumbT": 46.212,
+        "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mx7um6c9oz6dzq/vignette-800.webp",
+        "img1600": "https://d3toxii6rvamjf.cloudfront.net/nous/mx7um6c9oz6dzq/vignette-1600.webp",
+        "dur": 67.819,
+        "w": 3072,
+        "h": 2048,
+        "os": 96118015
       }
     }
   ],
   "at": "2026-12-03T17:48:38.562Z",
   "by": "Gurvan",
-  "startedAt": "2026-12-03T17:49:56.956Z"
+  "startedAt": "2026-12-03T17:49:56.956Z",
+  "doneAt": "2026-12-03T17:51:33.331Z"
 }
