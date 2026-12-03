@@ -6960,6 +6960,12 @@
         ],
         "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mx622s4vmzqs0v/montage-162960-1440_165920-1240_442480-1080_39120-2560_50800-2440_650120-1000_670600-3280.mp4",
         "vf": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1fa64834-7d22-49b4-bab7-a7f1efdd6101-1280x720.2500.mp4"
+      },
+      "crop": {
+        "z": 1.34,
+        "x": 50,
+        "y": 50,
+        "t": false
       }
     },
     "s7671": {
