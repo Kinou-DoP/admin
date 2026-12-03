@@ -15,9 +15,27 @@
           "s": 25.04,
           "d": 3.76
         }
-      ]
+      ],
+      "answer": {
+        "video": "https://d3toxii6rvamjf.cloudfront.net/nous/mx7fugezdy2ifq/montage-14360-2120_25040-3760.mp4",
+        "snip": {
+          "s": 14.36,
+          "d": 2.12,
+          "parts": [
+            {
+              "s": 14.36,
+              "d": 2.12
+            },
+            {
+              "s": 25.04,
+              "d": 3.76
+            }
+          ]
+        }
+      }
     }
   ],
   "at": "2026-12-03T10:55:05.628Z",
-  "by": "Gurvan"
+  "by": "Gurvan",
+  "doneAt": "2026-12-03T10:55:50.699Z"
 }
