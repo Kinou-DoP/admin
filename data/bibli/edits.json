@@ -8108,8 +8108,13 @@
       "dops": [
         "Julien Teissier"
       ],
-      "full": "https://d3toxii6rvamjf.cloudfront.net/nous/mx7um6c9oz6dzq/web.mp4",
-      "enc": null
+      "pend": {
+        "thumb": {
+          "path": "data/encode/rapide-1796320450592-nw4uj.json",
+          "id": "mx7utee8z2z77t",
+          "t": 39.236
+        }
+      }
     }
   }
 }
