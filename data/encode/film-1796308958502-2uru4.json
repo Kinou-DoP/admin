@@ -26,9 +26,14 @@
           "d": 2.76,
           "src": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/89934f37-c43b-40cc-9a02-299b35d5037e-0x1080.5000.mp4"
         }
-      ]
+      ],
+      "progress": {
+        "step": "lecture",
+        "pct": 0
+      }
     }
   ],
   "at": "2026-12-03T14:42:38.502Z",
-  "by": "John"
+  "by": "John",
+  "startedAt": "2026-12-03T14:43:21.642Z"
 }
