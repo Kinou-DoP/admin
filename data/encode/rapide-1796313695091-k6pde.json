@@ -5,9 +5,17 @@
       "kind": "snip",
       "src": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/c02f9cdb-b535-49ed-87b8-0221dfda6fc7-0x1080.5000.mp4",
       "s": 0,
-      "d": 20.12
+      "d": 20.12,
+      "answer": {
+        "video": "https://d3toxii6rvamjf.cloudfront.net/nous/mx7qsltfx6t4yb/extrait-0.mp4",
+        "snip": {
+          "s": 0,
+          "d": 20.12
+        }
+      }
     }
   ],
   "at": "2026-12-03T16:01:35.091Z",
-  "by": "John"
+  "by": "John",
+  "doneAt": "2026-12-03T16:03:16.775Z"
 }
