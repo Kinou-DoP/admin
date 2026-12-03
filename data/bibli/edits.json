@@ -8109,10 +8109,40 @@
         "Julien Teissier"
       ],
       "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mx7utee8z2z77t/vignette-39236-800.webp",
+      "snip": {
+        "s": 39.12,
+        "d": 1.68,
+        "parts": [
+          {
+            "s": 39.12,
+            "d": 1.68
+          },
+          {
+            "s": 12.92,
+            "d": 1.04
+          },
+          {
+            "s": 10.04,
+            "d": 1.28
+          },
+          {
+            "s": 31.44,
+            "d": 3.76
+          }
+        ]
+      },
       "thumbT": 39.236,
       "hist": {
         "img": [
           "https://d3toxii6rvamjf.cloudfront.net/nous/mx7um6c9oz6dzq/vignette-800.webp"
+        ],
+        "snip": [
+          {
+            "s": 45.212,
+            "d": 5,
+            "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mx7um6c9oz6dzq/extrait-45212.mp4",
+            "vf": "https://d3toxii6rvamjf.cloudfront.net/nous/mx7um6c9oz6dzq/web.mp4"
+          }
         ]
       }
     }
