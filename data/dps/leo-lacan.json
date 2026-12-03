@@ -391,7 +391,9 @@
       "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/d686b438-5c29-40c7-9596-2b57ca4a5ece-0x1080.5000.mp4",
       "img": "https://images.slatecdn.net/efd1ivaoV6gtTecPdRlt0soSdYvJgE-cLaVBAKoarSk/rs:fill:1440:810:1/q:80/aHR0cHM6Ly9tZWRp/YS11cy13ZXN0c2xh/dGVhcHBjb20uczMu/dXMtd2VzdC0xLmFt/YXpvbmF3cy5jb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8x/MTExNS02YTU0Yjky/M2IzNDU2NS45ODMw/OTE4OC1kNTQ1YjNk/ODczNjQ4NzRlNDJk/OTFlZWU2ZDhmN2Y1/Zi5qcGc?v=1&format=webp",
       "cat": "STILL LIFE / TEXTURE",
-      "slate": 11115
+      "slate": 11115,
+      "featured": true,
+      "featuredOrder": 8
     },
     {
       "title": "Henry Jacques (Commercial)",
