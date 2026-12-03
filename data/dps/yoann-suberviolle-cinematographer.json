@@ -27,7 +27,21 @@
       "title": "La Rage",
       "types": [
         "Narrative"
-      ]
+      ],
+      "info": {
+        "year": "2018",
+        "runtime": "11",
+        "starring": "Moussa Sylla, Roxane Bret, Stefen Eynius, Rémy Ferreira, Marie Valentin",
+        "auto": [
+          "year",
+          "runtime",
+          "starring"
+        ],
+        "autoSrc": [
+          "https://www.premium-films.com/catalogue/the-rage",
+          "https://unifrance.org/film/48173/la-rage"
+        ]
+      }
     },
     "3374": {
       "zoom": 1.34,
@@ -285,7 +299,19 @@
         "Short Film",
         "Narrative",
         "Fiction"
-      ]
+      ],
+      "info": {
+        "year": "2020",
+        "runtime": "4",
+        "auto": [
+          "year",
+          "runtime"
+        ],
+        "autoSrc": [
+          "https://en.unifrance.org/movie/51936/warren",
+          "https://pro.imdb.com/title/tt12035606/"
+        ]
+      }
     },
     "4326": {
       "zoom": 1.32,
@@ -329,7 +355,20 @@
         "Short Film",
         "Narrative",
         "Fiction"
-      ]
+      ],
+      "info": {
+        "year": "2018",
+        "runtime": "19",
+        "starring": "Lucie Hautelin, Camille Cortella",
+        "auto": [
+          "year",
+          "runtime",
+          "starring"
+        ],
+        "autoSrc": [
+          "https://www.shortfilmwire.com/en/embedded/film/200084638/toto"
+        ]
+      }
     },
     "4371": {
       "images": [
@@ -409,7 +448,18 @@
       "title": "Inylchek",
       "types": [
         "Documentary"
-      ]
+      ],
+      "info": {
+        "year": "2023",
+        "runtime": "22",
+        "auto": [
+          "year",
+          "runtime"
+        ],
+        "autoSrc": [
+          "https://www.watchroster.com/movie/inylchek-1510366"
+        ]
+      }
     },
     "4692": {
       "types": [
@@ -687,7 +737,23 @@
       ],
       "types": [
         "Serie"
-      ]
+      ],
+      "info": {
+        "year": "2022",
+        "episodes": "10",
+        "runtime": "25",
+        "platforms": "France tv Slash",
+        "auto": [
+          "year",
+          "episodes",
+          "runtime",
+          "platforms"
+        ],
+        "autoSrc": [
+          "https://dramaquarterly.com/finding-sasha/",
+          "https://www.cnc.fr/series-tv/actualites/chair-tendre--une-serie-sur--la-construction-de-lidentite_1806077"
+        ]
+      }
     },
     "6459": {
       "images": [
@@ -739,7 +805,20 @@
       "types": [
         "Short Film",
         "Stills"
-      ]
+      ],
+      "info": {
+        "year": "2020",
+        "runtime": "23",
+        "starring": "Gradi Beinz, Louise Grinberg, Théo Askolovitch",
+        "auto": [
+          "year",
+          "runtime",
+          "starring"
+        ],
+        "autoSrc": [
+          "https://festivaltouscourts.com/film/autotune/"
+        ]
+      }
     },
     "6461": {
       "extras": [
@@ -824,7 +903,24 @@
       "types": [
         "Short Film",
         "narrative"
-      ]
+      ],
+      "info": {
+        "year": "2022",
+        "runtime": "20",
+        "ratio": "1.55",
+        "starring": "Cyrille Mairesse, Olivier Rabourdin, Léon Durieux",
+        "auto": [
+          "year",
+          "runtime",
+          "ratio",
+          "starring"
+        ],
+        "autoSrc": [
+          "https://medias.unifrance.org/medias/90/31/270170/presse/the-calling-presskit-french.pdf",
+          "https://en.unifrance.org/movie/55255/the-calling",
+          "https://tiranafilmfest.org/films/tremor/"
+        ]
+      }
     },
     "6463": {
       "images": [
@@ -864,7 +960,18 @@
       "types": [
         "Short Film",
         "narrative"
-      ]
+      ],
+      "info": {
+        "year": "2022",
+        "runtime": "13",
+        "auto": [
+          "year",
+          "runtime"
+        ],
+        "autoSrc": [
+          "https://www.cinemajove.com/en/pelicula/la-canicule/"
+        ]
+      }
     },
     "6464": {
       "images": [
@@ -942,7 +1049,19 @@
       "types": [
         "Short Film",
         "narrative"
-      ]
+      ],
+      "info": {
+        "runtime": "17",
+        "starring": "Victor Bonnel, Mélodie Adda, Bénédicte Roy",
+        "auto": [
+          "runtime",
+          "starring"
+        ],
+        "autoSrc": [
+          "https://themoviebrowser.com/movie/933977/le-phasme-et-l-ortie",
+          "https://labocine.com/films/le-phasme-et-lortie"
+        ]
+      }
     },
     "6556": {
       "extras": [
@@ -1102,7 +1221,19 @@
         "Short Film",
         "Documentary",
         "Teaser"
-      ]
+      ],
+      "info": {
+        "year": "2023",
+        "runtime": "9",
+        "auto": [
+          "year",
+          "runtime"
+        ],
+        "autoSrc": [
+          "https://www.thisiscolossal.com/2023/05/killian-lassabliere-kukeri/",
+          "https://onepointfour.co/entries/killian-lassabliere-kukeri"
+        ]
+      }
     },
     "7613": {
       "images": [
@@ -1205,7 +1336,21 @@
       ],
       "types": [
         "Short Film"
-      ]
+      ],
+      "info": {
+        "year": "2025",
+        "runtime": "25",
+        "starring": "Bakary Diombera, Moussa Mansaly, Lucie Charles-Alfred, Mickaël Zindel",
+        "auto": [
+          "year",
+          "runtime",
+          "starring"
+        ],
+        "autoSrc": [
+          "https://www.cnc.fr/professionnels/visas-et-classification/161078",
+          "https://www.clevelandfilm.org/films/the-invulnerable-2025/"
+        ]
+      }
     },
     "9173": {
       "zoom": 1.2,
@@ -1248,7 +1393,20 @@
       "title": "CONTE NUPTIAL",
       "types": [
         "Narrative"
-      ]
+      ],
+      "info": {
+        "year": "2024",
+        "runtime": "74",
+        "starring": "Flore Babled, Inas Chanti, Hugo Dillon, Raphaël Quenard",
+        "auto": [
+          "year",
+          "runtime",
+          "starring"
+        ],
+        "autoSrc": [
+          "https://www.unifrance.org/film/53168/conte-nuptial"
+        ]
+      }
     },
     "9209": {
       "extras": [
@@ -1356,7 +1514,21 @@
         1.7778,
         1.7778,
         1.7778
-      ]
+      ],
+      "info": {
+        "year": "2024",
+        "runtime": "10",
+        "starring": "Pauline Colon, Sylvain Lablée, Andranic Manet, Anthony Martin",
+        "auto": [
+          "year",
+          "runtime",
+          "starring"
+        ],
+        "autoSrc": [
+          "https://festivaltouscourts.com/?p=17537",
+          "https://www.cnc.fr/professionnels/visas-et-classification/160260"
+        ]
+      }
     },
     "9467": {
       "zoom": 1.05,
@@ -1373,7 +1545,27 @@
     "9476": {
       "types": [
         "Serie"
-      ]
+      ],
+      "info": {
+        "year": "2024",
+        "episodes": "6",
+        "runtime": "52",
+        "platforms": "TF1",
+        "starring": "Stéphane De Groodt, Valérie Karsenti, Chine Thybaud, Nolann Duriez, Théo Augier",
+        "auto": [
+          "year",
+          "episodes",
+          "runtime",
+          "platforms",
+          "starring"
+        ],
+        "autoSrc": [
+          "https://informations.handicap.fr/a-saison-2-toulouse-lautrec-on-casse-encore-plus-les-tabous-36273.php",
+          "https://www.ozap.com/actu/-lycee-toulouse-lautrec-fait-sa-deuxieme-rentree-des-classes-sur-tf1-des-le-lundi-4-mars/642519",
+          "https://www.purebreak.com/news/lycee-toulouse-lautrec-rayane-bensetti-evince-de-la-saison-2-pourquoi-son-personnage-a-ete-supprime-de-la-serie-de-tf1/248747",
+          "https://www.be-films.com/tv-fiction/lyceetoulouselautrec-s2-ep3-4"
+        ]
+      }
     },
     "9979": {
       "zoom": 1.14,
@@ -1428,7 +1620,22 @@
         "Fiction",
         "Series",
         "narrative"
-      ]
+      ],
+      "info": {
+        "year": "2025",
+        "episodes": "6",
+        "platforms": "Prime Video",
+        "starring": "Antoine Simony, Namory Bakayoko, Marin Judas",
+        "auto": [
+          "year",
+          "episodes",
+          "platforms",
+          "starring"
+        ],
+        "autoSrc": [
+          "https://www.sortiraparis.com/en/what-to-do-in-paris/cinema-series/articles/320011-cult-series-2be3-2025"
+        ]
+      }
     },
     "10322": {
       "extras": [
@@ -1537,7 +1744,25 @@
       "types": [
         "TV Serie",
         "narrative"
-      ]
+      ],
+      "info": {
+        "year": "2023",
+        "episodes": "6",
+        "runtime": "52",
+        "platforms": "RTS1",
+        "starring": "Marie Gillain, Noémie Schmidt, Assa Sylla, Arcadi Radeff",
+        "auto": [
+          "year",
+          "episodes",
+          "runtime",
+          "platforms",
+          "starring"
+        ],
+        "autoSrc": [
+          "https://alvafilm.ch/news/minor-offence-premiering-thursday-14th-on-rts1-and-play-suisse",
+          "https://swissfilms.ch/en/movie/delits-mineurs/0d2dfd0fb9d241e9955c2ad371620d71"
+        ]
+      }
     },
     "10539": {
       "types": [
