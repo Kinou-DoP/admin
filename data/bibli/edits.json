@@ -8144,6 +8144,22 @@
             "vf": "https://d3toxii6rvamjf.cloudfront.net/nous/mx7um6c9oz6dzq/web.mp4"
           }
         ]
+      },
+      "crop": {
+        "z": 1.12,
+        "x": 100,
+        "y": 48.5,
+        "t": false
+      },
+      "pend": {
+        "snip": {
+          "path": "data/encode/rapide-1796320555529-z8ni1.json",
+          "id": "mx7uvnd5dp40rc",
+          "s": 39.12,
+          "d": 1.68,
+          "pj": "[{\"s\":39.12,\"d\":1.68},{\"s\":12.92,\"d\":1.04},{\"s\":10.04,\"d\":1.28},{\"s\":31.44,\"d\":3.76}]",
+          "from": "https://d3toxii6rvamjf.cloudfront.net/nous/mx7um6c9oz6dzq/web.mp4"
+        }
       }
     }
   }
