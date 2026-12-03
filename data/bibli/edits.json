@@ -7400,7 +7400,13 @@
         "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mx7f9d7rv1mpv1/extrait-17851.mp4",
         "vf": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/fa1dd017-d518-4997-b885-a52eed500629-1280x720.2500.mp4"
       },
-      "pend": {}
+      "pend": {},
+      "crop": {
+        "z": 1.51,
+        "x": 50,
+        "y": 50,
+        "t": false
+      }
     },
     "s7666": {
       "snip": {
