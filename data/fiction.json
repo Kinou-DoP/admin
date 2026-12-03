@@ -170,7 +170,22 @@
       },
       "platforms": [
         "Prime Video"
-      ]
+      ],
+      "info": {
+        "year": "2025",
+        "episodes": "6",
+        "platforms": "Prime Video",
+        "starring": "Antoine Simony, Namory Bakayoko, Marin Judas",
+        "auto": [
+          "year",
+          "episodes",
+          "platforms",
+          "starring"
+        ],
+        "autoSrc": [
+          "https://www.sortiraparis.com/en/what-to-do-in-paris/cinema-series/articles/320011-cult-series-2be3-2025"
+        ]
+      }
     },
     "9982": {
       "zoom": 1.36,
