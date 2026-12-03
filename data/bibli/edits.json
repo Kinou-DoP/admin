@@ -8060,7 +8060,11 @@
       }
     },
     "s11196": {
-      "dir": "Mark Mylod"
+      "dir": "Mark Mylod",
+      "dops": [
+        "Christophe Nuyens",
+        "Adriano Goldman"
+      ]
     }
   }
 }
