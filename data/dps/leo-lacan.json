@@ -318,7 +318,8 @@
     "COMMERCIAL",
     "STILL LIFE / TEXTURE",
     "MUSIC VIDEO",
-    "NARRATIVE"
+    "NARRATIVE",
+    "DOCUMENTARY"
   ],
   "clips": [
     {
@@ -570,30 +571,12 @@
       "slate": 11142
     },
     {
-      "title": "Lenny Kravitz x Netflix (Documentary)",
-      "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/11127/76a85f90-7eaf-11f1-a349-0215583debcb.mp4",
-      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/f2e3cd40-3d40-4d91-89b3-933136001842-0x1080.5000.mp4",
-      "img": "https://images.slatecdn.net/78w18Uj-5VS_HaH9ofZBoPmNyQaEtDNf9G_YU0oClD0/rs:fill:1440:810:1/q:80/aHR0cHM6Ly9tZWRp/YS11cy13ZXN0c2xh/dGVhcHBjb20uczMu/dXMtd2VzdC0xLmFt/YXpvbmF3cy5jb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8x/MTEyNy02YTU0Y2I3/ZTEyNzRjNS4xMjc4/MzY1Ny1hZTcwODE3/Y2RjZTY2ZWZiNjEy/ODMxMmVlOTE5OTUy/YS5qcGc?v=1&format=webp",
-      "cat": "NARRATIVE",
-      "slate": 11127,
-      "featured": true,
-      "featuredOrder": 5
-    },
-    {
       "title": "Sema (Short Film)",
       "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/11141/3cf0c11a-7eb0-11f1-a349-0215583debcb.mp4",
       "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/c8b7c5f8-98e3-49a9-bfaf-84b4641b721e-0x1080.5000.mp4",
       "img": "https://images.slatecdn.net/_78nbLUKMdejiucRS2RsyN_NwmY-I_upnXKzVGOeO1A/rs:fill:1440:810:1/q:80/aHR0cHM6Ly9tZWRp/YS11cy13ZXN0c2xh/dGVhcHBjb20uczMu/dXMtd2VzdC0xLmFt/YXpvbmF3cy5jb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8x/MTE0MS02YTU0Y2I3/ZTE0MmY4Ni42ODk3/MTkzMi01YjdlMjEx/YjcwZjg0YWVjZGQ5/NzI1ZTY3NWQ4OWFm/ZC5qcGc?v=1&format=webp",
       "cat": "NARRATIVE",
       "slate": 11141
-    },
-    {
-      "title": "PolG Foundation (Documentary)",
-      "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/11128/8b76a4ee-7eaf-11f1-a349-0215583debcb.mp4",
-      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/41f7360d-2441-4cb4-9e8e-355f111bc3b0-0x1080.5000.mp4",
-      "img": "https://images.slatecdn.net/Q-wVy1Yt3HZ_Vao8b4vQrhTFG5f6qyBvHH5nCd3cSAw/rs:fill:1440:810:1/q:80/aHR0cHM6Ly9tZWRp/YS11cy13ZXN0c2xh/dGVhcHBjb20uczMu/dXMtd2VzdC0xLmFt/YXpvbmF3cy5jb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8x/MTEyOC02YTU0Y2I3/ZTE2N2E3OS4yNTYz/NTAzOC00ZDM5ZDFk/ZTc3OTkwMmNkMTAz/ZWFkYWJiODA4MDdm/MS5qcGc?v=1&format=webp",
-      "cat": "NARRATIVE",
-      "slate": 11128
     },
     {
       "title": "Nuit Blanche (Short Film)",
@@ -604,28 +587,46 @@
       "slate": 11140
     },
     {
-      "title": "L'art du geste (Documentary)",
-      "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/11126/6d618058-7eaf-11f1-a349-0215583debcb.mp4",
-      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/8cf560f2-24f6-44a9-a0bd-aba9b1e64dcc-0x1080.5000.mp4",
-      "img": "https://images.slatecdn.net/yyHryxBcfUKCZFcrBt1EuCFrBnlzayTT7iXKbT1gsMI/rs:fill:1440:810:1/q:80/aHR0cHM6Ly9tZWRp/YS11cy13ZXN0c2xh/dGVhcHBjb20uczMu/dXMtd2VzdC0xLmFt/YXpvbmF3cy5jb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8x/MTEyNi02YTU0Y2I4/NDZiZjI5MC44Mjgy/MzcyNC0xNjBlMGFk/M2NlYmM0YzNmMzFm/YzVhMWVjNjEzZDYz/YS5qcGc?v=1&format=webp",
-      "cat": "NARRATIVE",
-      "slate": 11126
+      "title": "Chef's Table - Episode 2 (Documentary)",
+      "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/11124/4a7cef1a-7eaf-11f1-a349-0215583debcb.mp4",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/e3ecb063-5376-422d-9fdf-091fdb4f8601-0x1080.5000.mp4",
+      "img": "https://images.slatecdn.net/MlF6WKtzh8AN_Y02YUDQpy09rTChLBB7JYZNtcmoqfQ/rs:fill:1440:810:1/q:80/aHR0cHM6Ly9tZWRp/YS11cy13ZXN0c2xh/dGVhcHBjb20uczMu/dXMtd2VzdC0xLmFt/YXpvbmF3cy5jb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8x/MTEyNC02YTU0Y2I4/NDNmZWFhNi45ODgw/MTM2OC0zYmI4NDk3/MjRlYWRhOGQxMWI5/MTU0OTg5NDU2Y2Iw/OC5qcGc?v=1&format=webp",
+      "cat": "DOCUMENTARY",
+      "slate": 11124
     },
     {
       "title": "Homo Faber (Documentary)",
       "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/11125/5f6c841d-7eaf-11f1-a349-0215583debcb.mp4",
       "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/a7211c40-f92a-4356-b178-ddf656b7d0dc-0x1080.5000.mp4",
       "img": "https://images.slatecdn.net/fGPDr2DGcHjbmKYEOoKv7kPIspKFPUmwgUXaupcZluo/rs:fill:1440:810:1/q:80/aHR0cHM6Ly9tZWRp/YS11cy13ZXN0c2xh/dGVhcHBjb20uczMu/dXMtd2VzdC0xLmFt/YXpvbmF3cy5jb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8x/MTEyNS02YTU0Y2I3/ZGRlM2FlMi45MzI0/MTM3MS01ZjMzMDMw/MGMzOTdjZThkYzdj/MWExNDZhMTg4Yzlh/Yy5qcGc?v=1&format=webp",
-      "cat": "NARRATIVE",
+      "cat": "DOCUMENTARY",
       "slate": 11125
     },
     {
-      "title": "Chef's Table - Episode 2 (Documentary)",
-      "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/11124/4a7cef1a-7eaf-11f1-a349-0215583debcb.mp4",
-      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/e3ecb063-5376-422d-9fdf-091fdb4f8601-0x1080.5000.mp4",
-      "img": "https://images.slatecdn.net/MlF6WKtzh8AN_Y02YUDQpy09rTChLBB7JYZNtcmoqfQ/rs:fill:1440:810:1/q:80/aHR0cHM6Ly9tZWRp/YS11cy13ZXN0c2xh/dGVhcHBjb20uczMu/dXMtd2VzdC0xLmFt/YXpvbmF3cy5jb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8x/MTEyNC02YTU0Y2I4/NDNmZWFhNi45ODgw/MTM2OC0zYmI4NDk3/MjRlYWRhOGQxMWI5/MTU0OTg5NDU2Y2Iw/OC5qcGc?v=1&format=webp",
-      "cat": "NARRATIVE",
-      "slate": 11124
+      "title": "L'art du geste (Documentary)",
+      "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/11126/6d618058-7eaf-11f1-a349-0215583debcb.mp4",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/8cf560f2-24f6-44a9-a0bd-aba9b1e64dcc-0x1080.5000.mp4",
+      "img": "https://images.slatecdn.net/yyHryxBcfUKCZFcrBt1EuCFrBnlzayTT7iXKbT1gsMI/rs:fill:1440:810:1/q:80/aHR0cHM6Ly9tZWRp/YS11cy13ZXN0c2xh/dGVhcHBjb20uczMu/dXMtd2VzdC0xLmFt/YXpvbmF3cy5jb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8x/MTEyNi02YTU0Y2I4/NDZiZjI5MC44Mjgy/MzcyNC0xNjBlMGFk/M2NlYmM0YzNmMzFm/YzVhMWVjNjEzZDYz/YS5qcGc?v=1&format=webp",
+      "cat": "DOCUMENTARY",
+      "slate": 11126
+    },
+    {
+      "title": "Lenny Kravitz x Netflix (Documentary)",
+      "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/11127/76a85f90-7eaf-11f1-a349-0215583debcb.mp4",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/f2e3cd40-3d40-4d91-89b3-933136001842-0x1080.5000.mp4",
+      "img": "https://images.slatecdn.net/78w18Uj-5VS_HaH9ofZBoPmNyQaEtDNf9G_YU0oClD0/rs:fill:1440:810:1/q:80/aHR0cHM6Ly9tZWRp/YS11cy13ZXN0c2xh/dGVhcHBjb20uczMu/dXMtd2VzdC0xLmFt/YXpvbmF3cy5jb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8x/MTEyNy02YTU0Y2I3/ZTEyNzRjNS4xMjc4/MzY1Ny1hZTcwODE3/Y2RjZTY2ZWZiNjEy/ODMxMmVlOTE5OTUy/YS5qcGc?v=1&format=webp",
+      "cat": "DOCUMENTARY",
+      "slate": 11127,
+      "featured": true,
+      "featuredOrder": 5
+    },
+    {
+      "title": "PolG Foundation (Documentary)",
+      "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/11128/8b76a4ee-7eaf-11f1-a349-0215583debcb.mp4",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/41f7360d-2441-4cb4-9e8e-355f111bc3b0-0x1080.5000.mp4",
+      "img": "https://images.slatecdn.net/Q-wVy1Yt3HZ_Vao8b4vQrhTFG5f6qyBvHH5nCd3cSAw/rs:fill:1440:810:1/q:80/aHR0cHM6Ly9tZWRp/YS11cy13ZXN0c2xh/dGVhcHBjb20uczMu/dXMtd2VzdC0xLmFt/YXpvbmF3cy5jb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8x/MTEyOC02YTU0Y2I3/ZTE2N2E3OS4yNTYz/NTAzOC00ZDM5ZDFk/ZTc3OTkwMmNkMTAz/ZWFkYWJiODA4MDdm/MS5qcGc?v=1&format=webp",
+      "cat": "DOCUMENTARY",
+      "slate": 11128
     }
   ]
 }
