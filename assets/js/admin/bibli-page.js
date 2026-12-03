@@ -942,7 +942,10 @@
       }
       function actB() { var p = parts(); if (!p) return it.snip; return bi >= 0 && p[bi] ? p[bi] : selB(); }
       function totalD() { var p = parts(); return p ? p.reduce(function (a, b) { return a + b.d; }, 0) : 0; }
-      function maxFor() { var p = parts(); return p ? MAXD - totalD() + (bi >= 0 && p[bi] ? p[bi].d : 0) : MAXD; }
+      // Plus de limite en réglant (Gus 03/12) : seul « Valider l'extrait » se grise au-delà de MAXD s au total.
+      function maxFor() { return 1e9; }
+      function snipTotal() { var p = parts(); return p ? totalD() : it.snip ? it.snip.d || 0 : 0; }
+      function snipOver() { return snipTotal() > MAXD + .001; }
       var player = null, pout = el("p", { class: "hint" }), tools = el("div", { class: "tltools" }), tl = null;
       var src = it.full || it.video || (lib && lib.local) || ""; // lib.local : la vidéo de l'ordinateur, pendant l'envoi / l'encodage
       var full = it.full || (lib && lib.local) || "";
@@ -1127,7 +1130,7 @@
       function sync() { var p = parts(); if (p) it.snip = { s: p[0].s, d: p[0].d, parts: p }; it.edited = true; }
       function drawBlocks() {
         blocksBox.textContent = ""; var p = parts(); if (addB) { addB.textContent = bi >= 0 ? "+ Nouvelle sélection" : "+ Ajouter ce bloc"; addB.title = bi >= 0 ? "Quitte la modification du bloc : les poignées règlent une nouvelle sélection, après le dernier bloc (ou clique à nouveau le bloc)" : "Range la sélection (poignées, I / O) dans le montage ; tu règles ensuite la suivante"; } if (!p) return;
-        blocksBox.appendChild(el("span", { class: "label", text: "Montage : " + p.length + " bloc" + (p.length > 1 ? "s" : "") + " · " + totalD().toFixed(1).replace(".", ",") + " s sur " + MAXD + " · glisse un bloc pour changer l'ordre · clique pour le modifier (un 2e clic le désélectionne)" }));
+        blocksBox.appendChild(el("span", { class: "label", text: "Montage : " + p.length + " bloc" + (p.length > 1 ? "s" : "") + " · " + totalD().toFixed(1).replace(".", ",") + " s sur " + MAXD + (totalD() > MAXD + .001 ? " (trop long : « Valider l'extrait » est grisé)" : "") + " · glisse un bloc pour changer l'ordre · clique pour le modifier (un 2e clic le désélectionne)" }));
         // Frise : un bloc par morceau, sa largeur = sa durée (un seul bloc = toute la largeur ; un 2e deux fois plus long = deux tiers).
         var bar = el("div", { class: "bblkbar" }), tot = totalD() || 1;
         p.forEach(function (b, i) {
@@ -1157,9 +1160,8 @@
         if (!it.snip) { it.snip = { s: t, d: Math.round(Math.min(5, dur - t) * 1000) / 1000 }; act = "in"; snipMark(); drawSnip(); draw(); return; }
         if (bi >= 0) { bi = -1; delete it._sel; act = "in"; drawBlocks(); draw(); seek(selB().s); return; } // fin de la modification d'un bloc : nouvelle sélection après le dernier bloc
         var p = parts(), sel = p ? selB() : it.snip, tot = p ? totalD() : 0;
-        if (tot + sel.d > MAXD + .001) { pout.className = "hint berr"; pout.textContent = "Montage plein : " + MAXD + " s au plus en tout (réduis la sélection ou retire un bloc)."; return; }
         p = p || []; p.push({ s: sel.s, d: sel.d }); it.snip = { s: p[0].s, d: p[0].d, parts: p }; it.edited = true;
-        var ns = Math.min(sel.s + sel.d, Math.max(0, dur - MIND)); it._sel = { s: ns, d: Math.round(Math.max(MIND, Math.min(5, dur - ns, MAXD - totalD())) * 1000) / 1000 }; // la sélection suivante part juste après
+        var ns = Math.min(sel.s + sel.d, Math.max(0, dur - MIND)); it._sel = { s: ns, d: Math.round(Math.max(MIND, Math.min(5, dur - ns)) * 1000) / 1000 }; // la sélection suivante part juste après
         act = "in"; pout.textContent = ""; snipMark(); drawBlocks(); drawSnip(); draw(); seek(it._sel.s);
       }
       function playSeq() { if (!player || !it.snip) return; if (!parts()) { playSnip(); return; } loopOn = false; seqOn = true; seqI = 0; player.currentTime = parts()[0].s; player.play().catch(function () {}); }
@@ -1168,7 +1170,7 @@
         var ps0 = parts(), fileEx = it.snipVideo || (!it.snip && it.video) || (it.snip && it.snip.v && !it.snip.vf && false); // extrait « fichier » : importé, ou d'origine (Slate)
         exPrev.hidden = !fileEx; if (fileEx) { if (exPrev.dataset.u !== fileEx) { exPrev.dataset.u = fileEx; exPrev.src = fileEx; } if (ptab === "snip") { var pr0 = exPrev.play(); if (pr0 && pr0.catch) pr0.catch(function () {}); } } else { exPrev.pause(); }
         snipCur.textContent = it.snipVideo ? "Extrait actuel : importé de l'ordinateur (mp4)" : !it.snip && it.video ? "Extrait actuel : celui d'origine (fichier vidéo de Slate). Ouvre le montage pour en faire un nouveau." : it.snip ? "Extrait actuel : " + (ps0 ? ps0.length + " blocs, " + totalD().toFixed(1).replace(".", ",") : it.snip.d.toFixed(1).replace(".", ",")) + " s (en boucle ci-dessus)" : "Pas encore d'extrait";
-        drawBlocks(); snipLine.textContent = ""; if (typeof valB !== "undefined" && valB) valB.disabled = !it._snipTmp && !snipStale();
+        drawBlocks(); snipLine.textContent = ""; if (typeof valB !== "undefined" && valB) valB.disabled = (!it._snipTmp && !snipStale()) || snipOver();
         if (it.snipVideo) snipLine.appendChild(el("span", {}, ["Extrait importé de l'ordinateur · ", el("button", { type: "button", class: "blink", text: "le retirer", on: { click: function () { delete it.snipVideo; chg(); prevSnip(); drawSnip(); } } })]));
         else if (it._snipTmp) snipLine.textContent = "Extrait pas encore enregistré : « Valider l'extrait » pour le garder (sinon il est oublié en fermant).";
         else if (it.snip) snipLine.appendChild(el("span", {}, [el("button", { type: "button", class: "blink", text: "Revenir à l'extrait d'origine", on: { click: function () { snipDiscard(); pushHist("snip", it.snip); delete it.snip; lastSnip = null; act = "play"; chg(); drawSnip(); drawHist(); if (tl) { loopOn = false; draw(); } } } })]));
@@ -1581,7 +1583,7 @@
         var libF = !lib && filmOf(it.key), offOut = el("span", { class: "hint" });
         function official(kind) {
           if (!libF) return;
-          if (kind === "snip" && it._snipTmp) snipCommit(); // un extrait réglé mais pas encore validé : validé d'abord
+          if (kind === "snip" && it._snipTmp && !snipOver()) snipCommit(); // un extrait réglé mais pas encore validé : validé d'abord
           if (kind === "img") libPatch(libF, { img: it.img, thumbT: it.thumbT });
           else libPatch(libF, { snip: it.snip, snipVideo: it.snipVideo });
           offOut.textContent = (kind === "img" ? "Vignette appliquée" : "Extrait appliqué") + " au film dans le video club : le site et les prochaines bandes l'utiliseront.";

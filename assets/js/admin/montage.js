@@ -156,7 +156,7 @@ function montageWin(films, opt) {
   function before(i) { var t = 0; for (var k = 0; k < i; k++) t += blocks[k].d; return t; }
   // Sélection : celle du bloc en modification, sinon la sélection libre de la vidéo source.
   // Accueil : plus de limite de durée pendant le montage (Gus 02/12 : on monte plus long, puis on raccourcit) ; seul l'export exige la durée exacte (message + boutons grisés).
-  function room() { var L = MAXT; return L ? r3(L - (total() - (sel >= 0 && blocks[sel] ? blocks[sel].d : 0))) : 1e9; } // durée que la sélection active peut encore prendre
+  function room() { return 1e9; } // pas de limite en réglant (Gus 03/12) : seul « Exporter » se grise au-delà de MAXT // durée que la sélection active peut encore prendre
   function selFree() { return selMem[src.key] || (selMem[src.key] = { s: 0, d: r3(Math.min(5, src.dur)) }); }
   function act() { return sel >= 0 && blocks[sel] ? blocks[sel] : selFree(); }
   // ---------- lecture ----------
@@ -333,7 +333,7 @@ function montageWin(films, opt) {
   function removeAt(i) { snap(); loopI = -1; blocks.splice(i, 1); if (sel === i) sel = -1; else if (sel > i) sel--; cur = clamp(cur, 0, Math.max(0, blocks.length - 1)); drawBar(); }
   function addBlock() { // « + Ajouter ce bloc » : la sélection devient un bloc du montage ; la suivante démarre juste après
     if (sel >= 0) { selectBlock(-1); return; }
-    snap(); var s = selFree(); if (MAXT) { var rest = r3(MAXT - total()); if (rest < MIND) { hist.pop(); alert("Le montage fait déjà " + MAXT + " s : raccourcis un bloc (poignées) pour faire de la place."); return; } s.d = r3(Math.min(s.d, rest)); }
+    snap(); var s = selFree();
     blocks.push({ id: ++uid, f: src, s: r3(s.s), d: r3(s.d), x: opt.phoneX, hue: hueFor(uid + 1) });
     var ns = Math.min(s.s + s.d, Math.max(0, src.dur - MIND)); selMem[src.key] = { s: r3(ns), d: r3(Math.max(MIND, Math.min(5, src.dur - ns))) };
     drawBar(); load(src, selMem[src.key].s, false);
