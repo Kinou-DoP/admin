@@ -7868,6 +7868,7 @@
       }
     },
     "s11108": {
+      "full": "https://d3toxii6rvamjf.cloudfront.net/nous/mx7nz31ii8f4gj/web.mp4",
       "img": "https://d3toxii6rvamjf.cloudfront.net/depot/vf2vdr6vegnhb69tb4x2/vignette.webp",
       "thumbT": 0,
       "hist": {
@@ -7906,7 +7907,9 @@
           "w": 1920,
           "h": 1080
         }
-      ]
+      ],
+      "vsel": "vmx7nz31ii8f4gj",
+      "vbase": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/89934f37-c43b-40cc-9a02-299b35d5037e-0x1080.5000.mp4"
     }
   }
 }
