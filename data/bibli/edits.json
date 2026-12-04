@@ -8157,12 +8157,12 @@
       "types": [
         "Music Video"
       ],
-      "pend": {
-        "thumb": {
-          "path": "data/encode/rapide-1796378967970-k1w3n.json",
-          "id": "mx8tnmoybxp4el",
-          "t": 209.535
-        }
+      "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mx8tnmoybxp4el/vignette-209535-800.webp",
+      "thumbT": 209.535,
+      "hist": {
+        "img": [
+          "https://d3toxii6rvamjf.cloudfront.net/nous/mx8ssdkfag9m6c/vignette-800.webp"
+        ]
       }
     }
   }
