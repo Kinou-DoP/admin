@@ -572,7 +572,13 @@
         "narrative",
         "Extrait"
       ],
-      "title": "Anaon"
+      "title": "Anaon",
+      "info": {
+        "awards": "Official selection • Compétition française, Séries Mania 2025",
+        "awardsFrom": {
+          "e93bd743b08d": "Official selection • Compétition française, Séries Mania 2025"
+        }
+      }
     },
     "10572": {
       "types": [
