@@ -8228,6 +8228,22 @@
           }
         ]
       },
+      "crop": {
+        "z": 1.14,
+        "x": 50,
+        "y": 0,
+        "t": true
+      },
+      "pend": {
+        "snip": {
+          "path": "data/encode/rapide-1796380469870-yku5e.json",
+          "id": "mx8ujtkeb513a4",
+          "s": 3.16,
+          "d": 5.68,
+          "pj": "null",
+          "from": "https://d3toxii6rvamjf.cloudfront.net/nous/mx8ueed2i4qi3m/web.mp4"
+        }
+      },
       "client": "Schweppes",
       "cshow": false
     }
