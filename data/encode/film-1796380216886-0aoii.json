@@ -4,13 +4,26 @@
       "id": "mx8ueed2i4qi3m",
       "kind": "film",
       "key": "depot/jmn5j4gnesy7q4nxbczj/260427_SCHWEPPES_RG_15s_16x9_FRANCE_MIXTV_VF_MSA.mp4",
-      "progress": {
-        "step": "vignette",
-        "pct": 0
+      "answer": {
+        "full": "https://d3toxii6rvamjf.cloudfront.net/nous/mx8ueed2i4qi3m/web.mp4",
+        "ws": 9634742,
+        "video": "https://d3toxii6rvamjf.cloudfront.net/nous/mx8ueed2i4qi3m/extrait-10000.mp4",
+        "snip": {
+          "s": 10,
+          "d": 5
+        },
+        "thumbT": 11,
+        "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mx8ueed2i4qi3m/vignette-800.webp",
+        "img1600": "https://d3toxii6rvamjf.cloudfront.net/nous/mx8ueed2i4qi3m/vignette-1600.webp",
+        "dur": 15,
+        "w": 1920,
+        "h": 1080,
+        "os": 29784741
       }
     }
   ],
   "at": "2026-12-04T10:30:22.228Z",
   "by": "Gurvan",
-  "startedAt": "2026-12-04T10:30:55.482Z"
+  "startedAt": "2026-12-04T10:30:55.482Z",
+  "doneAt": "2026-12-04T10:31:44.428Z"
 }
