@@ -586,14 +586,26 @@
       "dops": [],
       "cats": [],
       "src": "upload",
-      "enc": {
-        "path": "data/encode/film-1796377509807-0pqtb.json",
-        "id": "mx8ssdkfag9m6c"
-      },
       "size": 202383540,
       "at": "2026-12-04T09:45:09.807Z",
       "by": "Gurvan",
-      "mkey": "depot/g3gvy26uvhqngthqypg6/MILEY-Bass-Persuades-Official-Video-.mp4"
+      "mkey": "depot/g3gvy26uvhqngthqypg6/MILEY-Bass-Persuades-Official-Video-.mp4",
+      "full": "https://d3toxii6rvamjf.cloudfront.net/nous/mx8ssdkfag9m6c/web.mp4",
+      "video": "https://d3toxii6rvamjf.cloudfront.net/nous/mx8ssdkfag9m6c/extrait-159304.mp4",
+      "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mx8ssdkfag9m6c/vignette-800.webp",
+      "img1600": "https://d3toxii6rvamjf.cloudfront.net/nous/mx8ssdkfag9m6c/vignette-1600.webp",
+      "thumbT": 160.304,
+      "snip": {
+        "s": 159.304,
+        "d": 5,
+        "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mx8ssdkfag9m6c/extrait-159304.mp4",
+        "vf": "https://d3toxii6rvamjf.cloudfront.net/nous/mx8ssdkfag9m6c/web.mp4"
+      },
+      "dur": 238.957,
+      "w": 3840,
+      "h": 1608,
+      "ws": 150615352,
+      "os": 202383540
     }
   ]
 }
