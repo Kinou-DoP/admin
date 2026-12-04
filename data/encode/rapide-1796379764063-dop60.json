@@ -1,0 +1,31 @@
+{
+  "jobs": [
+    {
+      "id": "mx8u4oynmmu2r4",
+      "kind": "snip",
+      "src": "https://d3toxii6rvamjf.cloudfront.net/nous/mx8ssdkfag9m6c/web.mp4",
+      "s": 76.743,
+      "d": 1.794,
+      "parts": [
+        {
+          "s": 76.743,
+          "d": 1.794
+        },
+        {
+          "s": 147.022,
+          "d": 1.752
+        },
+        {
+          "s": 168.669,
+          "d": 1.668
+        },
+        {
+          "s": 177.052,
+          "d": 6.548
+        }
+      ]
+    }
+  ],
+  "at": "2026-12-04T10:22:44.063Z",
+  "by": "Gurvan"
+}
