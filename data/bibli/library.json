@@ -588,12 +588,12 @@
       "src": "upload",
       "enc": {
         "path": "data/encode/film-1796377509807-0pqtb.json",
-        "id": "mx8ssdkfag9m6c",
-        "sending": true
+        "id": "mx8ssdkfag9m6c"
       },
       "size": 202383540,
       "at": "2026-12-04T09:45:09.807Z",
-      "by": "Gurvan"
+      "by": "Gurvan",
+      "mkey": "depot/g3gvy26uvhqngthqypg6/MILEY-Bass-Persuades-Official-Video-.mp4"
     }
   ]
 }
