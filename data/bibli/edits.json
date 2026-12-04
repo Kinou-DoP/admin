@@ -8157,8 +8157,13 @@
       "types": [
         "Music Video"
       ],
-      "full": "https://d3toxii6rvamjf.cloudfront.net/nous/mx8ssdkfag9m6c/web.mp4",
-      "enc": null
+      "pend": {
+        "thumb": {
+          "path": "data/encode/rapide-1796378967970-k1w3n.json",
+          "id": "mx8tnmoybxp4el",
+          "t": 209.535
+        }
+      }
     }
   }
 }
