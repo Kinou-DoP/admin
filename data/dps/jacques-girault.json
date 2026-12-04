@@ -151,7 +151,14 @@
     },
     "9395": {
       "zoom": 1.04,
-      "title": "Magma"
+      "title": "Magma",
+      "info": {
+        "awards": "Sloan Science on Screen Award, SFFILM 2025\nOfficial selection • Avant-première, Festival du film francophone d'Angoulême 2024",
+        "awardsFrom": {
+          "7f2f69f47872": "Sloan Science on Screen Award, SFFILM 2025",
+          "d5c0ae6aaced": "Official selection • Avant-première, Festival du film francophone d'Angoulême 2024"
+        }
+      }
     },
     "10076": {
       "zoom": 1.06,
