@@ -8158,10 +8158,40 @@
         "Music Video"
       ],
       "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mx8tnmoybxp4el/vignette-209535-800.webp",
+      "snip": {
+        "s": 76.743,
+        "d": 1.794,
+        "parts": [
+          {
+            "s": 76.743,
+            "d": 1.794
+          },
+          {
+            "s": 147.022,
+            "d": 1.752
+          },
+          {
+            "s": 168.669,
+            "d": 1.668
+          },
+          {
+            "s": 177.052,
+            "d": 6.548
+          }
+        ]
+      },
       "thumbT": 209.535,
       "hist": {
         "img": [
           "https://d3toxii6rvamjf.cloudfront.net/nous/mx8ssdkfag9m6c/vignette-800.webp"
+        ],
+        "snip": [
+          {
+            "s": 159.304,
+            "d": 5,
+            "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mx8ssdkfag9m6c/extrait-159304.mp4",
+            "vf": "https://d3toxii6rvamjf.cloudfront.net/nous/mx8ssdkfag9m6c/web.mp4"
+          }
         ]
       }
     }
