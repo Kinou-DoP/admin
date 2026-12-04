@@ -8204,8 +8204,10 @@
       "dops": [
         "Léo Schrepel"
       ],
-      "full": "https://d3toxii6rvamjf.cloudfront.net/nous/mx8ueed2i4qi3m/web.mp4",
-      "enc": null
+      "types": [
+        "Commercial",
+        "Drink"
+      ]
     }
   }
 }
