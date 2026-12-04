@@ -8209,12 +8209,20 @@
         "Drink",
         "Food"
       ],
-      "pend": {
-        "thumb": {
-          "path": "data/encode/rapide-1796380410993-1hk6t.json",
-          "id": "mx8uik4xl5rlpu",
-          "t": 3.8
-        }
+      "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mx8uik4xl5rlpu/vignette-3800-800.webp",
+      "thumbT": 3.8,
+      "hist": {
+        "img": [
+          "https://d3toxii6rvamjf.cloudfront.net/nous/mx8ueed2i4qi3m/vignette-800.webp"
+        ],
+        "snip": [
+          {
+            "s": 10,
+            "d": 5,
+            "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mx8ueed2i4qi3m/extrait-10000.mp4",
+            "vf": "https://d3toxii6rvamjf.cloudfront.net/nous/mx8ueed2i4qi3m/web.mp4"
+          }
+        ]
       },
       "client": "Schweppes",
       "cshow": false
