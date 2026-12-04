@@ -25,7 +25,8 @@
     Promise.all([
       sortRead().catch(function () { return null; }),
       readFile("data/fiction.json").catch(function () { return null; }),
-      selRead().catch(function () { return null; })
+      selRead().catch(function () { return null; }),
+      festRead().catch(function () { return null; })
     ]).then(function (r) {
       if (!document.body.contains(box)) return; // page quittée entre-temps
       var lines = [];
@@ -40,6 +41,10 @@
       var tn = ((r[0] && r[0].trailers) || []).filter(function (t) { return !t.seen; });
       if (tn.length) lines.push(el("a", { href: "#/sorties", class: "hn hn2" }, [el("span", { class: "hnk", text: tn.length > 1 ? tn.length + " nouvelles bandes-annonces" : "Nouvelle bande-annonce" }),
         tn.slice(0, 4).map(function (t) { return t.title + (t.name ? " : " + t.name : ""); }).join("  —  ") + (tn.length > 4 ? "  …" : "")]));
+      // Dates limites d'inscription dans les 14 jours (Gus 04/12) : ce que dit la pastille orange du menu « festivals », avec les noms ; juste au-dessus des prix.
+      var fl = r[3] ? festAlerts(r[3].festivals).sort(function (x, y) { return x.n - y.n; }) : [];
+      if (fl.length) lines.push(el("a", { href: "#/festivals", class: "hn hn2" }, [el("span", { class: "hnk", text: fl.length > 1 ? fl.length + " dates limites d'inscription (14 jours)" : "Date limite d'inscription (14 jours)" }),
+        fl.slice(0, 4).map(function (x) { return x.f.name + (x.d.label ? " (" + x.d.label + ")" : "") + " : " + fdate(x.d.date, false) + ", " + when(x.n); }).join("  —  ") + (fl.length > 4 ? "  …" : "")]));
       // Prix trouvés ces 3 derniers jours (Gus 25/11 : les robots passent souvent le soir, « prix du jour » ne se voyait plus le
       // lendemain matin) ; les plus récents d'abord, « à vérifier » tant qu'ils ne sont pas confirmés.
       var d3 = sortIso(new Date(t.getFullYear(), t.getMonth(), t.getDate() - 2));
