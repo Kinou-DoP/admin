@@ -66,7 +66,7 @@
   // Lien avec le video club (`p.films`, rempli par le robot « Rôles et liens du video club » ou corrigé à la main) : le texte de la ligne.
   function rcVcTxt(p, s) {
     var n = (p.films || []).length;
-    if (n) return n + " film" + (n > 1 ? "s" : "") + " au video club";
+    if (n) return n + " film" + (n > 1 ? "s" : "") + " au video club" + (p.filmsHow === "regles" && p.filmsBy !== "human" ? " · relié par le robot" : "");
     if ((p.filmsProches || []).length) return "film proche à vérifier";
     return s === "Récupéré" ? "pas encore au video club" : (p.filmsAmbigu || []).length ? "film à choisir" : "";
   }
