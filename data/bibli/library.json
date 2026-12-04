@@ -616,12 +616,12 @@
       "src": "upload",
       "enc": {
         "path": "data/encode/film-1796380216886-0aoii.json",
-        "id": "mx8ueed2i4qi3m",
-        "sending": true
+        "id": "mx8ueed2i4qi3m"
       },
       "size": 29784741,
       "at": "2026-12-04T10:30:16.886Z",
-      "by": "Gurvan"
+      "by": "Gurvan",
+      "mkey": "depot/jmn5j4gnesy7q4nxbczj/260427_SCHWEPPES_RG_15s_16x9_FRANCE_MIXTV_VF_MSA.mp4"
     }
   ]
 }
