@@ -3,9 +3,14 @@
     {
       "id": "mx8ssdkfag9m6c",
       "kind": "film",
-      "key": "depot/g3gvy26uvhqngthqypg6/MILEY-Bass-Persuades-Official-Video-.mp4"
+      "key": "depot/g3gvy26uvhqngthqypg6/MILEY-Bass-Persuades-Official-Video-.mp4",
+      "progress": {
+        "step": "lecture",
+        "pct": 0
+      }
     }
   ],
   "at": "2026-12-04T09:45:20.711Z",
-  "by": "Gurvan"
+  "by": "Gurvan",
+  "startedAt": "2026-12-04T09:45:57.329Z"
 }
