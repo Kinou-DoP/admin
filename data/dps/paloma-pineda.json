@@ -677,7 +677,9 @@
         "https://images.slatecdn.net/VycieJKNYg3a4SOXosfFJI1HLb6r9s0yDQk5rJJ-ODo/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9pbGx1c3Ry/YXRpb24vZjFhMjQ4/NTEtMjQzMy00MWNj/LThmZDYtNThlZDdl/NjgwZjgzL2ZpZWYu/anBn.webp"
       ],
       "cat": "NARRATIVE",
-      "slate": 11349
+      "slate": 11349,
+      "featured": true,
+      "featuredOrder": 3
     },
     {
       "title": "La Dissidente | Stills",
@@ -893,7 +895,7 @@
       "cat": "COMMERCIAL",
       "slate": 8098,
       "featured": true,
-      "featuredOrder": 3
+      "featuredOrder": 4
     },
     {
       "title": "Chouchou by Puissante",
@@ -911,7 +913,7 @@
       "cat": "COMMERCIAL",
       "slate": 7337,
       "featured": true,
-      "featuredOrder": 4
+      "featuredOrder": 5
     },
     {
       "title": "Orange - Jeanne et Serge",
@@ -986,9 +988,7 @@
       "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/e862e99a-52e0-4c87-a0fd-c92253e2a2f5-1280x720.2500.mp4",
       "img": "https://images.slatecdn.net/uSfZg09LsRCx-mo_Br4MpEWmqEFsxpTI0H6C70lYqhg/rs:fill:1440:810:1/q:80/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy9j/NDA2NWY0OC01ODE4/LTQ0MzctODllYi0w/ZDA0NzkxZTg0ZGUv/Y2FwdHVyZS1kLWVj/cmFuLTIwMjMtMDgt/MTEtYS0xNi4wMy4w/OC5wbmc?v=1&format=webp",
       "cat": "BEAUTY / FASHION",
-      "slate": 7615,
-      "featured": true,
-      "featuredOrder": 5
+      "slate": 7615
     },
     {
       "title": "Touchées",
