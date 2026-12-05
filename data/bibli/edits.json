@@ -8698,6 +8698,22 @@
         "vf": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/698cf602-956b-4e5d-88b1-0be1ef6d5614-1280x720.2500.mp4"
       },
       "pend": {}
+    },
+    "s9469": {
+      "snip": {
+        "s": 4.917,
+        "d": 2.416,
+        "parts": [
+          {
+            "s": 4.917,
+            "d": 2.416
+          },
+          {
+            "s": 9.458,
+            "d": 4.251
+          }
+        ]
+      }
     }
   }
 }
