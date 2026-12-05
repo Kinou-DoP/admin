@@ -716,7 +716,20 @@
         "awards": "Official selection, International Film Festival Rotterdam 2026",
         "awardsFrom": {
           "4c7c789f30ba": "Official selection, International Film Festival Rotterdam 2026"
-        }
+        },
+        "year": "2026",
+        "runtime": "86",
+        "starring": "Rodolphe Burger, Francis Soetens, Anne Suarez, Samia Lemmiz",
+        "auto": [
+          "year",
+          "runtime",
+          "starring"
+        ],
+        "autoSrc": [
+          "https://www.unifrance.org/film/62846/sainte-marie-aux-mines",
+          "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000005696.html",
+          "https://medias.unifrance.org/medias/121/179/308089/presse/sainte-marie-aux-mines-dossier-de-presse-francais.pdf"
+        ]
       }
     },
     "10404": {
@@ -735,7 +748,20 @@
           "ebda4cc35fb7": "Official selection • Sélection officielle, Palić Film Festival",
           "9ae9752383b1": "Official selection, RamDam Festival 2026",
           "8ac6a5c8fd48": "Official selection • Compétition Choix des critiques, Tallinn Black Nights Film Festival 2025"
-        }
+        },
+        "year": "2026",
+        "runtime": "116",
+        "starring": "Oscar Högström, Mara Taquin, Bilal Hassani, Théo Augier",
+        "auto": [
+          "year",
+          "runtime",
+          "starring"
+        ],
+        "autoSrc": [
+          "https://www.cnc.fr/professionnels/visas-et-classification/160312",
+          "https://cineuropa.org/film/486243",
+          "https://www.unifrance.org/film/58866/nino-dans-la-nuit"
+        ]
       }
     },
     "10415": {
