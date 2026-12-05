@@ -1,0 +1,23 @@
+{
+  "jobs": [
+    {
+      "id": "mxale5puxo75gg",
+      "kind": "snip",
+      "src": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/b4f11e52-6032-47b2-94f1-f59a408aaa80-1280x720.2500.mp4",
+      "s": 33.458,
+      "d": 2.126,
+      "parts": [
+        {
+          "s": 33.458,
+          "d": 2.126
+        },
+        {
+          "s": 36.875,
+          "d": 3.084
+        }
+      ]
+    }
+  ],
+  "at": "2026-12-05T15:53:41.491Z",
+  "by": "Gurvan"
+}
