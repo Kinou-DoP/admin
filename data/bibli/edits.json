@@ -8845,14 +8845,17 @@
       "img": "https://d3toxii6rvamjf.cloudfront.net/depot/bdyafpijw3vy8xkne7bv/vignette.webp",
       "snip": {
         "s": 6.2,
-        "d": 8.92
+        "d": 8.92,
+        "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mxami9ohw7y5gk/extrait-6200.mp4",
+        "vf": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/f97512ac-98e5-4a7d-895e-f7e896ea6bec-1280x720.2500.mp4"
       },
       "thumbT": 15.206,
       "hist": {
         "img": [
           "https://images.slatecdn.net/KxjtPuulydwpbtMG2-bwGF-DzPR7gN-lDbtF4bY6Udw/rs:fill:1440:810:1/q:80/aHR0cHM6Ly9tZWRp/YS11cy13ZXN0c2xh/dGVhcHBjb20uczMu/dXMtd2VzdC0xLmFt/YXpvbmF3cy5jb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy85/MTcxLTY3MmNjZjZm/YjBkZGE5LjUwNjc1/ODAxLTE0MGUwOGE3/NGJjMDU5NzFkOTI3/YjMyNDlmNjc5N2M4/LmpwZw?v=1&format=webp"
         ]
-      }
+      },
+      "pend": {}
     }
   }
 }
