@@ -9,13 +9,40 @@
       "title": "Ailleurs Si J'y Suis",
       "types": [
         "Feature Film"
-      ]
+      ],
+      "info": {
+        "year": "2023",
+        "runtime": "103",
+        "starring": "Jérémie Renier, Suzanne Clément, Jean-Luc Bideau, Samir Guesmi",
+        "auto": [
+          "year",
+          "runtime",
+          "starring"
+        ],
+        "autoSrc": [
+          "https://www.allocine.fr/film/fichefilm_gen_cfilm=286039.html"
+        ]
+      }
     },
     "6920": {
       "title": "Braquer Poitiers ",
       "types": [
         "Feature Film trailer"
-      ]
+      ],
+      "info": {
+        "year": "2018",
+        "runtime": "60",
+        "starring": "Wilfrid Ameuille, Francis Soetens, Thomas Depas, Lucie Guien, Hélène Bressiant",
+        "auto": [
+          "year",
+          "runtime",
+          "starring"
+        ],
+        "autoSrc": [
+          "https://www.unifrance.org/film/47479",
+          "https://fidmarseille.org/en/festivals/festival-29/films/braquer-poitiers"
+        ]
+      }
     },
     "6927": {
       "types": [
@@ -27,7 +54,16 @@
       "zoom": 1.06,
       "types": [
         "Short  Film Trailer"
-      ]
+      ],
+      "info": {
+        "starring": "Alice De Lencquesaing, Yoann Zimmer, Simon Boyle",
+        "auto": [
+          "starring"
+        ],
+        "autoSrc": [
+          "https://www.unifrance.org/film/45122/lachez-les-chiens"
+        ]
+      }
     },
     "6932": {
       "title": "Les Doigts Dans La Confiture"
@@ -36,7 +72,19 @@
       "title": "Lucie Perd Son Cheval",
       "types": [
         "Features"
-      ]
+      ],
+      "info": {
+        "year": "2022",
+        "runtime": "82",
+        "auto": [
+          "year",
+          "runtime"
+        ],
+        "autoSrc": [
+          "https://www.unifrance.org/film/55795/lucie-perd-son-cheval",
+          "https://archives.fidmarseille.org/en/film/lucie-perd-son-cheval-lucie-loses-her-horse"
+        ]
+      }
     },
     "6935": {
       "types": [
@@ -52,13 +100,41 @@
       "title": "Pompeï",
       "types": [
         "Feature Film trailer"
-      ]
+      ],
+      "info": {
+        "year": "2020",
+        "runtime": "95",
+        "starring": "Garance Marillier, Aliocha Schneider, Vincent Rottiers, Auguste Wilhelm, Judit Williquet",
+        "auto": [
+          "year",
+          "runtime",
+          "starring"
+        ],
+        "autoSrc": [
+          "https://www.offi.fr/cinema/evenement/pompei-79311.html",
+          "https://berlinale.de/en/2020/programme/202011810.html",
+          "https://unifrance.org/film/47163/pompei"
+        ]
+      }
     },
     "6938": {
       "title": "Premier Amour",
       "types": [
         "Short  Film Trailer"
-      ]
+      ],
+      "info": {
+        "year": "2017",
+        "runtime": "20",
+        "starring": "Camille Gillot, Nicolas Michot, Patrick Evrard, Martin Vignals",
+        "auto": [
+          "year",
+          "runtime",
+          "starring"
+        ],
+        "autoSrc": [
+          "https://www.berlinale.de/en/2018/programme/201812077.html"
+        ]
+      }
     },
     "6941": {
       "title": "Seul Le Corps Sombre"
@@ -70,7 +146,21 @@
       ]
     },
     "6944": {
-      "title": "Tristesse Animal Sauvage"
+      "title": "Tristesse Animal Sauvage",
+      "info": {
+        "year": "2012",
+        "runtime": "20",
+        "starring": "Yoann Zimmer, Emma Orselli",
+        "auto": [
+          "year",
+          "runtime",
+          "starring"
+        ],
+        "autoSrc": [
+          "https://www.premiersplans.org/en/film/sadness-dark-beast",
+          "https://pro.imdb.com/title/tt2476952/cast"
+        ]
+      }
     },
     "6945": {
       "types": [
@@ -94,7 +184,20 @@
       "title": "L'autre Laurens",
       "types": [
         "Feature Film"
-      ]
+      ],
+      "info": {
+        "year": "2023",
+        "runtime": "117",
+        "auto": [
+          "year",
+          "runtime"
+        ],
+        "autoSrc": [
+          "https://cineuropa.org/film/441480",
+          "https://en.unifrance.org/movie/56504/the-other-laurens",
+          "https://www.lalibre.be/culture/cinema/2023/05/22/la-quinzaine-des-cineastes-accueille-lautre-laurens-un-polar-atmospherique-belge-UYWJUMJETBFF3D2KSZFAJOMAVQ/"
+        ]
+      }
     },
     "7729": {
       "title": "Déserts",
@@ -102,14 +205,39 @@
       "types": [
         "Feature Film",
         "narrative"
-      ]
+      ],
+      "info": {
+        "year": "2023",
+        "starring": "Fehd Benchemsi, Abdelhadi Talbi, Rabii Benjhaile, Hajar Graigaa, Mohamed Choubi",
+        "auto": [
+          "year",
+          "starring"
+        ],
+        "autoSrc": [
+          "https://www.offi.fr/cinema/evenement/deserts-94034.html",
+          "https://unifrance.org/film/54934/deserts",
+          "https://cineuropa.org/en/film/441540/rl/1"
+        ]
+      }
     },
     "9469": {
       "title": "Dolomite & Ash",
       "zoom": 1.12,
       "types": [
         "Feature Film"
-      ]
+      ],
+      "info": {
+        "year": "2024",
+        "starring": "Toma Selivanova, Anton Rival, Petr Skvortsov, Ronald Pelin, Alena Gromova",
+        "auto": [
+          "year",
+          "starring"
+        ],
+        "autoSrc": [
+          "https://iffr.com/en/iffr/2024/films/dolomite-and-ash",
+          "https://www.boxofficemojo.com/title/tt21052112/credits"
+        ]
+      }
     },
     "10401": {
       "title": "Sainte-Marie-aux-Mines",
@@ -124,7 +252,20 @@
         "awards": "Official selection, International Film Festival Rotterdam 2026",
         "awardsFrom": {
           "4c7c789f30ba": "Official selection, International Film Festival Rotterdam 2026"
-        }
+        },
+        "year": "2026",
+        "runtime": "86",
+        "starring": "Rodolphe Burger, Francis Soetens, Anne Suarez, Samia Lemmiz",
+        "auto": [
+          "year",
+          "runtime",
+          "starring"
+        ],
+        "autoSrc": [
+          "https://www.unifrance.org/film/62846/sainte-marie-aux-mines",
+          "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000005696.html",
+          "https://medias.unifrance.org/medias/121/179/308089/presse/sainte-marie-aux-mines-dossier-de-presse-francais.pdf"
+        ]
       }
     },
     "10404": {
@@ -141,7 +282,20 @@
           "2ee83938bf8a": "Official selection • Critics' Picks, Tallinn Black Nights Film Festival 2025",
           "68c39466026a": "Official selection, Les Arcs Film Festival 2025",
           "ebda4cc35fb7": "Official selection • Sélection officielle, Palić Film Festival"
-        }
+        },
+        "year": "2026",
+        "runtime": "116",
+        "starring": "Oscar Högström, Mara Taquin, Bilal Hassani, Théo Augier",
+        "auto": [
+          "year",
+          "runtime",
+          "starring"
+        ],
+        "autoSrc": [
+          "https://www.cnc.fr/professionnels/visas-et-classification/160312",
+          "https://cineuropa.org/film/486243",
+          "https://www.unifrance.org/film/58866/nino-dans-la-nuit"
+        ]
       }
     }
   },
