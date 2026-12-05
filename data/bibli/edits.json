@@ -8632,7 +8632,13 @@
         "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mxal4row8g99cc/extrait-193720.mp4",
         "vf": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/136534d2-54df-473e-ad7b-eb59ae6d37e4-1280x720.2500.mp4"
       },
-      "pend": {}
+      "pend": {},
+      "crop": {
+        "z": 1.35,
+        "x": 50,
+        "y": 50,
+        "t": false
+      }
     },
     "s6945": {
       "snip": {
