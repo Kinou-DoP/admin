@@ -75,6 +75,14 @@
     "6945": {
       "types": [
         "Music Video"
+      ],
+      "extras": [
+        {
+          "title": "The Van Jets - Carpetman",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/2fa9a8c6-6a05-4f7e-99f1-cd720ce572ca-1280x720.2500.mp4",
+          "img": "https://images.slatecdn.net/w41mGOPQjV8LmOulzni2TSDjtJt6AKKDR3HOwVf9qV0/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8x/YzgxMTc5Ny00NGE5/LTQzNDMtOTMxZS1h/MjdlZWIyYzU3NzIv/Y2FwdHVyZS1kLWVj/cmFuLTIwMjMtMDMt/MjMtYS0xNy4xNS4x/Ny5wbmc.webp",
+          "key": "s6922"
+        }
       ]
     },
     "6946": {
@@ -146,12 +154,13 @@
     "links": [
       {
         "label": "IMDb",
-        "url": "https://pro.imdb.com/name/nm5191371/?rf=cons_nm_contact"
+        "url": "https://www.imdb.com/fr/name/nm5191371/?ref_=fn_t_1"
       }
     ],
     "pos": "36% 38%",
     "img": "img/florian-berutti-sbc-cinematographer.webp",
-    "og": "img/florian-berutti-sbc-cinematographer-og-1795429648964.jpg"
+    "og": "img/florian-berutti-sbc-cinematographer-og-1795429648964.jpg",
+    "cv": "cv/CV-Florian-Berutti.pdf"
   },
   "categories": [
     "FEATURED",
