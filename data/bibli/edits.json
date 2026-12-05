@@ -8363,7 +8363,13 @@
         "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mxak39xdln3tfp/montage-103680-1680_35640-1280_41680-1280_40520-960_c14.500.500-0-14.500.500-14.500.500.mp4",
         "vf": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/ad435146-5dbf-4d95-b76f-13710660c6da-1280x720.2500.mp4"
       },
-      "pend": {}
+      "pend": {},
+      "crop": {
+        "z": 1.33,
+        "x": 50,
+        "y": 50,
+        "t": false
+      }
     },
     "s6933": {
       "snip": {
