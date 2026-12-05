@@ -148,7 +148,23 @@
       "zoom": 1.36
     },
     "9646": {
-      "zoom": 1.27
+      "zoom": 1.27,
+      "extras": [
+        {
+          "title": "Alinea Film 01",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/9117edda-87e4-4883-b18b-5fb0591f2ddd-1280x720.2500.mp4",
+          "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/9538/f819b3b5-148b-11f0-bfce-022353abf6f5.mp4",
+          "img": "https://images.slatecdn.net/Z6-dJAsm8vX_u2FCWCG8Ix83YStYSKFYYIAXxwOs-qk/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8w/YjA4NWQ4OS1mMzky/LTQyMDctYjFiNi0z/MWY2OTgzZTNjNDkv/MTc0NDEyNTE4MTgx/NC5qcGc.webp",
+          "key": "s9538"
+        },
+        {
+          "title": "Alinea Film 02",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/cee75446-cc94-4711-aead-9f0680e3e370-1280x720.2500.mp4",
+          "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/9539/a504f9f7-148c-11f0-bfce-022353abf6f5.mp4",
+          "img": "https://images.slatecdn.net/rdhHeUVJbIGg9vCjgqztQ7Vho-Q2bQ-CHd7dpVrS5bo/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy83/ODljOWRlOS1kNDEx/LTRkZTktOWE4Ni00/OGNjZWIwMThjYWQv/MTc0NDEyNTQ3MTA0/OC5qcGc.webp",
+          "key": "s9539"
+        }
+      ]
     },
     "9802": {
       "zoom": 1.08,
@@ -194,7 +210,8 @@
     "website": "https://www.juliechevailler.com/",
     "pos": "54% 43%",
     "img": "img/julie-chevailler.webp",
-    "og": "img/julie-chevailler-og-1795435793507.jpg"
+    "og": "img/julie-chevailler-og-1795435793507.jpg",
+    "cv": "cv/CV-Julie-Chevailler.pdf"
   },
   "categories": [
     "FEATURED",
