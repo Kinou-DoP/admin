@@ -8663,6 +8663,22 @@
           "from": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/04cadcb5-e596-41bb-b395-27a85e59412e-1280x720.2500.mp4"
         }
       }
+    },
+    "s6935": {
+      "snip": {
+        "s": 33.458,
+        "d": 2.126,
+        "parts": [
+          {
+            "s": 33.458,
+            "d": 2.126
+          },
+          {
+            "s": 36.875,
+            "d": 3.084
+          }
+        ]
+      }
     }
   }
 }
