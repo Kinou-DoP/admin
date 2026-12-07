@@ -51,6 +51,17 @@
     view.textContent = ""; editing = true; pagePublish = publishHome;
     histInit({ get: function () { return { data: home }; }, set: function (h) { home = JSON.parse(h.data); renderHome(); } });
     view.appendChild(el("h1", { text: "Page d'accueil" }));
+    // Films retirés parce que la page d'un chef op a été supprimée (fiche-corbeille.js) : il manque un film sur l'accueil.
+    if ((home.gone || []).length) {
+      var gl = home.gone, okB = el("button", { type: "button", class: "btn ghost", text: "C'est noté" });
+      okB.addEventListener("click", function () {
+        okB.disabled = true;
+        commit([{ path: "data/home.json", edit: function (t) { if (!t) return null; var h = JSON.parse(t); if (!h.gone) return null; delete h.gone; return json(h); } }], "Accueil : avertissement lu (admin, " + user.login + ")")
+          .then(function () { delete home.gone; renderHome(); }, function (e) { okB.disabled = false; alert("Pas enregistré : " + e.message); });
+      });
+      view.appendChild(el("div", { class: "homegone" }, [el("b", { text: "⚠ " + gl.length + " film" + (gl.length > 1 ? "s" : "") + " retiré" + (gl.length > 1 ? "s" : "") + " de l'accueil" }),
+        el("p", { class: "hint", text: gl.map(function (g) { return (g.film || "film") + " (page de " + g.dp + " supprimée)"; }).join(" · ") + ". L'accueil a maintenant " + (home.slides || []).length + " film" + ((home.slides || []).length > 1 ? "s" : "") + " : ajoute-en un autre dans « Modifier la sélection », ou restaure la page (corbeille de la liste des chefs op)." }), okB]));
+    }
     view.appendChild(el("button", { type: "button", class: "btn primary selbtn", text: "Modifier la sélection", on: { click: function () {
       pageSel("Accueil", (home.slides || []).map(function (sl) { return Object.assign({ title: sl.film }, sl); }), function (l) {
         home.slides = l.map(function (x) {
@@ -238,6 +249,7 @@
     if (home.reel) out.reel = home.reel;
     out.overrides = home.overrides;
     out.slides = home.slides;
+    if (home.gone && home.gone.length) out.gone = home.gone; // avertissement pas encore lu : gardé
     commit([{ path: "data/home.json", text: json(out) }], "Mise à jour de l'accueil (admin, " + user.login + ")").then(function (ref) {
       home = out; dirty = false; histReset(); flash = "Publié. L'accueil est à jour sur le site.";
       if (needsRobot(extrasLists(out.overrides, out.slides))) afterRobot("data/home.json", ref, "home", function (d) {

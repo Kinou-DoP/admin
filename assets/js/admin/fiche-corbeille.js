@@ -8,21 +8,41 @@
   function dpTrashItems(o) { return ((o && o.items) || []).filter(function (x) { return Date.now() - Date.parse(x.at) <= DP_TRASH_DAYS * 864e5; }); }
   function dpTrashRead() { return readFile(DP_TRASH).catch(function () { return null; }); }
   function dpBy() { return user && user.login || ""; }
+  // Films du chef op supprimé (Gus 07/12) : retirés de la home page (la slide), cachés dans fiction et spotlight (`overrides[film].hidden`, marqué `hiddenBy: "dp:<adresse>"` : le robot qui relit
+  // la bande Slate ne les remet pas, et la restauration ne rouvre que ceux-là). Seulement les films dont TOUS les chefs op crédités sont ce chef op.
+  function dpMe(name) { return bnrm(rcBase(name || "")); }
+  function dpAllHis(names, me) { return names.length > 0 && names.every(function (n) { return dpMe(n) === me; }); }
+  function dpSlideHis(sl, slug, me) { var l = (sl.dps || (sl.src && sl.src.dps) || []); return l.length > 0 && l.every(function (d) { return d.slug === slug || (d.name && dpMe(d.name) === me); }); }
+  function dpHidePlan(o, me) { return ((o && o.films) || []).filter(function (f) { var e = ((o.overrides || {})[f.slate]) || {}; return !e.hidden && dpAllHis(f.artists || [], me); }).map(function (f) { return f.slate; }); }
   // Supprimer : l'entrée de la liste + le fichier vont dans la corbeille, en un seul enregistrement.
   function dpDelete(slug, name, done) {
-    Promise.all([readFile("data/dps/" + slug + ".json").catch(function () { return null; }), readFile("data/home.json").catch(function () { return null; })]).then(function (r) {
-      var fiche = r[0], home = r[1] ? JSON.stringify(r[1]) : "", onHome = home.indexOf('"' + slug + '"') > -1;
-      if (!window.confirm("Supprimer la page de " + name + " ?\n\nElle quitte le site et va à la corbeille (restaurable " + DP_TRASH_DAYS + " jours depuis la liste des chefs op)." + (onHome ? "\n\n⚠ Elle est utilisée sur la home page : le lien de l'accueil vers ce chef op ne marchera plus tant qu'il n'est pas retiré (ou la page restaurée)." : ""))) return;
+    var none = function () { return null; };
+    Promise.all([readFile("data/dps/" + slug + ".json").catch(none), readFile("data/home.json").catch(none), readFile("data/fiction.json").catch(none), readFile("data/spotlight.json").catch(none)]).then(function (r) {
+      var fiche = r[0], me = dpMe(name), homeOut = [], hid = { fiction: dpHidePlan(r[2], me), spotlight: dpHidePlan(r[3], me) };
+      ((r[1] && r[1].slides) || []).forEach(function (sl, i) { if (dpSlideHis(sl, slug, me)) homeOut.push({ i: i, s: sl }); });
+      var nHid = hid.fiction.length + hid.spotlight.length;
+      if (!window.confirm("Supprimer la page de " + name + " ?\n\nElle quitte le site et va à la corbeille (restaurable " + DP_TRASH_DAYS + " jours depuis la liste des chefs op)." +
+        (homeOut.length || nHid ? "\n\nSes films sont aussi retirés : " + [homeOut.length ? homeOut.length + " de la home page" : "", hid.fiction.length ? hid.fiction.length + " de fiction" : "", hid.spotlight.length ? hid.spotlight.length + " du spotlight" : ""].filter(Boolean).join(", ") + " (remis si tu restaures la page)." : ""))) return;
       var at = new Date().toISOString(), entry = null;
       var files = [
         { path: "data/dps/index.json", edit: function (t) { var cur = t ? JSON.parse(t) : { dps: [] }, n = (cur.dps || []).filter(function (d) { if (d.slug === slug) { entry = d; return false; } return true; }); return n.length === (cur.dps || []).length ? null : json({ dps: n }); } },
         { path: DP_TRASH, edit: function (t) {
           var o = t ? JSON.parse(t) : { items: [] }; o.items = dpTrashItems(o).filter(function (x) { return x.slug !== slug; });
-          o.items.push({ slug: slug, name: name, entry: entry || index.dps.filter(function (d) { return d.slug === slug; })[0] || { slug: slug, name: name }, fiche: fiche, at: at, by: dpBy() });
+          o.items.push({ slug: slug, name: name, entry: entry || index.dps.filter(function (d) { return d.slug === slug; })[0] || { slug: slug, name: name }, fiche: fiche, home: homeOut, hid: hid, at: at, by: dpBy() });
           return json(o);
         } }
       ];
       if (fiche) files.push({ path: "data/dps/" + slug + ".json", remove: true });
+      if (homeOut.length) files.push({ path: "data/home.json", edit: function (t) {
+        if (!t) return null; var h = JSON.parse(t), gone = [];
+        h.slides = (h.slides || []).filter(function (sl) { if (!dpSlideHis(sl, slug, me)) return true; gone.push({ film: sl.film || (sl.src && sl.src.film) || "", slate: sl.slate, dp: name, at: at }); return false; });
+        if (!gone.length) return null; h.gone = (h.gone || []).concat(gone); return json(h); // `gone` : l'admin de l'accueil prévient qu'il manque un film
+      } });
+      ["fiction", "spotlight"].forEach(function (k) { if (hid[k].length) files.push({ path: "data/" + k + ".json", edit: function (t) {
+        if (!t) return null; var o = JSON.parse(t), n = 0; o.overrides = o.overrides || {};
+        dpHidePlan(o, me).forEach(function (id) { var e = o.overrides[id] = Object.assign({}, o.overrides[id]); e.hidden = true; e.hiddenBy = "dp:" + slug; n++; });
+        return n ? json(o) : null;
+      } }); });
       return commit(files, "Page supprimée : " + name + " (admin, " + dpBy() + ")").then(function () {
         index.dps = index.dps.filter(function (d) { return d.slug !== slug; });
         if (done) done();
@@ -67,6 +87,17 @@
         { path: DP_TRASH, edit: function (t) { if (!t) return null; var o = JSON.parse(t); o.items = (o.items || []).filter(function (y) { return !same(y, x); }); return json(o); } }
       ];
       if (x.fiche) files.push({ path: "data/dps/" + x.slug + ".json", text: json(x.fiche) });
+      if ((x.home || []).length) files.push({ path: "data/home.json", edit: function (t) { // ses slides reviennent à leur place (sans doublon), l'avertissement de l'accueil disparaît
+        var h = t ? JSON.parse(t) : { duration: 7000, slides: [] }, sl = h.slides = h.slides || [], n = 0;
+        x.home.slice().sort(function (a, b) { return a.i - b.i; }).forEach(function (e) { if (!sl.some(function (y) { return y.slate === e.s.slate; })) { sl.splice(Math.min(e.i, sl.length), 0, e.s); n++; } });
+        var g = (h.gone || []).filter(function (y) { return y.dp !== x.name; }); if (g.length !== (h.gone || []).length) { n++; if (g.length) h.gone = g; else delete h.gone; }
+        return n ? json(h) : null;
+      } });
+      ["fiction", "spotlight"].forEach(function (k) { if (x.hid && x.hid[k] && x.hid[k].length) files.push({ path: "data/" + k + ".json", edit: function (t) {
+        if (!t) return null; var o = JSON.parse(t), n = 0;
+        Object.keys(o.overrides || {}).forEach(function (id) { var e = o.overrides[id]; if (e && e.hiddenBy === "dp:" + x.slug) { delete e.hidden; delete e.hiddenBy; n++; if (!Object.keys(e).length) delete o.overrides[id]; } });
+        return n ? json(o) : null;
+      } }); });
       commit(files, "Page restaurée : " + (x.name || x.slug) + " (admin, " + dpBy() + ")").then(function () { if (onChange) onChange(); close(); }, function (e) { btn.disabled = false; btn.textContent = "Restaurer"; alert("Pas restaurée : " + e.message); });
     }
     box.appendChild(el("span", { class: "label", text: "Corbeille · les pages y restent " + DP_TRASH_DAYS + " jours avant d'être oubliées" })); box.appendChild(list);

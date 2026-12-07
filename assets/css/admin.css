@@ -1451,3 +1451,4 @@ input.bcn { width: 90px; }
 .dpdel { margin: 56px 0 24px; padding-top: 18px; border-top: 1px solid var(--faint); }
 .dpdel .label { display: block; margin-bottom: 8px; color: var(--dim); }
 .list-head .dptrash { margin-left: 10px; }
+.homegone { margin: 14px 0 22px; padding: 12px 16px; border: 1px solid #e2a03f; border-radius: 6px; background: rgba(226,160,63,.08); } .homegone .hint { margin: 6px 0 10px; }
