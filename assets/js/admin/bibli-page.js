@@ -136,6 +136,13 @@
         if (canWeb) info.appendChild(el("button", { type: "button", class: "btn ghost bdelb", text: "Supprimer la sélection (" + nSel + ")", title: "Supprime du video club les films importés cochés (confirmation avant)", on: { click: deleteSelection } }));
       }
       list.textContent = "";
+      // Case en haut de la colonne des cases (Gus 07/12) : coche (ou décoche) tous les films affichés par le filtre en cours, y compris ceux de « Afficher plus ».
+      if (l.length) {
+        var nIn = l.filter(function (f) { return st.sel[f.key]; }).length, all = el("input", { type: "checkbox", title: "Cocher tous les films affichés" });
+        all.checked = nIn === l.length; all.indeterminate = nIn > 0 && nIn < l.length;
+        all.addEventListener("change", function () { l.forEach(function (f) { if (all.checked) st.sel[f.key] = 1; else delete st.sel[f.key]; }); draw(); });
+        list.appendChild(el("div", { class: "brow bhrow" }, [el("span", { class: "bnum" }), all, el("span", { class: "bhlab", text: nIn ? nIn + " / " + l.length + " coché" + (nIn > 1 ? "s" : "") : "Tout cocher (" + l.length + ")" })]));
+      }
       l.slice(0, st.n).forEach(function (f, i) { list.appendChild(row(f, i)); });
       if (l.length > st.n) list.appendChild(el("button", { type: "button", class: "btn ghost rcmore", text: "Afficher plus (" + (l.length - st.n) + ")", on: { click: function () { st.n += 120; draw(); } } }));
     }
