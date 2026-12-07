@@ -1,0 +1,1 @@
+- 07/12 : robot d'encodage (extraits) : plus de limite de 8 blocs / 30 s / 0,5 s par bloc. Avant, un montage de plus de 8 blocs était coupé (le « gif » s'arrêtait trop tôt) et un bloc de moins de 0,5 s était allongé (« une image de trop »). Les extraits déjà encodés avec ces cas restent à re-valider dans le video club.

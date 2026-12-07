@@ -185,12 +185,13 @@ async function post(j, dir, tell) {
 }
 async function snip(j, dir) {
   const src = await source(j.src);
-  // Montage (Gus 26/11) : `parts: [{ s, d }, …]` = plusieurs blocs bout à bout (30 s au total au plus, 8 blocs au plus) ; sinon un seul bloc s, d.
-  let parts = Array.isArray(j.parts) && (j.parts.length > 1 || (j.parts[0] && j.parts[0].c)) ? j.parts.slice(0, 8).map((x) => ({ s: Math.max(0, +x.s || 0), d: Math.max(0.5, Math.min(+x.d || 5, 30)), c: cOf(x) })) : null;
-  if (parts) { let tot = 0; parts = parts.filter((x) => (tot += x.d) <= 30.001); if (parts.length < 2 && !(parts[0] && parts[0].c)) parts = null; }
+  // Montage (Gus 26/11) : `parts: [{ s, d }, …]` = plusieurs blocs bout à bout (60 blocs au plus) ; sinon un seul bloc s, d.
+  let parts = Array.isArray(j.parts) && (j.parts.length > 1 || (j.parts[0] && j.parts[0].c)) ? j.parts.slice(0, 60).map((x) => ({ s: Math.max(0, +x.s || 0), d: Math.max(0.04, Math.min(+x.d || 5, 600)), c: cOf(x) })) : null; // Gus 07/12 : plus de limite de 8 blocs / 30 s / 0,5 s par bloc (le robot raccourcissait le montage et allongeait les blocs courts : « le gif se coupe trop tôt », « une image de trop »)
+  if (parts && j.parts.length > 60) throw new Error("montage de plus de 60 blocs");
+  if (parts && parts.length < 2 && !(parts[0] && parts[0].c)) parts = null;
   const ex = join(dir, "extrait.mp4");
   if (!parts) {
-    const s = Math.max(0, +j.s || 0), d = Math.max(0.5, Math.min(+j.d || 5, 30));
+    const s = Math.max(0, +j.s || 0), d = Math.max(0.04, Math.min(+j.d || 5, 600));
     await snippet(src, s, d, ex);
     return { video: await put(ex, "nous/" + j.id + "/extrait-" + Math.round(s * 1000) + ".mp4", "video/mp4"), snip: { s: r3(s), d: r3(d) } };
   }
