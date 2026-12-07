@@ -26,7 +26,7 @@ a { color: inherit; }
 .who .whome { margin-left: 0; color: var(--dim); opacity: 1; }
 .who .whome:hover { color: var(--kinou-fg); }
 
-main { max-width: 1200px; margin: 0 auto; padding: 4vh 32px 160px; }
+main { max-width: 1200px; margin: 0 auto; padding: 4dvh 32px 160px; }
 h1 { margin: 0 0 6px; font-family: var(--kinou-sans); font-weight: 600; font-size: clamp(30px, 5vw, 64px); letter-spacing: -0.04em; line-height: 1; }
 .lead { margin: 0 0 48px; color: var(--dim); font-size: 15px; line-height: 1.5; }
 .label { display: block; margin: 0 0 10px; color: var(--dim); }
@@ -67,7 +67,7 @@ input[readonly] { color: var(--dim); }
 .status.warn { color: var(--warn); }
 
 /* Connexion */
-.login { max-width: 560px; margin: 12vh auto 0; }
+.login { max-width: 560px; margin: 12dvh auto 0; }
 .login ol { margin: 28px 0 0; padding-left: 20px; color: var(--dim); font-size: 14px; line-height: 1.7; }
 
 /* Liste des chefs op */
@@ -154,7 +154,7 @@ input[readonly] { color: var(--dim); }
 .find:focus { border-bottom-color: var(--kinou-fg); }
 .dps li[hidden] { display: none; }
 /* Historique des publications (petite fenêtre) */
-.hist { position: fixed; z-index: 7; right: 24px; top: 84px; width: min(400px, calc(100vw - 48px)); max-height: calc(100vh - 200px); display: flex; flex-direction: column; background: rgba(12,12,12,.97); border: 1px solid var(--faint); backdrop-filter: blur(8px); box-shadow: 0 20px 60px rgba(0,0,0,.6); }
+.hist { position: fixed; z-index: 7; right: 24px; top: 84px; width: min(400px, calc(100vw - 48px)); max-height: calc(100dvh - 200px); display: flex; flex-direction: column; background: rgba(12,12,12,.97); border: 1px solid var(--faint); backdrop-filter: blur(8px); box-shadow: 0 20px 60px rgba(0,0,0,.6); }
 .hist[hidden] { display: none; }
 .hhead { display: flex; align-items: center; gap: 12px; padding: 14px 16px; border-bottom: 1px solid var(--faint); }
 .hhead strong { flex: 1; font: 600 11px var(--kinou-sans); letter-spacing: .14em; text-transform: uppercase; }
@@ -265,7 +265,7 @@ body.vedit-on { overflow: hidden; }
 .vedit .pframe .pphone { width: 200px; }
 .vedit .zoom input[type=range] { height: 28px; }
 @media (max-width: 700px) { .vedit { padding: 20px 12px; } .vedit .pframe .prow { flex-direction: column; } .vedit .pframe .pphone { width: 45%; } }
-.vedit .vpanel.film .thumb, .vedit .pframe.hd .pstage { max-width: min(100%, calc((100vh - 280px) * 16 / 9)); }
+.vedit .vpanel.film .thumb, .vedit .pframe.hd .pstage { max-width: min(100%, calc((100dvh - 280px) * 16 / 9)); }
 
 /* Contact : une ligne par personne (rôle, prénom, e-mail, téléphone, ↑ ↓ ×) */
 .team .tline { display: grid; grid-template-columns: 1.3fr 1fr 1.4fr 1.1fr auto auto auto; gap: 12px; align-items: end; margin-bottom: 10px; }
@@ -625,7 +625,7 @@ body.vedit-on { overflow: hidden; }
 main { padding-bottom: 200px; }
 /* Accueil de l'admin : « Hello la Dream Team ! » (Gus 17/11, pour sourire), centré sur l'écran */
 .tag { text-decoration: none; }
-.hellobox { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center; padding: 0 24px 24vh; text-align: center; pointer-events: none; } /* un peu plus haut : place pour le petit mot du bas (Gus 18/11) */
+.hellobox { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center; padding: 0 24px 24dvh; text-align: center; pointer-events: none; } /* un peu plus haut : place pour le petit mot du bas (Gus 18/11) */
 .hello { margin: 0; font-family: "Bagel Fat One", var(--kinou-sans); font-weight: 400; font-size: clamp(46px, 7vw, 118px); letter-spacing: 0; line-height: 1.05; cursor: default; user-select: none; pointer-events: auto; }
 .hello .hw { display: inline-block; white-space: nowrap; }
 .hello .hl { display: inline-block; opacity: 0; transform: translateY(-80px) rotate(var(--r)); animation: hDrop .9s cubic-bezier(.34, 1.7, .5, 1) forwards; animation-delay: calc(var(--i) * 55ms); transition: color .2s; }
@@ -845,7 +845,7 @@ body.readonly.webpage #view .awbox button { pointer-events: none; }
 /* Bande : panneau de droite (Gus 22/11 : toute la colonne reçoit les films, boutons en bas, enregistrement automatique) */
 .bibr { position: fixed; z-index: 3; top: 96px; right: 0; bottom: 0; width: 340px; box-sizing: border-box; display: flex; flex-direction: column; padding: 24px 22px 0; background: #0b0b0b; border-left: 1px solid var(--faint); transition: background .25s, box-shadow .25s; }
 .bibr.bdz { background: #121212; box-shadow: inset 0 0 0 1px rgba(255,252,235,.35); }
-@media (max-width: 900px) { .bibr { position: static; width: auto; margin-top: 40px; border: 1px solid var(--faint); max-height: 80vh; } }
+@media (max-width: 900px) { .bibr { position: static; width: auto; margin-top: 40px; border: 1px solid var(--faint); max-height: 80dvh; } }
 .btabs { display: flex; gap: 18px; margin-bottom: 18px; flex: none; }
 .btabs button { padding: 0 0 6px; border: 0; border-bottom: 1px solid transparent; background: none; color: var(--dim); font: 600 11px var(--kinou-sans); letter-spacing: .14em; text-transform: uppercase; cursor: pointer; transition: color .2s, border-color .2s; }
 .btabs button.on { color: var(--kinou-fg); border-color: var(--kinou-fg); }
@@ -918,7 +918,7 @@ body.bdragging, body.bdragging * { cursor: grabbing !important; user-select: non
 .bmodal.out { opacity: 0; transition: opacity .16s; }
 @keyframes bfade { from { opacity: 0; } }
 .bmodal .bmbox { animation: bpop .3s cubic-bezier(.2,1.2,.4,1); }
-.bmodal { position: fixed; z-index: 30; inset: 0; display: flex; align-items: flex-start; justify-content: center; padding: 6vh 16px; overflow-y: auto; background: rgba(0,0,0,.75); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); }
+.bmodal { position: fixed; z-index: 30; inset: 0; display: flex; align-items: flex-start; justify-content: center; padding: 6dvh 16px; overflow-y: auto; background: rgba(0,0,0,.75); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); }
 .bmbox { width: 100%; max-width: 980px; padding: 30px 32px; background: #0b0b0b; border: 1px solid var(--faint); }
 .bmbox.small { max-width: 620px; }
 .bmbox input[type=text], .bmbox input[type=date], .bmbox textarea { margin-bottom: 18px; }
@@ -943,7 +943,7 @@ body.bdragging, body.bdragging * { cursor: grabbing !important; user-select: non
 .bthumbs button:hover { transform: scale(1.06); }
 .bthumbs button.on { border-color: var(--kinou-fg); box-shadow: 0 0 0 1px var(--kinou-fg); }
 .bplay { margin-top: 26px; }
-.bplay video { display: block; width: 100%; max-height: 52vh; background: #000; margin-bottom: 10px; }
+.bplay video { display: block; width: 100%; max-height: 52dvh; background: #000; margin-bottom: 10px; }
 .bexs { display: flex; flex-direction: column; gap: 6px; margin-bottom: 10px; }
 .bit.bex { display: flex; align-items: center; gap: 8px; cursor: default; }
 .bit.bex .bithumb { flex: none; width: 72px; } .bit.bex .bitt { flex: 1; } .bit.bex .bx { flex: none; position: static; opacity: 1; }
@@ -987,7 +987,7 @@ body.bdragging, body.bdragging * { cursor: grabbing !important; user-select: non
 .bcred .blink { align-self: flex-start; margin-top: 4px; }
 .bplayer .bpwrap { min-height: 100%; width: 100%; display: flex; align-items: center; justify-content: center; }
 .bpbox { width: min(1200px, 100%); }
-.bpbox video, .bpbox > .bthumb { display: block; width: 100%; max-height: 74vh; background: #000; }
+.bpbox video, .bpbox > .bthumb { display: block; width: 100%; max-height: 74dvh; background: #000; }
 .bphead { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; }
 .bphead strong { font-family: var(--kinou-sans); font-weight: 600; font-size: 18px; }
 .bibinfo.saving::after { content: " · enregistrement…"; color: var(--dim); }
@@ -1074,7 +1074,7 @@ input.boldq:focus { border-color: var(--kinou-fg); }
 .seltools { flex-basis: 100%; display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-top: 10px; }
 .seltools .label { margin: 0 8px 0 0; }
 .selgrid { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; margin-top: 16px; }
-.selleft, .selres { max-height: 62vh; overflow-y: auto; }
+.selleft, .selres { max-height: 62dvh; overflow-y: auto; }
 .selitem { display: flex; align-items: center; gap: 10px; padding: 6px 4px; border-bottom: 1px solid var(--faint); }
 .selitem[draggable=true] { cursor: grab; }
 .selitem.drag { opacity: .4; }
@@ -1092,7 +1092,7 @@ input.boldq:focus { border-color: var(--kinou-fg); }
 .selres .selth { cursor: zoom-in; }
 .selprev { align-items: center; z-index: 40; }
 .selprevbox { width: min(1100px, 100%); }
-.selprevbox video { width: 100%; max-height: 75vh; background: #000; }
+.selprevbox video { width: 100%; max-height: 75dvh; background: #000; }
 .selprevbox p { opacity: .7; margin-top: 8px; }
 .bibsug.selsug { position: static; margin: -10px 0 10px; }
 .bibchips.selchips { margin: 0 0 8px; }
@@ -1152,14 +1152,14 @@ progress.bupprog { display: block; width: 100%; height: 6px; margin: 10px 0 4px;
 .bexh { display: flex; align-items: center; gap: 8px; } .bexh .label { flex: 1; }
 .bx.bcropb { opacity: 1; position: static; font-size: 13px; } .bx.bcropb.on { color: #d9822b; }
 .bcropw { z-index: 50; } .bcropw .bmbox { width: min(640px, 100%); }
-.bcrop { position: relative; width: min(100%, calc(60vh * var(--ar, 1.78))); margin: 8px auto; overflow: hidden; background: #000; cursor: grab; touch-action: none; outline: 1px solid var(--faint); }
-.bcropstrip { display: grid; grid-template-columns: repeat(auto-fill, minmax(72px, 1fr)); gap: 4px; max-height: 24vh; overflow-y: auto; margin: 6px 0 12px; }
+.bcrop { position: relative; width: min(100%, calc(60dvh * var(--ar, 1.78))); margin: 8px auto; overflow: hidden; background: #000; cursor: grab; touch-action: none; outline: 1px solid var(--faint); }
+.bcropstrip { display: grid; grid-template-columns: repeat(auto-fill, minmax(72px, 1fr)); gap: 4px; max-height: 24dvh; overflow-y: auto; margin: 6px 0 12px; }
 .bsc { position: relative; padding: 0; border: 0; overflow: hidden; background: #111; cursor: pointer; opacity: .7; } .bsc.on { opacity: 1; outline: 2px solid #d9822b; }
 input.bcn { width: 90px; }
 
 /* Recadrage : rectangle rouge déformable sur l'image (Gus 26/11) */
 .bcst { position: relative; display: block; width: fit-content; max-width: 100%; margin: 8px auto; overflow: hidden; line-height: 0; touch-action: none; user-select: none; background: #000; }
-.bcst img { display: block; max-width: 100%; max-height: 52vh; pointer-events: none; }
+.bcst img { display: block; max-width: 100%; max-height: 52dvh; pointer-events: none; }
 .bcr { position: absolute; box-sizing: border-box; border: 2px solid #ff3b30; box-shadow: 0 0 0 9999px rgba(0,0,0,.6); cursor: move; }
 .bcg { position: absolute; inset: 0; pointer-events: none; background: linear-gradient(rgba(255,59,48,.35) 0 0) 33.3% 0 / 1px 100% no-repeat, linear-gradient(rgba(255,59,48,.35) 0 0) 66.6% 0 / 1px 100% no-repeat, linear-gradient(rgba(255,59,48,.35) 0 0) 0 33.3% / 100% 1px no-repeat, linear-gradient(rgba(255,59,48,.35) 0 0) 0 66.6% / 100% 1px no-repeat; }
 .bch { position: absolute; width: 14px; height: 14px; background: #ff3b30; border-radius: 2px; }
@@ -1179,7 +1179,7 @@ input.bcn { width: 90px; }
 .extras .xbtn.xfind { width: auto; padding: 0 8px; font-size: 11px; letter-spacing: .08em; text-transform: uppercase; }
 .bpickm { z-index: 55; } .bpickm .bmbox { width: min(720px, 100%); }
 .bpwrap2 { position: relative; } .bpwrap2 input { width: 100% !important; }
-.bpl { max-height: 52vh; overflow-y: auto; display: flex; flex-direction: column; gap: 2px; margin-top: 8px; }
+.bpl { max-height: 52dvh; overflow-y: auto; display: flex; flex-direction: column; gap: 2px; margin-top: 8px; }
 .bpr { display: flex; align-items: center; gap: 10px; padding: 4px; cursor: pointer; } .bpr:hover { background: var(--soft); } .bpr.bpdone { opacity: .45; }
 .bpr .bpth { flex: none; width: 64px; aspect-ratio: 16 / 9; background: #1a1a1a center / cover no-repeat; }
 .bpr .bpt { font-size: 13px; line-height: 1.3; min-width: 0; } .bpr .bpt small { display: block; color: var(--dim); font-size: 11px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
@@ -1238,14 +1238,14 @@ input.bcn { width: 90px; }
 .hdreg { position: absolute; top: 0; bottom: 0; background: rgba(217,130,43,.35); pointer-events: none; } .hdph { position: absolute; top: -3px; bottom: -3px; width: 2px; background: #fff; pointer-events: none; }
 .hdh { position: absolute; top: -4px; bottom: -4px; width: 10px; margin-left: -5px; background: #ff3b30; cursor: ew-resize; border-radius: 2px; }
 .hdlab { margin-top: 6px; font-size: 12px; color: var(--dim); } .hpool { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 10px; } .bmontb { margin-left: 10px; }
-.bedit .bplay > video { display: block; max-height: 52vh; width: auto; max-width: 100%; margin: 0 auto; background: #000; } /* fenêtre plus large : la vidéo reste raisonnable, les frises prennent toute la largeur */
+.bedit .bplay > video { display: block; max-height: 52dvh; width: auto; max-width: 100%; margin: 0 auto; background: #000; } /* fenêtre plus large : la vidéo reste raisonnable, les frises prennent toute la largeur */
 .bmontbar { display: flex; align-items: center; gap: 12px; margin: 0 0 16px; padding: 10px 14px; border: 1px solid rgba(217,130,43,.5); background: rgba(217,130,43,.08); font-size: 13px; } .bmontbar .blinkic { margin: 0; }
 .blinkic.clk { cursor: pointer; } .blinkic.clk:hover { color: #fff; }
 
 /* Corbeille du video club (Gus 26/11) : petit logo en bas à gauche */
 .btrash { position: fixed; z-index: 12; left: 16px; bottom: 60px; display: inline-flex; align-items: center; gap: 6px; padding: 8px 11px; border: 1px solid var(--faint); background: #0b0b0b; color: var(--dim); font-size: 16px; line-height: 1; cursor: pointer; }
 .btrash:hover { color: var(--kinou-fg); border-color: var(--dim); } .btrash b { font-size: 11px; letter-spacing: .08em; color: #ffb36b; } .btrash b:empty { display: none; }
-.btrashm .bmbox { max-width: 760px; } .btrashl { display: flex; flex-direction: column; gap: 6px; margin: 10px 0; max-height: 56vh; overflow-y: auto; } .btrashl .bpr { cursor: default; } .btrashl .bpr .bpt { flex: 1; }
+.btrashm .bmbox { max-width: 760px; } .btrashl { display: flex; flex-direction: column; gap: 6px; margin: 10px 0; max-height: 56dvh; overflow-y: auto; } .btrashl .bpr { cursor: default; } .btrashl .bpr .bpt { flex: 1; }
 
 /* Versions d'une vidéo : Encodage 1, Edit 1… (Gus 26/11, phase 2) */
 .bvers { margin: 18px 0; padding: 14px 16px; border: 1px solid var(--faint); background: rgba(255,252,235,.03); }
@@ -1284,14 +1284,14 @@ input.bcn { width: 90px; }
 .hzl { display: flex; align-items: center; gap: 8px; font-size: 12px; } .hzl input[type=range] { width: 160px; }
 /* Fenêtres de montage : presque tout l'écran (marge sur les bords), la vidéo suit la hauteur disponible */
 .bmodal.bmont { padding: 18px 20px; align-items: stretch; }
-.bmontbox { width: 100%; max-width: none; max-height: calc(100vh - 36px); overflow-y: auto; }
-.bmontbox .hvid .hvw { width: min(100%, max(320px, calc((100vh - 500px) * 16 / 9))); margin: 0 auto; }
-.bmontbox .hvhome .hvrow .hvw { flex: none; margin: 0; width: min(calc(100% - 170px), max(320px, calc((100vh - 540px) * 16 / 9))); }
+.bmontbox { width: 100%; max-width: none; max-height: calc(100dvh - 36px); overflow-y: auto; }
+.bmontbox .hvid .hvw { width: min(100%, max(320px, calc((100dvh - 500px) * 16 / 9))); margin: 0 auto; }
+.bmontbox .hvhome .hvrow .hvw { flex: none; margin: 0; width: min(calc(100% - 170px), max(320px, calc((100dvh - 540px) * 16 / 9))); }
 .hdlab { min-height: 3.4em; } .hdtime { display: inline-block; min-width: 13em; }
 .btn.orange { background: #d9822b; border-color: #d9822b; color: #000; } .btn.orange:hover { opacity: .85; }
 .hhead .btn:disabled { opacity: .35; }
 .montbtn { display: block; width: 100%; margin: 4px 0 14px; padding: 14px 18px; font-size: 14px; }
-.hmphone { height: min(283px, max(150px, calc(100vh - 520px))); width: auto; }
+.hmphone { height: min(283px, max(150px, calc(100dvh - 520px))); width: auto; }
 /* Curseur de lecture de la frise source : au-dessus des poignées, dépasse en haut et en bas, triangle vers le bas collé au trait */
 .hdtrack .hdph { top: -10px; bottom: -6px; width: 2px; margin-left: -1px; z-index: 6; box-shadow: 0 0 0 1px rgba(0,0,0,.45); }
 .hdtrack .hdph::before { content: ""; position: absolute; top: -7px; left: -6px; border: 7px solid transparent; border-top-color: #fff; border-bottom-width: 0; filter: drop-shadow(0 0 1px rgba(0,0,0,.6)); }
@@ -1306,7 +1306,7 @@ input.bcn { width: 90px; }
 .hhist { display: flex; flex-direction: column; gap: 4px; max-height: 190px; overflow-y: auto; } .hhrow { display: flex; align-items: center; justify-content: space-between; gap: 10px; font-size: 12px; color: var(--dim); } .hhlab { display: block; margin-top: 14px; }
 .bunpick button { align-items: center; } .bunpick .bithumb { flex: none; width: 76px; } .bunpick .bpt { flex: 1; }
 /* Fenêtre de montage ajustée à l'écran (Gus 27/11) : la vidéo prend toute la hauteur laissée libre, plus de défilement de la fenêtre */
-.bmfit .bmontbox { display: flex; flex-direction: column; height: calc(100vh - 36px); max-height: none; overflow: hidden; padding-top: 16px; padding-bottom: 14px; }
+.bmfit .bmontbox { display: flex; flex-direction: column; height: calc(100dvh - 36px); max-height: none; overflow: hidden; padding-top: 16px; padding-bottom: 14px; }
 .bmfit .bmontbox > * { flex: none; }
 .bmfit .bmontbox > .hmain { flex: 1 1 0; min-height: 180px; grid-template-rows: minmax(0, 1fr); margin-bottom: 4px; }
 .bmfit .hvid { display: flex; flex-direction: column; min-height: 0; height: 100%; }
@@ -1318,7 +1318,7 @@ input.bcn { width: 90px; }
 .bmfit .hctl { flex: none; }
 .bmfit .hdet { padding: 22px 0 6px; } .bmfit .hxhome { padding-top: 34px; }
 .bmfit .hdlab { min-height: 2.4em; }
-.bunpick { max-height: 48vh; overflow-y: auto; }
+.bunpick { max-height: 48dvh; overflow-y: auto; }
 .bmfit .hexp { display: flex; flex-direction: column; align-items: stretch; overflow-y: auto; min-height: 0; } .bmfit .hexp > * { flex: none; }
 .bmfit .hexp .btn { padding-top: 12px; padding-bottom: 12px; }
 .bmfit .hdtrack { height: 58px; } .bmfit .hmlab { margin-top: 10px; }
@@ -1338,7 +1338,7 @@ input.bcn { width: 90px; }
 /* Téléphone (portrait) : colonne unique, la fenêtre défile — réglages en haut, puis téléphone + ordinateur, puis les deux frises */
 @media (max-width: 900px) and (orientation: portrait) {
   .bmodal.bmont { padding: 8px; }
-  .bmfit .bmontbox { height: auto; max-height: calc(100vh - 16px); overflow-y: auto; padding: 12px; }
+  .bmfit .bmontbox { height: auto; max-height: calc(100dvh - 16px); overflow-y: auto; padding: 12px; }
   .bmfit .bmontbox > .hmain { flex: none; display: flex; flex-direction: column; gap: 12px; min-height: 0; }
   .bmfit .hmain > .hrcol { order: -1; display: block; } .bmfit .hmain .hexp { overflow: visible; }
   .bmfit .hslot { display: none; }
@@ -1352,7 +1352,7 @@ input.bcn { width: 90px; }
 /* Paysage sur téléphone (peu de hauteur) : colonnes côte à côte, la fenêtre défile pour atteindre les frises */
 @media (orientation: landscape) and (max-height: 560px) {
   .bmodal.bmont { padding: 6px; }
-  .bmfit .bmontbox { display: grid; grid-template-columns: minmax(0, 1.45fr) minmax(210px, 1fr); grid-template-rows: minmax(0, 1fr) auto auto; column-gap: 12px; height: calc(100vh - 12px); max-height: none; overflow: hidden; padding: 8px 12px; }
+  .bmfit .bmontbox { display: grid; grid-template-columns: minmax(0, 1.45fr) minmax(210px, 1fr); grid-template-rows: minmax(0, 1fr) auto auto; column-gap: 12px; height: calc(100dvh - 12px); max-height: none; overflow: hidden; padding: 8px 12px; }
   .bmfit .bmontbox > .hmain { display: contents; }
   .bmfit .hmain > .hvid { grid-column: 1; grid-row: 1; min-height: 0; height: 100%; }
   .bmfit .hmain > .hrcol { grid-column: 2; grid-row: 1; display: flex; flex-direction: column; min-height: 0; overflow-y: auto; padding-right: 2px; }
@@ -1383,7 +1383,7 @@ input.bcn { width: 90px; }
   .bmfit .hrcol > * { flex: none; } .bmfit .hslot { display: block; margin-top: 8px; }
   .bmfit .hslot .hctl { margin: 0 0 6px; } .bmfit .hslot .hsrc { margin: 0; }
   .bmfit .hexp { overflow: visible; }
-  .bmfit .bmontbox > .hmain { height: min(74vh, 310px); }
+  .bmfit .bmontbox > .hmain { height: min(74dvh, 310px); }
 }
 @media (orientation: landscape) and (max-height: 560px) {
   .bmfit .hrcol { padding-top: 30px; } .bmfit .hslot { order: -1; margin: 0 0 8px; } .bmfit .hmhome .hexp, .bmfit .hxhome { padding-top: 0; }
@@ -1404,7 +1404,7 @@ input.bcn { width: 90px; }
 .seldraft { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; padding: 10px 12px; margin: 0 0 12px; background: rgba(217,130,43,.16); border: 1px solid rgba(217,130,43,.55); font-size: 13px; } .seldraft span { flex: 1; min-width: 180px; }
 /* films qui ressemblent (fiche-similaires.js) : pastille orange à côté de « Rechercher », sous chaque film */
 .simbadge { display: inline-block; min-width: 18px; margin-left: 8px; padding: 2px 6px; border: 0; border-radius: 9px; background: #d9822b; color: #fff; font: 600 11px/14px var(--kinou-sans, inherit); text-align: center; cursor: pointer; }
-.simlist { max-height: 60vh; overflow: auto; margin: 10px 0; }
+.simlist { max-height: 60dvh; overflow: auto; margin: 10px 0; }
 .simlist .selitem { display: flex; align-items: center; gap: 10px; padding: 6px 0; }
 .simwhy { display: block; color: #d9822b; }
 .simtitle { cursor: pointer; }
@@ -1430,4 +1430,20 @@ input.bcn { width: 90px; }
 .bcbrow { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; margin-bottom: 12px; }
 .hvw { position: relative; } .hfreeze { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 2; background: #000; } .hfreeze[hidden] { display: none; }
 /* fenêtre de recadrage des stills : grande sur ordinateur (il faut être précis, Gus 02/12) */
-@media (min-width: 901px) { .bcropw .bmbox { width: min(1400px, 96vw); max-width: none; max-height: 96vh; overflow: auto; } .bcst img { max-height: calc(100vh - 330px); max-width: 100%; } }
+@media (min-width: 901px) { .bcropw .bmbox { width: min(1400px, 96vw); max-width: none; max-height: 96dvh; overflow: auto; } .bcst img { max-height: calc(100dvh - 330px); max-width: 100%; } }
+
+/* Boutons In / Out du montage : seulement au doigt (au clavier : I / O) */
+.hio { display: none; font-weight: 700; }
+@media (pointer: coarse) { .hio { display: inline-block; } }
+/* Téléphone en paysage (Gus 07/12) : peu de hauteur, donc en-tête et menu défilent avec la page (plus collés en haut), plus petits, et marges réduites */
+@media (orientation: landscape) and (max-height: 560px) {
+  .top { position: static; padding: calc(env(safe-area-inset-top, 0px) + 8px) calc(env(safe-area-inset-right, 0px) + 20px) 6px calc(env(safe-area-inset-left, 0px) + 20px); background: none; flex-wrap: nowrap; row-gap: 0; gap: 10px; }
+  .logo { font-size: 20px; } .tag { margin-left: 8px; }
+  .who { order: 0; flex: 0 1 auto; margin-left: auto; font-size: 10px; }
+  .side { padding: 0 20px 4px; gap: 4px 16px; }
+  main { padding-left: calc(env(safe-area-inset-left, 0px) + 20px); padding-right: calc(env(safe-area-inset-right, 0px) + 20px); }
+  .hello { font-size: clamp(28px, 9vh, 56px); }
+}
+/* Bouton plein écran (téléphone / tablette) : cache la barre du navigateur quand le navigateur le permet (Android ; pas sur iPhone : « Sur l'écran d'accueil » à la place) */
+.fsbtn { display: none; font-family: var(--kinou-sans); font-weight: 600; font-size: 12px; letter-spacing: .14em; text-transform: uppercase; background: none; border: 1px solid var(--faint); color: var(--kinou-fg); padding: 6px 10px; border-radius: 4px; cursor: pointer; margin-left: 12px; }
+@media (pointer: coarse) { .fsbtn.ok { display: inline-block; } }

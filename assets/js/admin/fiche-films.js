@@ -453,7 +453,10 @@
     thumb.addEventListener("mouseenter", play);
     thumb.addEventListener("mouseleave", stop);
     // Clic sur l'image : réglage (extrait entier + cadre rouge), comme en touchant le curseur.
-    thumb.addEventListener("pointerdown", function () { if (adjusting) return; adjusting = true; arm(); play(); apply(); setTimeout(function () { range.focus({ preventScroll: true }); }); });
+    function startAdjust() { if (adjusting) return; adjusting = true; arm(); play(); apply(); setTimeout(function () { range.focus({ preventScroll: true }); }); }
+    // Au doigt : seulement un vrai toucher (« click » : pas après un défilement), sinon faire défiler la page sur les vignettes recadrait les films sans le vouloir (Gus 07/12).
+    thumb.addEventListener("pointerdown", function (e) { if (e.pointerType === "touch") return; startAdjust(); });
+    thumb.addEventListener("click", startAdjust);
     apply();
     var box = el("div", { class: "zoom" }, [lab, range, center]);
     box._show = function () { adjusting = true; arm(); play(); apply(); range.focus({ preventScroll: true }); };

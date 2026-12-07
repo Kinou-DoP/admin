@@ -152,3 +152,16 @@
   }
   window.addEventListener("resize", subX);
   side.querySelectorAll("button.sgroup").forEach(function (b) { b.addEventListener("click", function () { sideOpen(b.dataset.group); }); });
+
+  // Plein écran sur téléphone / tablette (Gus 07/12) : la barre du navigateur en bas mange la place en paysage. Android : ce bouton la cache ;
+  // iPhone : le navigateur ne le permet pas, il faut « Sur l'écran d'accueil » (l'admin s'ouvre alors comme une appli, sans barre).
+  (function () {
+    var de = document.documentElement, top = document.querySelector(".top"); if (!top || !(de.requestFullscreen || de.webkitRequestFullscreen)) return;
+    var standalone = (window.matchMedia && matchMedia("(display-mode: standalone), (display-mode: fullscreen)").matches) || navigator.standalone; if (standalone) return;
+    var b = el("button", { type: "button", class: "fsbtn ok", text: "⛶", title: "Plein écran (cache la barre du navigateur)" });
+    function on() { return document.fullscreenElement || document.webkitFullscreenElement; }
+    b.addEventListener("click", function () {
+      try { if (on()) (document.exitFullscreen || document.webkitExitFullscreen).call(document); else (de.requestFullscreen || de.webkitRequestFullscreen).call(de, { navigationUI: "hide" }); } catch (e) {}
+    });
+    var brand = top.querySelector(".brand"); if (brand) brand.appendChild(b);
+  })();

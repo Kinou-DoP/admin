@@ -517,6 +517,14 @@ function montageWin(films, opt) {
       .then(function () { ov.remove(); window.removeEventListener("keydown", onKey, true); if (opt.onCreated) opt.onCreated(item); alert("Montage « " + name + " » envoyé au robot. Il apparaîtra dans le video club (⟳ encodage en cours) dans quelques minutes."); }, fail);
   }
   // ---------- clavier ----------
+  // Entrée / sortie du bloc à l'image affichée (touches I / O, et boutons « In » / « Out » du téléphone, Gus 07/12).
+  function setInOut(k) {
+    if (loaded !== src.full || (EX && sel < 0 && room() < MIND)) return; var t = sn(vid.currentTime), a = act(), end = a.s + a.d; if (sel >= 0) snap();
+    if (/i/i.test(k)) { a.s = r3(clamp(t, 0, src.dur - MIND)); a.d = r3(Math.max(MIND, (t > end - MIND ? Math.min(src.dur, t + 1) : end) - a.s)); }
+    else { var e1 = Math.min(src.dur, t + FR); a.d = r3(Math.max(MIND, e1 - a.s)); if (e1 < a.s + MIND) { a.s = r3(Math.max(0, e1 - MIND)); a.d = MIND; } } // sortie : l'image sous le curseur est comprise (le bloc va jusqu'au trait de l'image d'après, comme dans un logiciel de montage)
+    if (a.d > room()) { var rm = r3(Math.max(MIND, room())); if (/o/i.test(k)) a.s = r3(Math.max(0, a.s + a.d - rm)); a.d = rm; } // sortie au-delà de la durée permise : c'est l'ENTRÉE qui avance, la sortie reste sur l'image voulue (Gus 02/12)
+    drawBar();
+  }
   function onKey(e) {
     if (!ov.isConnected) { window.removeEventListener("keydown", onKey, true); return; }
     var k = e.key;
@@ -533,13 +541,7 @@ function montageWin(films, opt) {
     if (k === "Enter" && !e.ctrlKey && !e.metaKey) { e.preventDefault(); e.stopPropagation(); e.stopImmediatePropagation(); if (!e.repeat) addBlock(); return; }
     if ((k === "Delete" || k === "Backspace") && sel >= 0) { e.preventDefault(); e.stopPropagation(); e.stopImmediatePropagation(); removeAt(sel); return; }
     if (/^[cC]$/.test(k) && !e.ctrlKey && !e.metaKey) { e.preventDefault(); e.stopPropagation(); e.stopImmediatePropagation(); splitHere(); return; }
-    if (/^[iIoO]$/.test(k) && !e.ctrlKey && !e.metaKey) {
-      e.preventDefault(); e.stopPropagation(); e.stopImmediatePropagation(); if (loaded !== src.full || (EX && sel < 0 && room() < MIND)) return; var t = sn(vid.currentTime), a = act(), end = a.s + a.d; if (sel >= 0) snap();
-      if (/i/i.test(k)) { a.s = r3(clamp(t, 0, src.dur - MIND)); a.d = r3(Math.max(MIND, (t > end - MIND ? Math.min(src.dur, t + 1) : end) - a.s)); }
-      else { var e1 = Math.min(src.dur, t + FR); a.d = r3(Math.max(MIND, e1 - a.s)); if (e1 < a.s + MIND) { a.s = r3(Math.max(0, e1 - MIND)); a.d = MIND; } } // sortie : l'image sous le curseur est comprise (le bloc va jusqu'au trait de l'image d'après, comme dans un logiciel de montage)
-      if (a.d > room()) { var rm = r3(Math.max(MIND, room())); if (/o/i.test(k)) a.s = r3(Math.max(0, a.s + a.d - rm)); a.d = rm; } // sortie au-delà de la durée permise : c'est l'ENTRÉE qui avance, la sortie reste sur l'image voulue (Gus 02/12)
-      drawBar(); return;
-    }
+    if (/^[iIoO]$/.test(k) && !e.ctrlKey && !e.metaKey) { e.preventDefault(); e.stopPropagation(); e.stopImmediatePropagation(); setInOut(k); return; }
     if (k === "ArrowLeft" || k === "ArrowRight") { e.preventDefault(); e.stopPropagation(); e.stopImmediatePropagation(); stepF(k === "ArrowLeft" ? -1 : 1, e.shiftKey); }
   }
   window.addEventListener("keydown", onKey, true);
@@ -586,6 +588,8 @@ function montageWin(films, opt) {
     iconBtn("M11 6v12L2 12zM22 6v12l-9-6z", "À l'envers (Z ou J) : appuis répétés = plus vite", revGo),
     iconBtn("M13 6v12l9-6zM2 6v12l9-6z", "En avant plus vite (E) : appuis répétés = plus vite", fwdGo),
     el("button", { type: "button", class: "btn ghost", text: "▶ Montage", title: "Lire le montage, blocs bout à bout", on: { click: function () { if (playing && mode === "seq") pause(); else { loopI = -1; playSeq(0); } } } }),
+    el("button", { type: "button", class: "btn ghost hio", text: "In", title: "Début du bloc ici (I)", on: { click: function () { setInOut("i"); } } }),
+    el("button", { type: "button", class: "btn ghost hio", text: "Out", title: "Fin du bloc ici (O)", on: { click: function () { setInOut("o"); } } }),
     el("button", { type: "button", class: "btn ghost", text: "✂", title: "Couper le bloc ici (C)", on: { click: splitHere } }), undoB, redoB]))]), el("div", { class: "hrcol" }, [exp, rcSlot])]));
   box.appendChild(det); box.appendChild(el("span", { class: "label hmlab", text: "Montage · glisse un bloc pour changer l'ordre, clique-glisse sur la règle pour balader la lecture" })); box.appendChild(wrap); box.appendChild(info);
   ov.appendChild(box); document.body.appendChild(ov);
