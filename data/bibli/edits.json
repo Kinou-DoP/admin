@@ -9084,18 +9084,18 @@
       "types": [
         "commercial"
       ],
+      "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mxd9c7szy7g41c/vignette-8700-800.webp",
+      "thumbT": 8.7,
+      "hist": {
+        "img": [
+          "https://d3toxii6rvamjf.cloudfront.net/nous/mxd7vgz8b2dwj6/vignette-800.webp"
+        ]
+      },
       "crop": {
         "z": 1.21,
         "x": 50,
         "y": 50,
         "t": false
-      },
-      "pend": {
-        "thumb": {
-          "path": "data/encode/rapide-1796647174019-bfg64.json",
-          "id": "mxd9c7szy7g41c",
-          "t": 8.7
-        }
       },
       "client": "Air France"
     }
