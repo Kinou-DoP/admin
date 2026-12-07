@@ -150,6 +150,7 @@
       view.insertBefore(el("div", { class: "srcrow" }, [el("label", { class: "label", text: "Source vidéo" }), srcSel, srcNote]), view.firstChild);
       view.appendChild(progressBoard(entries, function (k) { want = k; filter(); }));
       view.appendChild(find); view.appendChild(none); view.appendChild(ul);
+      if (typeof dpTrashBtn === "function") dpTrashBtn();
       if (window.matchMedia("(hover: hover)").matches) find.focus({ preventScroll: true });
     }).catch(function (e) { view.textContent = ""; view.appendChild(el("p", { class: "status err", text: e.message })); });
   }

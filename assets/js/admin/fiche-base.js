@@ -209,6 +209,7 @@
     view.appendChild(identitySection());
     view.appendChild(filmsSection());
     view.appendChild(aboutSection());
+    if (!isNew && canWeb && typeof dpDeleteCtl === "function") view.appendChild(dpDeleteCtl());
     bar.hidden = false;
     seeLink.href = SITE_VIEW + "/#" + (state.slug || "");
     seeLink.hidden = isNew;

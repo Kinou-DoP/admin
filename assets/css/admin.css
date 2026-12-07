@@ -1447,3 +1447,7 @@ input.bcn { width: 90px; }
 /* Bouton plein écran (téléphone / tablette) : cache la barre du navigateur quand le navigateur le permet (Android ; pas sur iPhone : « Sur l'écran d'accueil » à la place) */
 .fsbtn { display: none; font-family: var(--kinou-sans); font-weight: 600; font-size: 12px; letter-spacing: .14em; text-transform: uppercase; background: none; border: 1px solid var(--faint); color: var(--kinou-fg); padding: 6px 10px; border-radius: 4px; cursor: pointer; margin-left: 12px; }
 @media (pointer: coarse) { .fsbtn.ok { display: inline-block; } }
+/* Supprimer la page d'un chef op / corbeille des pages */
+.dpdel { margin: 56px 0 24px; padding-top: 18px; border-top: 1px solid var(--faint); }
+.dpdel .label { display: block; margin-bottom: 8px; color: var(--dim); }
+.list-head .dptrash { margin-left: 10px; }
