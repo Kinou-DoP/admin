@@ -642,14 +642,26 @@
       "dops": [],
       "cats": [],
       "src": "upload",
-      "enc": {
-        "path": "data/encode/film-1796644713140-09goc.json",
-        "id": "mxd7vgz8b2dwj6"
-      },
       "size": 4011840000,
       "at": "2026-12-07T11:58:33.140Z",
       "by": "John",
-      "mkey": "depot/uzveayij8kr8as2bmhuq/261116_af_movement_2min35s_DC.mov"
+      "mkey": "depot/uzveayij8kr8as2bmhuq/261116_af_movement_2min35s_DC.mov",
+      "full": "https://d3toxii6rvamjf.cloudfront.net/nous/mxd7vgz8b2dwj6/web.mp4",
+      "video": "https://d3toxii6rvamjf.cloudfront.net/nous/mxd7vgz8b2dwj6/extrait-102880.mp4",
+      "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mxd7vgz8b2dwj6/vignette-800.webp",
+      "img1600": "https://d3toxii6rvamjf.cloudfront.net/nous/mxd7vgz8b2dwj6/vignette-1600.webp",
+      "thumbT": 103.88,
+      "snip": {
+        "s": 102.88,
+        "d": 5,
+        "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mxd7vgz8b2dwj6/extrait-102880.mp4",
+        "vf": "https://d3toxii6rvamjf.cloudfront.net/nous/mxd7vgz8b2dwj6/web.mp4"
+      },
+      "dur": 154.32,
+      "w": 1920,
+      "h": 1080,
+      "ws": 124502331,
+      "os": 4011840000
     }
   ]
 }
