@@ -9085,10 +9085,22 @@
         "commercial"
       ],
       "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mxd9c7szy7g41c/vignette-8700-800.webp",
+      "snip": {
+        "s": 6.92,
+        "d": 26.56
+      },
       "thumbT": 8.7,
       "hist": {
         "img": [
           "https://d3toxii6rvamjf.cloudfront.net/nous/mxd7vgz8b2dwj6/vignette-800.webp"
+        ],
+        "snip": [
+          {
+            "s": 102.88,
+            "d": 5,
+            "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mxd7vgz8b2dwj6/extrait-102880.mp4",
+            "vf": "https://d3toxii6rvamjf.cloudfront.net/nous/mxd7vgz8b2dwj6/web.mp4"
+          }
         ]
       },
       "crop": {
