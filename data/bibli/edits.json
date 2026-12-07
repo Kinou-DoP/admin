@@ -9084,8 +9084,13 @@
       "types": [
         "commercial"
       ],
-      "full": "https://d3toxii6rvamjf.cloudfront.net/nous/mxd7vgz8b2dwj6/web.mp4",
-      "enc": null,
+      "pend": {
+        "thumb": {
+          "path": "data/encode/rapide-1796647174019-bfg64.json",
+          "id": "mxd9c7szy7g41c",
+          "t": 8.7
+        }
+      },
       "client": "Air France"
     }
   }
