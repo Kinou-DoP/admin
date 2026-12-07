@@ -9084,6 +9084,12 @@
       "types": [
         "commercial"
       ],
+      "crop": {
+        "z": 1.21,
+        "x": 50,
+        "y": 50,
+        "t": false
+      },
       "pend": {
         "thumb": {
           "path": "data/encode/rapide-1796647174019-bfg64.json",
