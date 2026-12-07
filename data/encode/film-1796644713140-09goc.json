@@ -4,13 +4,26 @@
       "id": "mxd7vgz8b2dwj6",
       "kind": "film",
       "key": "depot/uzveayij8kr8as2bmhuq/261116_af_movement_2min35s_DC.mov",
-      "progress": {
-        "step": "vignette",
-        "pct": 0
+      "answer": {
+        "full": "https://d3toxii6rvamjf.cloudfront.net/nous/mxd7vgz8b2dwj6/web.mp4",
+        "ws": 124502331,
+        "video": "https://d3toxii6rvamjf.cloudfront.net/nous/mxd7vgz8b2dwj6/extrait-102880.mp4",
+        "snip": {
+          "s": 102.88,
+          "d": 5
+        },
+        "thumbT": 103.88,
+        "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mxd7vgz8b2dwj6/vignette-800.webp",
+        "img1600": "https://d3toxii6rvamjf.cloudfront.net/nous/mxd7vgz8b2dwj6/vignette-1600.webp",
+        "dur": 154.32,
+        "w": 1920,
+        "h": 1080,
+        "os": 4011840000
       }
     }
   ],
   "at": "2026-12-07T12:11:25.221Z",
   "by": "John",
-  "startedAt": "2026-12-07T12:11:58.737Z"
+  "startedAt": "2026-12-07T12:11:58.737Z",
+  "doneAt": "2026-12-07T12:16:43.998Z"
 }
