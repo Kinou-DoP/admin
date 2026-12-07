@@ -9080,7 +9080,11 @@
       "prod": "Else",
       "dops": [
         "Yoann Suberviolle"
-      ]
+      ],
+      "types": [
+        "commercial"
+      ],
+      "client": "Air France"
     }
   }
 }
