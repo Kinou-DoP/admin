@@ -9109,6 +9109,16 @@
         "y": 50,
         "t": false
       },
+      "pend": {
+        "snip": {
+          "path": "data/encode/rapide-1796647261834-i2w3j.json",
+          "id": "mxd9e3kacr4ldi",
+          "s": 6.92,
+          "d": 26.56,
+          "pj": "null",
+          "from": "https://d3toxii6rvamjf.cloudfront.net/nous/mxd7vgz8b2dwj6/web.mp4"
+        }
+      },
       "client": "Air France"
     }
   }
