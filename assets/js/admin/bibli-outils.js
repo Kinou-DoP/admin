@@ -15,7 +15,7 @@
   var BIB_EDITS = "data/bibli/edits.json", BIB_EK = ["title", "dir", "prod", "dops", "roles", "types", "full", "video", "images", "img", "snip", "snipVideo", "thumbT", "hist", "crop", "extras", "awards", "enc", "pend", "client", "cshow", "hidden", "versions", "vsel", "vbase", "vname", "scrop", "ipos", "ihide", "grp", "gi"];
   var BIB_SLATE = "bibli/slate.json"; // dépôt notes : tous les films de Slate (liste privée, 25/11)
   var BIB_LIB = "data/bibli/library.json", BIB_META = "bibli/meta.json", BANDS = "data/bandes/", BAND_PUB = "data/b/", BAND_KEY = "kinou-bande-draft";
-  var BAND_NOTES = "bandes/", BAND_SALT = "kinou-bande-v1", BAND_IT = 150000;
+  var BAND_NOTES = "bandes/", BAND_SALT = "kinou-bande-v1", BAND_IT = 150000, OG_SALT = "kinou-bande-og-v1", OG_IT = 100000; // OG : aperçu des liens (Cloudflare refuse plus de 100 000 tours)
   var bibCache = null, bibKey = null, edUndo = new WeakMap();
   document.addEventListener("keydown", function (e) { if (bibKey) bibKey(e); });
   // Aperçu d'un film avec navigation (Gus 26/11) : ‹ › = film d'avant / d'après dans la liste affichée (flèches du clavier aussi),
@@ -281,13 +281,29 @@
   // (16 octets) + clé AES-GCM (32 octets) ; avec un mot de passe, la clé vient de « code + mot de passe » (sel au hasard).
   function u8b64(u) { var s = ""; for (var i = 0; i < u.length; i++) s += String.fromCharCode(u[i]); return btoa(s); }
   function b64u8(s) { var b = atob(s), u = new Uint8Array(b.length); for (var i = 0; i < b.length; i++) u[i] = b.charCodeAt(i); return u; }
-  function pbkdf(text, salt, bits) {
+  function pbkdf(text, salt, bits, it) {
     var enc = new TextEncoder();
     return crypto.subtle.importKey("raw", enc.encode(text), "PBKDF2", false, ["deriveBits"]).then(function (k) {
-      return crypto.subtle.deriveBits({ name: "PBKDF2", hash: "SHA-256", salt: typeof salt === "string" ? enc.encode(salt) : salt, iterations: BAND_IT }, k, bits);
+      return crypto.subtle.deriveBits({ name: "PBKDF2", hash: "SHA-256", salt: typeof salt === "string" ? enc.encode(salt) : salt, iterations: it || BAND_IT }, k, bits);
     }).then(function (b) { return new Uint8Array(b); });
   }
   function bandKeys(code) { return pbkdf(code, BAND_SALT, 384).then(function (b) { return { id: Array.from(b.slice(0, 16)).map(function (x) { return x.toString(16).padStart(2, "0"); }).join(""), key: b.slice(16, 48) }; }); }
+  function hex16(b) { return Array.from(b.slice(0, 16)).map(function (x) { return x.toString(16).padStart(2, "0"); }).join(""); }
+  // Aperçu des liens (WhatsApp, mail…) : petit fichier à part { title, img } (image du 1er film), chiffré avec le code comme la bande mais en 100 000 tours,
+  // car le serveur de l'aperçu (Cloudflare) ne sait pas faire plus. Bande avec mot de passe : fichier vide (rien n'est révélé).
+  function ogKeys(code) { return pbkdf(code, OG_SALT, 384, OG_IT).then(function (b) { return { id: hex16(b), key: b.slice(16, 48) }; }); }
+  function ogSeal(code, payload, pw) {
+    var first = (payload && !payload.bundle && !pw && payload.items || []).filter(function (x) { return x && x.section === undefined && (x.img || (x.images && x.images[0])); })[0];
+    var o = first ? { title: payload.title || "", img: first.img || first.images[0] } : {};
+    return ogKeys(code).then(function (k) {
+      return crypto.subtle.importKey("raw", k.key, "AES-GCM", false, ["encrypt"]).then(function (key) {
+        var iv = crypto.getRandomValues(new Uint8Array(12));
+        return crypto.subtle.encrypt({ name: "AES-GCM", iv: iv }, key, new TextEncoder().encode(JSON.stringify(o))).then(function (d) {
+          return { path: BAND_PUB + k.id + ".json", text: JSON.stringify({ v: 1, iv: u8b64(iv), d: u8b64(new Uint8Array(d)) }) + "\n" };
+        });
+      });
+    }).catch(function () { return null; });
+  }
   function bandSeal(code, pw, exp, payload) {
     return bandKeys(code).then(function (k) {
       var salt = pw ? crypto.getRandomValues(new Uint8Array(16)) : null;
@@ -296,7 +312,8 @@
       }).then(function (key) {
         var iv = crypto.getRandomValues(new Uint8Array(12));
         return crypto.subtle.encrypt({ name: "AES-GCM", iv: iv }, key, new TextEncoder().encode(JSON.stringify(payload))).then(function (d) {
-          return { id: k.id, text: JSON.stringify({ v: 1, exp: exp || "", pw: salt ? { s: u8b64(salt) } : null, iv: u8b64(iv), d: u8b64(new Uint8Array(d)) }) + "\n" };
+          var r = { id: k.id, text: JSON.stringify({ v: 1, exp: exp || "", pw: salt ? { s: u8b64(salt) } : null, iv: u8b64(iv), d: u8b64(new Uint8Array(d)) }) + "\n" };
+          return ogSeal(code, payload, pw).then(function (og) { r.og = og; return r; });
         });
       });
     });

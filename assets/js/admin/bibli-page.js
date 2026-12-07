@@ -281,7 +281,7 @@
         var m = t ? JSON.parse(t) : {}, todo = fl.filter(function (f) { return f && !m[f.key]; }).map(function (f) { return { f: f, code: bandCode() }; });
         if (!todo.length) return;
         return Promise.all(todo.map(function (x) { return bandSeal(x.code, "", "", sharePayload(x.f, false)); })).then(function (sealed) {
-          return commit(sealed.map(function (x) { return { path: BAND_PUB + x.id + ".json", text: x.text }; }), "Films partagés : " + todo.length + " lien" + (todo.length > 1 ? "s" : "") + " (admin, " + by + ")");
+          return commit(sealed.reduce(function (l, x) { l.push({ path: BAND_PUB + x.id + ".json", text: x.text }); if (x.og) l.push(x.og); return l; }, []), "Films partagés : " + todo.length + " lien" + (todo.length > 1 ? "s" : "") + " (admin, " + by + ")");
         }).then(function () {
           return nEdit(BAND_NOTES + "films.json", function (t2) { var m2 = t2 ? JSON.parse(t2) : {}; todo.forEach(function (x) { if (!m2[x.f.key]) m2[x.f.key] = { code: x.code, download: false, title: x.f.title || "", at: new Date().toISOString(), by: by }; }); return json(m2); }, "Films partagés (admin, " + by + ")");
         });
@@ -404,7 +404,7 @@
       var files = save.files.splice(0);
       var by = user && user.login || "";
       return track(bandSeal(b.code, b.pw || "", b.expires, pub).then(function (s) {
-        var cf = [{ path: BAND_PUB + s.id + ".json", text: s.text }].concat(files);
+        var cf = [{ path: BAND_PUB + s.id + ".json", text: s.text }].concat(s.og ? [s.og] : [], files);
         if (save.legacy === b.code) { // ancienne bande en clair (19/11) : supprimée au passage
           cf.push({ path: BANDS + b.code + ".json", remove: true });
           cf.push({ path: BANDS + "index.json", edit: function (t) { var ix = t ? JSON.parse(t) : { bandes: [] }; ix.bandes = (ix.bandes || []).filter(function (x) { return x.code !== b.code; }); return json(ix); } });
@@ -742,6 +742,8 @@
       var by = user && user.login || "";
       bandKeys(b.code).then(function (k) {
         return commit([{ path: BAND_PUB + k.id + ".json", remove: true }], "Bande supprimée : " + b.title + " (admin, " + by + ")").catch(function () {});
+      }).then(function () { // fichier d'aperçu des liens (absent des anciennes bandes : erreur ignorée)
+        return ogKeys(b.code).then(function (o) { return commit([{ path: BAND_PUB + o.id + ".json", remove: true }], "Aperçu de bande supprimé (admin, " + by + ")"); }).catch(function () {});
       }).then(function () {
         return nEdit(BAND_NOTES + "index.json", function (t) { var ix = t ? JSON.parse(t) : { bandes: [] }; ix.bandes = (ix.bandes || []).filter(function (x) { return x.code !== b.code; }); return json(ix); }, "Bandes : suppression (admin, " + by + ")");
       }).then(function () {
@@ -1679,7 +1681,7 @@
         var pub = sharePayload(it, shr.dl), c = pub.items[0];
         var by = user && user.login || "", code = shr.code;
         return bandSeal(code, "", "", pub).then(function (x) {
-          return commit([{ path: BAND_PUB + x.id + ".json", text: x.text }].concat(files.splice(0)), "Film partagé : " + (c.title || "") + " (admin, " + by + ")");
+          return commit([{ path: BAND_PUB + x.id + ".json", text: x.text }].concat(x.og ? [x.og] : [], files.splice(0)), "Film partagé : " + (c.title || "") + " (admin, " + by + ")");
         }).then(function () {
           return nEdit(BAND_NOTES + "films.json", function (t) { var m = t ? JSON.parse(t) : {}; var o = m[it.key] || {}; if (o.code === code && !!o.download === shr.dl) return null; m[it.key] = { code: code, download: shr.dl, title: c.title || "", at: new Date().toISOString(), by: by }; return json(m); }, "Films partagés (admin, " + by + ")");
         });
