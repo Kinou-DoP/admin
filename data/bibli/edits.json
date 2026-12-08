@@ -9308,6 +9308,12 @@
           "https://d3toxii6rvamjf.cloudfront.net/depot/qqf8bie7yti3i8ph5c3z/003_o-jpg.webp",
           "https://d3toxii6rvamjf.cloudfront.net/depot/qqf8bie7yti3i8ph5c3z/001_o-jpg.webp"
         ]
+      },
+      "crop": {
+        "z": 1.29,
+        "x": 50.2,
+        "y": 0,
+        "t": false
       }
     },
     "s4184": {
