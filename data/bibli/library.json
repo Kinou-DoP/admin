@@ -1056,16 +1056,28 @@
       "dops": [],
       "cats": [],
       "src": "upload",
-      "enc": {
-        "path": "data/encode/film-1796743355133-3himh.json",
-        "id": "mxeulpmlmmenj2"
-      },
       "size": 569220340,
       "at": "2026-12-08T15:22:35.132Z",
       "by": "Gurvan",
       "grp": "gmxeuluht",
       "gi": 3,
-      "mkey": "depot/t88jfagkn3h92tb9z2uc/sos_medecin_30s_v1_4-3_DC_FR.mov"
+      "mkey": "depot/t88jfagkn3h92tb9z2uc/sos_medecin_30s_v1_4-3_DC_FR.mov",
+      "full": "https://d3toxii6rvamjf.cloudfront.net/nous/mxeulpmlmmenj2/web.mp4",
+      "video": "https://d3toxii6rvamjf.cloudfront.net/nous/mxeulpmlmmenj2/extrait-20000.mp4",
+      "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mxeulpmlmmenj2/vignette-800.webp",
+      "img1600": "https://d3toxii6rvamjf.cloudfront.net/nous/mxeulpmlmmenj2/vignette-1600.webp",
+      "thumbT": 21,
+      "snip": {
+        "s": 20,
+        "d": 5,
+        "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mxeulpmlmmenj2/extrait-20000.mp4",
+        "vf": "https://d3toxii6rvamjf.cloudfront.net/nous/mxeulpmlmmenj2/web.mp4"
+      },
+      "dur": 30,
+      "w": 1920,
+      "h": 1080,
+      "ws": 20573354,
+      "os": 569220340
     }
   ]
 }
