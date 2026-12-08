@@ -9384,6 +9384,7 @@
       "types": [
         "Short Film"
       ],
+      "img": "https://d3toxii6rvamjf.cloudfront.net/depot/xfbzf2eescd9wciysxtu/vignette.webp",
       "snip": {
         "s": 1178.44,
         "d": 1.96,
@@ -9412,6 +9413,9 @@
             "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mxel1c80bvbmun/extrait-878194.mp4",
             "vf": "https://d3toxii6rvamjf.cloudfront.net/nous/mxel1c80bvbmun/web.mp4"
           }
+        ],
+        "img": [
+          "https://d3toxii6rvamjf.cloudfront.net/nous/mxel1c80bvbmun/vignette-800.webp"
         ]
       }
     },
