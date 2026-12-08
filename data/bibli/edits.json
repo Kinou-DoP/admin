@@ -9253,7 +9253,10 @@
             "https://d3toxii6rvamjf.cloudfront.net/depot/y2me8msdcxj9j7pxcykb/005_o-png.webp",
             "https://d3toxii6rvamjf.cloudfront.net/depot/y2me8msdcxj9j7pxcykb/006_o-png.webp"
           ],
-          "up": true
+          "up": true,
+          "hide": [
+            "paloma-pineda"
+          ]
         },
         {
           "title": "Apatrides (short film stills)",
