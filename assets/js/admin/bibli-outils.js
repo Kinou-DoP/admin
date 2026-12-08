@@ -252,6 +252,15 @@
     var by = {}; chips.forEach(function (c) { (by[c.type] = by[c.type] || []).push(c); });
     return Object.keys(by).every(function (t) { return t === "cat" || t === "type" ? by[t].some(function (c) { return bibMatch(f, c); }) : by[t].every(function (c) { return bibMatch(f, c); }); });
   }
+  // Film importé du video club sans chef op crédité (stills ou vidéo tout juste envoyés) : montré même quand un filtre « chef op » est actif (Gus 08/12 : un projet de stills
+  // ajouté à la page d'un chef op restait introuvable dans « Modifier la sélection ») ; les autres filtres (réal, prod, type…) s'appliquent toujours. Les films de Slate sans chef op
+  // (clé « s<numéro> ») restent filtrés comme avant.
+  function bibUncredited(f) { return !(f.dops || []).length && !/^s\d+$/.test(f.key || ""); }
+  function bibChipsOkOrUncredited(f, chips) {
+    if (bibChipsOk(f, chips)) return true;
+    var rest = chips.filter(function (c) { return c.type !== "dop"; });
+    return rest.length < chips.length && bibUncredited(f) && bibChipsOk(f, rest);
+  }
   function bandNew() {
     var d = new Date();
     return { code: null, title: "Bande (" + d.getDate() + " " + MOISC[d.getMonth()] + " " + d.getFullYear() + ")", description: "", artists: "", items: [], cols: 3,

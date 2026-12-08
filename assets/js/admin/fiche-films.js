@@ -286,7 +286,7 @@
       var words = bnrm(q).split(" ").filter(Boolean), onPage = {};
       base.clips.forEach(function (c) { onPage[c.slate] = 1; }); Object.keys(extra).forEach(function (k) { onPage[k] = 1; });
       var withPage = isDefault() && !words.length; // à l'ouverture : les films du chef op + ceux de la page
-      var list = lib.films.filter(function (f) { return sid(f) && ((withPage && onPage[sid(f)]) || ((typeof bibChipsOk === "function" ? bibChipsOk(f, chips) : chips.every(function (c) { return bibMatch(f, c); })) && words.every(function (w) { return f.hay.indexOf(w) > -1; }))); });
+      var list = lib.films.filter(function (f) { return sid(f) && ((withPage && onPage[sid(f)]) || ((typeof bibChipsOkOrUncredited === "function" ? bibChipsOkOrUncredited(f, chips) : typeof bibChipsOk === "function" ? bibChipsOk(f, chips) : chips.every(function (c) { return bibMatch(f, c); })) && words.every(function (w) { return f.hay.indexOf(w) > -1; }))); });
       if (withPage) Object.keys(onPage).forEach(function (id) { if (/^\d+$/.test(id)) id = +id; if (!lib.byS[id]) list.push({ slate: id, title: info(id).title, img: info(id).img, dops: [] }); });
       var key = JSON.stringify([q, chips]); if (key !== lastKey) { lastKey = key; maxR = 150; } // nouvelle recherche : 150 d'abord
       results.appendChild(el("p", { class: "hint", text: list.length + " film" + (list.length > 1 ? "s" : "") + (withPage && !cfg ? " (ceux du chef op et de la page)" : "") + " · les plus récents en haut" }));
@@ -295,7 +295,7 @@
         var inTab = t && t.ids.indexOf(sid(f)) > -1, th = el("div", { class: "selth", title: "Voir le film" }); if (f.img) th.style.backgroundImage = 'url("' + imgShow(f.img) + '")';
         th.addEventListener("click", function () { if (Date.now() - dragAt < 300) return; selPreview(f); });
         var rrow = el("div", { class: "selitem" + (inTab ? "" : " selmove"), title: inTab ? "" : "Glisser vers la sélection à gauche (ou sur un onglet)" }, [inTab ? null : el("span", { class: "selgrip", title: "Prendre ici pour déplacer (téléphone)", text: "⠿" }), th, el("div", { class: "seltxt" }, [el("b", { text: f.title || "(sans titre)" }),
-          el("small", { text: [(f.dops || []).join(", "), f.dir, f.prod, f.client].filter(Boolean).join(" · ") })]),
+          el("small", { text: [(f.dops || []).join(", ") || (typeof bibUncredited === "function" && bibUncredited(f) ? "chef op non indiqué" : ""), f.dir, f.prod, f.client].filter(Boolean).join(" · ") })]),
           el("button", { type: "button", class: "btn" + (inTab ? " ghost" : ""), text: inTab ? "✓" : "+", title: inTab ? "Déjà dans l'onglet" : cfg && cfg.top ? "Ajouter en haut" : "Ajouter à la fin de l'onglet", on: { click: function () {
             if (!t || inTab) return; addFilm(f);
           } } })]);
