@@ -9895,11 +9895,6 @@
     },
     "emxeulpmllw9a84": {
       "title": "Braquage",
-      "dir": "Hugues de la Brosse",
-      "prod": "Birth",
-      "dops": [
-        "Léo Schrepel"
-      ],
       "types": [
         "commercial",
         "comedy"
@@ -9927,7 +9922,8 @@
         "x": 50,
         "y": 50,
         "t": true
-      }
+      },
+      "client": "CITEO"
     },
     "emxeulpml40kdor": {
       "title": "Déclaration",
