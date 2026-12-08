@@ -1,0 +1,33 @@
+{
+  "jobs": [
+    {
+      "id": "mxenhhiwc65o6e",
+      "kind": "snip",
+      "src": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/43ced616-7169-407c-80de-cd7d9e523612-1280x720.2500.mp4",
+      "s": 57.76,
+      "d": 3.2,
+      "parts": [
+        {
+          "s": 57.76,
+          "d": 3.2,
+          "c": {
+            "z": 1.15,
+            "x": 49.9,
+            "y": 0
+          }
+        },
+        {
+          "s": 64.8,
+          "d": 2.32,
+          "c": {
+            "z": 1.18,
+            "x": 51.8,
+            "y": 0.4
+          }
+        }
+      ]
+    }
+  ],
+  "at": "2026-12-08T12:03:20.696Z",
+  "by": "Gurvan"
+}
