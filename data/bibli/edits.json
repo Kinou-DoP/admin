@@ -9898,12 +9898,12 @@
         "commercial",
         "comedy"
       ],
-      "pend": {
-        "thumb": {
-          "path": "data/encode/rapide-1796747360055-gsl7h.json",
-          "id": "mxewzjufedxwdm",
-          "t": 5.601
-        }
+      "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mxewzjufedxwdm/vignette-5601-800.webp",
+      "thumbT": 5.601,
+      "hist": {
+        "img": [
+          "https://d3toxii6rvamjf.cloudfront.net/nous/mxeulpml40kdor/vignette-800.webp"
+        ]
       }
     },
     "emxeulpmlmmenj2": {
@@ -9916,7 +9916,10 @@
       "types": [
         "commercial",
         "comedy",
-        "noir et blanc"
+        "noir et blanc",
+        "Black and white",
+        "restaurant",
+        "bar"
       ]
     }
   }
