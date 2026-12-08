@@ -9979,6 +9979,8 @@
     },
     "emxeulpmllw9a84": {
       "title": "Braquage",
+      "dir": "Hugues de la Brosse",
+      "prod": "Birth",
       "types": [
         "commercial",
         "comedy"
@@ -10007,12 +10009,41 @@
         "y": 50,
         "t": true
       },
-      "client": "CITEO",
-      "dir": "Hugues de la Brosse",
-      "prod": "Birth",
-      "dops": [
-        "Léo Schrepel"
-      ]
+      "extras": [
+        {
+          "title": "Révélation",
+          "full": "https://d3toxii6rvamjf.cloudfront.net/nous/mxeulpmk2lvfn2/web.mp4",
+          "video": "https://d3toxii6rvamjf.cloudfront.net/nous/mxex2q4iwchigk/extrait-7000.mp4",
+          "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mxewt2c93hnozw/vignette-10816-800.webp",
+          "key": "emxeulpmk2lvfn2",
+          "auto": true
+        },
+        {
+          "title": "Déclaration",
+          "full": "https://d3toxii6rvamjf.cloudfront.net/nous/mxeulpml40kdor/web.mp4",
+          "video": "https://d3toxii6rvamjf.cloudfront.net/nous/mxex57fs81vi4u/extrait-4000.mp4",
+          "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mxewzjufedxwdm/vignette-5601-800.webp",
+          "key": "emxeulpml40kdor",
+          "auto": true,
+          "hide": [
+            "leo-schrepel-cinematographer",
+            "club"
+          ]
+        },
+        {
+          "title": "SOS Médecin",
+          "full": "https://d3toxii6rvamjf.cloudfront.net/nous/mxeulpmlmmenj2/web.mp4",
+          "video": "https://d3toxii6rvamjf.cloudfront.net/nous/mxex65ytgdwvd9/extrait-14440.mp4",
+          "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mxex18ek20f25c/vignette-14735-800.webp",
+          "key": "emxeulpmlmmenj2",
+          "auto": true,
+          "hide": [
+            "leo-schrepel-cinematographer",
+            "club"
+          ]
+        }
+      ],
+      "client": "CITEO"
     }
   }
 }
