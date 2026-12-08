@@ -9837,8 +9837,10 @@
         "Léo Schrepel"
       ],
       "types": [
-        "commercial"
-      ]
+        "commercial",
+        "comedy"
+      ],
+      "client": "CITEO"
     }
   }
 }
