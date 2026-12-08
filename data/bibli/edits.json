@@ -9290,8 +9290,12 @@
       "types": [
         "Short Film"
       ],
-      "full": "https://d3toxii6rvamjf.cloudfront.net/nous/mxekczzgk1xau5/web.mp4",
-      "enc": null
+      "img": "https://d3toxii6rvamjf.cloudfront.net/depot/cta4s9xpkrfgjgzfvigj/vignette.webp",
+      "hist": {
+        "img": [
+          "https://d3toxii6rvamjf.cloudfront.net/nous/mxekczzgk1xau5/vignette-800.webp"
+        ]
+      }
     },
     "imxekg0qh": {
       "title": "GLITCH | Stills",
