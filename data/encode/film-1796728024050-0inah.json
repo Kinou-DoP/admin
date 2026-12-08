@@ -3,9 +3,14 @@
     {
       "id": "mxelh4367rr82e",
       "kind": "film",
-      "key": "depot/2rdn5ca96dreiizb7awj/Lio-dans-les-etoiles-Un-film-de-Sarah-Megan-Allouch-2024-Video.mp4"
+      "key": "depot/2rdn5ca96dreiizb7awj/Lio-dans-les-etoiles-Un-film-de-Sarah-Megan-Allouch-2024-Video.mp4",
+      "progress": {
+        "step": "lecture",
+        "pct": 0
+      }
     }
   ],
   "at": "2026-12-08T11:07:23.079Z",
-  "by": "Gurvan"
+  "by": "Gurvan",
+  "startedAt": "2026-12-08T12:10:20.514Z"
 }
