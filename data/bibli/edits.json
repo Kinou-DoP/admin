@@ -9794,7 +9794,9 @@
           ],
           "up": true
         }
-      ]
+      ],
+      "client": "Petit Bateau",
+      "cshow": false
     }
   }
 }
