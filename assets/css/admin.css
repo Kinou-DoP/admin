@@ -1155,6 +1155,12 @@ progress.bupprog { display: block; width: 100%; height: 6px; margin: 10px 0 4px;
 .bcrop { position: relative; width: min(100%, calc(60dvh * var(--ar, 1.78))); margin: 8px auto; overflow: hidden; background: #000; cursor: grab; touch-action: none; outline: 1px solid var(--faint); }
 .bcropstrip { display: grid; grid-template-columns: repeat(auto-fill, minmax(72px, 1fr)); gap: 4px; max-height: 24dvh; overflow-y: auto; margin: 6px 0 12px; }
 .bsc { position: relative; padding: 0; border: 0; overflow: hidden; background: #111; cursor: pointer; opacity: .7; } .bsc.on { opacity: 1; outline: 2px solid #d9822b; }
+.bsc.sel { opacity: 1; box-shadow: inset 0 0 0 3px #4da3ff; } .bsc.sel.on { outline: 2px solid #d9822b; }
+.bcpre { display: flex; flex-wrap: wrap; gap: 6px; margin: 6px 0; }
+.bcpc { display: inline-flex; align-items: center; gap: 2px; border: 1px solid #444; border-radius: 6px; padding: 2px 4px 2px 2px; background: #151515; } .bcpc.over { outline: 2px dashed #4da3ff; background: #1b2a3a; }
+.bcpb { display: inline-flex; align-items: center; gap: 6px; border: 0; background: none; color: inherit; cursor: pointer; font: inherit; padding: 2px 4px; }
+.bcpm { position: relative; display: inline-block; width: 40px; aspect-ratio: 16 / 9; background: #333; flex: none; } .bcpm b { position: absolute; box-sizing: border-box; border: 1.5px solid #ff3b30; }
+.bcpsave { display: flex; gap: 6px; align-items: center; flex-wrap: wrap; margin: 6px 0; } .bcpsave input { flex: 1 1 160px; min-width: 0; }
 input.bcn { width: 90px; }
 
 /* Recadrage : rectangle rouge déformable sur l'image (Gus 26/11) */

@@ -1452,8 +1452,8 @@
         return g;
       }
       function cropBtn(urls, title, get, set) { // petit carré « recadrer » : ouvre la fenêtre de recadrage de ces images
-        var cur = scNorm(get());
-        return el("button", { type: "button", class: "bx bcropb" + (cur ? " on" : ""), text: "▣", title: scLabel(cur) + " : recadrer toutes les images", on: { click: function () {
+        var cur = scNorm(get()), has = cur && (scBase(cur) || Object.keys(cur.per || {}).length);
+        return el("button", { type: "button", class: "bx bcropb" + (has ? " on" : ""), text: "▣", title: scLabel(cur) + " : recadrer toutes les images", on: { click: function () {
           cropWin(title, urls, get(), function (c) { set(c); it.edited = true; chg(); drawEx(); });
         } } });
       }
@@ -1728,6 +1728,11 @@
       else if (c.ar > 0) { o.ar = +c.ar; o.z = Math.max(1, +c.z || 1); o.x = c.x === undefined ? 50 : +c.x; o.y = c.y === undefined ? 50 : +c.y; }
       var per = {}; Object.keys(c.per || {}).forEach(function (u) { var q = scNorm(Object.assign({}, c.per[u], { per: null })); if (q && q.w) per[u] = q; });
       if (Object.keys(per).length) o.per = per;
+      // Cadres enregistrés du groupe (Gus 02/12, fenêtre de recadrage) : { n: nom, l, t, w, h } en fractions de l'image ; ne cadrent rien par eux-mêmes.
+      if (Array.isArray(c.presets) && c.presets.length) {
+        var ps = []; c.presets.slice(0, 12).forEach(function (q) { if (q && +q.w > 0 && +q.h > 0) { var w2 = Math.max(.02, Math.min(1, +q.w)), h2 = Math.max(.02, Math.min(1, +q.h)); ps.push({ n: String(q.n || "").slice(0, 30), l: Math.max(0, Math.min(1 - w2, +q.l || 0)), t: Math.max(0, Math.min(1 - h2, +q.t || 0)), w: w2, h: h2 }); } });
+        if (ps.length) o.presets = ps;
+      }
       return Object.keys(o).length ? o : null;
     }
     function scFor(c, u) { return (c && c.per && c.per[u]) || scBase(c); } // recadrage de l'image u (le sien, sinon celui du groupe)
@@ -1738,10 +1743,12 @@
       else if (c.ar > 0) { if (c.z > 1) i.style.transform = "scale(" + c.z + ")"; i.style.transformOrigin = c.x + "% " + c.y + "%"; i.style.backgroundPosition = c.x + "% " + c.y + "%"; }
     }
     function scCell(cell, c, u) { var q = scFor(c, u); cell.style.aspectRatio = q ? String(q.ar) : ""; scLayer(cell.firstChild, q); }
-    function scLabel(c) { c = scNorm(c); if (!c) return "Recadrer"; var n = Object.keys(c.per || {}).length, b = scBase(c); return "Recadrage" + (b ? " " + (b.ar.toFixed(2).replace(".", ",")) + ":1" : "") + (n ? " · " + n + " image" + (n > 1 ? "s" : "") + " à part" : ""); }
+    function scLabel(c) { c = scNorm(c); if (!c || (!scBase(c) && !Object.keys(c.per || {}).length)) return "Recadrer"; var n = Object.keys(c.per || {}).length, b = scBase(c); return "Recadrage" + (b ? " " + (b.ar.toFixed(2).replace(".", ",")) + ":1" : "") + (n ? " · " + n + " image" + (n > 1 ? "s" : "") + " à part" : ""); }
     function cropWin(title, urls, cur, done, opt) { // cur : recadrage actuel ou null ; done(c | null) à « Appliquer » / « Retirer »
       var gc = scNorm(cur) || {}, per = {}, k = 0, ratios = {}, keep = false;
-      Object.keys(gc.per || {}).forEach(function (u) { per[u] = gc.per[u]; }); delete gc.per; if (!(gc.w > 0)) gc = gc.ar > 0 ? gc : null; // groupe : null = pas de cadre commun
+      // presets : cadres enregistrés (12 au plus) ; sel : images sélectionnées dans la bande (index) ; anchor : point de départ de la sélection Maj + clic.
+      var presets = (gc.presets || []).map(function (q) { return Object.assign({}, q); }), sel = { 0: 1 }, anchor = 0;
+      Object.keys(gc.per || {}).forEach(function (u) { per[u] = gc.per[u]; }); delete gc.per; delete gc.presets; if (!(gc.w > 0)) gc = gc.ar > 0 ? gc : null; // groupe : null = pas de cadre commun
       var ov = el("div", { class: "bmodal bcropw" }), stage = el("div", { class: "bcst" }), im = el("img", { draggable: false }), rc = el("div", { class: "bcr" }), cnt = el("span", { class: "hint" });
       var HS = ["nw", "n", "ne", "e", "se", "s", "sw", "w"], hs = HS.map(function (m) { return el("b", { class: "bch " + m, "data-m": m }); });
       rc.appendChild(el("i", { class: "bcg" })); hs.forEach(function (h) { rc.appendChild(h); }); stage.appendChild(im); stage.appendChild(rc);
@@ -1761,7 +1768,7 @@
         msg.textContent = per[u()] ? "Cette image a son propre cadre." : "Ce cadre vaut pour toutes les images du groupe sans cadre à part.";
         paintStrip();
       }
-      function paintStrip() { strip.querySelectorAll(".bsc").forEach(function (b, i) { b.classList.toggle("on", i === k); scCell(b, Object.assign({}, scBase(gc) || {}, { per: per }), urls[i]); if (!scFor(Object.assign({}, scBase(gc) || {}, { per: per }), urls[i])) b.style.aspectRatio = "16 / 9"; }); }
+      function paintStrip() { strip.querySelectorAll(".bsc").forEach(function (b, i) { b.classList.toggle("on", i === k); b.classList.toggle("sel", !!sel[i]); scCell(b, Object.assign({}, scBase(gc) || {}, { per: per }), urls[i]); if (!scFor(Object.assign({}, scBase(gc) || {}, { per: per }), urls[i])) b.style.aspectRatio = "16 / 9"; }); }
       function load(i, then) { var x = new Image(); x.onload = function () { ratios[urls[i]] = x.naturalWidth / x.naturalHeight; if (then) then(); }; x.onerror = function () { if (then) then(); }; x.src = imgShow(urls[i]); }
       function go(i) { k = (i + urls.length) % urls.length; if (ratios[u()]) paint(); else load(k, paint); }
       im.addEventListener("load", function () { if (!ratios[u()] && im.naturalWidth) { ratios[u()] = im.naturalWidth / im.naturalHeight; paint(); } });
@@ -1788,21 +1795,70 @@
       SC_AR.forEach(function (a) { arRow.appendChild(el("button", { type: "button", text: a[0], on: { click: function () { shape(a[1]); } } })); });
       arRow.appendChild(el("button", { type: "button", text: "Image entière", on: { click: function () { setRect({ l: 0, t: 0, w: 1, h: 1 }); paint(); } } }));
       ownCk.addEventListener("change", function () { if (ownCk.checked) per[u()] = scNorm(Object.assign({}, rect(), { ar: rect().w / rect().h * ir() })); else delete per[u()]; paint(); });
-      urls.slice(0, 80).forEach(function (x, i) { strip.appendChild(el("button", { type: "button", class: "bsc", title: "Voir cette image", on: { click: function () { go(i); } } }, [el("i", { class: "bsi", style: 'background-image:url("' + imgShow(x) + '")' })])); });
-      var result = function () { var c = scBase(gc) ? Object.assign({}, gc) : {}; if (Object.keys(per).length) c.per = per; return scNorm(c); };
+      // Sélection comme dans un dossier : clic = voir cette image ; Ctrl / Cmd + clic = ajouter ou retirer ; Maj + clic = plage ; Ctrl / Cmd + A = tout (Gus 02/12).
+      function selIdx() { return Object.keys(sel).map(Number).sort(function (a, b) { return a - b; }); }
+      function selMsg() { var n = selIdx().length; selInfo.textContent = n > 1 ? n + " images sélectionnées : clique un cadre enregistré, ou glisse-les dessus, pour le leur appliquer." : "Clic : voir l'image · Ctrl / Cmd + clic : ajouter à la sélection · Maj + clic : plage · ← → : image suivante / précédente."; }
+      function pick(i, e) {
+        if (e.shiftKey) { var a = Math.min(anchor, i), z = Math.max(anchor, i); sel = {}; for (var j = a; j <= z; j++) sel[j] = 1; paintStrip(); selMsg(); return; }
+        if (e.metaKey || e.ctrlKey) { if (sel[i]) delete sel[i]; else sel[i] = 1; anchor = i; if (!Object.keys(sel).length) sel[k] = 1; paintStrip(); selMsg(); return; }
+        sel = {}; sel[i] = 1; anchor = i; selMsg(); go(i);
+      }
+      var selInfo = el("p", { class: "hint" });
+      urls.slice(0, 300).forEach(function (x, i) {
+        var b = el("button", { type: "button", class: "bsc", draggable: "true", title: "Clic : voir · Ctrl / Cmd + clic : sélection · Maj + clic : plage · glisser sur un cadre enregistré pour l'appliquer", on: { click: function (e) { pick(i, e); } } }, [el("i", { class: "bsi", style: 'background-image:url("' + imgShow(x) + '")' })]);
+        b.addEventListener("dragstart", function (e) { if (!sel[i]) { sel = {}; sel[i] = 1; anchor = i; paintStrip(); selMsg(); } e.dataTransfer.effectAllowed = "copy"; e.dataTransfer.setData("text/plain", "kinou-crop"); });
+        strip.appendChild(b);
+      });
+      // Cadres enregistrés : « Cadre commun » (les images sélectionnées reprennent le cadre du groupe) + les cadres enregistrés ; un clic ou le glisser-déposer
+      // de la sélection applique ce cadre à chacune de ces images (cadre à part de l'image, `per`).
+      var preBox = el("div", { class: "bcpre" }), preName = el("input", { type: "text", class: "nodirty", placeholder: "Nom du cadre (facultatif)", maxlength: "30" }), pmsg = el("p", { class: "hint" });
+      function applyTo(q) { // q = null : cadre commun du groupe
+        var idx = selIdx(); if (!idx.length) return;
+        Promise.all(idx.map(function (i) { return new Promise(function (ok) { if (ratios[urls[i]]) ok(); else load(i, ok); }); })).then(function () {
+          idx.forEach(function (i) { var u2 = urls[i]; if (!q) delete per[u2]; else per[u2] = scNorm({ l: q.l, t: q.t, w: q.w, h: q.h, ar: q.w / q.h * (ratios[u2] || 16 / 9) }); });
+          pmsg.textContent = q ? "Cadre « " + (q.n || "sans nom") + " » appliqué à " + idx.length + " image" + (idx.length > 1 ? "s" : "") + "." : idx.length + " image" + (idx.length > 1 ? "s reprennent" : " reprend") + " le cadre commun du groupe.";
+          paint();
+        });
+      }
+      function miniOf(q) { var m = el("i", { class: "bcpm" }); if (q) { var r = el("b", {}); r.style.cssText = "left:" + q.l * 100 + "%;top:" + q.t * 100 + "%;width:" + q.w * 100 + "%;height:" + q.h * 100 + "%"; m.appendChild(r); } return m; }
+      function chip(label, q, i) {
+        var b = el("div", { class: "bcpc", title: q ? "Clic : appliquer ce cadre aux images sélectionnées (ou glisse-les ici)" : "Clic : les images sélectionnées reprennent le cadre commun du groupe (ou glisse-les ici)" });
+        b.appendChild(el("button", { type: "button", class: "bcpb", on: { click: function () { applyTo(q); } } }, [miniOf(q), el("span", { text: label })]));
+        if (q) b.appendChild(el("button", { type: "button", class: "bx", title: "Supprimer ce cadre enregistré", text: "×", on: { click: function () { presets.splice(i, 1); paintPresets(); } } }));
+        b.addEventListener("dragover", function (e) { e.preventDefault(); e.dataTransfer.dropEffect = "copy"; b.classList.add("over"); });
+        b.addEventListener("dragleave", function () { b.classList.remove("over"); });
+        b.addEventListener("drop", function (e) { e.preventDefault(); b.classList.remove("over"); applyTo(q); });
+        return b;
+      }
+      function paintPresets() { preBox.textContent = ""; preBox.appendChild(chip("Cadre commun", null)); presets.forEach(function (q, i) { preBox.appendChild(chip(q.n || "Cadre " + (i + 1), q, i)); }); }
+      var preSave = el("div", { class: "bcpsave" }, [preName, el("button", { type: "button", class: "btn ghost", text: "+ Enregistrer le cadre de l'image affichée", on: { click: function () {
+        if (presets.length >= 12) { pmsg.textContent = "12 cadres enregistrés au maximum : supprime-en un."; return; }
+        var r = rect(); presets.push({ n: (preName.value.trim() || "Cadre " + (presets.length + 1)).slice(0, 30), l: r.l, t: r.t, w: r.w, h: r.h }); preName.value = ""; pmsg.textContent = ""; paintPresets();
+      } } })]);
+      paintPresets(); selMsg();
+      // Flèches ← → : image précédente / suivante ; Ctrl / Cmd + A : toute la bande (sauf dans un champ de texte).
+      function onKey(e) {
+        var tg = e.target; if (tg && /^(INPUT|TEXTAREA|SELECT)$/.test(tg.tagName)) return;
+        if (e.key === "ArrowLeft" || e.key === "ArrowRight") { e.preventDefault(); var n = (k + (e.key === "ArrowRight" ? 1 : -1) + urls.length) % urls.length; sel = {}; sel[n] = 1; anchor = n; selMsg(); go(n); }
+        else if ((e.metaKey || e.ctrlKey) && (e.key === "a" || e.key === "A")) { e.preventDefault(); sel = {}; urls.forEach(function (z, i) { sel[i] = 1; }); paintStrip(); selMsg(); }
+      }
+      document.addEventListener("keydown", onKey);
+      function closeWin() { document.removeEventListener("keydown", onKey); ov.remove(); }
+      var result = function () { var c = scBase(gc) ? Object.assign({}, gc) : {}; if (Object.keys(per).length) c.per = per; if (presets.length) c.presets = presets.map(function (q) { return Object.assign({}, q); }); return scNorm(c); };
       var box = el("div", { class: "bmbox" }, [el("span", { class: "label", text: title }),
         el("p", { class: "hint", text: "Le rectangle rouge montre ce qui sera visible : glisse un côté ou un coin pour le déformer, l'intérieur pour le déplacer." }), stage,
         el("div", { class: "row" }, [el("button", { type: "button", class: "btn ghost", text: "◀", on: { click: function () { go(k - 1); } } }), cnt, el("button", { type: "button", class: "btn ghost", text: "▶", on: { click: function () { go(k + 1); } } })]),
         el("span", { class: "label", text: "Formes toutes faites" }), arRow,
         el("label", { class: "bcck" }, [keepCk, " Garder la forme en tirant un coin"]),
         opt && opt.thumb ? null : el("label", { class: "bcck" }, [ownCk, " Cadre à part pour cette image seulement"]), opt && opt.thumb ? null : msg,
-        opt && opt.thumb ? null : el("span", { class: "label", text: "Résultat sur toutes les images" }), opt && opt.thumb ? null : strip,
+        opt && opt.thumb ? null : el("span", { class: "label", text: "Cadres enregistrés" }), opt && opt.thumb ? null : preBox, opt && opt.thumb ? null : preSave, opt && opt.thumb ? null : pmsg,
+        opt && opt.thumb ? null : el("span", { class: "label", text: "Résultat sur toutes les images" }), opt && opt.thumb ? null : strip, opt && opt.thumb ? null : selInfo,
         el("div", { class: "fwbtns" }, [
-          el("button", { type: "button", class: "btn primary", text: "Appliquer", on: { click: function () { ov.remove(); done(result()); } } }),
-          el("button", { type: "button", class: "btn ghost", text: "Retirer tout recadrage", on: { click: function () { ov.remove(); done(null); } } }),
-          el("button", { type: "button", class: "btn ghost", text: "Annuler", on: { click: function () { ov.remove(); } } })])]);
+          el("button", { type: "button", class: "btn primary", text: "Appliquer", on: { click: function () { closeWin(); done(result()); } } }),
+          el("button", { type: "button", class: "btn ghost", text: "Retirer tout recadrage", on: { click: function () { closeWin(); done(presets.length ? scNorm({ presets: presets }) : null); } } }),
+          el("button", { type: "button", class: "btn ghost", text: "Annuler", on: { click: function () { closeWin(); } } })])]);
       if (opt && opt.thumb) keepCk.checked = true; // vignette : la forme 16:9 se garde en tirant un coin
-      ov.appendChild(box); ov.addEventListener("click", function (e) { if (e.target === ov) ov.remove(); }); document.body.appendChild(ov); go(0);
+      ov.appendChild(box); ov.addEventListener("click", function (e) { if (e.target === ov) closeWin(); }); document.body.appendChild(ov); go(0);
     }
     function modal(title, kids) {
       var ov = el("div", { class: "bmodal" }), box = el("div", { class: "bmbox small" }, [el("span", { class: "label", text: title })].concat(kids));
