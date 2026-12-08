@@ -9795,7 +9795,9 @@
             "s": 11.52,
             "d": 3.16
           }
-        ]
+        ],
+        "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mxestf3et02iw8/montage-15360-1480_3880-1720_11520-3160.mp4",
+        "vf": "https://d3toxii6rvamjf.cloudfront.net/nous/mxeskiwy0be1cm/web.mp4"
       },
       "hist": {
         "snip": [
@@ -9824,16 +9826,6 @@
           "up": true
         }
       ],
-      "pend": {
-        "snip": {
-          "path": "data/encode/rapide-1796740355498-qrnfh.json",
-          "id": "mxestf3et02iw8",
-          "s": 15.36,
-          "d": 1.48,
-          "pj": "[{\"s\":15.36,\"d\":1.48},{\"s\":3.88,\"d\":1.72},{\"s\":11.52,\"d\":3.16}]",
-          "from": "https://d3toxii6rvamjf.cloudfront.net/nous/mxeskiwy0be1cm/web.mp4"
-        }
-      },
       "client": "Petit Bateau",
       "cshow": false
     }
