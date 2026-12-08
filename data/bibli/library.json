@@ -876,12 +876,12 @@
       "src": "upload",
       "enc": {
         "path": "data/encode/film-1796728024050-0inah.json",
-        "id": "mxelh4367rr82e",
-        "sending": true
+        "id": "mxelh4367rr82e"
       },
       "size": 413504808,
       "at": "2026-12-08T11:07:04.050Z",
-      "by": "Gurvan"
+      "by": "Gurvan",
+      "mkey": "depot/2rdn5ca96dreiizb7awj/Lio-dans-les-etoiles-Un-film-de-Sarah-Megan-Allouch-2024-Video.mp4"
     }
   ]
 }
