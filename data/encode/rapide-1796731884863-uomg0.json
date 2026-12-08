@@ -1,0 +1,35 @@
+{
+  "jobs": [
+    {
+      "id": "mxenrv3zi4ralb",
+      "kind": "snip",
+      "src": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/9ca6ec2c-1829-4fee-bead-2d90e7ab04c3-1280x720.2500.mp4",
+      "s": 40.8,
+      "d": 3.68,
+      "parts": [
+        {
+          "s": 40.8,
+          "d": 3.68
+        },
+        {
+          "s": 47.16,
+          "d": 1.64
+        },
+        {
+          "s": 65.32,
+          "d": 1
+        },
+        {
+          "s": 66.88,
+          "d": 1.88
+        },
+        {
+          "s": 53.08,
+          "d": 1.64
+        }
+      ]
+    }
+  ],
+  "at": "2026-12-08T12:11:24.863Z",
+  "by": "Gurvan"
+}
