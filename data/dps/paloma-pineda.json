@@ -706,9 +706,7 @@
         "https://images.slatecdn.net/VycieJKNYg3a4SOXosfFJI1HLb6r9s0yDQk5rJJ-ODo/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9pbGx1c3Ry/YXRpb24vZjFhMjQ4/NTEtMjQzMy00MWNj/LThmZDYtNThlZDdl/NjgwZjgzL2ZpZWYu/anBn.webp"
       ],
       "cat": "NARRATIVE",
-      "slate": 11349,
-      "featured": true,
-      "featuredOrder": 3
+      "slate": 11349
     },
     {
       "title": "GLITCH | Stills",
@@ -839,7 +837,9 @@
       "full": "https://d3toxii6rvamjf.cloudfront.net/nous/mxel1c80bvbmun/web.mp4",
       "img": "https://d3toxii6rvamjf.cloudfront.net/depot/xfbzf2eescd9wciysxtu/vignette.webp",
       "slate": "emxel1c80bvbmun",
-      "cat": "NARRATIVE"
+      "cat": "NARRATIVE",
+      "featured": true,
+      "featuredOrder": 3
     },
     {
       "title": "Tondeuz - Short Film",
