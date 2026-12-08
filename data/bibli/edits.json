@@ -9552,6 +9552,16 @@
             "d": 1.36
           }
         ]
+      },
+      "pend": {
+        "snip": {
+          "path": "data/encode/rapide-1796731550043-omqoz.json",
+          "id": "mxenkorf863bob",
+          "s": 196.16,
+          "d": 1.56,
+          "pj": "[{\"s\":196.16,\"d\":1.56},{\"s\":200.8,\"d\":1.56},{\"s\":94.52,\"d\":3},{\"s\":109.28,\"d\":4},{\"s\":346.96,\"d\":1.36}]",
+          "from": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/f1be50f3-c1f6-4b4c-9f0b-92e20bf6c7ea-1280x720.2500.mp4"
+        }
       }
     },
     "s5891": {
