@@ -3,9 +3,14 @@
     {
       "id": "mxeulpmk2lvfn2",
       "kind": "film",
-      "key": "depot/ctyzq52fktywejve4adc/261127_Revelation_edit_30s_v2_DC_FR.mov"
+      "key": "depot/ctyzq52fktywejve4adc/261127_Revelation_edit_30s_v2_DC_FR.mov",
+      "progress": {
+        "step": "lecture",
+        "pct": 0
+      }
     }
   ],
   "at": "2026-12-08T15:22:57.989Z",
-  "by": "Gurvan"
+  "by": "Gurvan",
+  "startedAt": "2026-12-08T15:23:28.165Z"
 }
