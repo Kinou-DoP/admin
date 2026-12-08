@@ -9428,8 +9428,7 @@
         ],
         "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mxenrv3zi4ralb/montage-40800-3680_47160-1640_65320-1000_66880-1880_53080-1640.mp4",
         "vf": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/9ca6ec2c-1829-4fee-bead-2d90e7ab04c3-1280x720.2500.mp4"
-      },
-      "pend": {}
+      }
     },
     "emxel1c80bvbmun": {
       "title": "La dissidente",
@@ -9583,7 +9582,9 @@
             "s": 716.8,
             "d": 3.8
           }
-        ]
+        ],
+        "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mxeqk1ewbrfb5m/montage-62840-1520_108240-2840_676560-2240_669520-1560_716800-3800.mp4",
+        "vf": "https://d3toxii6rvamjf.cloudfront.net/nous/mxelh4367rr82e/web.mp4"
       },
       "hist": {
         "img": [
@@ -9611,17 +9612,7 @@
           ],
           "up": true
         }
-      ],
-      "pend": {
-        "snip": {
-          "path": "data/encode/rapide-1796736558632-pd2qy.json",
-          "id": "mxeqk1ewbrfb5m",
-          "s": 62.84,
-          "d": 1.52,
-          "pj": "[{\"s\":62.84,\"d\":1.52},{\"s\":108.24,\"d\":2.84},{\"s\":676.56,\"d\":2.24},{\"s\":669.52,\"d\":1.56},{\"s\":716.8,\"d\":3.8}]",
-          "from": "https://d3toxii6rvamjf.cloudfront.net/nous/mxelh4367rr82e/web.mp4"
-        }
-      }
+      ]
     },
     "s7110": {
       "snip": {
