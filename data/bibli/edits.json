@@ -9304,66 +9304,9 @@
       ]
     },
     "imxekg0qh": {
+      "title": "GLITCH | Stills",
       "dir": "Bastien Solignac",
-      "prod": "Cobalt Films",
-      "dops": [
-        "Paloma Pineda"
-      ],
-      "types": [
-        "Short Film",
-        "Stills"
-      ],
-      "scrop": {
-        "w": 0.7704878222137983,
-        "h": 1,
-        "l": 0.1157985452994693,
-        "t": 0,
-        "ar": 1.37,
-        "per": {
-          "https://d3toxii6rvamjf.cloudfront.net/depot/qqf8bie7yti3i8ph5c3z/045_o-jpg.webp": {
-            "w": 1,
-            "h": 0.7438400743840073,
-            "l": 0,
-            "t": 0.12807996280799633,
-            "ar": 2.39
-          },
-          "https://d3toxii6rvamjf.cloudfront.net/depot/qqf8bie7yti3i8ph5c3z/044_o-jpg.webp": {
-            "w": 1,
-            "h": 0.7438400743840073,
-            "l": 0,
-            "t": 0.12807996280799633,
-            "ar": 2.39
-          },
-          "https://d3toxii6rvamjf.cloudfront.net/depot/qqf8bie7yti3i8ph5c3z/043_o-jpg.webp": {
-            "w": 1,
-            "h": 0.7438400743840073,
-            "l": 0,
-            "t": 0.12807996280799633,
-            "ar": 2.39
-          },
-          "https://d3toxii6rvamjf.cloudfront.net/depot/qqf8bie7yti3i8ph5c3z/042_o-jpg.webp": {
-            "w": 1,
-            "h": 0.7438400743840073,
-            "l": 0,
-            "t": 0.12807996280799633,
-            "ar": 2.39
-          },
-          "https://d3toxii6rvamjf.cloudfront.net/depot/qqf8bie7yti3i8ph5c3z/075_o-jpg.webp": {
-            "w": 1,
-            "h": 0.7438400743840073,
-            "l": 0,
-            "t": 0.12807996280799633,
-            "ar": 2.39
-          },
-          "https://d3toxii6rvamjf.cloudfront.net/depot/qqf8bie7yti3i8ph5c3z/074_o-jpg.webp": {
-            "w": 1,
-            "h": 0.7438400743840073,
-            "l": 0,
-            "t": 0.12807996280799633,
-            "ar": 2.39
-          }
-        }
-      }
+      "prod": "Cobalt Films"
     }
   }
 }
