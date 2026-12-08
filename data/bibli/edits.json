@@ -9509,7 +9509,13 @@
           ],
           "key": "s5891"
         }
-      ]
+      ],
+      "crop": {
+        "z": 1.05,
+        "x": 50,
+        "y": 50,
+        "t": false
+      }
     },
     "emxelfaf4obykcp": {
       "title": "Les Artifices",
