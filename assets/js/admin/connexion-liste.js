@@ -127,13 +127,17 @@
         none.hidden = n > 0;
       }
       var touch = !!(window.matchMedia && matchMedia("(pointer: coarse)").matches);
-      find.addEventListener("input", function () { // téléphone : la page ne rétrécit pas quand la liste se filtre (sinon elle remonte et le doigt tombe sur le tableau d'avancement, Gus 08/12)
-        if (touch && !ul._h) { ul._h = ul.offsetHeight; ul.style.minHeight = ul._h + "px"; }
-        filter();
-      });
-      if (touch) find.addEventListener("focus", function () { setTimeout(function () { // barre de recherche juste sous l'en-tête (fixe sur téléphone : sans cette marge, la liste passait dessous et un clic sur un nom ouvrait l'accueil)
-        try { var tp = document.querySelector(".top"), pos = tp ? getComputedStyle(tp).position : "", h = tp && (pos === "fixed" || pos === "sticky") ? tp.getBoundingClientRect().bottom : 0; window.scrollTo(0, Math.max(0, window.pageYOffset + find.getBoundingClientRect().top - h - 10)); } catch (e) {}
-      }, 350); }); // la liste juste sous la barre, le tableau au-dessus
+      find.addEventListener("input", filter);
+      // Téléphone (Gus 08/12) : taper un nom pendant que le clavier est ouvert décalait la page entre le doigt et le clic (le clavier se referme au premier toucher
+      // hors de la barre) : le clic tombait sur un autre chef op, ou sur le tableau. On ouvre donc la fiche au toucher lui-même (touchend, mise en page encore intacte),
+      // sans clic ensuite ; un doigt qui fait défiler la liste n'ouvre rien.
+      if (touch) {
+        var tp0 = null;
+        ul.addEventListener("touchstart", function (e) { var t = e.touches[0], a = e.target.closest ? e.target.closest("a") : null; tp0 = e.touches.length === 1 && a ? { x: t.clientX, y: t.clientY, a: a } : null; }, { passive: true });
+        ul.addEventListener("touchmove", function (e) { var t = e.touches[0]; if (tp0 && (Math.abs(t.clientX - tp0.x) > 10 || Math.abs(t.clientY - tp0.y) > 10)) tp0 = null; }, { passive: true });
+        ul.addEventListener("touchend", function (e) { var p = tp0; tp0 = null; if (!p || !e.cancelable) return; e.preventDefault(); location.hash = p.a.getAttribute("href"); });
+        ul.addEventListener("touchcancel", function () { tp0 = null; }, { passive: true });
+      }
       find.addEventListener("keydown", function (e) {
         if (e.key === "Escape") { find.value = ""; filter(); }
         if (e.key === "Enter" && touch) { e.preventDefault(); find.blur(); return; } // loupe du clavier : il se ferme, la liste reste là
