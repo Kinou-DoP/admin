@@ -307,7 +307,8 @@
     }
     function drawAll() { drawTabs(); drawLeft(); drawRight(); }
     search.addEventListener("input", function () { q = search.value; drawRight(); drawSug(); });
-    search.addEventListener("blur", function () { setTimeout(function () { sugBox.hidden = true; }, 150); });
+    sugBox.addEventListener("touchstart", function () { sugBox._touch = Date.now(); }, { passive: true }); // téléphone : le doigt sur une suggestion ne la fait plus disparaître avant le clic (le 1er clic tombait sur ce qu'il y a dessous, Gus 08/12)
+    search.addEventListener("blur", function () { setTimeout(function () { if (Date.now() - (sugBox._touch || 0) < 1500) return; sugBox.hidden = true; }, 150); });
     function selPreview(f) { // aperçu avec ‹ › dans la liste de droite et « + » = ajouter à l'onglet ouvert (Gus 26/11)
       var l = shownR.indexOf(f) > -1 ? shownR : [f];
       navPlayer(l, l.indexOf(f), { addLabel: "Ajouter à « " + (tabs[cur] ? tabs[cur].name : "") + " »", inLabel: "Dans l'onglet", has: function (x) { var t = tabs[cur]; return t && t.ids.indexOf(sid(x)) > -1; }, add: function (x) { addFilm(x); },

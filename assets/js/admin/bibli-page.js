@@ -33,10 +33,11 @@
     var encT = 0;
     // Vidéos remplacées (« ↻ Remplacer la vidéo », edits.json : `enc`) : la nouvelle version est reprise ici aussi, sans attendre
     // qu'on rouvre la fenêtre du film (Gus 25/11 : film resté « encodage en cours » des heures après la fin du robot).
+    var edPend = false; // des demandes au robot encore en attente dans edits.json (même si le film n'est plus ouvert)
     function encCheckEdits() {
       return readFile(BIB_EDITS).then(function (o) {
         var fl = (o && o.films) || {}, vp = function (x) { return (x.versions || []).filter(function (v) { return v.enc && v.enc.path && !v.enc.error; }); }, keys = Object.keys(fl).filter(function (k) { var e = fl[k].enc; return e && e.path && !e.error && !e.sending || fl[k].pend || vp(fl[k]).length; });
-        if (!keys.length) return;
+        edPend = !!keys.length; if (!keys.length) return;
         var paths = [];
         keys.forEach(function (k) { var x = fl[k]; vp(x).forEach(function (v) { paths.push(v.enc.path); }); if (x.enc && x.enc.path) paths.push(x.enc.path); if (x.pend) Object.keys(x.pend).forEach(function (w) { if (x.pend[w] && x.pend[w].path) paths.push(x.pend[w].path); }); });
         paths = paths.filter(function (p, k, a) { return a.indexOf(p) === k; });
@@ -89,7 +90,7 @@
         });
       }).catch(function () {}).then(function () {
         if (location.hash !== "#/bibli" || !data) return;
-        if ((data.films || []).some(function (x) { return (x.enc && !x.enc.error) || x.pend || (x.versions || []).some(function (v) { return v.enc && !v.enc.error; }); })) encT = setTimeout(encCheck, x_pend() ? 6000 : 20000);
+        if (edPend || (data.films || []).some(function (x) { return (x.enc && !x.enc.error) || x.pend || (x.versions || []).some(function (v) { return v.enc && !v.enc.error; }); })) encT = setTimeout(encCheck, x_pend() || edPend ? 6000 : 20000);
       });
     }
     if (!emb && !openNext && !(window.matchMedia && matchMedia("(max-width: 700px), (pointer: coarse)").matches)) setTimeout(function () { q.focus(); }, 50); // (pas sur téléphone : le clavier s'ouvrirait) // on tape directement, sans cliquer sur la barre (Gus 26/11)
@@ -101,7 +102,8 @@
       else if (e.key === "Escape") { sugBox.hidden = true; }
       else if (e.key === "Backspace" && !q.value && st.chips.length) { st.chips.pop(); draw(); }
     });
-    q.addEventListener("blur", function () { setTimeout(function () { sugBox.hidden = true; }, 150); });
+    sugBox.addEventListener("touchstart", function () { sugBox._touch = Date.now(); }, { passive: true }); // téléphone : le doigt sur une suggestion ne la fait plus disparaître avant le clic (le 1er clic tombait sur ce qu'il y a dessous, Gus 08/12)
+    q.addEventListener("blur", function () { setTimeout(function () { if (Date.now() - (sugBox._touch || 0) < 1500) return; sugBox.hidden = true; }, 150); });
     q.addEventListener("focus", suggest);
     function suggest() {
       sugBox.textContent = "";

@@ -346,7 +346,8 @@
       else if (e.key === "Enter") { e.preventDefault(); sugBox.hidden = true; } // Entrée sans suggestion choisie : on garde la recherche, les suggestions se ferment
       else if (e.key === "Backspace" && !inp.value && chips.length) { chips.pop(); draw(); }
     });
-    inp.addEventListener("blur", function () { setTimeout(function () { sugBox.hidden = true; }, 150); }); // clic à côté : les suggestions se ferment (comme dans le video club)
+    sugBox.addEventListener("touchstart", function () { sugBox._touch = Date.now(); }, { passive: true }); // téléphone : le doigt sur une suggestion ne la fait plus disparaître avant le clic (le 1er clic tombait sur ce qu'il y a dessous, Gus 08/12)
+    inp.addEventListener("blur", function () { setTimeout(function () { if (Date.now() - (sugBox._touch || 0) < 1500) return; sugBox.hidden = true; }, 150); }); // clic à côté : les suggestions se ferment (comme dans le video club)
     inp.addEventListener("focus", function () { suggest(); });
     bibLoad().then(function (d) { data = d; draw(); inp.focus(); }, function (e) { info.textContent = "Video club indisponible : " + e.message; });
     return ov;
