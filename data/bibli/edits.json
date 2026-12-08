@@ -9297,12 +9297,7 @@
       "title": "GLITCH | Stills",
       "dir": "Bastien Solignac",
       "prod": "Cobalt Films",
-      "crop": {
-        "z": 1.27,
-        "x": 50,
-        "y": 50,
-        "t": false
-      }
+      "crop": null
     },
     "s4184": {
       "extras": [
