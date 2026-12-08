@@ -14,7 +14,15 @@
       "types": [
         "Music Video"
       ],
-      "zoom": 1.32
+      "zoom": 1.32,
+      "extras": [
+        {
+          "title": "Her \"Icarus\"",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1557836847-her-icarus.1280x720.2500.mp4",
+          "img": "https://images.slatecdn.net/etVNddl0yPvbVhb7ZVoHqyRndwzpIqAxNP-kbDeQ6O4/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8x/NTk1MjQwMDUwOTI4/L2NhcHR1cmUtZC1l/Y3Jhbi0yMDIwLTA3/LTIwLWEtMTIuMTMu/NTMtMi5wbmc.webp",
+          "key": "s3397"
+        }
+      ]
     },
     "3399": {
       "types": [
@@ -35,7 +43,20 @@
         "Narrative"
       ],
       "title": "Lucia En El Limbo",
-      "zoom": 1.13
+      "zoom": 1.13,
+      "info": {
+        "year": "2019",
+        "runtime": "20",
+        "starring": "Ana Camila Arenas, Mayte Ortega Floris, Rosibel de la Trinidad Carvajal",
+        "auto": [
+          "year",
+          "runtime",
+          "starring"
+        ],
+        "autoSrc": [
+          "https://premiersplans.org/en/film/lucia-en-el-limbo"
+        ]
+      }
     },
     "3424": {
       "types": [
@@ -43,7 +64,22 @@
         "Narrative"
       ],
       "zoom": 1.34,
-      "title": "Mort Aux Codes"
+      "title": "Mort Aux Codes",
+      "info": {
+        "year": "2018",
+        "runtime": "14",
+        "starring": "Michèle Goddet, Marouan Iddoub, Olivier Rabourdin",
+        "auto": [
+          "year",
+          "runtime",
+          "starring"
+        ],
+        "autoSrc": [
+          "https://unifrance.org/film/46508/mort-aux-codes",
+          "https://festivaltouscourts.com/film/mort-aux-codes-2/",
+          "https://www.cnc.fr/professionnels/visas-et-classification/145825"
+        ]
+      }
     },
     "3425": {
       "types": [
@@ -99,7 +135,18 @@
         2.392,
         2.392
       ],
-      "title": "Sous Les Pavés"
+      "title": "Sous Les Pavés",
+      "info": {
+        "year": "2020",
+        "runtime": "25",
+        "auto": [
+          "year",
+          "runtime"
+        ],
+        "autoSrc": [
+          "https://www.unifrance.org/film/52708/sous-les-paves"
+        ]
+      }
     },
     "4374": {
       "images": [
@@ -163,7 +210,20 @@
         "Narrative",
         "Fiction"
       ],
-      "title": "Ligie"
+      "title": "Ligie",
+      "info": {
+        "year": "2020",
+        "runtime": "25",
+        "starring": "Sarah Lefevre, Hélène Theunissen, Cédric Legoulven",
+        "auto": [
+          "year",
+          "runtime",
+          "starring"
+        ],
+        "autoSrc": [
+          "https://tportmarket.com/films/ligie/"
+        ]
+      }
     },
     "4414": {
       "types": [
@@ -185,6 +245,14 @@
     "4609": {
       "types": [
         "Commercial"
+      ],
+      "extras": [
+        {
+          "title": "Nissan - Nazaré",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/c9a07684-03e3-407b-9c27-830b160f9f05-1280x720.2500.mp4",
+          "img": "https://images.slatecdn.net/iTg8v8TzmrkVcKpmGi3ygNmC77FZuZ1fzZ7WnqJy670/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8x/NTkyNTgwNjE3MDk3/L2NhcHR1cmUtZC1l/Y3Jhbi0yMDIwLTA2/LTE5LWEtMTcuMjku/NTYtMi5wbmc.webp",
+          "key": "s4053"
+        }
       ]
     },
     "4648": {
@@ -301,7 +369,19 @@
       ],
       "zoom": 1.14,
       "zoomThumb": true,
-      "title": "Chasse Gardée"
+      "title": "Chasse Gardée",
+      "info": {
+        "year": "2022",
+        "runtime": "19",
+        "auto": [
+          "year",
+          "runtime"
+        ],
+        "autoSrc": [
+          "https://helicotronc.com/en/production/hunting-period/",
+          "https://unifrance.org/film/55600/chasse-gardee"
+        ]
+      }
     },
     "6237": {
       "types": [
@@ -321,8 +401,37 @@
             "https://images.slatecdn.net/WRi4r76ePztqT7c5mcZq3P9DeXEGxnOFRRiCZkcg0Wo/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy9m/ODE3YWE3YS1lZWU2/LTQ4YWItYTJhNC02/MzZlMGEyMmM2ZmYv/aW1hZ2UwMDExNi5q/cGVn.webp",
             "https://images.slatecdn.net/j24r364Z17ntgfF3QwUyEEcxEWg0XgjVDbGeZAm2tPM/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy85/MDQzMTY0MC02ODRj/LTRmYzEtODBkMi0w/OWIxOWM1NDIzZGIv/aW1hZ2UwMDExNy5q/cGVn.webp"
           ]
+        },
+        {
+          "title": "Le Sixième Enfant (feature film stills)",
+          "stills": [
+            "https://images.slatecdn.net/f9q_51KOr1YbK3BwO2q_SyvOVjeVrFXAjGeTonE36W4/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy9h/NmEzZjZkNC0zN2Vi/LTQzZWEtODdjMi1i/NGEyYzA4YTFhNTgv/aW1hZ2UwMDExMi5q/cGVn.webp",
+            "https://images.slatecdn.net/wCJMFNJU7bTRtJf4_XiWt5pc3BIWkhkO6mcrsbw6ikA/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy84/NTFkMWI5Yi05Y2Vm/LTQ4OGMtYmQ2MC02/MDYzMTUzNDQxMTMv/aW1hZ2UwMDExNC5w/bmc.webp",
+            "https://images.slatecdn.net/XFJRjFcWv3SfrfCGXEbpBtRClN1Q-2wi_6pBwe4go0s/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy9m/ZDQxYjNkMC05N2Nl/LTRhMTMtOTVjNS00/ODViODkxZDY5NzEv/aW1hZ2UwMDExMy5q/cGVn.webp",
+            "https://images.slatecdn.net/QiqdARe8WTYpt2Vj6XMbrTN1K4ZmwgvqZFDrIkLD7Mk/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy83/MWY3OWZhMS0wMjIw/LTRmOTQtOGRiMi0z/ZmUwOGY5NTk2N2Iv/aW1hZ2UwMDExNS5q/cGVn.webp",
+            "https://images.slatecdn.net/WRi4r76ePztqT7c5mcZq3P9DeXEGxnOFRRiCZkcg0Wo/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy9m/ODE3YWE3YS1lZWU2/LTQ4YWItYTJhNC02/MzZlMGEyMmM2ZmYv/aW1hZ2UwMDExNi5q/cGVn.webp",
+            "https://images.slatecdn.net/j24r364Z17ntgfF3QwUyEEcxEWg0XgjVDbGeZAm2tPM/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy85/MDQzMTY0MC02ODRj/LTRmYzEtODBkMi0w/OWIxOWM1NDIzZGIv/aW1hZ2UwMDExNy5q/cGVn.webp"
+          ],
+          "key": "s5971"
         }
-      ]
+      ],
+      "info": {
+        "year": "2022",
+        "runtime": "92",
+        "ratio": "1.5",
+        "starring": "Sara Giraudeau, Benjamin Lavernhe, Judith Chemla, Damien Bonnard",
+        "auto": [
+          "year",
+          "runtime",
+          "ratio",
+          "starring"
+        ],
+        "autoSrc": [
+          "https://www.unifrance.org/film/53055/le-sixieme-enfant",
+          "https://www.cineuropa.org/film/429433",
+          "https://Www.Wikipedia.org/wiki/The_Sixth_Child"
+        ]
+      }
     },
     "6250": {
       "types": [
@@ -333,7 +442,15 @@
       "types": [
         "Music Video"
       ],
-      "zoom": 1.19
+      "zoom": 1.19,
+      "extras": [
+        {
+          "title": "Josman - Seul",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/03e79740-5adb-476d-ac27-a9d6ba122b64-1280x720.2500.mp4",
+          "img": "https://images.slatecdn.net/JxtCbF12k7F4hh9P55eG7sA1GchX_9VY4SNvKXucfKc/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8z/ZGVkNGZhMi1mMDZk/LTRmZTUtOGQxYS1h/MmM3OGI3OGZjZDAv/Y2FwdHVyZS1kLWVj/cmFuLTIwMjItMDkt/MjgtYS0xNy4xMC4w/MC5wbmc.webp",
+          "key": "s4649"
+        }
+      ]
     },
     "6484": {
       "types": [
@@ -342,7 +459,17 @@
       ],
       "zoom": 1.36,
       "zoomPos": "50% 17.5%",
-      "title": "3615 Monique"
+      "title": "3615 Monique",
+      "info": {
+        "year": "2020",
+        "auto": [
+          "year"
+        ],
+        "autoSrc": [
+          "https://thetvdb.com/series/3615-monique",
+          "https://www.allocine.fr/series/ficheserie-24639/casting/saison-44884/"
+        ]
+      }
     },
     "6696": {
       "images": [
@@ -396,7 +523,20 @@
       "types": [
         "Short film stills"
       ],
-      "title": "CHEZ ALI"
+      "title": "CHEZ ALI",
+      "info": {
+        "year": "2023",
+        "runtime": "16",
+        "starring": "Mehdi Zekhnini, Blanche Pembe, Yvan Rami, Amélia Colonnello, Mathéo Kabati",
+        "auto": [
+          "year",
+          "runtime",
+          "starring"
+        ],
+        "autoSrc": [
+          "https://www.music-cinema.com/en/component/zoo/item/chez-ali?Itemid=215"
+        ]
+      }
     },
     "6726": {
       "types": [
@@ -409,7 +549,15 @@
       "types": [
         "Commercial"
       ],
-      "title": "Nike Air Jordan - Homecoming"
+      "title": "Nike Air Jordan - Homecoming",
+      "extras": [
+        {
+          "title": "Nike Air Jordan - chapter 2",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/34cf4173-bcbe-4ecd-a0e2-7bca62b8bd77-1280x720.2500.mp4",
+          "img": "https://images.slatecdn.net/OtSc5GI5AkUQ8AaZTkLCkhoZjpPMKI3dCwP-VwsuBUU/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8w/YzExZTVmYS0xZGQz/LTQ4MmUtYjkyOC1k/MDI4MzYxN2I1Njkv/Y2FwdHVyZS1kLWVj/cmFuLTIwMjMtMDct/MjQtYS0xNy4zMS4z/NC5wbmc.webp",
+          "key": "s6453"
+        }
+      ]
     },
     "6839": {
       "zoom": 1.2
@@ -418,7 +566,20 @@
       "types": [
         "Short Film"
       ],
-      "title": "TRANSYLVANIE"
+      "title": "TRANSYLVANIE",
+      "info": {
+        "year": "2023",
+        "runtime": "15",
+        "auto": [
+          "year",
+          "runtime"
+        ],
+        "autoSrc": [
+          "https://unifrance.org/film/56873/transylvanie",
+          "https://www.shortfilms.org.uk/films/transylvanie",
+          "https://schedule.sxsw.com/2024/films/2196759"
+        ]
+      }
     },
     "7902": {
       "types": [
@@ -457,7 +618,16 @@
       "types": [
         "Narrative"
       ],
-      "title": "LADS"
+      "title": "LADS",
+      "extras": [
+        {
+          "title": "LADS - Extrait",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1b8e5c87-aad8-4606-9a09-e357720ded67-1280x720.2500.mp4",
+          "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/8981/944b798a-6457-11ef-bfce-022353abf6f5.mp4",
+          "img": "https://images.slatecdn.net/0X3thh8ArSDYfJTJh0KYgxkIcrnmr0Sghn0wPZKfNgw/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy9j/ZDZmMTcwZC1kODhl/LTQ4OWQtOWU4NC0x/NjY2ODBlMjA1NTcv/Y2FwdHVyZS1kLWVj/cmFuLTIwMjQtMDgt/MjctYS0xMS4zMC41/NC5wbmc.webp",
+          "key": "s8981"
+        }
+      ]
     },
     "9746": {
       "zoom": 1.37
