@@ -9884,13 +9884,8 @@
         "commercial",
         "comedy"
       ],
-      "pend": {
-        "thumb": {
-          "path": "data/encode/rapide-1796747273992-2o73x.json",
-          "id": "mxewxpfs8fha3j",
-          "t": 10.632
-        }
-      }
+      "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mxewxpfs8fha3j/vignette-10632-800.webp",
+      "thumbT": 10.632
     },
     "emxeulpml40kdor": {
       "title": "Déclaration",
