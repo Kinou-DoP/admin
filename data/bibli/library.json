@@ -1004,14 +1004,14 @@
       "src": "upload",
       "enc": {
         "path": "data/encode/film-1796743355133-2mn5n.json",
-        "id": "mxeulpml40kdor",
-        "sending": true
+        "id": "mxeulpml40kdor"
       },
       "size": 595879300,
       "at": "2026-12-08T15:22:35.132Z",
       "by": "Gurvan",
       "grp": "gmxeuluht",
-      "gi": 2
+      "gi": 2,
+      "mkey": "depot/icyzzxursnsdqq55yazz/Declaration_edit_30s_v2_DC_FR.mov"
     },
     {
       "key": "emxeulpmlmmenj2",
