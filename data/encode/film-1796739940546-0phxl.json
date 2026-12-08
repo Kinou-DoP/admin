@@ -4,13 +4,26 @@
       "id": "mxeskiwy0be1cm",
       "kind": "film",
       "key": "depot/3vwmgdqc7m3ruhe2cee7/petit_bateau_x_opera_de_paris_v1-1080p-.mp4",
-      "progress": {
-        "step": "vignette",
-        "pct": 0
+      "answer": {
+        "full": "https://d3toxii6rvamjf.cloudfront.net/nous/mxeskiwy0be1cm/web.mp4",
+        "ws": 26132269,
+        "video": "https://d3toxii6rvamjf.cloudfront.net/nous/mxeskiwy0be1cm/extrait-20707.mp4",
+        "snip": {
+          "s": 20.707,
+          "d": 5
+        },
+        "thumbT": 21.707,
+        "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mxeskiwy0be1cm/vignette-800.webp",
+        "img1600": "https://d3toxii6rvamjf.cloudfront.net/nous/mxeskiwy0be1cm/vignette-1600.webp",
+        "dur": 31.06,
+        "w": 1920,
+        "h": 1080,
+        "os": 21889631
       }
     }
   ],
   "at": "2026-12-08T14:25:45.778Z",
   "by": "Gurvan",
-  "startedAt": "2026-12-08T14:30:01.060Z"
+  "startedAt": "2026-12-08T14:30:01.060Z",
+  "doneAt": "2026-12-08T14:31:04.365Z"
 }
