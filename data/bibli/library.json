@@ -968,14 +968,14 @@
       "src": "upload",
       "enc": {
         "path": "data/encode/film-1796743355132-0jpup.json",
-        "id": "mxeulpmk2lvfn2",
-        "sending": true
+        "id": "mxeulpmk2lvfn2"
       },
       "size": 592784708,
       "at": "2026-12-08T15:22:35.132Z",
       "by": "Gurvan",
       "grp": "gmxeuluht",
-      "gi": 0
+      "gi": 0,
+      "mkey": "depot/ctyzq52fktywejve4adc/261127_Revelation_edit_30s_v2_DC_FR.mov"
     },
     {
       "key": "emxeulpmllw9a84",
