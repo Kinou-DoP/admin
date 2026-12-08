@@ -9262,7 +9262,25 @@
           ],
           "key": "s5890"
         }
-      ]
+      ],
+      "snip": {
+        "s": 12.167,
+        "d": 2.125,
+        "parts": [
+          {
+            "s": 12.167,
+            "d": 2.125
+          },
+          {
+            "s": 23.208,
+            "d": 1.959
+          },
+          {
+            "s": 28.625,
+            "d": 2.25
+          }
+        ]
+      }
     },
     "s9167": {
       "extras": [
@@ -9653,7 +9671,8 @@
         ],
         "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mxenmkxl40gglx/montage-364917-1500_483958-4167_407417-8708.mp4",
         "vf": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/a287f759-5e82-47f9-be4e-89daa2da8522-1280x720.2500.mp4"
-      }
+      },
+      "pend": {}
     }
   }
 }
