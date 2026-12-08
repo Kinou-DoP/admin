@@ -131,7 +131,9 @@
         if (touch && !ul._h) { ul._h = ul.offsetHeight; ul.style.minHeight = ul._h + "px"; }
         filter();
       });
-      if (touch) find.addEventListener("focus", function () { setTimeout(function () { try { find.scrollIntoView({ block: "start" }); } catch (e) {} }, 350); }); // la liste juste sous la barre, le tableau au-dessus
+      if (touch) find.addEventListener("focus", function () { setTimeout(function () { // barre de recherche juste sous l'en-tête (fixe sur téléphone : sans cette marge, la liste passait dessous et un clic sur un nom ouvrait l'accueil)
+        try { var tp = document.querySelector(".top"), pos = tp ? getComputedStyle(tp).position : "", h = tp && (pos === "fixed" || pos === "sticky") ? tp.getBoundingClientRect().bottom : 0; window.scrollTo(0, Math.max(0, window.pageYOffset + find.getBoundingClientRect().top - h - 10)); } catch (e) {}
+      }, 350); }); // la liste juste sous la barre, le tableau au-dessus
       find.addEventListener("keydown", function (e) {
         if (e.key === "Escape") { find.value = ""; filter(); }
         if (e.key === "Enter" && touch) { e.preventDefault(); find.blur(); return; } // loupe du clavier : il se ferme, la liste reste là
