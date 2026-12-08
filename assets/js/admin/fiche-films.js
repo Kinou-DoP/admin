@@ -834,9 +834,19 @@
     if (!c.full && !c.video) {
       var ho = (state.overrides[c.slate] || {}).hover;
       var hcheck = el("input", { type: "checkbox" }); hcheck.checked = !!ho;
-      var hin = el("input", { type: "url", class: "stills nodirty", placeholder: "Lien Slate de la vidéo (son extrait jouera au survol)", value: ho ? ho.link || "" : "" });
-      var hst = el("p", { class: "hint", text: ho ? "Extrait : " + (ho.title || "") : "" });
-      var hrow = el("div", { class: "hrow" }, [hin, hst]); hrow.hidden = !ho;
+      var hin = el("input", { type: "url", class: "stills nodirty", placeholder: "Lien de la vidéo, ou 🔍 pour la chercher dans le video club (son extrait jouera au survol)", value: ho ? ho.link || ho.title || "" : "" });
+      var hst = el("p", { class: "hint", text: ho ? "Extrait : " + (ho.title || "") + (ho.link ? "" : " (video club)") : "" });
+      // Recherche dans le video club (Gus 08/12) : l'extrait du film choisi (celui du video club, retouches comprises) jouera au survol ; pas de lien, pas d'adresse Slate : `hover: { title, video, img, key }`.
+      var hfind = el("button", { type: "button", class: "btn ghost bplus", text: "🔍", title: "Chercher un film dans le video club : son extrait jouera au survol", on: { click: function () {
+        function snipOf(f) { return f.snipVideo || (f.snip && f.snip.v) || f.video || ""; }
+        bibPicker("Vidéo dont l'extrait jouera au survol", function (f) {
+          var vid = snipOf(f);
+          if (!vid) { hst.textContent = "« " + (f.title || "ce film") + " » n'a pas d'extrait (encodage en cours ?) : choisis-en un autre."; return; }
+          var h = { title: f.title, video: vid, key: f.key }; if (f.img) h.img = f.img;
+          hcheck.checked = true; hrow.hidden = false; setOverride(c, "hover", h); hin.value = f.title || ""; hst.textContent = "Extrait : " + (f.title || "") + " (video club)"; sync(); touch();
+        }, { dop: state.slug && state !== fic && state !== spot ? rcBase(state.name || "") : undefined, exclude: function (f) { return f.key === vcKey(c.slate) || !snipOf(f); } });
+      } } });
+      var hrow = el("div", { class: "hrow" }, [el("div", { style: "display:flex;gap:6px;align-items:center" }, [hin, hfind]), hst]); hrow.hidden = !ho; hin.style.flex = "1";
       hcheck.addEventListener("change", function () {
         hrow.hidden = !hcheck.checked;
         if (!hcheck.checked && (state.overrides[c.slate] || {}).hover) { setOverride(c, "hover"); hin.value = ""; hst.textContent = ""; sync(); touch(); }
