@@ -3,9 +3,14 @@
     {
       "id": "mxeulpmllw9a84",
       "kind": "film",
-      "key": "depot/nt6ez3i6zgnfc8msxpak/braquage_30s_v3_DC_FR.mov"
+      "key": "depot/nt6ez3i6zgnfc8msxpak/braquage_30s_v3_DC_FR.mov",
+      "progress": {
+        "step": "lecture",
+        "pct": 0
+      }
     }
   ],
   "at": "2026-12-08T15:23:26.872Z",
-  "by": "Gurvan"
+  "by": "Gurvan",
+  "startedAt": "2026-12-08T15:28:53.614Z"
 }
