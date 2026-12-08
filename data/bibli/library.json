@@ -854,14 +854,26 @@
       "dops": [],
       "cats": [],
       "src": "upload",
-      "enc": {
-        "path": "data/encode/film-1796727601000-0zqj6.json",
-        "id": "mxel81nsmd4vd4"
-      },
       "size": 701463246,
       "at": "2026-12-08T11:00:01.000Z",
       "by": "Gurvan",
-      "mkey": "depot/uip5uc2465fgqrz9yb7x/TRIP-TO-SANTAREM-by-Laure-Desmazieres-ENG-SUB-Videos-films-sur.mp4"
+      "mkey": "depot/uip5uc2465fgqrz9yb7x/TRIP-TO-SANTAREM-by-Laure-Desmazieres-ENG-SUB-Videos-films-sur.mp4",
+      "full": "https://d3toxii6rvamjf.cloudfront.net/nous/mxel81nsmd4vd4/web.mp4",
+      "video": "https://d3toxii6rvamjf.cloudfront.net/nous/mxel81nsmd4vd4/extrait-1125547.mp4",
+      "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mxel81nsmd4vd4/vignette-800.webp",
+      "img1600": "https://d3toxii6rvamjf.cloudfront.net/nous/mxel81nsmd4vd4/vignette-1600.webp",
+      "thumbT": 1126.547,
+      "snip": {
+        "s": 1125.547,
+        "d": 5,
+        "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mxel81nsmd4vd4/extrait-1125547.mp4",
+        "vf": "https://d3toxii6rvamjf.cloudfront.net/nous/mxel81nsmd4vd4/web.mp4"
+      },
+      "dur": 1688.32,
+      "w": 1920,
+      "h": 1080,
+      "ws": 668428214,
+      "os": 701463246
     },
     {
       "key": "emxelfaf4obykcp",
