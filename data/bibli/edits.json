@@ -9355,6 +9355,23 @@
       "prod": "Amethyste films",
       "dops": [
         "Paloma Pineda"
+      ],
+      "types": [
+        "Short Film"
+      ],
+      "extras": [
+        {
+          "title": "Stills",
+          "stills": [
+            "https://d3toxii6rvamjf.cloudfront.net/depot/25n2hkbbgs7rfgfvmhaj/001_o-png.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/25n2hkbbgs7rfgfvmhaj/002_o-png.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/25n2hkbbgs7rfgfvmhaj/003_o-png.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/25n2hkbbgs7rfgfvmhaj/004_o-png.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/25n2hkbbgs7rfgfvmhaj/005_o-png.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/25n2hkbbgs7rfgfvmhaj/006_o-png.webp"
+          ],
+          "up": true
+        }
       ]
     }
   }
