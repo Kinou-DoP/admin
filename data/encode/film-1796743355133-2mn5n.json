@@ -4,13 +4,26 @@
       "id": "mxeulpml40kdor",
       "kind": "film",
       "key": "depot/icyzzxursnsdqq55yazz/Declaration_edit_30s_v2_DC_FR.mov",
-      "progress": {
-        "step": "vignette",
-        "pct": 0
+      "answer": {
+        "full": "https://d3toxii6rvamjf.cloudfront.net/nous/mxeulpml40kdor/web.mp4",
+        "ws": 12061735,
+        "video": "https://d3toxii6rvamjf.cloudfront.net/nous/mxeulpml40kdor/extrait-20000.mp4",
+        "snip": {
+          "s": 20,
+          "d": 5
+        },
+        "thumbT": 21,
+        "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mxeulpml40kdor/vignette-800.webp",
+        "img1600": "https://d3toxii6rvamjf.cloudfront.net/nous/mxeulpml40kdor/vignette-1600.webp",
+        "dur": 30,
+        "w": 1920,
+        "h": 1080,
+        "os": 595879300
       }
     }
   ],
   "at": "2026-12-08T15:24:10.801Z",
   "by": "Gurvan",
-  "startedAt": "2026-12-08T15:30:15.006Z"
+  "startedAt": "2026-12-08T15:30:15.006Z",
+  "doneAt": "2026-12-08T15:31:16.818Z"
 }
