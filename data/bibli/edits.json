@@ -9383,6 +9383,20 @@
       ],
       "types": [
         "Short Film"
+      ],
+      "extras": [
+        {
+          "title": "Stills",
+          "stills": [
+            "https://d3toxii6rvamjf.cloudfront.net/depot/njue4vpeekb48vt2iit9/001_o-png.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/njue4vpeekb48vt2iit9/002_o-png.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/njue4vpeekb48vt2iit9/003_o-png.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/njue4vpeekb48vt2iit9/004_o-png.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/njue4vpeekb48vt2iit9/005_o-png.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/njue4vpeekb48vt2iit9/006_o-png.webp"
+          ],
+          "up": true
+        }
       ]
     }
   }
