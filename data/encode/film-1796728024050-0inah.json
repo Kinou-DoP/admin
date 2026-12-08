@@ -4,13 +4,26 @@
       "id": "mxelh4367rr82e",
       "kind": "film",
       "key": "depot/2rdn5ca96dreiizb7awj/Lio-dans-les-etoiles-Un-film-de-Sarah-Megan-Allouch-2024-Video.mp4",
-      "progress": {
-        "step": "vignette",
-        "pct": 0
+      "answer": {
+        "full": "https://d3toxii6rvamjf.cloudfront.net/nous/mxelh4367rr82e/web.mp4",
+        "ws": 359221107,
+        "video": "https://d3toxii6rvamjf.cloudfront.net/nous/mxelh4367rr82e/extrait-598727.mp4",
+        "snip": {
+          "s": 598.727,
+          "d": 5
+        },
+        "thumbT": 599.727,
+        "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mxelh4367rr82e/vignette-800.webp",
+        "img1600": "https://d3toxii6rvamjf.cloudfront.net/nous/mxelh4367rr82e/vignette-1600.webp",
+        "dur": 898.091,
+        "w": 1920,
+        "h": 1080,
+        "os": 413504808
       }
     }
   ],
   "at": "2026-12-08T11:07:23.079Z",
   "by": "Gurvan",
-  "startedAt": "2026-12-08T12:10:20.514Z"
+  "startedAt": "2026-12-08T12:10:20.514Z",
+  "doneAt": "2026-12-08T12:20:18.080Z"
 }
