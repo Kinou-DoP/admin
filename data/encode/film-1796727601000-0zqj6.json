@@ -4,13 +4,26 @@
       "id": "mxel81nsmd4vd4",
       "kind": "film",
       "key": "depot/uip5uc2465fgqrz9yb7x/TRIP-TO-SANTAREM-by-Laure-Desmazieres-ENG-SUB-Videos-films-sur.mp4",
-      "progress": {
-        "step": "vignette",
-        "pct": 0
+      "answer": {
+        "full": "https://d3toxii6rvamjf.cloudfront.net/nous/mxel81nsmd4vd4/web.mp4",
+        "ws": 668428214,
+        "video": "https://d3toxii6rvamjf.cloudfront.net/nous/mxel81nsmd4vd4/extrait-1125547.mp4",
+        "snip": {
+          "s": 1125.547,
+          "d": 5
+        },
+        "thumbT": 1126.547,
+        "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mxel81nsmd4vd4/vignette-800.webp",
+        "img1600": "https://d3toxii6rvamjf.cloudfront.net/nous/mxel81nsmd4vd4/vignette-1600.webp",
+        "dur": 1688.32,
+        "w": 1920,
+        "h": 1080,
+        "os": 701463246
       }
     }
   ],
   "at": "2026-12-08T11:00:30.755Z",
   "by": "Gurvan",
-  "startedAt": "2026-12-08T11:28:34.368Z"
+  "startedAt": "2026-12-08T11:28:34.368Z",
+  "doneAt": "2026-12-08T11:50:03.329Z"
 }
