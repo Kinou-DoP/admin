@@ -9867,7 +9867,9 @@
       "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mxewt2c93hnozw/vignette-10816-800.webp",
       "snip": {
         "s": 7,
-        "d": 5.92
+        "d": 5.92,
+        "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mxex2q4iwchigk/extrait-7000.mp4",
+        "vf": "https://d3toxii6rvamjf.cloudfront.net/nous/mxeulpmk2lvfn2/web.mp4"
       },
       "thumbT": 10.816,
       "hist": {
@@ -9882,16 +9884,6 @@
             "vf": "https://d3toxii6rvamjf.cloudfront.net/nous/mxeulpmk2lvfn2/web.mp4"
           }
         ]
-      },
-      "pend": {
-        "snip": {
-          "path": "data/encode/rapide-1796747508162-ftv4b.json",
-          "id": "mxex2q4iwchigk",
-          "s": 7,
-          "d": 5.92,
-          "pj": "null",
-          "from": "https://d3toxii6rvamjf.cloudfront.net/nous/mxeulpmk2lvfn2/web.mp4"
-        }
       },
       "client": "CITEO"
     },
