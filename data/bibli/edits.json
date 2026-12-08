@@ -8292,8 +8292,7 @@
         ],
         "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mxew9x7gnzwv4r/montage-136280-2600_373600-1360_389640-1720_402880-3320.mp4",
         "vf": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/562fb86a-00cd-4f9b-a423-9a77a0014fc9-1280x720.2500.mp4"
-      },
-      "pend": {}
+      }
     },
     "s10106": {
       "img": "https://d3toxii6rvamjf.cloudfront.net/depot/q8murnhhhis9xcgytjg8/vignette.webp",
@@ -9865,14 +9864,9 @@
         "commercial",
         "comedy"
       ],
-      "pend": {
-        "thumb": {
-          "path": "data/encode/rapide-1796747057433-ob4a3.json",
-          "id": "mxewt2c93hnozw",
-          "t": 10.816
-        }
-      },
-      "client": "CITEO"
+      "client": "CITEO",
+      "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mxewt2c93hnozw/vignette-10816-800.webp",
+      "thumbT": 10.816
     },
     "emxeulpmllw9a84": {
       "title": "Braquage",
