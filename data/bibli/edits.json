@@ -9275,6 +9275,22 @@
           "key": "s5890"
         }
       ]
+    },
+    "s9167": {
+      "extras": [
+        {
+          "title": "Stills",
+          "stills": [
+            "https://d3toxii6rvamjf.cloudfront.net/depot/mmmhvgxy2c8pvgdg78vr/001_o-png.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/mmmhvgxy2c8pvgdg78vr/002_o-png.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/mmmhvgxy2c8pvgdg78vr/003_o-png.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/mmmhvgxy2c8pvgdg78vr/004_o-png.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/mmmhvgxy2c8pvgdg78vr/005_o-png.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/mmmhvgxy2c8pvgdg78vr/006_o-png.webp"
+          ],
+          "up": true
+        }
+      ]
     }
   }
 }
