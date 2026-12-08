@@ -860,12 +860,12 @@
       "src": "upload",
       "enc": {
         "path": "data/encode/film-1796727938944-024we.json",
-        "id": "mxelfaf4obykcp",
-        "sending": true
+        "id": "mxelfaf4obykcp"
       },
       "size": 778968958,
       "at": "2026-12-08T11:05:38.943Z",
-      "by": "Gurvan"
+      "by": "Gurvan",
+      "mkey": "depot/j8sy55uci8dde957uxuc/Les-Artifices-de-Kahina-Le-Querrec-Videos-films-sur-Vimeo.mp4"
     }
   ]
 }
