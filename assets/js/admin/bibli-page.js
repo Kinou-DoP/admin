@@ -260,7 +260,7 @@
           libQ.todo[f.key] = e; soon("libEdits", libSaveEdits, 1500);
         },
         onClose: function () { unsoon("libEdits"); runSave(libSaveEdits); if (emb) emb.done(f); else draw(); },
-        reset: function () { BIB_EK.forEach(function (k) { f[k] = base[k] === undefined ? undefined : JSON.parse(JSON.stringify(base[k])); }); f.dops = f.dops || []; f.types = f.types || []; f.libEdited = false; bibHay(f); libQ.todo[f.key] = null; }
+        reset: function () { ["title", "dir", "prod", "dops", "roles", "types", "client", "cshow", "extras", "awards"].forEach(function (k) { f[k] = base[k] === undefined ? undefined : JSON.parse(JSON.stringify(base[k])); }); f.dops = f.dops || []; f.types = f.types || []; f.libEdited = false; bibHay(f); libQ.todo[f.key] = null; }
       };
       // Plusieurs vidéos d'un même projet (Gus 26/11) : une vidéo sans crédits reprend ceux de la 1re.
       if (cr && empty) { ["dir", "prod", "dops", "roles", "types"].forEach(function (k) { if (cr[k] !== undefined) it[k] = JSON.parse(JSON.stringify(cr[k])); }); L.onChange(); }
@@ -1524,7 +1524,7 @@
           lib ? clientFld() : [],
           lib ? [infoFile(lib.meta)] : [],
           [orig || lib ? el("button", { type: "button", class: "btn ghost", text: lib ? "Tout remettre comme sur les pages" : "Tout remettre comme dans le video club", on: { click: function () {
-            if (lib) { lib.reset(); close(); return; } var keepKey = it.key; band.items[i] = bandItem(orig); band.items[i].key = keepKey; chg(); close();
+            if (lib) { if (!confirm("Remettre les infos (titre, réal, prod, chefs op, types, client, prix) comme sur les pages ?\n\nL'extrait, la vignette et la vidéo ne changent pas.")) return; lib.reset(); close(); return; } var keepKey = it.key; band.items[i] = bandItem(orig); band.items[i].key = keepKey; chg(); close();
           } } }) : null])),
         el("div", {}, [el("span", { class: "label", text: "Aperçu et recadrage (survol = extrait ; cliquer ou bouger le curseur pour régler)" }), zwrap,
           player ? null : el("span", { class: "label", text: "Vignette" }), player ? null : thumbs, player ? null : frameBtn(),
