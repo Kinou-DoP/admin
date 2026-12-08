@@ -9291,9 +9291,43 @@
         "Short Film"
       ],
       "img": "https://d3toxii6rvamjf.cloudfront.net/depot/cta4s9xpkrfgjgzfvigj/vignette.webp",
+      "snip": {
+        "s": 1223.4,
+        "d": 1.44,
+        "parts": [
+          {
+            "s": 1223.4,
+            "d": 1.44
+          },
+          {
+            "s": 1244.24,
+            "d": 1.44
+          },
+          {
+            "s": 1249.84,
+            "d": 1.48
+          },
+          {
+            "s": 1271.04,
+            "d": 1.6
+          },
+          {
+            "s": 1281.48,
+            "d": 2.48
+          }
+        ]
+      },
       "hist": {
         "img": [
           "https://d3toxii6rvamjf.cloudfront.net/nous/mxekczzgk1xau5/vignette-800.webp"
+        ],
+        "snip": [
+          {
+            "s": 1019.961,
+            "d": 5,
+            "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mxekczzgk1xau5/extrait-1019961.mp4",
+            "vf": "https://d3toxii6rvamjf.cloudfront.net/nous/mxekczzgk1xau5/web.mp4"
+          }
         ]
       }
     },
