@@ -3,9 +3,14 @@
     {
       "id": "mxeskiwy0be1cm",
       "kind": "film",
-      "key": "depot/3vwmgdqc7m3ruhe2cee7/petit_bateau_x_opera_de_paris_v1-1080p-.mp4"
+      "key": "depot/3vwmgdqc7m3ruhe2cee7/petit_bateau_x_opera_de_paris_v1-1080p-.mp4",
+      "progress": {
+        "step": "lecture",
+        "pct": 0
+      }
     }
   ],
   "at": "2026-12-08T14:25:45.778Z",
-  "by": "Gurvan"
+  "by": "Gurvan",
+  "startedAt": "2026-12-08T14:30:01.060Z"
 }
