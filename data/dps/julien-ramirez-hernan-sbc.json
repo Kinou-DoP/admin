@@ -8,6 +8,21 @@
     "3396": {
       "types": [
         "Music Video"
+      ],
+      "extras": [
+        {
+          "title": "Her \"Neighborhood\"",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/976ebdf2-30b5-40e5-86a6-9fcd2ab0cb37-1280x720.2500.mp4",
+          "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/3398/8bcb5667-d7a5-11f1-a349-0215583debcb.mp4",
+          "img": "https://images.slatecdn.net/IIQiy-rrFaS_ORGWy8UR_FV3OTCtpcTmVO4Wljnn508/rs:fill:1440:810:1/q:80/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy9l/NTc4MTQ2Yi1lNmIz/LTRkNTctYTBkZi03/MWE4MDk3NGI1ZWUv/Y2FwdHVyZS1kLWVj/cmFuLTIwMjItMDkt/MjctYS0xNy4yOS40/NS5wbmc?v=1&format=webp",
+          "key": "s3398"
+        },
+        {
+          "title": "Her \"Icarus\"",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1557836847-her-icarus.1280x720.2500.mp4",
+          "img": "https://images.slatecdn.net/etVNddl0yPvbVhb7ZVoHqyRndwzpIqAxNP-kbDeQ6O4/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8x/NTk1MjQwMDUwOTI4/L2NhcHR1cmUtZC1l/Y3Jhbi0yMDIwLTA3/LTIwLWEtMTIuMTMu/NTMtMi5wbmc.webp",
+          "key": "s3397"
+        }
       ]
     },
     "3398": {
@@ -16,6 +31,13 @@
       ],
       "zoom": 1.32,
       "extras": [
+        {
+          "title": "Her \"Are you still here\"",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1557836472-25-her-are-you-still-here-dir.rodrigue-huart.1280x720.2500.mp4",
+          "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/3396/9a9bb665-d7a5-11f1-a349-0215583debcb.mp4",
+          "img": "https://images.slatecdn.net/TRj8zVsDVqq0uPzitQcGK7JZWbYWVMJSjC31W_hI8Jg/rs:fill:1440:810:1/q:80/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8x/NTk2MjExMTU1NTYz/LzUwLmpwZw?v=1&format=webp",
+          "key": "s3396"
+        },
         {
           "title": "Her \"Icarus\"",
           "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1557836847-her-icarus.1280x720.2500.mp4",
