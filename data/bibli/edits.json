@@ -9885,6 +9885,12 @@
           }
         ]
       },
+      "crop": {
+        "z": 1.33,
+        "x": 50,
+        "y": 50,
+        "t": false
+      },
       "client": "CITEO"
     },
     "emxeulpmllw9a84": {
