@@ -4,13 +4,26 @@
       "id": "mxekczzgk1xau5",
       "kind": "film",
       "key": "depot/ivwc85asirp99s4v47xg/GLITCH-de-Bastien-Solignac-Cobalt-Films-Videos-films-sur-Vimeo.mp4",
-      "progress": {
-        "step": "vignette",
-        "pct": 0
+      "answer": {
+        "full": "https://d3toxii6rvamjf.cloudfront.net/nous/mxekczzgk1xau5/web.mp4",
+        "ws": 485888175,
+        "video": "https://d3toxii6rvamjf.cloudfront.net/nous/mxekczzgk1xau5/extrait-1019961.mp4",
+        "snip": {
+          "s": 1019.961,
+          "d": 5
+        },
+        "thumbT": 1020.961,
+        "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mxekczzgk1xau5/vignette-800.webp",
+        "img1600": "https://d3toxii6rvamjf.cloudfront.net/nous/mxekczzgk1xau5/vignette-1600.webp",
+        "dur": 1529.941,
+        "w": 1920,
+        "h": 1080,
+        "os": 489162010
       }
     }
   ],
   "at": "2026-12-08T10:36:14.387Z",
   "by": "Gurvan",
-  "startedAt": "2026-12-08T10:36:54.583Z"
+  "startedAt": "2026-12-08T10:36:54.583Z",
+  "doneAt": "2026-12-08T10:48:00.068Z"
 }
