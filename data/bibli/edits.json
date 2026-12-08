@@ -9383,7 +9383,35 @@
       ],
       "types": [
         "Short Film"
-      ]
+      ],
+      "snip": {
+        "s": 1178.44,
+        "d": 1.96,
+        "parts": [
+          {
+            "s": 1178.44,
+            "d": 1.96
+          },
+          {
+            "s": 1105.64,
+            "d": 5.2
+          },
+          {
+            "s": 398.32,
+            "d": 3.36
+          }
+        ]
+      },
+      "hist": {
+        "snip": [
+          {
+            "s": 878.194,
+            "d": 5,
+            "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mxel1c80bvbmun/extrait-878194.mp4",
+            "vf": "https://d3toxii6rvamjf.cloudfront.net/nous/mxel1c80bvbmun/web.mp4"
+          }
+        ]
+      }
     },
     "emxel81nsmd4vd4": {
       "dir": "Laure Desmazieres",
