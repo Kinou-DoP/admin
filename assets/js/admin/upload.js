@@ -311,7 +311,8 @@
     var ov = el("div", { class: "bmodal bpickm" }), box = el("div", { class: "bmbox" }, [el("span", { class: "label", text: title || "Rechercher dans le video club" }), el("div", { class: "bpwrap2" }, [inp, sugBox]), chipsBox, info, list,
       el("div", { class: "fwbtns" }, [el("button", { type: "button", class: "btn ghost", text: "Fermer", on: { click: close } })])]);
     function close() { document.removeEventListener("keydown", esc, true); ov.remove(); }
-    function esc(e) { if (e.key === "Escape") { e.stopPropagation(); close(); } }
+    // Échap : d'abord ferme les suggestions (si elles sont ouvertes), puis la fenêtre (Gus 08/12 : les suggestions ne disparaissaient jamais et cachaient les films du dessus).
+    function esc(e) { if (e.key === "Escape") { e.stopPropagation(); if (!sugBox.hidden) { sugBox.hidden = true; return; } close(); } }
     document.addEventListener("keydown", esc, true);
     ov.addEventListener("click", function (e) { if (e.target === ov) close(); });
     ov.appendChild(box); document.body.appendChild(ov);
@@ -342,8 +343,11 @@
       var b = sugBox.querySelectorAll("button");
       if ((e.key === "ArrowDown" || e.key === "ArrowUp") && b.length) { e.preventDefault(); si = (si + (e.key === "ArrowDown" ? 1 : -1) + b.length) % b.length; b.forEach(function (x, k) { x.classList.toggle("on", k === si); }); }
       else if (e.key === "Enter" && si > -1 && b[si]) { e.preventDefault(); b[si].click(); }
+      else if (e.key === "Enter") { e.preventDefault(); sugBox.hidden = true; } // Entrée sans suggestion choisie : on garde la recherche, les suggestions se ferment
       else if (e.key === "Backspace" && !inp.value && chips.length) { chips.pop(); draw(); }
     });
+    inp.addEventListener("blur", function () { setTimeout(function () { sugBox.hidden = true; }, 150); }); // clic à côté : les suggestions se ferment (comme dans le video club)
+    inp.addEventListener("focus", function () { suggest(); });
     bibLoad().then(function (d) { data = d; draw(); inp.focus(); }, function (e) { info.textContent = "Video club indisponible : " + e.message; });
     return ov;
   }
