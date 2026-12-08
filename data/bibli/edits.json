@@ -9370,7 +9370,11 @@
             "https://d3toxii6rvamjf.cloudfront.net/depot/3rearrk9vjya523ebh7f/001_o-png.webp",
             "https://d3toxii6rvamjf.cloudfront.net/depot/3rearrk9vjya523ebh7f/002_o-png.webp"
           ],
-          "up": true
+          "up": true,
+          "cols": {
+            "d": 2,
+            "m": 2
+          }
         }
       ]
     },
