@@ -1383,6 +1383,12 @@
         if (hasImgs()) l.splice(Math.max(0, Math.min(it.ipos || 0, l.length)), 0, { k: "img" });
         return l;
       }
+      // Colonnes des stills (Gus 08/12) : groupe sous le film (`x.cols`) ou images du projet (`it.scols`), comme sur les pages des chefs op ; le panneau reste ouvert après un choix.
+      var openCols = "";
+      function colsFor(key, get, put, hint) {
+        return colsPanel({ cols: get(), kind: "stills", cls: "bx", open: openCols === key, hint: hint, toggle: function () { openCols = openCols === key ? "" : key; return openCols === key; },
+          set: function (c) { put(c); it.edited = true; chg(); drawEx(); } });
+      }
       function eyeBtn(hid, toggle) {
         return el("button", { type: "button", class: "bx bhide" + (hid ? " on" : ""), text: hid ? "⊘" : "◉", title: hid ? "Masqué ici (" + HCN + ") : cliquer pour le montrer de nouveau. Il reste visible ailleurs." : "Masquer ici (" + HCN + ") seulement : il reste visible ailleurs", on: { click: toggle } });
       }
@@ -1392,20 +1398,21 @@
         all.forEach(function (c, n) {
           var w = el("div", { class: "bxw", "data-xi": String(n) });
           if (c.k === "img") { // images du projet
-            var hi = (it.ihide || []).indexOf(HC) > -1;
+            var hi = (it.ihide || []).indexOf(HC) > -1, ic = colsFor("img", function () { return it.scols; }, function (c) { if (c) it.scols = c; else delete it.scols; }, "Colonnes des images du projet (par défaut : 3 sur ordinateur, 2 sur téléphone).");
             w.appendChild(el("div", { class: "bit bex" + (hi ? " xhid" : "") }, [xGrip(w, n), el("div", { class: "bithumb" }, [el("i", { style: 'background-image:url("' + imgShow(it.img || it.images[0]) + '")' })]),
               el("span", { class: "bitt" }, ["Images du projet", el("small", { text: it.images.length + " images" + (hi ? " · masquées ici" : "") })]),
-              cropBtn(it.images, "Recadrer les images du projet", function () { return it.scrop; }, function (cc) { if (cc) it.scrop = cc; else delete it.scrop; }),
+              cropBtn(it.images, "Recadrer les images du projet", function () { return it.scrop; }, function (cc) { if (cc) it.scrop = cc; else delete it.scrop; }), ic.btn,
               eyeBtn(hi, function () { var l = (it.ihide || []).slice(), i = l.indexOf(HC); if (i > -1) l.splice(i, 1); else l.push(HC); if (l.length) it.ihide = l; else delete it.ihide; it.edited = true; chg(); drawEx(); })]));
-            w.appendChild(stillGrid(it, "images", it.scrop));
+            w.appendChild(ic.box); w.appendChild(stillGrid(it, "images", it.scrop));
             exBox.appendChild(w); return;
           }
           var x = it.extras[c.j], j = c.j, th = el("div", { class: "bithumb" }), u = x.img || (x.stills && x.stills[0]); if (u) th.appendChild(el("i", { style: 'background-image:url("' + imgShow(u) + '")' }));
-          var hid = xHidden(x, HC);
+          var hid = xHidden(x, HC), xc = x.stills && x.stills.length ? colsFor("x" + j, function () { return x.cols; }, function (c) { if (c) x.cols = c; else delete x.cols; }, "Colonnes des images de ce groupe (par défaut : 3 sur ordinateur, 2 sur téléphone).") : null;
           w.appendChild(el("div", { class: "bit bex" + (hid || x.self ? " xhid" : "") }, [xGrip(w, n), th, el("span", { class: "bitt" }, [x.title || x.link || "", el("small", { text: (x.stills ? x.stills.length + " images" : "vidéo") + (x.self ? " · cette vidéo (pas montrée sous elle)" : "") + (hid ? " · masquée ici" : "") })]),
-            x.stills && x.stills.length ? cropBtn(x.stills, "Recadrer : " + (x.title || "stills"), function () { return x.crop; }, function (cc) { if (cc) x.crop = cc; else delete x.crop; }) : null,
+            x.stills && x.stills.length ? cropBtn(x.stills, "Recadrer : " + (x.title || "stills"), function () { return x.crop; }, function (cc) { if (cc) x.crop = cc; else delete x.crop; }) : null, xc ? xc.btn : null,
             eyeBtn(hid, function () { xToggleHide(x, HC); it.edited = true; chg(); drawEx(); }),
             el("button", { type: "button", class: "bx", text: "×", title: lib ? "Supprimer partout (pour la cacher seulement ici : ◉)" : "Retirer de cette bande", on: { click: function () { it.extras.splice(j, 1); if (!it.extras.length) delete it.extras; chg(); drawEx(); } } })]));
+          if (xc) w.appendChild(xc.box);
           if (x.stills && x.stills.length) w.appendChild(stillGrid(x, "stills", x.crop));
           exBox.appendChild(w);
         });

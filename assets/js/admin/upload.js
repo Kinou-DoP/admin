@@ -166,7 +166,7 @@
         jobs.push(function () { return importStills(x.link).then(function (d) {
           var n = extraOf(d);
           if (!n.full && x.full && n.video && n.video === x.video) n.full = x.full;
-          if (x.cols && !n.stills) n.cols = x.cols;
+          if (x.cols) n.cols = x.cols;
           o.extras[i] = n;
         }); });
       });
@@ -192,8 +192,34 @@
   }
   // Mise en page en vigueur pour la vidéo n° i (son réglage, sinon celui de la dernière vidéo réglée au-dessus sans stills entre deux).
   function layOf(list, i) {
-    for (var j = i; j >= 0; j--) { var y = list[j]; if (!y || y.stills || y.main) return null; if (y.cols) return { d: y.cols.d || 1, m: y.cols.m || 1 }; }
+    for (var j = i; j >= 0; j--) { var y = list[j]; if (!y || y.stills) return null; if (y.cols) return { d: y.cols.d || 1, m: y.cols.m || 1 }; if (y.main) return null; }
     return null;
+  }
+  // Réglage des colonnes d'une ligne « sous le film » (Gus 08/12 : dès la vidéo principale et pour les stills, plus seulement les vidéos). Renvoie { btn, box } :
+  // le bouton (« + », « 2·1 » ; « ↳2·1 » = suit une ligne au-dessus) et le panneau de choix (ordinateur / téléphone). kind « video » : 1 à 3 colonnes des deux côtés, les vidéos
+  // suivantes sans réglage s'y rangent ; « stills » : ordinateur 1 à 4 (3 par défaut), téléphone 1 à 3 (2 par défaut), jamais hérité ; la vidéo principale réglée ouvre une rangée.
+  // o : { cols, eff (réglage suivi), kind, hint, cls (classe du bouton), open, toggle() → ouvert ?, set(cols | null) }
+  function colsPanel(o) {
+    var stills = o.kind === "stills", own = !!o.cols, cur = o.cols || o.eff || (stills ? { d: 3, m: 2 } : { d: 1, m: 1 });
+    var btn = el("button", { type: "button", class: (o.cls || "xbtn") + " xlay" + (own ? " on" : o.eff ? " inh" : ""), title: "Affichage : colonnes sur ordinateur et sur téléphone",
+      text: own ? o.cols.d + "·" + o.cols.m : o.eff ? "↳" + o.eff.d + "·" + o.eff.m : "+" });
+    var box = el("div", { class: "xlaybox" }); box.hidden = !o.open;
+    btn.addEventListener("click", function () {
+      var opened = o.toggle(); box.hidden = !opened;
+      if (opened) { var host = box.closest(".extras, .bexs"); if (host) host.querySelectorAll(".xlaybox").forEach(function (x) { if (x !== box) x.hidden = true; }); } // un seul panneau ouvert à la fois
+    });
+    [["d", "Colonnes ordi", stills ? 4 : 3], ["m", "Colonnes tél.", 3]].forEach(function (k) {
+      var g = el("div", { class: "xlayg" }, [el("span", { class: "label", text: k[1] })]);
+      for (var n = 1; n <= k[2]; n++) (function (n) {
+        g.appendChild(el("button", { type: "button", class: "chip" + (own && cur[k[0]] === n ? " on" : ""), text: String(n), title: n + (n > 1 ? " colonnes" : " colonne"), on: { click: function () {
+          var c = Object.assign({ d: cur.d, m: cur.m }, o.cols || {}); c[k[0]] = n; o.set(c);
+        } } }));
+      })(n);
+      box.appendChild(g);
+    });
+    box.appendChild(el("p", { class: "hint", text: o.hint || "" }));
+    if (own) box.appendChild(el("button", { type: "button", class: "btn ghost", text: "Retirer ce réglage", on: { click: function () { o.set(null); } } }));
+    return { btn: btn, box: box };
   }
   // Film du video club (ou d'une bande) → ligne « sous le film » (Gus 26/11 : ajouter par recherche ou par lien de nos bandes).
   function extraFromFilm(f) {
@@ -325,7 +351,7 @@
     var box = el("div", { class: "extras" }), openLay = -1; // réglage de colonnes ouvert (reste ouvert après un choix)
     // Vidéo principale dans la liste (Gus 30/11) : une ligne `{ main: true }` marque la place du film de la fiche parmi les stills et vidéos de dessous
     // (opt.main = la carte a une vidéo). Elle se déplace comme les autres lignes ; en 1re place (par défaut) elle n'est pas enregistrée.
-    function save(list) { if (list[0] && list[0].main) list = list.slice(1); set(list); touch(); draw(); }
+    function save(list) { if (list[0] && list[0].main && !list[0].cols) list = list.slice(1); set(list); touch(); draw(); }
     function curList() { var l = extrasOf(get()).filter(function (x) { return opt && opt.main ? true : !x.main; }); if (opt && opt.main && !l.some(function (x) { return x.main; })) l.unshift({ main: true }); return l; }
     function kind(x) { return x.stills ? "Stills · " + x.stills.length : x.full || x.video ? "Vidéo" : "Vidéo · à publier"; }
     function row(x, i, list) {
@@ -333,7 +359,10 @@
         var mup = el("button", { type: "button", class: "xbtn", title: "Monter", text: "↑", on: { click: function () { if (i > 0) { list.splice(i - 1, 0, list.splice(i, 1)[0]); save(list); } } } });
         var mdn = el("button", { type: "button", class: "xbtn", title: "Descendre", text: "↓", on: { click: function () { if (i < list.length - 1) { list.splice(i + 1, 0, list.splice(i, 1)[0]); save(list); } } } });
         mup.disabled = i === 0; mdn.disabled = i === list.length - 1;
-        var mrow = el("div", { class: "xrow xmain", "data-xi": String(i) }, [el("div", { class: "xline" }, [xGrip(null, i), el("span", { class: "xkind", text: "▶ Vidéo" }), el("span", { class: "xmaintxt", text: "Vidéo principale du film : glisse-la ou utilise les flèches pour mettre des stills avant" }), mup, mdn])]);
+        var mcp = colsPanel({ cols: x.cols, kind: "video", open: openLay === i, toggle: function () { openLay = openLay === i ? -1 : i; return openLay === i; },
+          set: function (c) { if (c) x.cols = c; else delete x.cols; save(list); },
+          hint: x.cols ? "La vidéo principale se range avec les vidéos qui la suivent, sur ces colonnes, jusqu'à des stills ou une vidéo qui a son propre réglage." : "Choisir ici : la vidéo principale et les vidéos qui la suivent s'affichent en colonnes (1 par défaut : en grand, seule)." });
+        var mrow = el("div", { class: "xrow xmain", "data-xi": String(i) }, [el("div", { class: "xline" }, [xGrip(null, i), el("span", { class: "xkind", text: "▶ Vidéo" }), el("span", { class: "xmaintxt", text: "Vidéo principale du film : glisse-la ou utilise les flèches pour mettre des stills avant" }), mcp.btn, mup, mdn]), mcp.box]);
         mrow.querySelector(".xgrip").replaceWith(xGrip(mrow, i));
         return mrow;
       }
@@ -348,7 +377,7 @@
         input._busy = v; st.textContent = "Lecture du lien" + slateWait("…");
         extrasFromLink(v).then(function (ns) {
           var n = ns[0];
-          if (x && x.cols && !n.stills) n.cols = x.cols; // mise en page gardée quand on relit le lien
+          if (x && x.cols) n.cols = x.cols; // mise en page gardée quand on relit le lien
           if (x) list.splice.apply(list, [i, 1].concat(ns.map(function (y, k) { return k ? y : n; }))); else ns.forEach(function (y) { list.push(y); });
           save(list);
         }, function (e) { input._busy = null; st.textContent = e.message; });
@@ -366,29 +395,15 @@
       var down = el("button", { type: "button", class: "xbtn", title: "Descendre", text: "↓", on: { click: function () { move(1); } } });
       var del = el("button", { type: "button", class: "xbtn", title: "Retirer", text: "×", on: { click: function () { list.splice(i, 1); save(list); } } });
       up.disabled = i === 0; down.disabled = i === list.length - 1;
-      // Mise en page des vidéos (Gus 18/11) : « + » = nombre de colonnes sur ordinateur et sur téléphone (1 à 3) → `cols: { d, m }`.
+      // Mise en page (Gus 18/11 pour les vidéos, Gus 08/12 pour les stills) : « + » = nombre de colonnes sur ordinateur et sur téléphone → `cols: { d, m }`.
       // Les vidéos suivantes sans réglage suivent la même mise en page, jusqu'à des stills ou une vidéo qui a son propre réglage
-      // (ex. 3 vidéos en ligne puis une grande : 3 colonnes sur la 1re, 1 colonne sur la 4e).
-      var lay = null, lbtn = null;
-      if (!x.stills) {
-        var eff = layOf(list, i), own = !!x.cols;
-        lbtn = el("button", { type: "button", class: "xbtn xlay" + (own ? " on" : eff ? " inh" : ""), title: "Affichage : colonnes sur ordinateur et sur téléphone",
-          text: own ? eff.d + "·" + eff.m : eff ? "↳" + eff.d + "·" + eff.m : "+" });
-        lbtn.addEventListener("click", function () { openLay = openLay === i ? -1 : i; lay.hidden = openLay !== i; });
-        lay = el("div", { class: "xlaybox" }); lay.hidden = openLay !== i;
-        var cur = x.cols || eff || { d: 1, m: 1 };
-        [["d", "Colonnes ordi"], ["m", "Colonnes tél."]].forEach(function (k) {
-          var g = el("div", { class: "xlayg" }, [el("span", { class: "label", text: k[1] })]);
-          [1, 2, 3].forEach(function (n) {
-            g.appendChild(el("button", { type: "button", class: "chip" + (own && cur[k[0]] === n ? " on" : ""), text: String(n), title: n + (n > 1 ? " colonnes" : " colonne"), on: { click: function () {
-              var c = Object.assign({ d: cur.d, m: cur.m }, x.cols || {}); c[k[0]] = n; x.cols = c; save(list);
-            } } }));
-          });
-          lay.appendChild(g);
-        });
-        lay.appendChild(el("p", { class: "hint", text: own ? "Les vidéos suivantes suivent ce réglage, jusqu'à des stills ou une vidéo qui a le sien." : eff ? "Suit le réglage d'une vidéo au-dessus (" + eff.d + " col. ordinateur, " + eff.m + " col. téléphone). Choisir ici = nouveau réglage à partir de cette vidéo." : "Par défaut : en grand, une par ligne." }));
-        if (own) lay.appendChild(el("button", { type: "button", class: "btn ghost", text: "Retirer ce réglage", on: { click: function () { delete x.cols; save(list); } } }));
-      }
+      // (ex. 3 vidéos en ligne puis une grande : 3 colonnes sur la 1re, 1 colonne sur la 4e). Un groupe de stills a ses colonnes à lui (3 / 2 par défaut).
+      var eff = x.stills ? null : layOf(list, i);
+      var cp = colsPanel({ cols: x.cols, eff: eff, kind: x.stills ? "stills" : "video", open: openLay === i, toggle: function () { openLay = openLay === i ? -1 : i; return openLay === i; },
+        set: function (c) { if (c) x.cols = c; else delete x.cols; save(list); },
+        hint: x.stills ? (x.cols ? "Colonnes des images de ce groupe." : "Par défaut : 3 colonnes sur ordinateur, 2 sur téléphone. Choisir ici change ce groupe seulement.")
+          : x.cols ? "Les vidéos suivantes suivent ce réglage, jusqu'à des stills ou une vidéo qui a le sien." : eff ? "Suit le réglage d'une vidéo au-dessus (" + eff.d + " col. ordinateur, " + eff.m + " col. téléphone). Choisir ici = nouveau réglage pour cette vidéo et les suivantes." : "Choisir ici : cette vidéo et les suivantes s'affichent en colonnes (1 par défaut : en grand)." });
+      var lbtn = cp.btn, lay = cp.box;
       var eye = ctx ? el("button", { type: "button", class: "xbtn xeye" + (xHidden(x, ctx) ? " on" : ""), text: xHidden(x, ctx) ? "⊘" : "◉", title: xHidden(x, ctx) ? "Masquée sur cette page : cliquer pour la montrer de nouveau (visible ailleurs)" : "Masquer sur cette page seulement (visible ailleurs)", on: { click: function () { xToggleHide(x, ctx); save(list); } } }) : null;
       var tag = el("span", { class: "xkind", text: kind(x) });
       if (!x.stills && !x.full && !x.video) tag.title = "Pas d'extrait sur Slate : le film complet est ajouté par le robot GitHub environ 1 min après la publication.";
