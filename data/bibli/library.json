@@ -973,7 +973,9 @@
       },
       "size": 592784708,
       "at": "2026-12-08T15:22:35.132Z",
-      "by": "Gurvan"
+      "by": "Gurvan",
+      "grp": "gmxeuluht",
+      "gi": 0
     },
     {
       "key": "emxeulpmllw9a84",
@@ -989,7 +991,9 @@
       },
       "size": 606278612,
       "at": "2026-12-08T15:22:35.132Z",
-      "by": "Gurvan"
+      "by": "Gurvan",
+      "grp": "gmxeuluht",
+      "gi": 1
     },
     {
       "key": "emxeulpml40kdor",
@@ -1005,7 +1009,9 @@
       },
       "size": 595879300,
       "at": "2026-12-08T15:22:35.132Z",
-      "by": "Gurvan"
+      "by": "Gurvan",
+      "grp": "gmxeuluht",
+      "gi": 2
     },
     {
       "key": "emxeulpmlmmenj2",
@@ -1021,7 +1027,9 @@
       },
       "size": 569220340,
       "at": "2026-12-08T15:22:35.132Z",
-      "by": "Gurvan"
+      "by": "Gurvan",
+      "grp": "gmxeuluht",
+      "gi": 3
     }
   ]
 }
