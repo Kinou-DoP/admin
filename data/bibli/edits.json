@@ -9778,8 +9778,35 @@
         "Mode",
         "opéra"
       ],
-      "full": "https://d3toxii6rvamjf.cloudfront.net/nous/mxeskiwy0be1cm/web.mp4",
       "img": "https://d3toxii6rvamjf.cloudfront.net/depot/3jhj4nwtpmvkxfgg6cxv/vignette.webp",
+      "snip": {
+        "s": 15.36,
+        "d": 1.48,
+        "parts": [
+          {
+            "s": 15.36,
+            "d": 1.48
+          },
+          {
+            "s": 3.88,
+            "d": 1.72
+          },
+          {
+            "s": 11.52,
+            "d": 3.16
+          }
+        ]
+      },
+      "hist": {
+        "snip": [
+          {
+            "s": 20.707,
+            "d": 5,
+            "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mxeskiwy0be1cm/extrait-20707.mp4",
+            "vf": "https://d3toxii6rvamjf.cloudfront.net/nous/mxeskiwy0be1cm/web.mp4"
+          }
+        ]
+      },
       "extras": [
         {
           "title": "Stills",
@@ -9797,7 +9824,6 @@
           "up": true
         }
       ],
-      "enc": null,
       "client": "Petit Bateau",
       "cshow": false
     }
