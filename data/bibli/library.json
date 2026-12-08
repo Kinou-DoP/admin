@@ -986,14 +986,14 @@
       "src": "upload",
       "enc": {
         "path": "data/encode/film-1796743355133-1on8t.json",
-        "id": "mxeulpmllw9a84",
-        "sending": true
+        "id": "mxeulpmllw9a84"
       },
       "size": 606278612,
       "at": "2026-12-08T15:22:35.132Z",
       "by": "Gurvan",
       "grp": "gmxeuluht",
-      "gi": 1
+      "gi": 1,
+      "mkey": "depot/nt6ez3i6zgnfc8msxpak/braquage_30s_v3_DC_FR.mov"
     },
     {
       "key": "emxeulpml40kdor",
