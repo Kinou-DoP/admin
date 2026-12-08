@@ -9864,9 +9864,14 @@
         "commercial",
         "comedy"
       ],
-      "client": "CITEO",
       "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mxewt2c93hnozw/vignette-10816-800.webp",
-      "thumbT": 10.816
+      "thumbT": 10.816,
+      "hist": {
+        "img": [
+          "https://d3toxii6rvamjf.cloudfront.net/nous/mxeulpmk2lvfn2/vignette-800.webp"
+        ]
+      },
+      "client": "CITEO"
     },
     "emxeulpmllw9a84": {
       "title": "Braquage",
