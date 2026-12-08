@@ -9976,6 +9976,43 @@
         "t": true
       },
       "client": "CITEO"
+    },
+    "emxeulpmllw9a84": {
+      "title": "Braquage",
+      "types": [
+        "commercial",
+        "comedy"
+      ],
+      "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mxewxpfs8fha3j/vignette-10632-800.webp",
+      "snip": {
+        "s": 14.84,
+        "d": 5.6,
+        "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mxex3ulw2410l3/extrait-14840.mp4",
+        "vf": "https://d3toxii6rvamjf.cloudfront.net/nous/mxeulpmllw9a84/web.mp4"
+      },
+      "thumbT": 10.632,
+      "hist": {
+        "snip": [
+          {
+            "s": 20,
+            "d": 5,
+            "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mxeulpmllw9a84/extrait-20000.mp4",
+            "vf": "https://d3toxii6rvamjf.cloudfront.net/nous/mxeulpmllw9a84/web.mp4"
+          }
+        ]
+      },
+      "crop": {
+        "z": 1.32,
+        "x": 50,
+        "y": 50,
+        "t": true
+      },
+      "client": "CITEO",
+      "dir": "Hugues de la Brosse",
+      "prod": "Birth",
+      "dops": [
+        "Léo Schrepel"
+      ]
     }
   }
 }
