@@ -844,12 +844,12 @@
       "src": "upload",
       "enc": {
         "path": "data/encode/film-1796727601000-0zqj6.json",
-        "id": "mxel81nsmd4vd4",
-        "sending": true
+        "id": "mxel81nsmd4vd4"
       },
       "size": 701463246,
       "at": "2026-12-08T11:00:01.000Z",
-      "by": "Gurvan"
+      "by": "Gurvan",
+      "mkey": "depot/uip5uc2465fgqrz9yb7x/TRIP-TO-SANTAREM-by-Laure-Desmazieres-ENG-SUB-Videos-films-sur.mp4"
     }
   ]
 }
