@@ -2,7 +2,16 @@
   "slug": "pierre-hugues-galien-afc-cinematographer",
   "name": "Pierre-Hugues Galien, AFC",
   "hue": 0,
-  "overrides": {},
+  "overrides": {
+    "11253": {
+      "info": {
+        "awards": "Official selection, Prix Louis-Delluc 2026",
+        "awardsFrom": {
+          "88c764ae77c1": "Official selection, Prix Louis-Delluc 2026"
+        }
+      }
+    }
+  },
   "about": {
     "website": "https://pierrehuguesgalien.com/",
     "instagram": "https://www.instagram.com/pierrehuguesgalien/",

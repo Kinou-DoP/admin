@@ -1543,7 +1543,13 @@
       "thumbCrop": {
         "y": 64.4
       },
-      "autoPast": true
+      "autoPast": true,
+      "info": {
+        "awards": "Official selection, Prix Louis-Delluc 2026",
+        "awardsFrom": {
+          "88c764ae77c1": "Official selection, Prix Louis-Delluc 2026"
+        }
+      }
     },
     "11324": {
       "zoom": 1.37,
