@@ -3,9 +3,14 @@
     {
       "id": "mxel1c80bvbmun",
       "kind": "film",
-      "key": "depot/jkbaxefkrw36schuv9rf/La-dissidenteVOSTFR-Videos-films-sur-Vimeo.mp4"
+      "key": "depot/jkbaxefkrw36schuv9rf/La-dissidenteVOSTFR-Videos-films-sur-Vimeo.mp4",
+      "progress": {
+        "step": "lecture",
+        "pct": 0
+      }
     }
   ],
   "at": "2026-12-08T10:55:25.115Z",
-  "by": "Gurvan"
+  "by": "Gurvan",
+  "startedAt": "2026-12-08T10:56:00.474Z"
 }
