@@ -996,16 +996,28 @@
       "dops": [],
       "cats": [],
       "src": "upload",
-      "enc": {
-        "path": "data/encode/film-1796743355133-1on8t.json",
-        "id": "mxeulpmllw9a84"
-      },
       "size": 606278612,
       "at": "2026-12-08T15:22:35.132Z",
       "by": "Gurvan",
       "grp": "gmxeuluht",
       "gi": 1,
-      "mkey": "depot/nt6ez3i6zgnfc8msxpak/braquage_30s_v3_DC_FR.mov"
+      "mkey": "depot/nt6ez3i6zgnfc8msxpak/braquage_30s_v3_DC_FR.mov",
+      "full": "https://d3toxii6rvamjf.cloudfront.net/nous/mxeulpmllw9a84/web.mp4",
+      "video": "https://d3toxii6rvamjf.cloudfront.net/nous/mxeulpmllw9a84/extrait-20000.mp4",
+      "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mxeulpmllw9a84/vignette-800.webp",
+      "img1600": "https://d3toxii6rvamjf.cloudfront.net/nous/mxeulpmllw9a84/vignette-1600.webp",
+      "thumbT": 21,
+      "snip": {
+        "s": 20,
+        "d": 5,
+        "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mxeulpmllw9a84/extrait-20000.mp4",
+        "vf": "https://d3toxii6rvamjf.cloudfront.net/nous/mxeulpmllw9a84/web.mp4"
+      },
+      "dur": 30,
+      "w": 1920,
+      "h": 1080,
+      "ws": 36981790,
+      "os": 606278612
     },
     {
       "key": "emxeulpml40kdor",
