@@ -4,13 +4,26 @@
       "id": "mxelfaf4obykcp",
       "kind": "film",
       "key": "depot/j8sy55uci8dde957uxuc/Les-Artifices-de-Kahina-Le-Querrec-Videos-films-sur-Vimeo.mp4",
-      "progress": {
-        "step": "vignette",
-        "pct": 0
+      "answer": {
+        "full": "https://d3toxii6rvamjf.cloudfront.net/nous/mxelfaf4obykcp/web.mp4",
+        "ws": 710176133,
+        "video": "https://d3toxii6rvamjf.cloudfront.net/nous/mxelfaf4obykcp/extrait-941980.mp4",
+        "snip": {
+          "s": 941.98,
+          "d": 5
+        },
+        "thumbT": 942.98,
+        "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mxelfaf4obykcp/vignette-800.webp",
+        "img1600": "https://d3toxii6rvamjf.cloudfront.net/nous/mxelfaf4obykcp/vignette-1600.webp",
+        "dur": 1412.971,
+        "w": 1998,
+        "h": 1080,
+        "os": 778968958
       }
     }
   ],
   "at": "2026-12-08T11:06:10.202Z",
   "by": "Gurvan",
-  "startedAt": "2026-12-08T11:50:04.796Z"
+  "startedAt": "2026-12-08T11:50:04.796Z",
+  "doneAt": "2026-12-08T12:10:18.835Z"
 }
