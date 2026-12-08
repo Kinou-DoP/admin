@@ -9554,8 +9554,7 @@
         ],
         "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mxenkorf863bob/montage-196160-1560_200800-1560_94520-3000_109280-4000_346960-1360.mp4",
         "vf": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/f1be50f3-c1f6-4b4c-9f0b-92e20bf6c7ea-1280x720.2500.mp4"
-      },
-      "pend": {}
+      }
     },
     "s5891": {
       "title": "Voyage à Santarem | Stills"
@@ -9632,8 +9631,7 @@
         ],
         "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mxenhhiwc65o6e/montage-57760-3200_64800-2320_c12.499.0-12.518.4.mp4",
         "vf": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/43ced616-7169-407c-80de-cd7d9e523612-1280x720.2500.mp4"
-      },
-      "pend": {}
+      }
     },
     "s5837": {
       "snip": {
@@ -9652,17 +9650,9 @@
             "s": 407.417,
             "d": 8.708
           }
-        ]
-      },
-      "pend": {
-        "snip": {
-          "path": "data/encode/rapide-1796731638394-cyvyb.json",
-          "id": "mxenmkxl40gglx",
-          "s": 364.917,
-          "d": 1.5,
-          "pj": "[{\"s\":364.917,\"d\":1.5},{\"s\":483.958,\"d\":4.167},{\"s\":407.417,\"d\":8.708}]",
-          "from": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/a287f759-5e82-47f9-be4e-89daa2da8522-1280x720.2500.mp4"
-        }
+        ],
+        "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mxenmkxl40gglx/montage-364917-1500_483958-4167_407417-8708.mp4",
+        "vf": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/a287f759-5e82-47f9-be4e-89daa2da8522-1280x720.2500.mp4"
       }
     }
   }
