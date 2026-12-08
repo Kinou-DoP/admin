@@ -26,7 +26,7 @@
     left.appendChild(el("div", { class: "bibsearch" }, [q, sugBox])); left.appendChild(chipsBox); left.appendChild(info); left.appendChild(list);
     var data = null;
     var openNext = emb ? null : bibOpen; if (!emb) bibOpen = null;
-    if (emb) { bibLoad().then(function (d) { adopt(d); var f = filmOf(emb.key); if (!f) { alert("Film introuvable dans le video club."); emb.done(null); return; } libEdit(f); if (emb.opened) emb.opened(); }, function (e) { alert("Video club indisponible : " + e.message); emb.done(null); }); }
+    if (emb) { bibLoad().then(function (d) { adopt(d); var f = filmOf(emb.key); if (!f) { alert("Film introuvable dans le video club."); emb.done(null); return; } libEdit(f); if (emb.opened) emb.opened(); (function emLoop(n) { encCheckEdits().then(function () { if (edPend && n < 150) setTimeout(function () { emLoop(n + 1); }, 6000); }); })(0); /* fenêtre ouverte depuis une page de chef op : les extraits prêts sont rangés aussi (Gus 08/12) */ }, function (e) { alert("Video club indisponible : " + e.message); emb.done(null); }); }
     else bibLoad().then(function (d) { adopt(d); draw(); encCheck(); if (openNext === "video") importVideo(); else if (openNext === "images") importImages(); }, function (e) { info.textContent = "Indisponible : " + e.message; });
     // Films envoyés depuis l'ordinateur : dès que le robot a fini, le film reçoit sa version web, sa vignette et son extrait
     // (library.json) ; vérifié à l'ouverture du video club puis toutes les 20 s tant qu'un encodage est en cours.
@@ -99,12 +99,14 @@
       var items = sugBox.querySelectorAll("button");
       if (e.key === "ArrowDown" || e.key === "ArrowUp") { e.preventDefault(); if (!items.length) return; st.sugI = (st.sugI + (e.key === "ArrowDown" ? 1 : -1) + items.length) % items.length; items.forEach(function (b, i) { b.classList.toggle("on", i === st.sugI); }); }
       else if (e.key === "Enter" && st.sugI > -1 && items[st.sugI]) { e.preventDefault(); items[st.sugI].click(); }
+      else if (e.key === "Enter") { e.preventDefault(); sugBox._keep = true; q.blur(); } // loupe / « Entrée » du clavier du téléphone : le clavier se ferme, les suggestions restent (Gus 08/12)
       else if (e.key === "Escape") { sugBox.hidden = true; }
       else if (e.key === "Backspace" && !q.value && st.chips.length) { st.chips.pop(); draw(); }
     });
     sugBox.addEventListener("touchstart", function () { sugBox._touch = Date.now(); }, { passive: true }); // téléphone : le doigt sur une suggestion ne la fait plus disparaître avant le clic (le 1er clic tombait sur ce qu'il y a dessous, Gus 08/12)
-    q.addEventListener("blur", function () { setTimeout(function () { if (Date.now() - (sugBox._touch || 0) < 1500) return; sugBox.hidden = true; }, 150); });
-    q.addEventListener("focus", suggest);
+    q.addEventListener("blur", function () { setTimeout(function () { if (sugBox._keep || Date.now() - (sugBox._touch || 0) < 1500) return; sugBox.hidden = true; }, 150); });
+    q.addEventListener("focus", function () { sugBox._keep = false; suggest(); });
+    document.addEventListener("touchstart", function (e) { if (sugBox._keep && !sugBox.contains(e.target) && e.target !== q) { sugBox._keep = false; sugBox.hidden = true; } }, { passive: true }); // un doigt ailleurs : les suggestions gardées se ferment
     function suggest() {
       sugBox.textContent = "";
       var v = bnrm(st.q); if (!data || v.length < 1) { sugBox.hidden = true; return; }
@@ -114,8 +116,13 @@
         .sort(function (a, b) { var pa = bnrm(a.value).indexOf(words[0]) === 0 ? 0 : 1, pb = bnrm(b.value).indexOf(words[0]) === 0 ? 0 : 1; return BIB_ORDER.indexOf(a.type) - BIB_ORDER.indexOf(b.type) || pa - pb || b.n - a.n; })
         .filter(function (s) { per[s.type] = (per[s.type] || 0) + 1; return per[s.type] <= 4; }).slice(0, 24);
       hits.forEach(function (s, i) {
-        sugBox.appendChild(el("button", { type: "button", style: "--i:" + i, on: { mousedown: function (e) { e.preventDefault(); }, click: function () { st.chips.push({ type: s.type, value: s.value }); q.value = st.q = ""; sugBox.hidden = true; draw(); q.focus(); } } },
+        (function () {
+          var pick = function (touch) { st.chips.push({ type: s.type, value: s.value }); q.value = st.q = ""; sugBox._keep = false; sugBox.hidden = true; draw(); if (!touch) q.focus(); }, y0 = 0, moved = false;
+          sugBox.appendChild(el("button", { type: "button", style: "--i:" + i, on: { mousedown: function (e) { e.preventDefault(); }, click: function () { pick(false); },
+            touchstart: function (e) { y0 = e.touches[0].clientY; moved = false; }, touchmove: function (e) { if (Math.abs(e.touches[0].clientY - y0) > 10) moved = true; },
+            touchend: function (e) { if (moved) return; e.preventDefault(); pick(true); } } }, // doigt : choisi tout de suite (pas de clic fantôme, pas de clavier qui rouvre)
           [el("span", { class: "bst t-" + s.type, text: BIB_T[s.type] }), el("span", { text: s.value }), el("span", { class: "bsn", text: s.n + " film" + (s.n > 1 ? "s" : "") })]));
+        })();
       });
       sugBox.hidden = !hits.length;
     }
