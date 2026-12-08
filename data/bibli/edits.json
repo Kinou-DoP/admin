@@ -9945,10 +9945,22 @@
         "comedy"
       ],
       "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mxewzjufedxwdm/vignette-5601-800.webp",
+      "snip": {
+        "s": 4,
+        "d": 4.72
+      },
       "thumbT": 5.601,
       "hist": {
         "img": [
           "https://d3toxii6rvamjf.cloudfront.net/nous/mxeulpml40kdor/vignette-800.webp"
+        ],
+        "snip": [
+          {
+            "s": 20,
+            "d": 5,
+            "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mxeulpml40kdor/extrait-20000.mp4",
+            "vf": "https://d3toxii6rvamjf.cloudfront.net/nous/mxeulpml40kdor/web.mp4"
+          }
         ]
       }
     },
