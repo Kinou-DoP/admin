@@ -1461,3 +1461,15 @@ input.bcn { width: 90px; }
 /* Ligne d'en-tête de la liste du video club : case « tout cocher » au-dessus des cases */
 .brow.bhrow { cursor: default; padding-top: 4px; padding-bottom: 6px; background: none !important; }
 .bhrow .bhlab { grid-column: 3 / -1; font-family: var(--kinou-sans); font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: var(--dim); }
+
+/* Paysage sur téléphone (Gus 08/12) : barre du bas compacte (le message « Publié… » ne s'écrase plus dans une colonne étroite) ; montage : boutons sur une seule ligne */
+@media (orientation: landscape) and (max-height: 560px) {
+  .bar { flex-wrap: nowrap; gap: 8px; padding: 6px calc(env(safe-area-inset-right, 0px) + 20px) calc(env(safe-area-inset-bottom, 0px) + 6px) calc(env(safe-area-inset-left, 0px) + 20px); }
+  .bar .btn { height: 32px; padding: 0 12px; font-size: 12px; white-space: nowrap; } .bar .hbtn { padding: 0 10px; font-size: 18px; }
+  .bar .lg { display: none; } .bar .sm { display: inline; }
+  .bar #see { margin-left: 0; }
+  .bar .status { order: 0; flex: 1 1 0; min-width: 0; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; font-size: 12px; line-height: 1.2; }
+  .bmfit .bmontbox { grid-template-columns: minmax(0, 1fr) minmax(330px, 1.15fr); }
+  .bmfit .hctl { flex-wrap: nowrap; gap: 3px; } .bmfit .hctl .btn { padding-left: 7px; padding-right: 7px; font-size: 12px; flex: 0 0 auto; }
+  .hctl .hicon { padding: 8px 8px; } .hctl .hplay { min-width: 0; } .hundo { padding: 6px 8px; }
+}

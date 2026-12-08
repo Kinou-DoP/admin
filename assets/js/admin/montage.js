@@ -583,11 +583,11 @@ function montageWin(films, opt) {
   box.appendChild(closeB); // pas d'en-tête : « Fermer » en haut à droite, le nom du montage en haut de la colonne de droite
   box.appendChild(el("div", { class: "hmain" + (EX ? " hmhome" : "") }, [el("div", { class: "hvid" + (EX ? " hvhome" : "") }, [el("div", { class: "hvrow" }, [EX ? phoneCv : "", el("div", { class: "hvw" }, [vid, frz, pband])]), (hctlEl = el("div", { class: "hctl" }, [
     iconBtn("M5 5h2v14H5zM20 5v14L9 12z", "Image précédente (←)", function () { stepF(-1); }),
-    el("button", { type: "button", class: "btn ghost hplay", text: "▶ / ❚❚", title: "Lire la vidéo source (espace)", on: { click: function () { if (playing && mode === "src") pause(); else playSrc(); } } }),
+    el("button", { type: "button", class: "btn ghost hplay", text: "▶ / ❚❚", title: "Lire la vidéo source (espace)", on: { click: function () { if (revOn || (playing && mode === "src")) pause(); else playSrc(); } } }), // à l'envers = en lecture : ce bouton met en pause (Gus 08/12)
     iconBtn("M17 5h2v14h-2zM4 5v14l11-7z", "Image suivante (→)", function () { stepF(1); }),
     iconBtn("M11 6v12L2 12zM22 6v12l-9-6z", "À l'envers (Z ou J) : appuis répétés = plus vite", revGo),
     iconBtn("M13 6v12l9-6zM2 6v12l9-6z", "En avant plus vite (E) : appuis répétés = plus vite", fwdGo),
-    el("button", { type: "button", class: "btn ghost", text: "▶ Montage", title: "Lire le montage, blocs bout à bout", on: { click: function () { if (playing && mode === "seq") pause(); else { loopI = -1; playSeq(0); } } } }),
+    el("button", { type: "button", class: "btn ghost", text: "▶ Montage", title: "Lire le montage, blocs bout à bout", on: { click: function () { if (revOn || (playing && mode === "seq")) pause(); else { loopI = -1; playSeq(0); } } } }),
     el("button", { type: "button", class: "btn ghost hio", text: "In", title: "Début du bloc ici (I)", on: { click: function () { setInOut("i"); } } }),
     el("button", { type: "button", class: "btn ghost hio", text: "Out", title: "Fin du bloc ici (O)", on: { click: function () { setInOut("o"); } } }),
     el("button", { type: "button", class: "btn ghost", text: "✂", title: "Couper le bloc ici (C)", on: { click: splitHere } }), undoB, redoB]))]), el("div", { class: "hrcol" }, [exp, rcSlot])]));

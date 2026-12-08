@@ -126,9 +126,15 @@
         [].forEach.call(ul.children, function (li) { var ok = (!q || li._key.indexOf(q) > -1) && (!want || li._step < want); li.hidden = !ok; if (ok) n++; });
         none.hidden = n > 0;
       }
-      find.addEventListener("input", filter);
+      var touch = !!(window.matchMedia && matchMedia("(pointer: coarse)").matches);
+      find.addEventListener("input", function () { // téléphone : la page ne rétrécit pas quand la liste se filtre (sinon elle remonte et le doigt tombe sur le tableau d'avancement, Gus 08/12)
+        if (touch && !ul._h) { ul._h = ul.offsetHeight; ul.style.minHeight = ul._h + "px"; }
+        filter();
+      });
+      if (touch) find.addEventListener("focus", function () { setTimeout(function () { try { find.scrollIntoView({ block: "start" }); } catch (e) {} }, 350); }); // la liste juste sous la barre, le tableau au-dessus
       find.addEventListener("keydown", function (e) {
         if (e.key === "Escape") { find.value = ""; filter(); }
+        if (e.key === "Enter" && touch) { e.preventDefault(); find.blur(); return; } // loupe du clavier : il se ferme, la liste reste là
         if (e.key !== "Enter") return;
         var first = [].filter.call(ul.children, function (li) { return !li.hidden; })[0];
         if (first) location.hash = first.firstChild.getAttribute("href");
