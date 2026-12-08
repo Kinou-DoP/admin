@@ -1034,14 +1034,14 @@
       "src": "upload",
       "enc": {
         "path": "data/encode/film-1796743355133-3himh.json",
-        "id": "mxeulpmlmmenj2",
-        "sending": true
+        "id": "mxeulpmlmmenj2"
       },
       "size": 569220340,
       "at": "2026-12-08T15:22:35.132Z",
       "by": "Gurvan",
       "grp": "gmxeuluht",
-      "gi": 3
+      "gi": 3,
+      "mkey": "depot/t88jfagkn3h92tb9z2uc/sos_medecin_30s_v1_4-3_DC_FR.mov"
     }
   ]
 }
