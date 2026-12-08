@@ -882,14 +882,26 @@
       "dops": [],
       "cats": [],
       "src": "upload",
-      "enc": {
-        "path": "data/encode/film-1796727938944-024we.json",
-        "id": "mxelfaf4obykcp"
-      },
       "size": 778968958,
       "at": "2026-12-08T11:05:38.943Z",
       "by": "Gurvan",
-      "mkey": "depot/j8sy55uci8dde957uxuc/Les-Artifices-de-Kahina-Le-Querrec-Videos-films-sur-Vimeo.mp4"
+      "mkey": "depot/j8sy55uci8dde957uxuc/Les-Artifices-de-Kahina-Le-Querrec-Videos-films-sur-Vimeo.mp4",
+      "full": "https://d3toxii6rvamjf.cloudfront.net/nous/mxelfaf4obykcp/web.mp4",
+      "video": "https://d3toxii6rvamjf.cloudfront.net/nous/mxelfaf4obykcp/extrait-941980.mp4",
+      "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mxelfaf4obykcp/vignette-800.webp",
+      "img1600": "https://d3toxii6rvamjf.cloudfront.net/nous/mxelfaf4obykcp/vignette-1600.webp",
+      "thumbT": 942.98,
+      "snip": {
+        "s": 941.98,
+        "d": 5,
+        "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mxelfaf4obykcp/extrait-941980.mp4",
+        "vf": "https://d3toxii6rvamjf.cloudfront.net/nous/mxelfaf4obykcp/web.mp4"
+      },
+      "dur": 1412.971,
+      "w": 1998,
+      "h": 1080,
+      "ws": 710176133,
+      "os": 778968958
     },
     {
       "key": "emxelh4367rr82e",
