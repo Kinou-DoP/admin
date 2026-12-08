@@ -9889,7 +9889,7 @@
         "z": 1.33,
         "x": 50,
         "y": 50,
-        "t": false
+        "t": true
       },
       "client": "CITEO"
     },
@@ -9921,6 +9921,12 @@
             "vf": "https://d3toxii6rvamjf.cloudfront.net/nous/mxeulpmllw9a84/web.mp4"
           }
         ]
+      },
+      "crop": {
+        "z": 1.3,
+        "x": 50,
+        "y": 50,
+        "t": false
       }
     },
     "emxeulpml40kdor": {
