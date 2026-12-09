@@ -11777,18 +11777,11 @@
     "s5887": {
       "snip": {
         "s": 13.84,
-        "d": 9.76
+        "d": 9.76,
+        "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mxgaxr2qdg8ehs/extrait-13840.mp4",
+        "vf": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/e9c9e5b7-a6e6-403c-9bcc-6910c3dbcf8a-1280x720.2500.mp4"
       },
-      "pend": {
-        "snip": {
-          "path": "data/encode/rapide-1796831256914-q2pgt.json",
-          "id": "mxgaxr2qdg8ehs",
-          "s": 13.84,
-          "d": 9.76,
-          "pj": "null",
-          "from": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/e9c9e5b7-a6e6-403c-9bcc-6910c3dbcf8a-1280x720.2500.mp4"
-        }
-      }
+      "pend": {}
     }
   }
 }
