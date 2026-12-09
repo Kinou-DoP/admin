@@ -7991,13 +7991,8 @@
           "up": true
         }
       ],
-      "pend": {
-        "extrait": {
-          "path": "data/encode/rapide-1796820296457-elzwo.json",
-          "id": "mxg4etxlqdwj0s",
-          "key": "depot/zm8q7v6i4irzei4x8rjr/Glenfiddich-Gran-Reserva-Mini-.mp4"
-        }
-      }
+      "snipVideo": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg4etxlqdwj0s/extrait.mp4",
+      "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg4etxlqdwj0s/vignette-800.webp"
     },
     "s11113": {
       "img": "https://d3toxii6rvamjf.cloudfront.net/depot/jpjd5zctz4hd7rxbw2wb/vignette.webp",
