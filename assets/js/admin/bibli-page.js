@@ -1420,7 +1420,7 @@
         l.forEach(function (u) { thumbs.appendChild(el("button", { type: "button", class: u === it.img ? "on" : "", style: 'background-image:url("' + u + '")', title: "Prendre comme vignette", on: { click: function () { setImg(u); } } })); });
       }
       drawThumbs(); prevImg(); prevMeta(); zlab(); drawSnip(); drawHist();
-      if (lib && it.pend) { if (it.pend.thumb) grabWait(it.pend.thumb); else if (it.pend.snip) snipWait(it.pend.snip); } // fenêtre rouverte pendant une demande au robot
+      if (lib && it.pend) { if (it.pend.thumb) grabWait(it.pend.thumb); else if (it.pend.snip) snipWait(it.pend.snip); else if (it.pend.extrait) extWait(it.pend.extrait); } // fenêtre rouverte pendant une demande au robot
       // Sous le film (comme sur les pages des chefs op) : galeries de stills et autres vidéos, liens Slate « work » ou shots.re.
       var exBox = el("div", { class: "bexs" }), exIn = el("input", { type: "text", placeholder: "Lien Slate (stills, vidéo, shots.re) ou lien d'une de nos bandes / d'un film partagé" }), exOut = el("p", { class: "hint" });
       // Tout ce qui est « sous le film » dans un seul ordre : les images du projet (si le projet n'a pas de film) puis les lignes `extras` ; les

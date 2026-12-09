@@ -773,6 +773,18 @@
           // Stills et vidéos dessous modifiés dans la fenêtre (Gus 09/12) : la page les reprend aussi, sinon elle travaillait sur l'ancienne liste (stills invisibles, vidéo ajoutée ensuite écrasée).
           if (f._orig && JSON.stringify(f.extras || null) !== JSON.stringify(f._orig.extras || null)) x.extras = f.extras ? JSON.parse(JSON.stringify(f.extras)) : null; }
         back(); after();
+        // Extrait / vignette demandés au robot et pas encore prêts à la fermeture (Gus 09/12 : la fiche gardait l'ancien extrait) : on relit edits.json toutes les 6 s
+        // (le résultat est rangé par la fenêtre ou par le video club) et la carte se met à jour dès qu'il est là.
+        var kk = vcKey(c.slate);
+        (function watch(n) {
+          if (!btn.isConnected || n > 150) return;
+          var p0 = (vcFilms[kk] || {}).pend; if (n === 0 && !p0 && !(f && f.pend)) return;
+          readFile(BIB_EDITS).then(function (o) {
+            var e = o && o.films && o.films[kk]; if (!btn.isConnected) return;
+            if (e) { var was = JSON.stringify([vcFilms[kk] && vcFilms[kk].snipVideo, vcFilms[kk] && vcFilms[kk].snip, vcFilms[kk] && vcFilms[kk].img]); vcFilms[kk] = Object.assign({}, e, vcTodo[kk] || {}); if (was !== JSON.stringify([e.snipVideo, e.snip, e.img])) after(); }
+            if (e && e.pend) setTimeout(function () { watch(n + 1); }, 6000);
+          }, function () {});
+        })(0);
       } });
     } } });
   }
