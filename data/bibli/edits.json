@@ -10697,13 +10697,12 @@
     },
     "emxg2jpb1vxbfo1": {
       "title": "Pierre de Maere & Eva • La grande vie",
-      "dops": [
-        "Léo Lacan"
-      ],
+      "dir": "Edie Blanchard",
+      "prod": "Cinq7",
       "types": [
         "Music Video"
       ],
-      "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg3tey5xxopsw/vignette-133333-800.webp",
+      "img": "https://d3toxii6rvamjf.cloudfront.net/depot/e2jgdawu2i48gub963rt/003_o-jpg.webp",
       "snip": {
         "s": 85.64,
         "d": 1.6,
@@ -10729,6 +10728,7 @@
       "thumbT": 133.333,
       "hist": {
         "img": [
+          "https://d3toxii6rvamjf.cloudfront.net/nous/mxg3tey5xxopsw/vignette-133333-800.webp",
           "https://d3toxii6rvamjf.cloudfront.net/nous/mxg2jpb1vxbfo1/vignette-800.webp"
         ],
         "snip": [
@@ -10757,9 +10757,7 @@
           ],
           "up": true
         }
-      ],
-      "dir": "Edie Blanchard",
-      "prod": "Cinq7"
+      ]
     },
     "s11129": {
       "snipVideo": "https://raw.githubusercontent.com/Kinou-DoP/admin/main/data/bibli/vid/mxg2orbkfa8y.mp4",
