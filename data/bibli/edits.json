@@ -10857,13 +10857,9 @@
           "up": true
         }
       ],
-      "pend": {
-        "extrait": {
-          "path": "data/encode/rapide-1796821542421-ls90s.json",
-          "id": "mxg55jbpzb7d3x",
-          "key": "depot/gwxwiazcykp3rpj2vfen/Louis-Vuitton-Mini-.mp4"
-        }
-      }
+      "snipVideo": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg55jbpzb7d3x/extrait.mp4",
+      "snipJob": "mxg55jbpzb7d3x",
+      "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg55jbpzb7d3x/vignette-800.webp"
     },
     "s11119": {
       "extras": [
