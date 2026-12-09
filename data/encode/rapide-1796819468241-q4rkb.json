@@ -3,9 +3,21 @@
     {
       "id": "mxg3x2vk50fbds",
       "kind": "extrait",
-      "key": "depot/gbrkp2bc5x26pe5ctvrm/Cellcosmett-Mini-.mp4"
+      "key": "depot/gbrkp2bc5x26pe5ctvrm/Cellcosmett-Mini-.mp4",
+      "answer": {
+        "video": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg3x2vk50fbds/extrait.mp4",
+        "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg3x2vk50fbds/vignette-800.webp",
+        "img1600": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg3x2vk50fbds/vignette-1600.webp",
+        "thumbT": 1,
+        "dur": 9.32,
+        "w": 1920,
+        "h": 1080,
+        "os": 8993552,
+        "key": "depot/gbrkp2bc5x26pe5ctvrm/Cellcosmett-Mini-.mp4"
+      }
     }
   ],
   "at": "2026-12-09T12:31:08.241Z",
-  "by": "Gurvan"
+  "by": "Gurvan",
+  "doneAt": "2026-12-09T12:32:04.875Z"
 }
