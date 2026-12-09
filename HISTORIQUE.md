@@ -542,3 +542,4 @@ remet à la réouverture de la même page (message « Modifications non publiée
 - 09/12 : vignette changée par un extrait importé (Sema…) : le robot mettait la 1re image de l'extrait quand `edits.json` n'avait pas d'`img`, alors que la vignette vient de la page (films Slate) ou de la bibliothèque ; maintenant seulement si le film n'a vraiment aucune vignette (`noImg`). 6 films remis comme avant (s11125, s11137, s11138, s11140, s11141, emxg2idv7cykboc).
 - 09/12 : film ajouté sous un autre : ses stills viennent aussi, en lignes séparées réorganisables (`rowsFromFilm`).
 - 09/12 : projets de stills : bouton ⤒ pour importer une vidéo de l'ordinateur comme extrait au survol (robot extrait 720p sans son), sans projet vidéo à côté.
+- 09/12 : imports vidéo / images : grande zone de dépôt à contour pointillé avec logo (`bigDrop`), dépôt à côté avalé (`guardDrop`).

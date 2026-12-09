@@ -1477,3 +1477,13 @@ input.bcn { width: 90px; }
 /* Étiquettes des versions d'une vidéo (original, compressée 1080p, extrait 720p, édité) */
 .btags { display: inline-flex; flex-wrap: wrap; gap: 6px; margin-left: 10px; vertical-align: middle; }
 .btag { font-family: var(--kinou-sans); font-size: 10px; letter-spacing: .14em; text-transform: uppercase; padding: 2px 8px; border: 1px solid var(--faint); border-radius: 3px; color: var(--dim); white-space: nowrap; }
+
+/* Grande zone de dépôt des imports (Gus 09/12) */
+.bigdrop { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; min-height: 240px; margin: 10px 0; padding: 28px 20px; border: 2px dashed rgba(255,252,235,.4); border-radius: 16px; color: var(--dim); text-align: center; cursor: pointer; transition: background .15s, border-color .15s, color .15s; }
+.bigdrop strong { font-family: var(--kinou-sans); font-size: 16px; font-weight: 600; color: var(--fg, #FFFCEB); }
+.bigdrop span { font-size: 13px; }
+.bigdrop .bdicon { display: block; line-height: 0; opacity: .8; }
+.bigdrop:hover, .bigdrop:focus-visible { border-color: rgba(255,252,235,.8); color: var(--fg, #FFFCEB); outline: none; }
+.bigdrop.over { background: rgba(255,154,61,.14); border-color: #ff9a3d; color: #ff9a3d; }
+.bigdrop.over strong { color: #ff9a3d; }
+@media (max-width: 700px) { .bigdrop { min-height: 160px; } }

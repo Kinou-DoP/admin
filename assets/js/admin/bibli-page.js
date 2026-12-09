@@ -2079,6 +2079,22 @@
         bun = { code: null, title: d.name || "Bundle Slate", description: "", bands: codes }; return bunSave();
       }).then(function () { return { bands: codes.length, films: groups.reduce(function (a, g) { return a + g.items.length; }, 0), code: bun.code }; });
     }
+    // Grande zone de dépôt (Gus 09/12) : contour pointillé, logo, clic pour choisir ou glisser-déposer. o = { title, sub, accept, multiple, test(file), on(fichiers) }.
+    // Les dépôts à côté de la zone (dans la fenêtre) sont avalés : sinon le navigateur ouvrirait chaque fichier dans l'onglet.
+    function bigDrop(o) {
+      var inp = el("input", { type: "file", accept: o.accept, multiple: !!o.multiple, hidden: true });
+      var ic = el("span", { class: "bdicon" }); ic.innerHTML = '<svg viewBox="0 0 48 48" width="56" height="56" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 33V9M14 19l10-10 10 10"/><path d="M8 31v6a3 3 0 0 0 3 3h26a3 3 0 0 0 3-3v-6"/></svg>';
+      var z = el("div", { class: "bigdrop", tabindex: "0", role: "button" }, [ic, el("strong", { text: o.title }), el("span", { text: o.sub || "" }), inp]);
+      function go(l) { l = [].slice.call(l || []); if (o.test) l = l.filter(o.test); if (l.length) o.on(l); }
+      z.addEventListener("click", function (e) { if (e.target !== inp) inp.click(); });
+      z.addEventListener("keydown", function (e) { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); inp.click(); } });
+      inp.addEventListener("change", function () { var l = inp.files; go(l); inp.value = ""; });
+      ["dragenter", "dragover"].forEach(function (ev) { z.addEventListener(ev, function (e) { e.preventDefault(); z.classList.add("over"); }); });
+      z.addEventListener("dragleave", function (e) { if (!z.contains(e.relatedTarget)) z.classList.remove("over"); });
+      z.addEventListener("drop", function (e) { e.preventDefault(); e.stopPropagation(); z.classList.remove("over"); go(e.dataTransfer.files); });
+      return z;
+    }
+    function guardDrop(m) { ["dragover", "drop"].forEach(function (ev) { m.addEventListener(ev, function (e) { e.preventDefault(); }); }); return m; }
     function importVideo() {
       var link = el("input", { type: "text", placeholder: "Lien Slate : bundle, shots.re, page d'une vidéo ou de stills" }), out = el("p", { class: "hint" });
       var bd = null, asBundle = false;
@@ -2118,15 +2134,10 @@
           }).catch(function (e) { go.disabled = false; out.textContent = "Lecture impossible : " + (e.message || "Slate ne répond pas"); });
       } } });
       // Depuis l'ordinateur (Gus 26/11) : une ou plusieurs vidéos d'un même projet → fenêtre d'import (importFilms).
-      var fin = el("input", { type: "file", accept: "video/*", multiple: true, hidden: true });
-      fin.addEventListener("change", function () { var l = [].slice.call(fin.files); if (!l.length) return; mo.remove(); importFilms(l); });
-      var finB = el("button", { type: "button", class: "btn primary bupbtn", text: "⤒ Choisir ou glisser une ou plusieurs vidéos", on: { click: function () { fin.click(); } } });
-      ["dragenter", "dragover"].forEach(function (ev) { finB.addEventListener(ev, function (e) { e.preventDefault(); finB.classList.add("over"); }); });
-      finB.addEventListener("dragleave", function () { finB.classList.remove("over"); });
-      finB.addEventListener("drop", function (e) { e.preventDefault(); var l = [].filter.call(e.dataTransfer.files, function (x) { return /^video\//.test(x.type) || /\.(mov|mxf|mp4|m4v|avi|mkv)$/i.test(x.name); }); if (!l.length) return; mo.remove(); importFilms(l); });
+      var finB = bigDrop({ title: "Glisse ici une ou plusieurs vidéos", sub: "ou clique pour les choisir sur l'ordinateur", accept: "video/*", multiple: true, test: function (x) { return /^video\//.test(x.type) || /\.(mov|mxf|mp4|m4v|avi|mkv)$/i.test(x.name); }, on: function (l) { mo.remove(); importFilms(l); } });
       var chk = el("p", { class: "hint", text: "Plusieurs vidéos : elles entrent une par une dans le video club, indépendantes (crédits de la 1re repris). Une case en haut de la fenêtre permet de les lier entre elles. 10 Go au plus par vidéo." });
       var mo = modal("Ajouter une vidéo", [el("span", { class: "label", text: "Depuis Slate" }), el("div", { class: "row" }, [el("div", { class: "grow" }, [link]), go, goB]), out,
-        el("span", { class: "label", text: "Depuis l'ordinateur" }), finB, fin, chk]);
+        el("span", { class: "label", text: "Depuis l'ordinateur" }), finB, chk]); guardDrop(mo);
     }
     // Fenêtre d'import de vidéos de l'ordinateur (Gus 26/11) : chaque vidéo entre tout de suite dans le video club (« Encodage en
     // cours… ») et la fenêtre d'infos du film s'ouvre (titre, crédits, vignette, extrait réglés sur la vidéo de l'ordinateur pendant
@@ -2234,15 +2245,15 @@
     // Suite d'images (Gus 22/11) : on choisit les images, elles sont enregistrées, puis la même fenêtre d'infos s'ouvre (titre,
     // crédits, vignette…). Images réduites dans le navigateur (WebP) → data/bibli/img/<id>/.
     function importImages() {
-      var fin = el("input", { type: "file", accept: "image/*", multiple: true }), grid = el("div", { class: "bimggrid" }), out = el("p", { class: "hint" }), bar = el("progress", { max: 1, value: 0, class: "bupprog", hidden: true }), files = [], names = [];
-      fin.addEventListener("change", function () {
-        var l = Array.from(fin.files).sort(function (a, b) { return a.name.localeCompare(b.name, undefined, { numeric: true }); });
+      var grid = el("div", { class: "bimggrid" }), out = el("p", { class: "hint" }), bar = el("progress", { max: 1, value: 0, class: "bupprog", hidden: true }), files = [], names = [];
+      function take(l0) {
+        var l = Array.from(l0).sort(function (a, b) { return a.name.localeCompare(b.name, undefined, { numeric: true }); });
         names = l.map(function (f) { return f.name; }); files = []; grid.textContent = ""; go.disabled = true;
         out.className = "hint bwait"; bar.hidden = false; bar.max = l.length; bar.value = 0;
         out.textContent = "Préparation des images : 0 / " + l.length + "…";
         l.reduce(function (p, f) { return p.then(function () { return compress(f).then(function (c) { files.push(c); grid.appendChild(el("img", { src: c.preview })); bar.value = files.length; out.textContent = "Préparation des images : " + files.length + " / " + l.length + "…"; }); }); }, Promise.resolve())
           .then(function () { bar.hidden = true; out.className = "hint bok"; out.textContent = "✓ " + files.length + " images prêtes (" + Math.round(files.reduce(function (a, c) { return a + c.size; }, 0) / 1e6) + " Mo) · glisse-les pour changer l'ordre après « Continuer »."; go.disabled = false; }, function (e) { bar.hidden = true; out.className = "hint berr"; out.textContent = e.message; });
-      });
+      }
       var go = el("button", { type: "button", class: "btn primary", text: "Continuer", disabled: true, on: { click: function () {
         if (!canWeb) { out.textContent = "Lecture seule : cette clé ne peut pas ajouter au video club."; return; }
         if (!files.length) return;
@@ -2268,7 +2279,7 @@
           finished = true; clearInterval(tickH); hb.hidden = true; hs.hidden = true; hbn.hidden = false; hbn.textContent = "✓ " + files.length + " images envoyées et enregistrées dans le video club.";
         }, function (e) { finished = true; clearInterval(tickH); hb.hidden = true; hs.className = "bimpstat berr"; hs.textContent = "Pas enregistré : " + e.message; });
       } } });
-      var mo = modal("Ajouter une suite d'images", [el("span", { class: "label", text: "Images (dans l'ordre des noms de fichiers) ; titre, crédits et vignette juste après" }), fin, grid, bar, out, el("div", { class: "fwbtns" }, [go])]);
+      var mo = modal("Ajouter une suite d'images", [el("span", { class: "label", text: "Images (dans l'ordre des noms de fichiers) ; titre, crédits et vignette juste après" }), bigDrop({ title: "Glisse ici toutes les images", sub: "ou clique pour les choisir sur l'ordinateur · rangées dans l'ordre des noms de fichiers", accept: "image/*", multiple: true, test: function (x) { return /^image\//.test(x.type); }, on: take }), grid, bar, out, el("div", { class: "fwbtns" }, [go])]); guardDrop(mo);
     }
     undoReset(); drawBand();
   }
