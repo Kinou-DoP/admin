@@ -11373,7 +11373,13 @@
             "https://d3toxii6rvamjf.cloudfront.net/depot/at7pdg8d93p4878jq4kn/019_o-jpg.webp"
           ]
         }
-      ]
+      ],
+      "crop": {
+        "z": 1.37,
+        "x": 50,
+        "y": 50,
+        "t": true
+      }
     },
     "s11141": {
       "dir": "Örs Batmaz",
