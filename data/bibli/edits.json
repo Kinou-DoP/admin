@@ -10617,7 +10617,34 @@
           }
         ]
       },
-      "extras": []
+      "extras": [
+        {
+          "title": "Homo Faber",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/a7211c40-f92a-4356-b178-ddf656b7d0dc-0x1080.5000.mp4",
+          "video": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg4gouyooengi/extrait.mp4",
+          "img": "https://d3toxii6rvamjf.cloudfront.net/depot/hfvdhv8ryj5q4chwvzfv/004_o-jpg.webp",
+          "key": "s11125"
+        },
+        {
+          "title": "Stills",
+          "stills": [
+            "https://d3toxii6rvamjf.cloudfront.net/depot/hfvdhv8ryj5q4chwvzfv/001_o-jpg.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/hfvdhv8ryj5q4chwvzfv/002_o-jpg.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/hfvdhv8ryj5q4chwvzfv/003_o-jpg.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/hfvdhv8ryj5q4chwvzfv/004_o-jpg.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/hfvdhv8ryj5q4chwvzfv/005_o-jpg.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/hfvdhv8ryj5q4chwvzfv/006_o-jpg.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/hfvdhv8ryj5q4chwvzfv/007_o-jpg.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/hfvdhv8ryj5q4chwvzfv/008_o-jpg.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/hfvdhv8ryj5q4chwvzfv/009_o-jpg.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/hfvdhv8ryj5q4chwvzfv/010_o-jpg.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/hfvdhv8ryj5q4chwvzfv/011_o-jpg.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/hfvdhv8ryj5q4chwvzfv/012_o-jpg.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/hfvdhv8ryj5q4chwvzfv/013_o-jpg.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/hfvdhv8ryj5q4chwvzfv/014_o-jpg.webp"
+          ]
+        }
+      ]
     },
     "s11130": {
       "dir": "Léo Lacan",
