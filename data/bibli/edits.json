@@ -10889,7 +10889,18 @@
       "prod": "Digital Luxury Group"
     },
     "s11134": {
+      "dir": "Solène Rigot & Étienne Bardoux D'angelo",
+      "prod": "Les filmeuses",
+      "types": [
+        "Music Video"
+      ],
+      "img": "https://d3toxii6rvamjf.cloudfront.net/depot/uj89j2uiurb6nate2dv2/002_o-jpg.webp",
       "snipVideo": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg4rx69bqjkzd/extrait.mp4",
+      "hist": {
+        "img": [
+          "https://images.slatecdn.net/apUVwGq2qyv5liQN4qL1aWgxm0MgMeesskxp2CCEv7I/rs:fill:1440:810:1/q:80/aHR0cHM6Ly9tZWRp/YS11cy13ZXN0c2xh/dGVhcHBjb20uczMu/dXMtd2VzdC0xLmFt/YXpvbmF3cy5jb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8x/MTEzNC02YTU0Y2I3/ZTExYjJhOC40MDg1/NTk0Mi1jNDk2OGNl/MzBhOWE5ZDZjOWQw/ZGQ4M2FiMGM3MTA0/ZC5qcGc?v=1&format=webp"
+        ]
+      },
       "extras": [
         {
           "title": "Stills",
@@ -10905,11 +10916,6 @@
           ],
           "up": true
         }
-      ],
-      "dir": "Solène Rigot & Étienne Bardoux D'angelo",
-      "prod": "Les filmeuses",
-      "types": [
-        "Music Video"
       ]
     },
     "s11135": {
