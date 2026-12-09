@@ -12303,6 +12303,12 @@
         "d": 4.28,
         "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mxgcsgjyzejzt7/extrait-8440.mp4",
         "vf": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/21d8a574-9509-4782-8d1a-a24f24169200-1280x720.2500.mp4"
+      },
+      "crop": {
+        "z": 1.21,
+        "x": 49.1,
+        "y": 0,
+        "t": false
       }
     },
     "s6972": {
