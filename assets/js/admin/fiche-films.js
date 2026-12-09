@@ -734,20 +734,25 @@
       else { var co = main.filter(function (n) { return bnrm(vcNm(n)) !== me; }); if (co.length) lines.push("co-DoP " + co.map(vcShow).join(" & ")); }
       oth.forEach(function (n) { var x = ro[bnrm(vcNm(n))] + " " + vcShow(n); rl.push({ line: x, name: n, role: ro[bnrm(vcNm(n))] }); lines.push(x); });
     }
-    return { text: lines.concat(extra).filter(Boolean).join("\n"), extra: extra, roleLines: rl };
+    var out = lines.concat(extra).filter(Boolean); if (!lines[0] && lines[1]) out.unshift(""); // pas de réal mais une prod : la 1re ligne reste vide (sinon la prod serait relue comme le réal)
+    return { text: out.join("\n"), extra: extra, roleLines: rl };
   }
   // Texte de la carte → video club (dir, prod ; fiches : chefs op et rôles) + lignes en plus dans la page.
   function vcSetCredits(c, text) {
     var cur = vcCredits(c), e = vcOf(c), multi = state === spot || state === fic, l = String(text || "").split("\n").map(function (x) { return x.trim(); });
     var keptRoles = {}, dopLine = null, plain = [];
+    // Lignes « réal » puis « prod » par POSITION (Gus 09/12 : un producteur seul sur la 2e ligne devenait le réal parce que la ligne vide du réal était oubliée) :
+    // la 1re ligne ordinaire = réal, la 2e = prod, même vides ; les lignes en plus (3e et suivantes) ne comptent que si elles ne sont pas vides.
     l.forEach(function (x) {
-      if (!x) return;
-      var r = cur.roleLines.filter(function (y) { return y.line === x; })[0];
-      if (r && !multi) { keptRoles[r.name] = r.role; return; }
-      if (VC_DOP.test(x) && !multi) { dopLine = x; return; }
-      plain.push(x);
+      if (x) {
+        var r = cur.roleLines.filter(function (y) { return y.line === x; })[0];
+        if (r && !multi) { keptRoles[r.name] = r.role; return; }
+        if (VC_DOP.test(x) && !multi) { dopLine = x; return; }
+      }
+      if (x || plain.length < 2) plain.push(x);
     });
     var patch = { dir: plain[0] || "", prod: plain[1] || "" };
+    plain = plain.slice(0, 2).concat(plain.slice(2).filter(Boolean));
     if (!multi) {
       var names = dopLine ? dopLine.replace(VC_DOP, "").split(vcSep).filter(Boolean) : [], me = bnrm(vcNm(state.name));
       // Chef op de la page : toujours crédité (rôle gardé s'il en avait un) ; « DoP X » quand il a un rôle, sinon « co-DoP X ».
