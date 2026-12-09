@@ -11360,6 +11360,12 @@
           "https://d3toxii6rvamjf.cloudfront.net/depot/me3dfwxq6vqfrju3xes2/002_o-jpg.webp"
         ]
       },
+      "crop": {
+        "z": 1.01,
+        "x": 50,
+        "y": 58.7,
+        "t": false
+      },
       "pend": {
         "extrait": {
           "path": "data/encode/rapide-1796826074657-lbebd.json",
