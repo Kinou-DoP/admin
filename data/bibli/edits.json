@@ -11333,7 +11333,14 @@
             "https://d3toxii6rvamjf.cloudfront.net/depot/cbyywdxbuwsvnpr8bcs2/011_o-jpg.webp",
             "https://d3toxii6rvamjf.cloudfront.net/depot/cbyywdxbuwsvnpr8bcs2/012_o-jpg.webp"
           ],
-          "up": true
+          "up": true,
+          "crop": {
+            "w": 0.7504057287717968,
+            "h": 1,
+            "l": 0.12345704605761941,
+            "t": 0,
+            "ar": 1.334
+          }
         },
         {
           "title": "Quiet Island - I Don't Remember",
