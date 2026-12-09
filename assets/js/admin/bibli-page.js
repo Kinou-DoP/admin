@@ -33,6 +33,8 @@
     var encT = 0;
     // Vidéos remplacées (« ↻ Remplacer la vidéo », edits.json : `enc`) : la nouvelle version est reprise ici aussi, sans attendre
     // qu'on rouvre la fenêtre du film (Gus 25/11 : film resté « encodage en cours » des heures après la fin du robot).
+    // Vignette de l'extrait importé : seulement si le film n'en a vraiment aucune (Gus 09/12 : « Sema » changeait de vignette ; les films Slate n'ont pas leur vignette dans edits.json, elle vient de la page).
+    function noImg(k) { var f = bibCache && bibCache.films.filter(function (x) { return x.key === k; })[0]; return !!f && !f.img; }
     var edPend = false; // des demandes au robot encore en attente dans edits.json (même si le film n'est plus ouvert)
     function encCheckEdits() {
       return readFile(BIB_EDITS).then(function (o) {
@@ -58,7 +60,7 @@
                   if (x.img && x.img !== r.answer.img) { x.hist = x.hist || {}; x.hist.img = [x.img].concat((x.hist.img || []).filter(function (u) { return u !== x.img; })).slice(0, 8); }
                   x.img = r.answer.img; x.thumbT = q.t;
                 } else if (r.answer && w === "extrait") {
-                  x.snipVideo = r.answer.video; x.snipJob = q.id; if (!x.img && r.answer.img) x.img = r.answer.img; if (r.answer.gardé) noteDel.push([r.answer.key, r.answer.os]);
+                  x.snipVideo = r.answer.video; x.snipJob = q.id; if (!x.img && r.answer.img && noImg(k)) x.img = r.answer.img; if (r.answer.gardé) noteDel.push([r.answer.key, r.answer.os]);
                 } else if (r.answer && w === "snip" && x.snip && x.snip.s === q.s && x.snip.d === q.d && JSON.stringify(x.snip.parts || null) === (q.pj || "null")) { x.snip.v = r.answer.video; x.snip.vf = q.from; }
                 delete x.pend[w];
               });
@@ -87,7 +89,7 @@
             var O = t ? JSON.parse(t) : { films: {} }, n = 0; O.films = O.films || {};
             todo.forEach(function (j) {
               var x = O.films[j.film] = O.films[j.film] || {}; if (x.snipVideo || x.snipJob === j.id) return;
-              x.snipVideo = j.answer.video; x.snipJob = j.id; if (!x.img && j.answer.img) x.img = j.answer.img; n++;
+              x.snipVideo = j.answer.video; x.snipJob = j.id; if (!x.img && j.answer.img && noImg(j.film)) x.img = j.answer.img; n++;
               if (x.pend && x.pend.extrait && x.pend.extrait.id === j.id) { delete x.pend.extrait; if (!Object.keys(x.pend).length) delete x.pend; }
             });
             return n ? json(O) : null;
