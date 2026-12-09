@@ -12654,6 +12654,22 @@
         "vf": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/d9afafc2-f622-44cd-8b70-61286658918c-1280x720.2500.mp4"
       },
       "pend": {}
+    },
+    "s4681": {
+      "snip": {
+        "s": 143.72,
+        "d": 2.72,
+        "parts": [
+          {
+            "s": 143.72,
+            "d": 2.72
+          },
+          {
+            "s": 156.44,
+            "d": 4.56
+          }
+        ]
+      }
     }
   }
 }
