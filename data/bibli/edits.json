@@ -10712,7 +10712,10 @@
           "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg27voueo94pe/vignette-24385-800.webp",
           "key": "emxg1ndtl4ghvqq"
         }
-      ]
+      ],
+      "snipVideo": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg4gouyooengi/extrait.mp4",
+      "snipJob": "mxg4gouyooengi",
+      "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg4gouyooengi/vignette-800.webp"
     },
     "s11134": {
       "extras": [
@@ -10731,13 +10734,9 @@
           "up": true
         }
       ],
-      "pend": {
-        "extrait": {
-          "path": "data/encode/rapide-1796820907185-mvlde.json",
-          "id": "mxg4rx69bqjkzd",
-          "key": "depot/qkzzjgf2cacbkgwqy4zc/In-Case-of-Fire-Mini-.mp4"
-        }
-      }
+      "snipVideo": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg4nygwbtifs9/extrait.mp4",
+      "snipJob": "mxg4nygwbtifs9",
+      "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg4nygwbtifs9/vignette-800.webp"
     }
   }
 }
