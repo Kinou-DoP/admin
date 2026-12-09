@@ -3,6 +3,14 @@
   "name": "Pierre-Hugues Galien, AFC",
   "hue": 0,
   "overrides": {
+    "8740": {
+      "info": {
+        "awards": "Official selection • Hors compétition, CANNESERIES 2024",
+        "awardsFrom": {
+          "5c7238c8135c": "Official selection • Hors compétition, CANNESERIES 2024"
+        }
+      }
+    },
     "11253": {
       "info": {
         "awards": "Official selection, Prix Louis-Delluc 2026",
