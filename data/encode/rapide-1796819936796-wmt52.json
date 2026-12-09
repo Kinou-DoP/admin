@@ -3,9 +3,22 @@
     {
       "id": "mxg474f0sglmz5",
       "kind": "extrait",
-      "key": "depot/f2hwzdxu8sqx8wwe9s8y/Ed-Mount-Silly-Songs-Mini-.mp4"
+      "key": "depot/f2hwzdxu8sqx8wwe9s8y/Ed-Mount-Silly-Songs-Mini-.mp4",
+      "answer": {
+        "video": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg474f0sglmz5/extrait.mp4",
+        "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg474f0sglmz5/vignette-800.webp",
+        "img1600": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg474f0sglmz5/vignette-1600.webp",
+        "thumbT": 1,
+        "dur": 9.36,
+        "w": 1920,
+        "h": 1080,
+        "os": 13656806,
+        "gardé": true,
+        "key": "depot/f2hwzdxu8sqx8wwe9s8y/Ed-Mount-Silly-Songs-Mini-.mp4"
+      }
     }
   ],
   "at": "2026-12-09T12:38:56.796Z",
-  "by": "Gurvan"
+  "by": "Gurvan",
+  "doneAt": "2026-12-09T12:39:57.095Z"
 }
