@@ -9414,6 +9414,185 @@
         "x": 51.2,
         "y": 61.8,
         "t": true
+      },
+      "scrop": {
+        "w": 0.7696585955269143,
+        "h": 1,
+        "l": 0.11452805155420773,
+        "t": 0,
+        "ar": 1.368,
+        "per": {
+          "https://d3toxii6rvamjf.cloudfront.net/depot/qqf8bie7yti3i8ph5c3z/042_o-jpg.webp": {
+            "w": 1,
+            "h": 0.7472675446897946,
+            "l": 0,
+            "t": 0.12730075296889262,
+            "ar": 2.379
+          },
+          "https://d3toxii6rvamjf.cloudfront.net/depot/qqf8bie7yti3i8ph5c3z/043_o-jpg.webp": {
+            "w": 1,
+            "h": 0.7472675446897946,
+            "l": 0,
+            "t": 0.12730075296889262,
+            "ar": 2.379
+          },
+          "https://d3toxii6rvamjf.cloudfront.net/depot/qqf8bie7yti3i8ph5c3z/044_o-jpg.webp": {
+            "w": 1,
+            "h": 0.7472675446897946,
+            "l": 0,
+            "t": 0.12730075296889262,
+            "ar": 2.379
+          },
+          "https://d3toxii6rvamjf.cloudfront.net/depot/qqf8bie7yti3i8ph5c3z/045_o-jpg.webp": {
+            "w": 1,
+            "h": 0.7472675446897946,
+            "l": 0,
+            "t": 0.12730075296889262,
+            "ar": 2.379
+          },
+          "https://d3toxii6rvamjf.cloudfront.net/depot/qqf8bie7yti3i8ph5c3z/083_o-jpg.webp": {
+            "w": 1,
+            "h": 0.7472675446897946,
+            "l": 0,
+            "t": 0.12730075296889262,
+            "ar": 2.379
+          },
+          "https://d3toxii6rvamjf.cloudfront.net/depot/qqf8bie7yti3i8ph5c3z/084_o-jpg.webp": {
+            "w": 1,
+            "h": 0.7472675446897946,
+            "l": 0,
+            "t": 0.12730075296889262,
+            "ar": 2.379
+          },
+          "https://d3toxii6rvamjf.cloudfront.net/depot/qqf8bie7yti3i8ph5c3z/085_o-jpg.webp": {
+            "w": 1,
+            "h": 0.7472675446897946,
+            "l": 0,
+            "t": 0.12730075296889262,
+            "ar": 2.379
+          },
+          "https://d3toxii6rvamjf.cloudfront.net/depot/qqf8bie7yti3i8ph5c3z/086_o-jpg.webp": {
+            "w": 1,
+            "h": 0.7472675446897946,
+            "l": 0,
+            "t": 0.12730075296889262,
+            "ar": 2.379
+          },
+          "https://d3toxii6rvamjf.cloudfront.net/depot/qqf8bie7yti3i8ph5c3z/087_o-jpg.webp": {
+            "w": 1,
+            "h": 0.7472675446897946,
+            "l": 0,
+            "t": 0.12730075296889262,
+            "ar": 2.379
+          },
+          "https://d3toxii6rvamjf.cloudfront.net/depot/qqf8bie7yti3i8ph5c3z/088_o-jpg.webp": {
+            "w": 1,
+            "h": 0.7472675446897946,
+            "l": 0,
+            "t": 0.12730075296889262,
+            "ar": 2.379
+          },
+          "https://d3toxii6rvamjf.cloudfront.net/depot/qqf8bie7yti3i8ph5c3z/089_o-jpg.webp": {
+            "w": 1,
+            "h": 0.7472675446897946,
+            "l": 0,
+            "t": 0.12730075296889262,
+            "ar": 2.379
+          },
+          "https://d3toxii6rvamjf.cloudfront.net/depot/qqf8bie7yti3i8ph5c3z/101_o-jpg.webp": {
+            "w": 1,
+            "h": 0.7472675446897946,
+            "l": 0,
+            "t": 0.12730075296889262,
+            "ar": 2.379
+          },
+          "https://d3toxii6rvamjf.cloudfront.net/depot/qqf8bie7yti3i8ph5c3z/102_o-jpg.webp": {
+            "w": 1,
+            "h": 0.7472675446897946,
+            "l": 0,
+            "t": 0.12730075296889262,
+            "ar": 2.379
+          },
+          "https://d3toxii6rvamjf.cloudfront.net/depot/qqf8bie7yti3i8ph5c3z/103_o-jpg.webp": {
+            "w": 1,
+            "h": 0.7472675446897946,
+            "l": 0,
+            "t": 0.12730075296889262,
+            "ar": 2.379
+          },
+          "https://d3toxii6rvamjf.cloudfront.net/depot/qqf8bie7yti3i8ph5c3z/104_o-jpg.webp": {
+            "w": 1,
+            "h": 0.7472675446897946,
+            "l": 0,
+            "t": 0.12730075296889262,
+            "ar": 2.379
+          },
+          "https://d3toxii6rvamjf.cloudfront.net/depot/qqf8bie7yti3i8ph5c3z/105_o-jpg.webp": {
+            "w": 1,
+            "h": 0.7472675446897946,
+            "l": 0,
+            "t": 0.12730075296889262,
+            "ar": 2.379
+          },
+          "https://d3toxii6rvamjf.cloudfront.net/depot/qqf8bie7yti3i8ph5c3z/106_o-jpg.webp": {
+            "w": 1,
+            "h": 0.7472675446897946,
+            "l": 0,
+            "t": 0.12730075296889262,
+            "ar": 2.379
+          },
+          "https://d3toxii6rvamjf.cloudfront.net/depot/qqf8bie7yti3i8ph5c3z/107_o-jpg.webp": {
+            "w": 1,
+            "h": 0.7472675446897946,
+            "l": 0,
+            "t": 0.12730075296889262,
+            "ar": 2.379
+          },
+          "https://d3toxii6rvamjf.cloudfront.net/depot/qqf8bie7yti3i8ph5c3z/108_o-jpg.webp": {
+            "w": 1,
+            "h": 0.7472675446897946,
+            "l": 0,
+            "t": 0.12730075296889262,
+            "ar": 2.379
+          },
+          "https://d3toxii6rvamjf.cloudfront.net/depot/qqf8bie7yti3i8ph5c3z/109_o-jpg.webp": {
+            "w": 1,
+            "h": 0.7472675446897946,
+            "l": 0,
+            "t": 0.12730075296889262,
+            "ar": 2.379
+          },
+          "https://d3toxii6rvamjf.cloudfront.net/depot/qqf8bie7yti3i8ph5c3z/110_o-jpg.webp": {
+            "w": 1,
+            "h": 0.7472675446897946,
+            "l": 0,
+            "t": 0.12730075296889262,
+            "ar": 2.379
+          }
+        },
+        "presets": [
+          {
+            "n": "4:3",
+            "l": 0.11452805155420773,
+            "t": 0,
+            "w": 0.7696585955269143,
+            "h": 1
+          },
+          {
+            "n": "2:35",
+            "l": 0,
+            "t": 0.12193578792803675,
+            "w": 1,
+            "h": 0.756475909612716
+          },
+          {
+            "n": "v2",
+            "l": 0,
+            "t": 0.12730075296889262,
+            "w": 1,
+            "h": 0.7472675446897946
+          }
+        ]
       }
     },
     "s4184": {
