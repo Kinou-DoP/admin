@@ -229,8 +229,8 @@ async function home(j, dir) {
   const tag = (parts.map((x) => Math.round(x.s * 1000) + "-" + Math.round(x.d * 1000)).join("_") + cTag(parts)).slice(0, 120);
   return { video: await put(out, "nous/accueil/" + j.id + "/" + tag + ".mp4", "video/mp4"), dur: r3(p.dur), parts: parts.map((x) => (x.c ? { s: r3(x.s), d: r3(x.d), c: x.c } : { s: r3(x.s), d: r3(x.d) })), mo: r3(fs.statSync(out).size / 1e6) };
 }
-// Extrait importé de l'ordinateur (Gus 09/12) : le fichier envoyé (master, gardé tel quel chez Amazon : c'est l'original) est compressé en un extrait 720p sans le son, avec sa vignette.
-// Pas de version web 1080p : un extrait n'est joué qu'au survol. { key } → { video, img, img1600, thumbT, dur, w, h, os }
+// Extrait importé de l'ordinateur (Gus 09/12) : le fichier envoyé (master) est compressé en un extrait 720p sans le son, avec sa vignette.
+// Pas de version web 1080p ni d'original gardé : un extrait n'est joué qu'au survol. { key } → { video, img, img1600, thumbT, dur, w, h, os }
 async function extrait(j, dir) {
   if (!KEY.test(j.key || "")) throw new Error("fichier introuvable");
   const master = join(dir, "master");
@@ -244,7 +244,9 @@ async function extrait(j, dir) {
   const base = "nous/" + j.id + "/", a = { video: await put(ex, base + "extrait.mp4", "video/mp4") };
   const t = r3(Math.min(Math.max(0, p.dur - 0.05), Math.min(1, p.dur / 2))), im = await frames(ex, t, dir);
   a.img = await put(im[800], base + "vignette-800.webp", "image/webp"); a.img1600 = await put(im[1600], base + "vignette-1600.webp", "image/webp");
-  return Object.assign(a, { thumbT: t, dur: r3(p.dur), w: p.w, h: p.h, os: fs.statSync(master).size, key: j.key });
+  // Un extrait n'a pas d'original à télécharger (seuls les films entiers en ont, dans les bandes) : le fichier envoyé est supprimé une fois l'extrait fait (si le rôle du robot ne le permet pas, il reste, sans gêne).
+  let gardé = false; try { await must("aws", ["s3", "rm", "s3://" + BUCKET + "/" + j.key, "--only-show-errors"], "suppression du fichier envoyé"); } catch (e) { gardé = true; console.log("  fichier envoyé gardé : " + e.message); }
+  return Object.assign(a, { thumbT: t, dur: r3(p.dur), w: p.w, h: p.h, os: fs.statSync(master).size, gardé });
 }
 const WORK = { film, edit, post, snip, thumb, home, extrait };
 
