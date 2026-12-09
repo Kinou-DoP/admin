@@ -12185,6 +12185,16 @@
       "snip": {
         "s": 25.12,
         "d": 6.64
+      },
+      "pend": {
+        "snip": {
+          "path": "data/encode/rapide-1796834229697-f7dbp.json",
+          "id": "mxgcpgw16xg3b2",
+          "s": 25.12,
+          "d": 6.64,
+          "pj": "null",
+          "from": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/ff664577-5570-42af-83f9-060f014c35c9-1280x720.2500.mp4"
+        }
       }
     }
   }
