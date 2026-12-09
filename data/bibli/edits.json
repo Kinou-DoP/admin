@@ -10936,6 +10936,16 @@
       "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg59bzxcjcno6/vignette-800.webp"
     },
     "s11136": {
+      "extras": [
+        {
+          "title": "Stills",
+          "stills": [
+            "https://d3toxii6rvamjf.cloudfront.net/depot/vx7juevv7ddq6ev9s5ft/001_o-jpg.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/vx7juevv7ddq6ev9s5ft/002_o-png.webp"
+          ],
+          "up": true
+        }
+      ],
       "pend": {
         "extrait": {
           "path": "data/encode/rapide-1796821755967-vg62g.json",
