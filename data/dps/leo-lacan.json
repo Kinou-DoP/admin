@@ -270,7 +270,8 @@
           "img": "https://images.slatecdn.net/cmvmSFWNqpgRuT2pgdvKM5FxurS35M8UhtGZl0h7ewM/rs:fill:1440:810:1/q:80/aHR0cHM6Ly9tZWRp/YS11cy13ZXN0c2xh/dGVhcHBjb20uczMu/dXMtd2VzdC0xLmFt/YXpvbmF3cy5jb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8x/MTEzMC02YTU0Y2I4/NDYwMDg2MS44MDAy/Mzc1Mi1hYTc2NWM1/NmUwNTcxM2M3ZTg5/MTNhYzU1NDdiYWRk/Ny5qcGc?v=1&format=webp",
           "key": "s11130"
         }
-      ]
+      ],
+      "title": "Ed Mount - Ep1"
     },
     "11132": {
       "zoom": 1.1,
@@ -586,22 +587,6 @@
       "slate": 11136
     },
     {
-      "title": "Ed Mount_Ep3",
-      "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/11133/dea315a5-7eaf-11f1-a349-0215583debcb.mp4",
-      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/318d557a-7048-4e2f-af67-d3523ef052ab-0x1080.5000.mp4",
-      "img": "https://images.slatecdn.net/bBVAXOlTZjQgOaH7dzLkJhk7smjEw5EqrJ2ttZs1s1U/rs:fill:1440:810:1/q:80/aHR0cHM6Ly9tZWRp/YS11cy13ZXN0c2xh/dGVhcHBjb20uczMu/dXMtd2VzdC0xLmFt/YXpvbmF3cy5jb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8x/MTEzMy02YTU0Y2I4/NzAxZGIzNi45ODMx/MjE2NC05YjFhYjQ5/OGY2ODIxN2RjYjBk/ZTBlNDIyNGRjMjYw/Zi5qcGc?v=1&format=webp",
-      "cat": "MUSIC VIDEO",
-      "slate": 11133
-    },
-    {
-      "title": "Ed Mount_Ep2",
-      "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/11132/d4c02b42-7eaf-11f1-a349-0215583debcb.mp4",
-      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/66f11cf0-9d4d-4911-ad6f-281e48c9006a-0x1080.5000.mp4",
-      "img": "https://images.slatecdn.net/yCKUutKWsO_urZIW08kYcC-57k2nVHzA-XdpbppR3BM/rs:fill:1440:810:1/q:80/aHR0cHM6Ly9tZWRp/YS11cy13ZXN0c2xh/dGVhcHBjb20uczMu/dXMtd2VzdC0xLmFt/YXpvbmF3cy5jb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8x/MTEzMi02YTU0Y2I4/NDY0NjEwOC4yOTgx/MzE2Ny04MmM1OWI2/NTI5MzllZGMyYmU4/NzQwMzdlZmU2MGYz/My5qcGc?v=1&format=webp",
-      "cat": "MUSIC VIDEO",
-      "slate": 11132
-    },
-    {
       "title": "In Case of Fire - U Can't Poo (Music Video)",
       "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/11134/eae21aa3-7eaf-11f1-a349-0215583debcb.mp4",
       "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/a06fadbd-d05d-49ac-b3ff-1318382adb30-0x1080.5000.mp4",
@@ -695,9 +680,7 @@
       "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/f2e3cd40-3d40-4d91-89b3-933136001842-0x1080.5000.mp4",
       "img": "https://images.slatecdn.net/78w18Uj-5VS_HaH9ofZBoPmNyQaEtDNf9G_YU0oClD0/rs:fill:1440:810:1/q:80/aHR0cHM6Ly9tZWRp/YS11cy13ZXN0c2xh/dGVhcHBjb20uczMu/dXMtd2VzdC0xLmFt/YXpvbmF3cy5jb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8x/MTEyNy02YTU0Y2I3/ZTEyNzRjNS4xMjc4/MzY1Ny1hZTcwODE3/Y2RjZTY2ZWZiNjEy/ODMxMmVlOTE5OTUy/YS5qcGc?v=1&format=webp",
       "cat": "DOCUMENTARY",
-      "slate": 11127,
-      "featured": true,
-      "featuredOrder": 5
+      "slate": 11127
     },
     {
       "title": "PolG Foundation (Documentary)",
