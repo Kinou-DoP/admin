@@ -1487,3 +1487,6 @@ input.bcn { width: 90px; }
 .bigdrop.over { background: rgba(255,154,61,.14); border-color: #ff9a3d; color: #ff9a3d; }
 .bigdrop.over strong { color: #ff9a3d; }
 @media (max-width: 700px) { .bigdrop { min-height: 160px; } }
+
+.bigdrop.sm { min-height: 110px; padding: 16px; gap: 4px; }
+.bigdrop.sm .bdicon svg { width: 34px; height: 34px; }

@@ -12,7 +12,7 @@
   // a un), le fichier du dépôt public est illisible et son nom ne dit rien. L'original et la liste des bandes (avec les mots de
   // passe) sont dans le dépôt privé notes (bandes/<code>.json, bandes/index.json). Chiffrement : bandSeal (même code dans
   // b/index.html du site). Anciennes bandes (19/11, data/bandes/, en clair) : lues encore, converties au premier changement.
-  var BIB_EDITS = "data/bibli/edits.json", BIB_EK = ["title", "dir", "prod", "dops", "roles", "types", "full", "video", "images", "img", "snip", "snipVideo", "snipOrig", "snipJob", "thumbT", "hist", "crop", "extras", "awards", "enc", "pend", "client", "cshow", "hidden", "versions", "vsel", "vbase", "vname", "scrop", "scols", "ipos", "ihide", "grp", "gi"];
+  var BIB_EDITS = "data/bibli/edits.json", BIB_EK = ["title", "dir", "prod", "dops", "roles", "types", "full", "video", "images", "img", "snip", "snipVideo", "snipOrig", "hovOnly", "snipJob", "thumbT", "hist", "crop", "extras", "awards", "enc", "pend", "client", "cshow", "hidden", "versions", "vsel", "vbase", "vname", "scrop", "scols", "ipos", "ihide", "grp", "gi"];
   var BIB_SLATE = "bibli/slate.json"; // dépôt notes : tous les films de Slate (liste privée, 25/11)
   var BIB_LIB = "data/bibli/library.json", BIB_META = "bibli/meta.json", BANDS = "data/bandes/", BAND_PUB = "data/b/", BAND_KEY = "kinou-bande-draft";
   var BAND_NOTES = "bandes/", BAND_SALT = "kinou-bande-v1", BAND_IT = 150000, OG_SALT = "kinou-bande-og-v1", OG_IT = 100000; // OG : aperçu des liens (Cloudflare refuse plus de 100 000 tours)
@@ -413,3 +413,20 @@
       }
     };
   }
+
+  // Grande zone de dépôt (Gus 09/12) : contour pointillé, logo, clic pour choisir ou glisser-déposer. o = { title, sub, accept, multiple, test(file), on(fichiers) }.
+  // Les dépôts à côté de la zone (dans la fenêtre) sont avalés : sinon le navigateur ouvrirait chaque fichier dans l'onglet.
+  function bigDrop(o) {
+    var inp = el("input", { type: "file", accept: o.accept, multiple: !!o.multiple, hidden: true });
+    var ic = el("span", { class: "bdicon" }); ic.innerHTML = '<svg viewBox="0 0 48 48" width="56" height="56" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 33V9M14 19l10-10 10 10"/><path d="M8 31v6a3 3 0 0 0 3 3h26a3 3 0 0 0 3-3v-6"/></svg>';
+    var z = el("div", { class: "bigdrop" + (o.small ? " sm" : ""), tabindex: "0", role: "button" }, [ic, el("strong", { text: o.title }), el("span", { text: o.sub || "" }), inp]);
+    function go(l) { l = [].slice.call(l || []); if (o.test) l = l.filter(o.test); if (l.length) o.on(l); }
+    z.addEventListener("click", function (e) { if (e.target !== inp) inp.click(); });
+    z.addEventListener("keydown", function (e) { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); inp.click(); } });
+    inp.addEventListener("change", function () { var l = inp.files; go(l); inp.value = ""; });
+    ["dragenter", "dragover"].forEach(function (ev) { z.addEventListener(ev, function (e) { e.preventDefault(); z.classList.add("over"); }); });
+    z.addEventListener("dragleave", function (e) { if (!z.contains(e.relatedTarget)) z.classList.remove("over"); });
+    z.addEventListener("drop", function (e) { e.preventDefault(); e.stopPropagation(); z.classList.remove("over"); go(e.dataTransfer.files); });
+    return z;
+  }
+  function guardDrop(m) { ["dragover", "drop"].forEach(function (ev) { m.addEventListener(ev, function (e) { e.preventDefault(); }); }); return m; }

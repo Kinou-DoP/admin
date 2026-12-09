@@ -869,13 +869,10 @@
       } } });
       // Import d'une vidéo de l'ordinateur (Gus 09/12) : pas besoin de créer un projet vidéo à côté. Le fichier part chez Amazon, le robot en tire un extrait 720p sans le son (même robot que dans « edit »),
       // puis il est posé en extrait au survol : `hover: { title, video }`. La page reste ouverte jusqu'au message vert (~1 min après l'envoi).
-      var hup = el("input", { type: "file", accept: "video/*", hidden: true });
-      var hupb = el("button", { type: "button", class: "btn ghost bplus", text: "⤒", title: "Importer une vidéo de l'ordinateur : extrait 720p sans le son, joué au survol", on: { click: function () { hup.click(); } } });
-      hup.addEventListener("change", function () {
-        var f = hup.files[0]; hup.value = ""; if (!f) return;
+      function hupImport(f) {
         if (!canWeb) { hst.textContent = "Lecture seule : cette clé ne peut pas envoyer de vidéo."; return; }
         if (f.size > 1e9) { hst.textContent = "Vidéo trop lourde (1 Go au plus pour un extrait)."; return; }
-        hupb.disabled = true; hst.textContent = "Envoi chez Amazon… 0 % · garde la page ouverte";
+        hst.textContent = "Envoi chez Amazon… 0 % · garde la page ouverte";
         upload(f, function (q) { if (hst.isConnected) hst.textContent = "Envoi chez Amazon… " + Math.round(q * 100) + " % · garde la page ouverte"; }).then(function (key) {
           var id = encId(); hst.textContent = "Demande au robot…";
           return encAsk("rapide", [{ id: id, kind: "extrait", key: key }]).then(function (path) {
@@ -888,9 +885,10 @@
             var h = { title: f.name.replace(/\.[^.]+$/, ""), video: j.answer.video };
             hcheck.checked = true; hrow.hidden = false; setOverride(c, "hover", h); hin.value = h.title; hst.textContent = "✓ Extrait importé (720p sans le son) : " + h.title; sync(); touch();
           });
-        }).catch(function (e) { hst.textContent = "Extrait pas importé : " + e.message; }).then(function () { hupb.disabled = false; });
-      });
-      var hrow = el("div", { class: "hrow" }, [el("div", { style: "display:flex;gap:6px;align-items:center" }, [hin, hfind, hupb, hup]), hst]); hrow.hidden = !ho; hin.style.flex = "1";
+        }).catch(function (e) { hst.textContent = "Extrait pas importé : " + e.message; }).then(function () { hupz.classList.remove("busy"); });
+      }
+      var hupz = bigDrop({ title: "Glisse ici la vidéo de l'extrait", sub: "ou clique pour la choisir · compressée en 720p sans le son, jouée au survol", accept: "video/*", small: true, test: function (x) { return /^video\//.test(x.type) || /\.(mov|mp4|m4v|mkv|avi)$/i.test(x.name); }, on: function (l) { hupz.classList.add("busy"); hupImport(l[0]); } });
+      var hrow = el("div", { class: "hrow" }, [el("div", { style: "display:flex;gap:6px;align-items:center" }, [hin, hfind]), hupz, hst]); hrow.hidden = !ho; hin.style.flex = "1";
       hcheck.addEventListener("change", function () {
         hrow.hidden = !hcheck.checked;
         if (!hcheck.checked && (state.overrides[c.slate] || {}).hover) { setOverride(c, "hover"); hin.value = ""; hst.textContent = ""; sync(); touch(); }

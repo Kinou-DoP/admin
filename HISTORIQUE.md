@@ -543,3 +543,4 @@ remet à la réouverture de la même page (message « Modifications non publiée
 - 09/12 : film ajouté sous un autre : ses stills viennent aussi, en lignes séparées réorganisables (`rowsFromFilm`).
 - 09/12 : projets de stills : bouton ⤒ pour importer une vidéo de l'ordinateur comme extrait au survol (robot extrait 720p sans son), sans projet vidéo à côté.
 - 09/12 : imports vidéo / images : grande zone de dépôt à contour pointillé avec logo (`bigDrop`), dépôt à côté avalé (`guardDrop`).
+- 09/12 : projets de stills : import d'extrait par glisser-déposer dans la fenêtre « edit » (`snipVideo` + `hovOnly`, site : survol seulement) ; `bigDrop` partagé (bibli-outils.js) aussi pour les stills et pour l'extrait de la fiche du chef op.

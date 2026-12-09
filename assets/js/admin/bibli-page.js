@@ -60,7 +60,7 @@
                   if (x.img && x.img !== r.answer.img) { x.hist = x.hist || {}; x.hist.img = [x.img].concat((x.hist.img || []).filter(function (u) { return u !== x.img; })).slice(0, 8); }
                   x.img = r.answer.img; x.thumbT = q.t;
                 } else if (r.answer && w === "extrait") {
-                  x.snipVideo = r.answer.video; x.snipJob = q.id; if (!x.img && r.answer.img && noImg(k)) x.img = r.answer.img; if (r.answer.gardé) noteDel.push([r.answer.key, r.answer.os]);
+                  x.snipVideo = r.answer.video; x.snipJob = q.id; if (q.hov) x.hovOnly = true; if (!x.img && r.answer.img && noImg(k)) x.img = r.answer.img; if (r.answer.gardé) noteDel.push([r.answer.key, r.answer.os]);
                 } else if (r.answer && w === "snip" && x.snip && x.snip.s === q.s && x.snip.d === q.d && JSON.stringify(x.snip.parts || null) === (q.pj || "null")) { x.snip.v = r.answer.video; x.snip.vf = q.from; }
                 delete x.pend[w];
               });
@@ -89,7 +89,7 @@
             var O = t ? JSON.parse(t) : { films: {} }, n = 0; O.films = O.films || {};
             todo.forEach(function (j) {
               var x = O.films[j.film] = O.films[j.film] || {}; if (x.snipVideo || x.snipJob === j.id) return;
-              x.snipVideo = j.answer.video; x.snipJob = j.id; if (!x.img && j.answer.img && noImg(j.film)) x.img = j.answer.img; n++;
+              x.snipVideo = j.answer.video; x.snipJob = j.id; if (j.hov) x.hovOnly = true; if (!x.img && j.answer.img && noImg(j.film)) x.img = j.answer.img; n++;
               if (x.pend && x.pend.extrait && x.pend.extrait.id === j.id) { delete x.pend.extrait; if (!Object.keys(x.pend).length) delete x.pend; }
             });
             return n ? json(O) : null;
@@ -1303,24 +1303,33 @@
       // Extrait importé de l'ordinateur (Gus 09/12) : le fichier part chez Amazon, le robot en tire un extrait 720p sans le son + une vignette, puis supprime le fichier envoyé
       // (pas de version web 1080p, pas d'original : un extrait n'est lu qu'au survol, les téléchargements de bandes sont ceux des films entiers).
       function applyExtract(a, id) {
-        it.snipVideo = a.video; if (id) it.snipJob = id; if (!it.img && a.img) it.img = a.img;
+        it.snipVideo = a.video; if (id) it.snipJob = id; if (!it.img && a.img) it.img = a.img; if (hasImgs()) it.hovOnly = true; // projet de stills : l'extrait ne joue qu'au survol (le site garde la galerie au clic)
         if (a.gardé) aSupprimer(a.key, "fichier envoyé d'un extrait importé", a.os);
-        snipDiscard(); it.edited = true; chg(); prevSnip(); drawSnip();
+        snipDiscard(); it.edited = true; chg(); prevSnip(); drawSnip(); drawHov();
       }
-      function extWait(q) {
-        pout.className = "hint bwait"; pout.textContent = "⟳ Extrait en cours de compression (≈ 1 min) : tu peux fermer cette fenêtre ou changer de page, il s'appliquera tout seul.";
-        pendWatch("extrait", q, function (a) { applyExtract(a, q.id); if (pout.isConnected) { pout.className = "hint bok"; pout.textContent = "✓ Extrait prêt (720p sans le son) : il remplace l'extrait pris dans le film."; } },
-          function (e) { if (pout.isConnected) { pout.className = "hint berr"; pout.textContent = "Extrait pas fait : " + e.message; } });
+      // Projet de stills (Gus 09/12) : même import d'extrait que pour un film, depuis une grande zone de dépôt sous les stills ; l'extrait ne joue qu'au survol (`hovOnly`).
+      var hvOut = el("p", { class: "hint" }), hvCur = el("p", { class: "hint" });
+      function drawHov() {
+        hvCur.textContent = ""; if (!it.snipVideo || !hasImgs()) return;
+        hvCur.appendChild(document.createTextNode("Extrait au survol actuel : importé de l'ordinateur (720p sans le son) · "));
+        hvCur.appendChild(el("button", { type: "button", class: "blink", text: "le retirer", on: { click: function () { delete it.snipVideo; delete it.snipJob; delete it.hovOnly; it.edited = true; chg(); drawHov(); drawSnip(); } } }));
       }
-      function doVid(f) {
+      function extWait(q, o) {
+        var po = o || (q.hov ? hvOut : pout), hov = !!q.hov;
+        po.className = "hint bwait"; po.textContent = "⟳ Extrait en cours de compression (≈ 1 min) : tu peux fermer cette fenêtre ou changer de page, il s'appliquera tout seul.";
+        pendWatch("extrait", q, function (a) { applyExtract(a, q.id); if (po.isConnected) { po.className = "hint bok"; po.textContent = hov ? "✓ Extrait prêt (720p sans le son) : il jouera au survol." : "✓ Extrait prêt (720p sans le son) : il remplace l'extrait pris dans le film."; } },
+          function (e) { if (po.isConnected) { po.className = "hint berr"; po.textContent = "Extrait pas fait : " + e.message; } });
+      }
+      function doVid(f, o) {
         if (!f) return;
-        if (!canWeb) { pout.textContent = "Lecture seule : cette clé ne peut pas envoyer de vidéo."; vidUp.value = ""; return; }
-        if (f.size > 1e9) { pout.textContent = "Vidéo trop lourde (1 Go au plus pour un extrait)."; vidUp.value = ""; return; }
-        pout.className = "hint bwait"; pout.textContent = "Envoi chez Amazon… 0 %";
-        upload(f, function (p) { if (pout.isConnected) pout.textContent = "Envoi chez Amazon… " + Math.round(p * 100) + " %"; }).then(function (key) {
-          var id = encId(); pout.textContent = "Demande au robot…";
-          return encAsk("rapide", [{ id: id, kind: "extrait", key: key, film: lib ? it.key : undefined }]).then(function (path) { var q = { path: path, id: id, key: key }; pendSet("extrait", q); vidUp.value = ""; extWait(q); });
-        }).catch(function (e) { vidUp.value = ""; if (pout.isConnected) { pout.className = "hint berr"; pout.textContent = "Extrait pas envoyé : " + e.message; } });
+        var po = o || pout, hov = o === hvOut;
+        if (!canWeb) { po.textContent = "Lecture seule : cette clé ne peut pas envoyer de vidéo."; vidUp.value = ""; return; }
+        if (f.size > 1e9) { po.textContent = "Vidéo trop lourde (1 Go au plus pour un extrait)."; vidUp.value = ""; return; }
+        po.className = "hint bwait"; po.textContent = "Envoi chez Amazon… 0 % · garde la fenêtre ouverte";
+        upload(f, function (p) { if (po.isConnected) po.textContent = "Envoi chez Amazon… " + Math.round(p * 100) + " % · garde la fenêtre ouverte"; }).then(function (key) {
+          var id = encId(); po.textContent = "Demande au robot…";
+          return encAsk("rapide", [{ id: id, kind: "extrait", key: key, film: lib ? it.key : undefined, hov: hov || undefined }]).then(function (path) { var q = { path: path, id: id, key: key }; if (hov) q.hov = true; pendSet("extrait", q); vidUp.value = ""; extWait(q, po); });
+        }).catch(function (e) { vidUp.value = ""; if (po.isConnected) { po.className = "hint berr"; po.textContent = "Extrait pas envoyé : " + e.message; } });
       }
       // Capture d'une image du film. Vidéo de l'ordinateur (blob, pendant l'envoi) : dessinée directement dans le navigateur.
       // Vidéo en ligne (notre CloudFront ou Slate) : le navigateur n'a pas le droit de copier l'image (pas d'en-tête CORS) et la
@@ -1421,7 +1430,7 @@
         if (it.img && l.indexOf(it.img) < 0) l.unshift(it.img);
         l.forEach(function (u) { thumbs.appendChild(el("button", { type: "button", class: u === it.img ? "on" : "", style: 'background-image:url("' + u + '")', title: "Prendre comme vignette", on: { click: function () { setImg(u); } } })); });
       }
-      drawThumbs(); prevImg(); prevMeta(); zlab(); drawSnip(); drawHist();
+      drawThumbs(); prevImg(); prevMeta(); zlab(); drawSnip(); drawHist(); drawHov();
       if (lib && it.pend) { if (it.pend.thumb) grabWait(it.pend.thumb); else if (it.pend.snip) snipWait(it.pend.snip); else if (it.pend.extrait) extWait(it.pend.extrait); } // fenêtre rouverte pendant une demande au robot
       // Sous le film (comme sur les pages des chefs op) : galeries de stills et autres vidéos, liens Slate « work » ou shots.re.
       var exBox = el("div", { class: "bexs" }), exIn = el("input", { type: "text", placeholder: "Lien Slate (stills, vidéo, shots.re) ou lien d'une de nos bandes / d'un film partagé" }), exOut = el("p", { class: "hint" });
@@ -1590,7 +1599,8 @@
           player ? null : histImgL, player ? null : histImg])]));
       box.appendChild(el("div", { class: "bmgrid" }, [
         el("div", {}, [el("span", { class: "label", text: "Sous le film : stills et autres vidéos" }), exBox, el("div", { class: "row exrow" }, [exFind, el("div", { class: "grow" }, [exIn]), exGo]),
-          el("div", { class: "tlrow" }, [upBtn("⤒ Ajouter des stills de l'ordinateur", stUp, "image", addStills, true), stUp]), exOut]),
+          bigDrop({ title: "Glisse ici des stills", sub: "ou clique pour les choisir sur l'ordinateur", accept: "image/*", multiple: true, small: true, test: function (x) { return /^image\//.test(x.type); }, on: addStills }), exOut,
+          hasImgs() ? el("div", {}, [el("span", { class: "label", text: "Extrait au survol (vidéo)" }), hvCur, bigDrop({ title: "Glisse ici la vidéo de l'extrait", sub: "compressée en 720p sans le son, jouée au survol ; la galerie reste au clic", accept: "video/*", small: true, test: function (x) { return /^video\//.test(x.type) || /\.(mov|mp4|m4v|mkv|avi)$/i.test(x.name); }, on: function (l) { doVid(l[0], hvOut); } }), hvOut]) : null]),
         el("div", {}, [el("span", { class: "label", text: "Prix et sélections" }), aw])]));
       // Remplacer la vidéo (Gus 23/11) : lien Slate d'une vidéo (page « work » ou shots.re) → nouveau film complet et extrait ;
       // l'extrait choisi et l'image de vignette prise dans l'ancien film sont oubliés (ils ne correspondent plus). Depuis l'ordinateur :
@@ -2079,22 +2089,6 @@
         bun = { code: null, title: d.name || "Bundle Slate", description: "", bands: codes }; return bunSave();
       }).then(function () { return { bands: codes.length, films: groups.reduce(function (a, g) { return a + g.items.length; }, 0), code: bun.code }; });
     }
-    // Grande zone de dépôt (Gus 09/12) : contour pointillé, logo, clic pour choisir ou glisser-déposer. o = { title, sub, accept, multiple, test(file), on(fichiers) }.
-    // Les dépôts à côté de la zone (dans la fenêtre) sont avalés : sinon le navigateur ouvrirait chaque fichier dans l'onglet.
-    function bigDrop(o) {
-      var inp = el("input", { type: "file", accept: o.accept, multiple: !!o.multiple, hidden: true });
-      var ic = el("span", { class: "bdicon" }); ic.innerHTML = '<svg viewBox="0 0 48 48" width="56" height="56" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 33V9M14 19l10-10 10 10"/><path d="M8 31v6a3 3 0 0 0 3 3h26a3 3 0 0 0 3-3v-6"/></svg>';
-      var z = el("div", { class: "bigdrop", tabindex: "0", role: "button" }, [ic, el("strong", { text: o.title }), el("span", { text: o.sub || "" }), inp]);
-      function go(l) { l = [].slice.call(l || []); if (o.test) l = l.filter(o.test); if (l.length) o.on(l); }
-      z.addEventListener("click", function (e) { if (e.target !== inp) inp.click(); });
-      z.addEventListener("keydown", function (e) { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); inp.click(); } });
-      inp.addEventListener("change", function () { var l = inp.files; go(l); inp.value = ""; });
-      ["dragenter", "dragover"].forEach(function (ev) { z.addEventListener(ev, function (e) { e.preventDefault(); z.classList.add("over"); }); });
-      z.addEventListener("dragleave", function (e) { if (!z.contains(e.relatedTarget)) z.classList.remove("over"); });
-      z.addEventListener("drop", function (e) { e.preventDefault(); e.stopPropagation(); z.classList.remove("over"); go(e.dataTransfer.files); });
-      return z;
-    }
-    function guardDrop(m) { ["dragover", "drop"].forEach(function (ev) { m.addEventListener(ev, function (e) { e.preventDefault(); }); }); return m; }
     function importVideo() {
       var link = el("input", { type: "text", placeholder: "Lien Slate : bundle, shots.re, page d'une vidéo ou de stills" }), out = el("p", { class: "hint" });
       var bd = null, asBundle = false;
