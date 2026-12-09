@@ -10602,7 +10602,28 @@
       ],
       "types": [
         "Music Video"
-      ]
+      ],
+      "extras": [
+        {
+          "title": "Stills",
+          "stills": [
+            "https://d3toxii6rvamjf.cloudfront.net/depot/bh8pb8tqhrr2yduagmki/001_o-jpg.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/bh8pb8tqhrr2yduagmki/002_o-jpg.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/bh8pb8tqhrr2yduagmki/003_o-jpg.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/bh8pb8tqhrr2yduagmki/004_o-jpg.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/bh8pb8tqhrr2yduagmki/005_o-jpg.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/bh8pb8tqhrr2yduagmki/006_o-jpg.webp"
+          ],
+          "up": true
+        }
+      ],
+      "pend": {
+        "extrait": {
+          "path": "data/encode/rapide-1796821865893-vbv7q.json",
+          "id": "mxg5cgx14e6lwz",
+          "key": "depot/sseeywyw2nv2qtfmmju6/Parveen-2-Mini-.mp4"
+        }
+      }
     },
     "emxg2jpb1vxbfo1": {
       "title": "Pierre de Maere & Eva • La grande vie",
