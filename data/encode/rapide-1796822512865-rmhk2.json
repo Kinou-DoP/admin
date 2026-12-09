@@ -4,9 +4,22 @@
       "id": "mxg5qc4hctnbgl",
       "kind": "extrait",
       "key": "depot/ukkvq4e8hwrsrdawkzjy/PolG-Mini-.mp4",
-      "film": "s11128"
+      "film": "s11128",
+      "answer": {
+        "video": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg5qc4hctnbgl/extrait.mp4",
+        "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg5qc4hctnbgl/vignette-800.webp",
+        "img1600": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg5qc4hctnbgl/vignette-1600.webp",
+        "thumbT": 1,
+        "dur": 9.96,
+        "w": 1920,
+        "h": 1080,
+        "os": 14940635,
+        "gardé": true,
+        "key": "depot/ukkvq4e8hwrsrdawkzjy/PolG-Mini-.mp4"
+      }
     }
   ],
   "at": "2026-12-09T13:21:52.865Z",
-  "by": "Gurvan"
+  "by": "Gurvan",
+  "doneAt": "2026-12-09T13:23:21.736Z"
 }
