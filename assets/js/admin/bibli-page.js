@@ -1443,7 +1443,7 @@
         scCanvas(u, q, 1600).then(function (c) {
           var d = c.toDataURL("image/webp", .86), url = imgPut("vignette-" + Date.now().toString(36) + ".webp", d.split(",")[1], d);
           cropMade[u] = url; setImg(url); pout.className = "hint bok"; pout.textContent = "✓ Vignette recadrée.";
-        }, function (e) { pout.className = "hint berr"; pout.textContent = "Vignette recadrée impossible : " + e.message; }).then(end);
+        }, function (e) { pout.className = "hint berr"; pout.textContent = "Vignette recadrée impossible : " + e.message; alert("Vignette recadrée impossible : " + e.message + "\n\nLe still n'a pas été pris comme vignette."); }).then(end);
       }
       function stillDropOn(z) { // zone qui accepte un still glissé depuis la liste « Sous le film »
         function ok(e) { return e.dataTransfer && [].indexOf.call(e.dataTransfer.types, "text/x-kinou-still") > -1; }
@@ -1871,7 +1871,8 @@
           try { c.getContext("2d").drawImage(im, im.naturalWidth * r.l, im.naturalHeight * r.t, cw, ch, 0, 0, c.width, c.height); c.toDataURL("image/webp", .5); ok(c); } catch (e) { ko(new Error("image protégée")); }
         };
         im.onerror = function () { ko(new Error("image illisible")); };
-        im.src = imgShow(u);
+        // Image déjà affichée sans « CORS » : le navigateur la garde en mémoire sans l'autorisation de la copier (canvas bloqué) ; un paramètre en plus force une lecture neuve.
+        var src = imgShow(u); im.src = /^(data|blob):/.test(src) ? src : src + (src.indexOf("?") > -1 ? "&" : "?") + "cors=1";
       });
     }
     function scCell(cell, c, u) { var q = scFor(c, u); cell.style.aspectRatio = q ? String(q.ar) : ""; scLayer(cell.firstChild, q); }
