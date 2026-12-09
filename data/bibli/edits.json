@@ -11060,13 +11060,9 @@
           "up": true
         }
       ],
-      "pend": {
-        "extrait": {
-          "path": "data/encode/rapide-1796822545816-4z1di.json",
-          "id": "mxg5r1jsy4sv25",
-          "key": "depot/yjve3juayq6n3n3w9h7f/Quiet-Island-I-Don-t-Remember-Mini-.mp4"
-        }
-      }
+      "snipVideo": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg5r1jsy4sv25/extrait.mp4",
+      "snipJob": "mxg5r1jsy4sv25",
+      "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg5r1jsy4sv25/vignette-800.webp"
     },
     "s11138": {
       "extras": [
