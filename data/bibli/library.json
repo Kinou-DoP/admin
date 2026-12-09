@@ -1142,14 +1142,26 @@
       "dops": [],
       "cats": [],
       "src": "upload",
-      "enc": {
-        "path": "data/encode/film-1796817164509-0rnbj.json",
-        "id": "mxg2jpb1vxbfo1"
-      },
       "size": 897060600,
       "at": "2026-12-09T11:52:44.509Z",
       "by": "Gurvan",
-      "mkey": "depot/57gjermrivews882wbe6/Pierre-de-Maere-Eva-La-grande-vie-Music-Video-.mov"
+      "mkey": "depot/57gjermrivews882wbe6/Pierre-de-Maere-Eva-La-grande-vie-Music-Video-.mov",
+      "full": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg2jpb1vxbfo1/web.mp4",
+      "video": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg2jpb1vxbfo1/extrait-103964.mp4",
+      "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg2jpb1vxbfo1/vignette-800.webp",
+      "img1600": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg2jpb1vxbfo1/vignette-1600.webp",
+      "thumbT": 104.964,
+      "snip": {
+        "s": 103.964,
+        "d": 5,
+        "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg2jpb1vxbfo1/extrait-103964.mp4",
+        "vf": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg2jpb1vxbfo1/web.mp4"
+      },
+      "dur": 155.947,
+      "w": 3840,
+      "h": 2160,
+      "ws": 113053524,
+      "os": 897060600
     }
   ]
 }
