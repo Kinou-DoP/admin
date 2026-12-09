@@ -829,10 +829,15 @@
                 vcPatch(c.slate, { pend: Object.assign({}, vcOf(c).pend || {}, { snip: { path: path, id: id, s: sn.s, d: sn.d, pj: JSON.stringify(sn.parts || null), from: full0 } }) }); paintMark();
                 return encWait(path, 3000, 900000).then(function (jobs) {
                   var j = jobs.filter(function (y) { return y.id === id; })[0] || {}, cs = vcOf(c).snip;
-                  if (j.answer && cs && cs.s === sn.s && cs.d === sn.d) vcPatch(c.slate, { snip: Object.assign({}, cs, { v: j.answer.video, vf: full0 }), pend: {} }); else vcPatch(c.slate, { pend: {} });
+                  if (j.answer && cs && cs.s === sn.s && cs.d === sn.d) vcPatch(c.slate, { snip: Object.assign({}, cs, { v: j.answer.video, vf: full0 }), pend: undefined }); else vcPatch(c.slate, { pend: undefined });
                   paintMark();
                 });
-              }).catch(function (e) { vcPatch(c.slate, { pend: {} }); paintMark(); alert("Extrait pas exporté : " + e.message); });
+              }).catch(function (e) {
+                // Robot lent (Gus 09/12 : ffmpeg a mis 30 min à s'installer) : la demande reste « en attente » dans edits.json et le video club
+                // la range dès que la réponse arrive. On ne l'efface que si la demande n'a pas pu être envoyée.
+                if (vcOf(c).pend && vcOf(c).pend.snip && vcOf(c).pend.snip.id === id) { paintMark(); alert("Le robot d'encodage est lent : l'extrait s'appliquera tout seul quand il sera prêt (ouvrir le video club pour le ranger)."); return; }
+                vcPatch(c.slate, { pend: undefined }); paintMark(); alert("Extrait pas exporté : " + e.message);
+              });
             } });
           });
           tv.addEventListener("error", function () { done(); alert("La vidéo ne se lit pas : montage impossible."); });
