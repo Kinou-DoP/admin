@@ -7905,7 +7905,24 @@
         "img": [
           "https://images.slatecdn.net/e7_LtUeMh2zn_qasIe3mR9w1FvMU6H5TekgNhC7CC6k/rs:fill:1440:810:1/q:80/aHR0cHM6Ly9tZWRp/YS11cy13ZXN0c2xh/dGVhcHBjb20uczMu/dXMtd2VzdC0xLmFt/YXpvbmF3cy5jb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8x/MTEwOC02YTU0Yjkx/ZDIwZWQyNC42MzA5/NjQ2NS1hZjZkMjAx/MzU4MjUxMzY4M2M3/NWVmNWMyNGY4MDU1/NS5qcGc?v=1&format=webp"
         ]
-      }
+      },
+      "extras": [
+        {
+          "title": "Stills",
+          "stills": [
+            "https://d3toxii6rvamjf.cloudfront.net/depot/r9jxrus6dkzcg2y8m8mz/001_o-jpg.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/r9jxrus6dkzcg2y8m8mz/002_o-jpg.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/r9jxrus6dkzcg2y8m8mz/003_o-jpg.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/r9jxrus6dkzcg2y8m8mz/004_o-jpg.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/r9jxrus6dkzcg2y8m8mz/005_o-jpg.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/r9jxrus6dkzcg2y8m8mz/006_o-jpg.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/r9jxrus6dkzcg2y8m8mz/007_o-jpg.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/r9jxrus6dkzcg2y8m8mz/008_o-jpg.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/r9jxrus6dkzcg2y8m8mz/009_o-jpg.webp"
+          ],
+          "up": true
+        }
+      ]
     },
     "s11109": {
       "snip": {
