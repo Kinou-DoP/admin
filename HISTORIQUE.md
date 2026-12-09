@@ -556,3 +556,4 @@ remet à la réouverture de la même page (message « Modifications non publiée
 - 09/12 : crédits d'une carte : une prod seule (réal vide) ne se recopie plus dans la case réal (lignes réal / prod lues par position).
 - 09/12 : prod saisie avec réal vide recopiée dans réal : `dir` et `prod` toujours enregistrés ensemble dans edits.json.
 - 09/12 : Léo Lacan : réal, prod (toujours les deux ensemble) et types commercial / Music Video remplis dans edits.json d'après son PDF de crédits ; « Talent and Partner » normalisé en « Talent & Partner ».
+- 09/12 : film (projet d'images ou galerie de stills) ajouté sous un autre : son recadrage (`crop`) et ses colonnes viennent avec (`extraFromFilm`, `rowsFromFilm`).

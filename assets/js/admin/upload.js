@@ -226,7 +226,7 @@
   // Film du video club (ou d'une bande) → ligne « sous le film » (Gus 26/11 : ajouter par recherche ou par lien de nos bandes).
   function extraFromFilm(f) {
     var vid = f.snipVideo || (f.snip && f.snip.v) || f.video || "";
-    var n = (f.images && f.images.length && !f.full && !vid) ? { title: f.title, stills: f.images.slice() } : { title: f.title, full: f.full, video: vid, img: f.img };
+    var n = (f.images && f.images.length && !f.full && !vid) ? { title: f.title, stills: f.images.slice(), crop: f.scrop ? JSON.parse(JSON.stringify(f.scrop)) : undefined, cols: f.scols ? Object.assign({}, f.scols) : undefined } : { title: f.title, full: f.full, video: vid, img: f.img }; // projet d'images : son recadrage et ses colonnes viennent avec (Gus 09/12)
     n.key = f.key; if (f.extras && !n.stills) { /* les lignes sous ce film ne suivent pas */ }
     Object.keys(n).forEach(function (k) { if (n[k] === undefined || n[k] === "" || n[k] === null) delete n[k]; });
     return n;
@@ -235,7 +235,7 @@
   function rowsFromFilm(f) {
     var r = [extraFromFilm(f)];
     if (r[0].stills) return r;
-    (f.extras || []).forEach(function (x) { if (x && x.stills && x.stills.length && !x.hide) r.push({ title: x.title || (f.title ? f.title + " · stills" : "Stills"), stills: x.stills.slice(), cols: x.cols ? Object.assign({}, x.cols) : undefined }); });
+    (f.extras || []).forEach(function (x) { if (x && x.stills && x.stills.length && !x.hide) r.push({ title: x.title || (f.title ? f.title + " · stills" : "Stills"), stills: x.stills.slice(), cols: x.cols ? Object.assign({}, x.cols) : undefined, crop: x.crop ? JSON.parse(JSON.stringify(x.crop)) : undefined }); });
     r.forEach(function (n) { Object.keys(n).forEach(function (k) { if (n[k] === undefined) delete n[k]; }); });
     return r;
   }
