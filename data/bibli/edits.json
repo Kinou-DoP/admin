@@ -11335,6 +11335,10 @@
       ]
     },
     "s11141": {
+      "dir": "Örs Batmaz",
+      "prod": "Örs Batmaz",
+      "snipVideo": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg5sv5rqrochs/extrait.mp4",
+      "snipJob": "mxg5sv5rqrochs",
       "extras": [
         {
           "title": "Stills",
@@ -11353,19 +11357,16 @@
             "https://d3toxii6rvamjf.cloudfront.net/depot/wcz7t6v7hjtg5q26x4qa/012_o-jpg.webp",
             "https://d3toxii6rvamjf.cloudfront.net/depot/wcz7t6v7hjtg5q26x4qa/013_o-jpg.webp"
           ],
-          "up": true
+          "up": true,
+          "crop": {
+            "w": 1,
+            "h": 0.7378853929744756,
+            "l": 0,
+            "t": 0.13015436778704406,
+            "ar": 2.409
+          }
         }
-      ],
-      "snipVideo": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg5sv5rqrochs/extrait.mp4",
-      "snipJob": "mxg5sv5rqrochs",
-      "crop": {
-        "z": 1.44,
-        "x": 50,
-        "y": 50,
-        "t": true
-      },
-      "dir": "Örs Batmaz",
-      "prod": "Örs Batmaz"
+      ]
     },
     "s11121": {
       "dir": "Marie Meyer",
