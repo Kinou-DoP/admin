@@ -10345,6 +10345,23 @@
         "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg147ub5j7ozx/montage-12000-1160_3600-5760.mp4",
         "vf": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/eab316e5-eab7-46c6-a96e-764d4fecaf4a-1280x720.2500.mp4"
       }
+    },
+    "s6488": {
+      "extras": [
+        {
+          "title": "Stills",
+          "stills": [
+            "https://d3toxii6rvamjf.cloudfront.net/depot/kkkfxkne7ikec6dv2z75/001_o-png.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/kkkfxkne7ikec6dv2z75/002_o-png.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/kkkfxkne7ikec6dv2z75/003_o-png.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/kkkfxkne7ikec6dv2z75/004_o-png.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/kkkfxkne7ikec6dv2z75/005_o-png.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/kkkfxkne7ikec6dv2z75/006_o-png.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/kkkfxkne7ikec6dv2z75/007_o-png.webp"
+          ],
+          "up": true
+        }
+      ]
     }
   }
 }
