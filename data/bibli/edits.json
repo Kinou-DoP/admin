@@ -11329,7 +11329,13 @@
     "imxg7g5d0": {
       "title": "Hublot x Novak Djokovic",
       "dir": "Thibault Levet",
-      "prod": "Digital Luxury Group"
+      "prod": "Digital Luxury Group",
+      "dops": [
+        "Léo Lacan"
+      ],
+      "types": [
+        "commercial"
+      ]
     }
   }
 }
