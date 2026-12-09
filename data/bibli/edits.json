@@ -10690,7 +10690,9 @@
         }
       ],
       "snipVideo": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg5cgx14e6lwz/extrait.mp4",
-      "snipJob": "mxg5cgx14e6lwz"
+      "snipJob": "mxg5cgx14e6lwz",
+      "dir": "Zacharie Ellia",
+      "prod": "QUATRIÈME RUE & BELLE SYMPHONIE"
     },
     "emxg2jpb1vxbfo1": {
       "title": "Pierre de Maere & Eva • La grande vie",
@@ -11025,7 +11027,9 @@
       ],
       "types": [
         "commercial"
-      ]
+      ],
+      "dir": "Nathan Robin",
+      "prod": "Talent & Partner"
     },
     "s11119": {
       "dir": "Nathan Robin",
@@ -11146,7 +11150,9 @@
       ],
       "types": [
         "Music Video"
-      ]
+      ],
+      "dir": "Zacharie Ellia",
+      "prod": "QUATRIÈME RUE & BELLE SYMPHONIE"
     },
     "s11128": {
       "snipVideo": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg5qc4hctnbgl/extrait.mp4",
@@ -11594,11 +11600,29 @@
     "s11114": {
       "types": [
         "commercial"
-      ]
+      ],
+      "dir": "Nathan Robin",
+      "prod": "Talent & Partner"
     },
     "s11117": {
       "types": [
         "commercial"
+      ],
+      "dir": "Nathan Robin",
+      "prod": "Talent & Partner"
+    },
+    "s11132": {
+      "dir": "Léo Lacan",
+      "prod": "Omni",
+      "types": [
+        "Music Video"
+      ]
+    },
+    "s11133": {
+      "dir": "Léo Lacan",
+      "prod": "Omni",
+      "types": [
+        "Music Video"
       ]
     }
   }
