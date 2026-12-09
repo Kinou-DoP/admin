@@ -53,7 +53,13 @@
     },
     "10213": {
       "title": "Cette nuit-là",
-      "zoom": 1.4
+      "zoom": 1.4,
+      "info": {
+        "awards": "Official selection • Compétition française - Séries 52', Festival de la Fiction de La Rochelle 2024",
+        "awardsFrom": {
+          "bb021052347a": "Official selection • Compétition française - Séries 52', Festival de la Fiction de La Rochelle 2024"
+        }
+      }
     },
     "10323": {
       "title": "Belphégor",
