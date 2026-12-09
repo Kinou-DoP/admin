@@ -12903,6 +12903,12 @@
           "from": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/71fb4f5e-4ec2-467c-914a-1be8d41465f6-1280x720.2500.mp4"
         }
       }
+    },
+    "s4102": {
+      "snip": {
+        "s": 123.44,
+        "d": 4.36
+      }
     }
   }
 }
