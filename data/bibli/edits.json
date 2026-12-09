@@ -12308,6 +12308,16 @@
       "snip": {
         "s": 79.12,
         "d": 5
+      },
+      "pend": {
+        "snip": {
+          "path": "data/encode/rapide-1796834831317-b8xov.json",
+          "id": "mxgd2d3oow0egz",
+          "s": 79.12,
+          "d": 5,
+          "pj": "null",
+          "from": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1e480af6-f1b4-41d5-8218-9aa2886a8c3d-1280x720.2500.mp4"
+        }
       }
     }
   }
