@@ -10657,6 +10657,8 @@
         "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg3v7kewd6q8d/montage-85640-1600_118800-1960_126600-2800.mp4",
         "vf": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg2jpb1vxbfo1/web.mp4"
       },
+      "snipVideo": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg5ot59e40q94/extrait.mp4",
+      "snipJob": "mxg5ot59e40q94",
       "thumbT": 133.333,
       "hist": {
         "img": [
@@ -10688,14 +10690,7 @@
           ],
           "up": true
         }
-      ],
-      "pend": {
-        "extrait": {
-          "path": "data/encode/rapide-1796822441613-cveq4.json",
-          "id": "mxg5ot59e40q94",
-          "key": "depot/ipf8b7ubdxdhqjrr29k2/Pierre-de-Maere-Mini-.mov"
-        }
-      }
+      ]
     },
     "s11129": {
       "snipVideo": "https://raw.githubusercontent.com/Kinou-DoP/admin/main/data/bibli/vid/mxg2orbkfa8y.mp4",
