@@ -8137,13 +8137,8 @@
           "up": true
         }
       ],
-      "pend": {
-        "extrait": {
-          "path": "data/encode/rapide-1796821498364-zw8uz.json",
-          "id": "mxg54lbww3fok3",
-          "key": "depot/e8355icwpvx39t6c9as8/Lenny-Kravitz-Mini-.mp4"
-        }
-      }
+      "snipVideo": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg54lbww3fok3/extrait.mp4",
+      "snipJob": "mxg54lbww3fok3"
     },
     "s11107": {
       "img": "https://d3toxii6rvamjf.cloudfront.net/depot/xedjqzpmybsip3w4j6ec/vignette.webp",
