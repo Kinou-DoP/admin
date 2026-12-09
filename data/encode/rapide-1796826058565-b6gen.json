@@ -5,9 +5,22 @@
       "kind": "extrait",
       "key": "depot/2izebmpc9b9hwch4h59y/Hublot-x-Djokovic-Mini-.mp4",
       "film": "imxg7g5d0",
-      "hov": true
+      "hov": true,
+      "answer": {
+        "video": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg7uc04ayfevl/extrait.mp4",
+        "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg7uc04ayfevl/vignette-800.webp",
+        "img1600": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg7uc04ayfevl/vignette-1600.webp",
+        "thumbT": 1,
+        "dur": 6.36,
+        "w": 1920,
+        "h": 1080,
+        "os": 9598229,
+        "gardé": true,
+        "key": "depot/2izebmpc9b9hwch4h59y/Hublot-x-Djokovic-Mini-.mp4"
+      }
     }
   ],
   "at": "2026-12-09T14:20:58.565Z",
-  "by": "Gurvan"
+  "by": "Gurvan",
+  "doneAt": "2026-12-09T14:21:57.127Z"
 }
