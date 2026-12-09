@@ -11118,13 +11118,9 @@
           "up": true
         }
       ],
-      "pend": {
-        "extrait": {
-          "path": "data/encode/rapide-1796822630847-iomwg.json",
-          "id": "mxg5sv5rqrochs",
-          "key": "depot/8gyxgauz6d2gjepgzscy/Sema-Mini-.mp4"
-        }
-      }
+      "snipVideo": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg5sv5rqrochs/extrait.mp4",
+      "snipJob": "mxg5sv5rqrochs",
+      "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg5sv5rqrochs/vignette-800.webp"
     }
   }
 }
