@@ -11333,14 +11333,9 @@
         "tennis",
         "sport"
       ],
-      "pend": {
-        "extrait": {
-          "path": "data/encode/rapide-1796826058565-b6gen.json",
-          "id": "mxg7uc04ayfevl",
-          "key": "depot/2izebmpc9b9hwch4h59y/Hublot-x-Djokovic-Mini-.mp4",
-          "hov": true
-        }
-      }
+      "snipVideo": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg7uc04ayfevl/extrait.mp4",
+      "hovOnly": true,
+      "snipJob": "mxg7uc04ayfevl"
     },
     "imxg7lzwb": {
       "title": "Immortel.le",
