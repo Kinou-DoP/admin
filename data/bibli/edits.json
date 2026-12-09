@@ -11423,8 +11423,15 @@
         "Series"
       ],
       "snipVideo": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg82n328qeww7/extrait.mp4",
+      "hovOnly": true,
       "snipJob": "mxg82n328qeww7",
-      "hovOnly": true
+      "scrop": {
+        "w": 1,
+        "h": 0.7438400743840073,
+        "l": 0,
+        "t": 0.12807996280799633,
+        "ar": 2.39
+      }
     }
   }
 }
