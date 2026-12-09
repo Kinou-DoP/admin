@@ -4,9 +4,22 @@
       "id": "mxg55jbpzb7d3x",
       "kind": "extrait",
       "key": "depot/gwxwiazcykp3rpj2vfen/Louis-Vuitton-Mini-.mp4",
-      "film": "s11116"
+      "film": "s11116",
+      "answer": {
+        "video": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg55jbpzb7d3x/extrait.mp4",
+        "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg55jbpzb7d3x/vignette-800.webp",
+        "img1600": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg55jbpzb7d3x/vignette-1600.webp",
+        "thumbT": 1,
+        "dur": 8.042,
+        "w": 1920,
+        "h": 1080,
+        "os": 4487370,
+        "gardé": true,
+        "key": "depot/gwxwiazcykp3rpj2vfen/Louis-Vuitton-Mini-.mp4"
+      }
     }
   ],
   "at": "2026-12-09T13:05:42.421Z",
-  "by": "Gurvan"
+  "by": "Gurvan",
+  "doneAt": "2026-12-09T13:07:10.084Z"
 }
