@@ -1447,7 +1447,7 @@
       }
       function stillDropOn(z) { // zone qui accepte un still glissé depuis la liste « Sous le film »
         function ok(e) { return e.dataTransfer && [].indexOf.call(e.dataTransfer.types, "text/x-kinou-still") > -1; }
-        ["dragenter", "dragover"].forEach(function (ev) { z.addEventListener(ev, function (e) { if (!ok(e)) return; e.preventDefault(); e.dataTransfer.dropEffect = "copy"; z.classList.add("over"); }); });
+        ["dragenter", "dragover"].forEach(function (ev) { z.addEventListener(ev, function (e) { if (!ok(e)) return; e.preventDefault(); e.dataTransfer.dropEffect = "move"; z.classList.add("over"); }); }); // « move » comme le dragstart du still (un autre effet annule le dépôt)
         z.addEventListener("dragleave", function (e) { if (!z.contains(e.relatedTarget)) z.classList.remove("over"); });
         z.addEventListener("drop", function (e) { if (!ok(e)) return; e.preventDefault(); e.stopPropagation(); z.classList.remove("over"); var u = e.dataTransfer.getData("text/x-kinou-still"); if (u) pickStill(u); });
         return z;
