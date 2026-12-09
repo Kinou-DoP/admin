@@ -5,9 +5,22 @@
       "kind": "extrait",
       "key": "depot/by83gtr2g9qb6s7sdn9d/Loups-Garous-Mini-.mp4",
       "film": "imxg80fo2",
-      "hov": true
+      "hov": true,
+      "answer": {
+        "video": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg82n328qeww7/extrait.mp4",
+        "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg82n328qeww7/vignette-800.webp",
+        "img1600": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg82n328qeww7/vignette-1600.webp",
+        "thumbT": 1,
+        "dur": 8.107,
+        "w": 1920,
+        "h": 1080,
+        "os": 6916940,
+        "gardé": true,
+        "key": "depot/by83gtr2g9qb6s7sdn9d/Loups-Garous-Mini-.mp4"
+      }
     }
   ],
   "at": "2026-12-09T14:27:26.174Z",
-  "by": "Gurvan"
+  "by": "Gurvan",
+  "doneAt": "2026-12-09T14:28:30.386Z"
 }
