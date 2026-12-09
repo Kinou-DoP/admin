@@ -1427,12 +1427,35 @@
       }
       function frameBtn() { return el("button", { type: "button", class: "btn ghost", text: "▣ Cadrer sur l'image entière", title: "Voir toute l'image de la vignette et placer le cadre 16:9 où tu veux (ex. un still en 4:3 : le haut ou le bas)", on: { click: frameThumb } }); }
       var thumbs = el("div", { class: "bthumbs" });
+      var cropMade = {}; // still recadré → adresse de la vignette recadrée déjà créée
+      function stillCrop(u) { // recadrage réglé sur ce still (images du projet : it.scrop ; stills sous le film : extras[].crop), ou null
+        var q = null;
+        if ((it.images || []).indexOf(u) > -1) q = scFor(scNorm(it.scrop), u);
+        (it.extras || []).forEach(function (x) { if (!q && x.stills && x.stills.indexOf(u) > -1) q = scFor(scNorm(x.crop), u); });
+        return q;
+      }
       function drawThumbs() {
         thumbs.textContent = "";
         var exS = []; (it.extras || []).forEach(function (x) { exS = exS.concat(x.stills || []); }); // stills sous le film aussi
         var l = [orig && orig.img].concat(it.images || (orig && orig.images) || [], exS).filter(Boolean).filter(function (u, k, a) { return a.indexOf(u) === k; }).slice(0, 18);
         if (it.img && l.indexOf(it.img) < 0) l.unshift(it.img);
-        l.forEach(function (u) { thumbs.appendChild(el("button", { type: "button", class: u === it.img ? "on" : "", style: 'background-image:url("' + u + '")', title: "Prendre comme vignette", on: { click: function () { setImg(u); } } })); });
+        // Stills recadrés (Gus 09/12) : la liste montre l'image recadrée (sans les bandes noires) et la choisir crée une vraie vignette recadrée (WebP chez Amazon).
+        l.forEach(function (u) {
+          var q = stillCrop(u), b = el("button", { type: "button", class: u === it.img || (q && cropMade[u] === it.img) ? "on" : "", style: q ? "" : 'background-image:url("' + u + '")', title: q ? "Prendre comme vignette (avec ton recadrage)" : "Prendre comme vignette" });
+          if (q) {
+            b.classList.add("crop");
+            scCanvas(u, q, 360).then(function (c) { b.style.backgroundImage = 'url("' + c.toDataURL("image/webp", .8) + '")'; }, function () { b.style.backgroundImage = 'url("' + u + '")'; });
+            b.addEventListener("click", function () {
+              if (cropMade[u]) { setImg(cropMade[u]); return; }
+              b.disabled = true;
+              scCanvas(u, q, 1600).then(function (c) {
+                var d = c.toDataURL("image/webp", .86), url = imgPut("vignette-" + Date.now().toString(36) + ".webp", d.split(",")[1], d);
+                cropMade[u] = url; b.disabled = false; setImg(url);
+              }, function (e) { b.disabled = false; pout.className = "hint berr"; pout.textContent = "Vignette recadrée impossible : " + e.message; });
+            });
+          } else b.addEventListener("click", function () { setImg(u); });
+          thumbs.appendChild(b);
+        });
       }
       drawThumbs(); prevImg(); prevMeta(); zlab(); drawSnip(); drawHist(); drawHov();
       if (lib && it.pend) { if (it.pend.thumb) grabWait(it.pend.thumb); else if (it.pend.snip) snipWait(it.pend.snip); else if (it.pend.extrait) extWait(it.pend.extrait); } // fenêtre rouverte pendant une demande au robot
@@ -1820,6 +1843,24 @@
       if (!c) return;
       if (c.w > 0) { i.style.backgroundSize = 100 / c.w + "% " + 100 / c.h + "%"; i.style.backgroundPosition = (c.w < 1 ? c.l / (1 - c.w) * 100 : 0) + "% " + (c.h < 1 ? c.t / (1 - c.h) * 100 : 0) + "%"; }
       else if (c.ar > 0) { if (c.z > 1) i.style.transform = "scale(" + c.z + ")"; i.style.transformOrigin = c.x + "% " + c.y + "%"; i.style.backgroundPosition = c.x + "% " + c.y + "%"; }
+    }
+    // Recadrage d'un still en vraie image (Gus 09/12) : `scRect` = rectangle en fractions de l'image (nouveau format l/t/w/h, ou ancien ar/z/x/y), `scCanvas` = l'image découpée (max maxW px de large).
+    function scRect(q, iw, ih) {
+      if (q.w > 0) return { l: q.l, t: q.t, w: q.w, h: q.h };
+      var A = iw / ih, w, h, z = q.z || 1; if (A > q.ar) { h = 1; w = q.ar / A; } else { w = 1; h = A / q.ar; } w /= z; h /= z;
+      return { l: (1 - w) * (q.x === undefined ? 50 : q.x) / 100, t: (1 - h) * (q.y === undefined ? 50 : q.y) / 100, w: w, h: h };
+    }
+    function scCanvas(u, q, maxW) {
+      return new Promise(function (ok, ko) {
+        var im = new Image(); im.crossOrigin = "anonymous";
+        im.onload = function () {
+          var r = scRect(q, im.naturalWidth, im.naturalHeight), cw = im.naturalWidth * r.w, ch = im.naturalHeight * r.h, k = Math.min(1, maxW / cw), c = document.createElement("canvas");
+          c.width = Math.max(1, Math.round(cw * k)); c.height = Math.max(1, Math.round(ch * k));
+          try { c.getContext("2d").drawImage(im, im.naturalWidth * r.l, im.naturalHeight * r.t, cw, ch, 0, 0, c.width, c.height); c.toDataURL("image/webp", .5); ok(c); } catch (e) { ko(new Error("image protégée")); }
+        };
+        im.onerror = function () { ko(new Error("image illisible")); };
+        im.src = imgShow(u);
+      });
     }
     function scCell(cell, c, u) { var q = scFor(c, u); cell.style.aspectRatio = q ? String(q.ar) : ""; scLayer(cell.firstChild, q); }
     function scLabel(c) { c = scNorm(c); if (!c || (!scBase(c) && !Object.keys(c.per || {}).length)) return "Recadrer"; var n = Object.keys(c.per || {}).length, b = scBase(c); return "Recadrage" + (b ? " " + (b.ar.toFixed(2).replace(".", ",")) + ":1" : "") + (n ? " · " + n + " image" + (n > 1 ? "s" : "") + " à part" : ""); }
