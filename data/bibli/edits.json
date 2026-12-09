@@ -10941,8 +10941,19 @@
       ]
     },
     "s11135": {
+      "dir": "Marie Meyer",
+      "prod": "Fambo",
+      "types": [
+        "Music Video"
+      ],
+      "img": "https://d3toxii6rvamjf.cloudfront.net/depot/5qhqwypmemxhhvsncw4h/010_o-jpg.webp",
       "snipVideo": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg4y1b1744uvv/extrait.mp4",
       "snipJob": "mxg4y1b1744uvv",
+      "hist": {
+        "img": [
+          "https://images.slatecdn.net/RynD4n7aWHgVCb4Nbzx_TVbd1MEKQ7yVBD0PGjC5lYA/rs:fill:1440:810:1/q:80/aHR0cHM6Ly9tZWRp/YS11cy13ZXN0c2xh/dGVhcHBjb20uczMu/dXMtd2VzdC0xLmFt/YXpvbmF3cy5jb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8x/MTEzNS02YTU0Y2I4/NzAwYTExMC4xMDEy/MzQ5MS1mOGQyYmIx/OWRkMTI3ZmYwNDBl/ODE2ZDBlNTdjMmQ5/MC5qcGc?v=1&format=webp"
+        ]
+      },
       "extras": [
         {
           "title": "Stills",
@@ -10970,18 +10981,7 @@
           ],
           "up": true
         }
-      ],
-      "dir": "Marie Meyer",
-      "prod": "Fambo",
-      "types": [
-        "Music Video"
-      ],
-      "crop": {
-        "z": 1.29,
-        "x": 50,
-        "y": 50,
-        "t": true
-      }
+      ]
     },
     "s11126": {
       "dir": "Juliette Lavoix",
