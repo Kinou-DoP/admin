@@ -4,13 +4,26 @@
       "id": "mxg1ndtl4ghvqq",
       "kind": "film",
       "key": "depot/gn8e5ub9dkr7ydcuqcy2/HFR26_ES-DEVLIN_16-9_DC_4K_v2.0.mov",
-      "progress": {
-        "step": "vignette",
-        "pct": 0
+      "answer": {
+        "full": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg1ndtl4ghvqq/web.mp4",
+        "ws": 41471867,
+        "video": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg1ndtl4ghvqq/extrait-44260.mp4",
+        "snip": {
+          "s": 44.26,
+          "d": 5
+        },
+        "thumbT": 45.26,
+        "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg1ndtl4ghvqq/vignette-800.webp",
+        "img1600": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg1ndtl4ghvqq/vignette-1600.webp",
+        "dur": 66.389,
+        "w": 3840,
+        "h": 2160,
+        "os": 376116174
       }
     }
   ],
   "at": "2026-12-09T11:27:48.030Z",
   "by": "Gurvan",
-  "startedAt": "2026-12-09T11:28:23.027Z"
+  "startedAt": "2026-12-09T11:28:23.027Z",
+  "doneAt": "2026-12-09T11:30:46.873Z"
 }
