@@ -12013,6 +12013,22 @@
           "from": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/6bc9ab51-d8ed-474a-8cd5-1b786660f6dc-1280x720.2500.mp4"
         }
       }
+    },
+    "s4848": {
+      "snip": {
+        "s": 20.4,
+        "d": 1.28,
+        "parts": [
+          {
+            "s": 20.4,
+            "d": 1.28
+          },
+          {
+            "s": 2.76,
+            "d": 3.8
+          }
+        ]
+      }
     }
   }
 }
