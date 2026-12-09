@@ -10631,13 +10631,8 @@
           }
         }
       ],
-      "pend": {
-        "extrait": {
-          "path": "data/encode/rapide-1796820185402-5gpe0.json",
-          "id": "mxg4cg8qio8wsq",
-          "key": "depot/pqwwyi93uupt9jahcwht/Ed-Mount-A-day-in-the-Life-of-Mini-.mp4"
-        }
-      }
+      "snipVideo": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg4cg8qio8wsq/extrait.mp4",
+      "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg4cg8qio8wsq/vignette-800.webp"
     }
   }
 }
