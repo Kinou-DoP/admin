@@ -10718,6 +10718,7 @@
       "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg4gouyooengi/vignette-800.webp"
     },
     "s11134": {
+      "snipVideo": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg4rx69bqjkzd/extrait.mp4",
       "extras": [
         {
           "title": "Stills",
@@ -10733,10 +10734,7 @@
           ],
           "up": true
         }
-      ],
-      "snipVideo": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg4nygwbtifs9/extrait.mp4",
-      "snipJob": "mxg4nygwbtifs9",
-      "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg4nygwbtifs9/vignette-800.webp"
+      ]
     }
   }
 }
