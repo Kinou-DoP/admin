@@ -10704,6 +10704,22 @@
       ]
     },
     "s11134": {
+      "extras": [
+        {
+          "title": "Stills",
+          "stills": [
+            "https://d3toxii6rvamjf.cloudfront.net/depot/uj89j2uiurb6nate2dv2/001_o-jpg.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/uj89j2uiurb6nate2dv2/002_o-jpg.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/uj89j2uiurb6nate2dv2/003_o-jpg.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/uj89j2uiurb6nate2dv2/004_o-jpg.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/uj89j2uiurb6nate2dv2/005_o-jpg.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/uj89j2uiurb6nate2dv2/006_o-jpg.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/uj89j2uiurb6nate2dv2/007_o-jpg.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/uj89j2uiurb6nate2dv2/008_o-jpg.webp"
+          ],
+          "up": true
+        }
+      ],
       "pend": {
         "extrait": {
           "path": "data/encode/rapide-1796820722241-nvhv4.json",
