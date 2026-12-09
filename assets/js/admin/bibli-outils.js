@@ -92,6 +92,7 @@
       if (!o) { o = map[k] = { key: k, slate: f.slate || null, title: "", dir: "", prod: "", dops: [], cats: [], types: [], video: "", full: "", img: "", images: null, pages: [], at: "" }; order.push(o); }
       ["title", "dir", "prod", "video", "full", "img", "at", "link", "client"].forEach(function (x) { if (!o[x] && f[x]) o[x] = f[x]; });
       if (!o.images && f.images && f.images.length) o.images = f.images;
+      if (f.hov && o.video === f.video) o.hov = true; // la « vidéo » n'est que l'extrait au survol lié à un projet de stills : le projet reste un projet d'images (Gus 09/12)
       if (!o.extras && f.extras && f.extras.length) o.extras = f.extras; // stills et vidéos sous le film (lecteur)
       if (!o.awards && f.awards) o.awards = f.awards; // prix et sélections (une ligne chacun)
       if (!o.crop && f.crop) o.crop = f.crop; // recadrage réglé sur la page (point de départ dans les bandes)
@@ -145,7 +146,7 @@
           (f.clips || []).forEach(function (c) {
             var o = ov[c.slate] || {}, s = subOf(o.sub !== undefined ? o.sub : c.sub);
             add({ slate: c.slate, title: o.title || c.title, dir: s.dir, prod: s.prod, dops: [d.name].concat(s.dops), cats: [c.cat], types: o.types || [],
-              video: (o.hover && o.hover.video) || c.video, full: c.full, img: c.img, images: o.images || c.stills, extras: extrasOf(o), awards: o.info && o.info.awards, crop: cropOf(o) }, { slug: d.slug, name: d.name });
+              video: (o.hover && o.hover.video) || c.video, hov: !!(o.hover && o.hover.video && !c.video && !c.full && (o.images || c.stills)), full: c.full, img: c.img, images: o.images || c.stills, extras: extrasOf(o), awards: o.info && o.info.awards, crop: cropOf(o) }, { slug: d.slug, name: d.name });
           });
         });
         [[r[1], "fiction", "Fiction"], [r[2], "spotlight", "Spotlight"]].forEach(function (p) {
@@ -218,7 +219,7 @@
   function grpCount(f) { return f.grp && bibCache ? bibCache.films.filter(function (x) { return x.grp === f.grp; }).length : 0; }
   // Projet d'images (stills, photos) : ni film ni extrait vidéo. Taper « image » ou « stills » dans la recherche les montre tous (Gus 30/11, comme sur Slate).
   var BIB_IMG = "Projets d'images (stills)";
-  function bibIsImg(f) { return !f.full && !f.video && !f.enc && !!(f.img || (f.images && f.images.length)); }
+  function bibIsImg(f) { return !f.full && (!f.video || f.hov) && !f.enc && !!(f.img || (f.images && f.images.length)); }
   function bibHay(f) { f.hay = bnrm([f.title, f.dir, f.prod, f.client, f.dops.join(" "), f.cats.join(" "), f.types.join(" "), (f.tags || []).join(" "), bibIsImg(f) ? "image images stills still photo photos" : ""].join(" ")); }
   function bibApply(f, e) {
     if (!f._orig) { f._orig = {}; BIB_EK.forEach(function (k) { f._orig[k] = f[k] === undefined ? undefined : JSON.parse(JSON.stringify(f[k])); }); }

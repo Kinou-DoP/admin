@@ -238,7 +238,7 @@
     }
     function libEdit(f, opt) { // opt (import) : { local: vidéo de l'ordinateur, head: onglets + avancement, credits: crédits à reprendre }
       opt = opt || {};
-      var o = f._orig || {}, it = { key: f.key, full: f.full, video: f.video, images: f.images };
+      var o = f._orig || {}, it = { key: f.key, full: f.full, video: f.video, images: f.images, hov: f.hov };
       BIB_EK.forEach(function (k) { if (f[k] !== undefined) it[k] = JSON.parse(JSON.stringify(f[k])); });
       var cr = opt.credits, empty = !it.dir && !it.prod && !(it.dops || []).filter(Boolean).length;
       var base = {}; BIB_EK.forEach(function (k) { base[k] = f._orig ? o[k] : f[k]; });
@@ -1386,7 +1386,7 @@
       // Tout ce qui est « sous le film » dans un seul ordre : les images du projet (si le projet n'a pas de film) puis les lignes `extras` ; les
       // images se placent entre les lignes avec `ipos`. Chaque élément a une poignée ⠿ (déplacer) et un œil (masquer ici seulement).
       var HC = lib ? CTX : "band", HCN = lib ? CTXN : "cette bande";
-      function hasImgs() { return !it.full && !it.video && it.images && it.images.length; }
+      function hasImgs() { return !it.full && (!it.video || it.hov) && it.images && it.images.length; }
       function combined() {
         var l = (it.extras || []).map(function (x, j) { return { k: "x", j: j }; });
         if (hasImgs()) l.splice(Math.max(0, Math.min(it.ipos || 0, l.length)), 0, { k: "img" });
