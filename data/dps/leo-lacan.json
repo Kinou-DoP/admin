@@ -629,7 +629,9 @@
       "full": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg2idv7cykboc/web.mp4",
       "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg2idv7cykboc/vignette-800.webp",
       "slate": "emxg2idv7cykboc",
-      "cat": "MUSIC VIDEO"
+      "cat": "MUSIC VIDEO",
+      "featured": true,
+      "featuredOrder": 9
     },
     {
       "title": "Parveen Savart - F. Poulenc - Fleurs (Music Video)",
