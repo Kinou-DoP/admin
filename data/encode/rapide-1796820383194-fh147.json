@@ -3,9 +3,22 @@
     {
       "id": "mxg4gouyooengi",
       "kind": "extrait",
-      "key": "depot/27vk6gxwx5udpmj56icq/Homo-Faber-Mini-.mov"
+      "key": "depot/27vk6gxwx5udpmj56icq/Homo-Faber-Mini-.mov",
+      "answer": {
+        "video": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg4gouyooengi/extrait.mp4",
+        "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg4gouyooengi/vignette-800.webp",
+        "img1600": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg4gouyooengi/vignette-1600.webp",
+        "thumbT": 1,
+        "dur": 11.157,
+        "w": 1920,
+        "h": 1080,
+        "os": 16903088,
+        "gardé": true,
+        "key": "depot/27vk6gxwx5udpmj56icq/Homo-Faber-Mini-.mov"
+      }
     }
   ],
   "at": "2026-12-09T12:46:23.194Z",
-  "by": "Gurvan"
+  "by": "Gurvan",
+  "doneAt": "2026-12-09T12:47:25.747Z"
 }
