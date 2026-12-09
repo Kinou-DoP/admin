@@ -3,9 +3,14 @@
     {
       "id": "mxg2idv7cykboc",
       "kind": "film",
-      "key": "depot/i84xay9w7kwfq8i4vfru/Parveen-Savart-Le-nord-est-la-Music-Video-.mp4"
+      "key": "depot/i84xay9w7kwfq8i4vfru/Parveen-Savart-Le-nord-est-la-Music-Video-.mp4",
+      "progress": {
+        "step": "lecture",
+        "pct": 0
+      }
     }
   ],
   "at": "2026-12-09T11:52:29.490Z",
-  "by": "Gurvan"
+  "by": "Gurvan",
+  "startedAt": "2026-12-09T11:53:00.853Z"
 }
