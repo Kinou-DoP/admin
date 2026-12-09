@@ -246,7 +246,7 @@ async function extrait(j, dir) {
   a.img = await put(im[800], base + "vignette-800.webp", "image/webp"); a.img1600 = await put(im[1600], base + "vignette-1600.webp", "image/webp");
   // Un extrait n'a pas d'original à télécharger (seuls les films entiers en ont, dans les bandes) : le fichier envoyé est supprimé une fois l'extrait fait (si le rôle du robot ne le permet pas, il reste, sans gêne).
   let gardé = false; try { await must("aws", ["s3", "rm", "s3://" + BUCKET + "/" + j.key, "--only-show-errors"], "suppression du fichier envoyé"); } catch (e) { gardé = true; console.log("  fichier envoyé gardé : " + e.message); }
-  return Object.assign(a, { thumbT: t, dur: r3(p.dur), w: p.w, h: p.h, os: fs.statSync(master).size, gardé });
+  return Object.assign(a, { thumbT: t, dur: r3(p.dur), w: p.w, h: p.h, os: fs.statSync(master).size }, gardé ? { gardé: true, key: j.key } : {});
 }
 const WORK = { film, edit, post, snip, thumb, home, extrait };
 
