@@ -11585,11 +11585,17 @@
     "s11115": {
       "dir": "Nathan Robin",
       "prod": "Talent & Partner",
-      "client": "Louis Vuitton",
-      "cshow": false,
       "types": [
         "commercial"
-      ]
+      ],
+      "img": "https://d3toxii6rvamjf.cloudfront.net/depot/trzb7u9uaaptphfeb8k3/vignette.webp",
+      "hist": {
+        "img": [
+          "https://images.slatecdn.net/efd1ivaoV6gtTecPdRlt0soSdYvJgE-cLaVBAKoarSk/rs:fill:1440:810:1/q:80/aHR0cHM6Ly9tZWRp/YS11cy13ZXN0c2xh/dGVhcHBjb20uczMu/dXMtd2VzdC0xLmFt/YXpvbmF3cy5jb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8x/MTExNS02YTU0Yjky/M2IzNDU2NS45ODMw/OTE4OC1kNTQ1YjNk/ODczNjQ4NzRlNDJk/OTFlZWU2ZDhmN2Y1/Zi5qcGc?v=1&format=webp"
+        ]
+      },
+      "client": "Louis Vuitton",
+      "cshow": false
     },
     "imxg7g5d0": {
       "title": "Hublot x Novak Djokovic",
