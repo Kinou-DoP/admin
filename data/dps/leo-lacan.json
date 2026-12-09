@@ -488,12 +488,23 @@
       "featuredOrder": 1
     },
     {
-      "title": "Audemars Piguet (Commercial)",
-      "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/11107/4abc0519-7eae-11f1-a349-0215583debcb.mp4",
-      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/92638488-2da7-4559-869e-12bc9ef6dc49-0x1080.5000.mp4",
-      "img": "https://images.slatecdn.net/_jaMx73Dq3rtcUoEeWguJI7dRrYU96rbB2POiPjYaFg/rs:fill:1440:810:1/q:80/aHR0cHM6Ly9tZWRp/YS11cy13ZXN0c2xh/dGVhcHBjb20uczMu/dXMtd2VzdC0xLmFt/YXpvbmF3cy5jb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8x/MTEwNy02YTU0Yjkx/ZDIxZTdlNS42MTg0/MjYzNC0wZjdlYjIy/ZmNjNmM4MGZiZmYz/ZDA4NzdmZjBiN2Uw/NC5qcGc?v=1&format=webp",
-      "cat": "BEAUTY / LUXE",
-      "slate": 11107
+      "title": "Hublot x Novak Djokovic",
+      "sub": "Thibault Levet\nDigital Luxury Group",
+      "img": "https://d3toxii6rvamjf.cloudfront.net/depot/ead8ryzg6ca6hz4z4hbn/001_o-png.webp",
+      "stills": [
+        "https://d3toxii6rvamjf.cloudfront.net/depot/ead8ryzg6ca6hz4z4hbn/001_o-png.webp",
+        "https://d3toxii6rvamjf.cloudfront.net/depot/ead8ryzg6ca6hz4z4hbn/002_o-png.webp",
+        "https://d3toxii6rvamjf.cloudfront.net/depot/ead8ryzg6ca6hz4z4hbn/003_o-png.webp",
+        "https://d3toxii6rvamjf.cloudfront.net/depot/ead8ryzg6ca6hz4z4hbn/004_o-png.webp",
+        "https://d3toxii6rvamjf.cloudfront.net/depot/ead8ryzg6ca6hz4z4hbn/005_o-png.webp",
+        "https://d3toxii6rvamjf.cloudfront.net/depot/ead8ryzg6ca6hz4z4hbn/006_o-jpg.webp",
+        "https://d3toxii6rvamjf.cloudfront.net/depot/ead8ryzg6ca6hz4z4hbn/007_o-jpg.webp",
+        "https://d3toxii6rvamjf.cloudfront.net/depot/ead8ryzg6ca6hz4z4hbn/008_o-jpg.webp",
+        "https://d3toxii6rvamjf.cloudfront.net/depot/ead8ryzg6ca6hz4z4hbn/009_o-jpg.webp",
+        "https://d3toxii6rvamjf.cloudfront.net/depot/ead8ryzg6ca6hz4z4hbn/010_o-jpg.webp"
+      ],
+      "slate": "imxg7g5d0",
+      "cat": "BEAUTY / LUXE"
     },
     {
       "title": "Glenfiddich - Grand Cru (Commercial)",
@@ -502,6 +513,14 @@
       "img": "https://images.slatecdn.net/yB9PB9fr3WVAnUdUpEjKKrqLeomjtKdEiYQpLIvYUXw/rs:fill:1440:810:1/q:80/aHR0cHM6Ly9tZWRp/YS11cy13ZXN0c2xh/dGVhcHBjb20uczMu/dXMtd2VzdC0xLmFt/YXpvbmF3cy5jb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8x/MTExMC02YTU0Yjky/M2JhYjQ2NS4xNTkx/NTQ2Ni1lYzFiYWU0/N2ZjMWI0YWM0ZTcy/MjU3Nzg5NTYxYjAy/YS5qcGc?v=1&format=webp",
       "cat": "BEAUTY / LUXE",
       "slate": 11110
+    },
+    {
+      "title": "Audemars Piguet (Commercial)",
+      "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/11107/4abc0519-7eae-11f1-a349-0215583debcb.mp4",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/92638488-2da7-4559-869e-12bc9ef6dc49-0x1080.5000.mp4",
+      "img": "https://images.slatecdn.net/_jaMx73Dq3rtcUoEeWguJI7dRrYU96rbB2POiPjYaFg/rs:fill:1440:810:1/q:80/aHR0cHM6Ly9tZWRp/YS11cy13ZXN0c2xh/dGVhcHBjb20uczMu/dXMtd2VzdC0xLmFt/YXpvbmF3cy5jb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8x/MTEwNy02YTU0Yjkx/ZDIxZTdlNS42MTg0/MjYzNC0wZjdlYjIy/ZmNjNmM4MGZiZmYz/ZDA4NzdmZjBiN2Uw/NC5qcGc?v=1&format=webp",
+      "cat": "BEAUTY / LUXE",
+      "slate": 11107
     },
     {
       "title": "Tommy Jeans (Commercial)",
