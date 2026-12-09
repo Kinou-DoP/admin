@@ -7900,6 +7900,8 @@
         "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mx7obb0ca7l1je/montage-5240-1720_11040-960_22480-3520_28000-2760.mp4",
         "vf": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/89934f37-c43b-40cc-9a02-299b35d5037e-0x1080.5000.mp4"
       },
+      "snipVideo": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg3x2vk50fbds/extrait.mp4",
+      "snipOrig": "depot/gbrkp2bc5x26pe5ctvrm/Cellcosmett-Mini-.mp4",
       "thumbT": 0,
       "hist": {
         "img": [
@@ -7922,14 +7924,7 @@
           ],
           "up": true
         }
-      ],
-      "pend": {
-        "extrait": {
-          "path": "data/encode/rapide-1796819468241-q4rkb.json",
-          "id": "mxg3x2vk50fbds",
-          "key": "depot/gbrkp2bc5x26pe5ctvrm/Cellcosmett-Mini-.mp4"
-        }
-      }
+      ]
     },
     "s11109": {
       "snip": {
