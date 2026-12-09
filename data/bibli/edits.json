@@ -12203,6 +12203,16 @@
       "snip": {
         "s": 8.44,
         "d": 4.28
+      },
+      "pend": {
+        "snip": {
+          "path": "data/encode/rapide-1796834369230-xowks.json",
+          "id": "mxgcsgjyzejzt7",
+          "s": 8.44,
+          "d": 4.28,
+          "pj": "null",
+          "from": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/21d8a574-9509-4782-8d1a-a24f24169200-1280x720.2500.mp4"
+        }
       }
     }
   }
