@@ -1620,8 +1620,7 @@
         box.appendChild(lbar);
       }
       box.appendChild(el("span", { class: "label", text: lib ? "Infos du film dans le video club (sur le site et dans les prochaines bandes) · enregistrées toutes seules" : "Retouches pour cette bande seulement · enregistrées toutes seules" }));
-      box.appendChild(el("div", { class: "bmgrid" }, [
-        el("div", {}, [].concat(
+      var gInfo = el("div", {}, [].concat(
           fld(lib ? "Titre (bandes seulement : chaque page du site garde le sien)" : "Titre", function () { return it.title; }, function (v) { it.title = v; }),
           [el("span", { class: "label", text: "Réal" }), chipsIn("dir", function () { return bibDirs(it); }, function (l) { it.dir = l.join(", "); })],
           [el("span", { class: "label", text: "Prod" }), chipsIn("prod", function () { return bibProds(it); }, function (l) { it.prod = l.join(", "); })],
@@ -1631,16 +1630,18 @@
           lib ? [infoFile(lib.meta)] : [],
           [orig || lib ? el("button", { type: "button", class: "btn ghost", text: lib ? "Tout remettre comme sur les pages" : "Tout remettre comme dans le video club", on: { click: function () {
             if (lib) { if (!confirm("Remettre les infos (titre, réal, prod, chefs op, types, client, prix) comme sur les pages ?\n\nL'extrait, la vignette et la vidéo ne changent pas.")) return; lib.reset(); close(); return; } var keepKey = it.key; band.items[i] = bandItem(orig); band.items[i].key = keepKey; chg(); close();
-          } } }) : null])),
-        el("div", {}, [el("span", { class: "label", text: "Aperçu et recadrage (survol = extrait ; cliquer ou bouger le curseur pour régler)" }), zwrap,
+          } } }) : null]));
+      var gView = el("div", {}, [el("span", { class: "label", text: "Aperçu et recadrage (survol = extrait ; cliquer ou bouger le curseur pour régler)" }), zwrap,
           player ? null : el("span", { class: "label", text: "Vignette" }), player ? null : thumbs, player ? null : frameBtn(),
           player ? null : imgDrop(),
-          player ? null : histImgL, player ? null : histImg])]));
-      box.appendChild(el("div", { class: "bmgrid" }, [
-        el("div", {}, [el("span", { class: "label", text: "Sous le film : stills et autres vidéos" }), exBox, el("div", { class: "row exrow" }, [exFind, el("div", { class: "grow" }, [exIn]), exGo]),
+          player ? null : histImgL, player ? null : histImg]);
+      var gEx = el("div", {}, [el("span", { class: "label", text: "Sous le film : stills et autres vidéos" }), exBox, el("div", { class: "row exrow" }, [exFind, el("div", { class: "grow" }, [exIn]), exGo]),
           bigDrop({ title: "Glisse ici des stills", sub: "ou clique pour les choisir sur l'ordinateur", accept: "image/*", multiple: true, small: true, test: function (x) { return /^image\//.test(x.type); }, on: addStills }), exOut,
-          hasImgs() ? el("div", {}, [el("span", { class: "label", text: "Extrait au survol (vidéo)" }), hvCur, bigDrop({ title: "Glisse ici la vidéo de l'extrait", sub: "compressée en 720p sans le son, jouée au survol ; la galerie reste au clic", accept: "video/*", small: true, test: function (x) { return /^video\//.test(x.type) || /\.(mov|mp4|m4v|mkv|avi)$/i.test(x.name); }, on: function (l) { doVid(l[0], hvOut); } }), hvOut]) : null]),
-        el("div", {}, [el("span", { class: "label", text: "Prix et sélections" }), aw])]));
+          hasImgs() ? el("div", {}, [el("span", { class: "label", text: "Extrait au survol (vidéo)" }), hvCur, bigDrop({ title: "Glisse ici la vidéo de l'extrait", sub: "compressée en 720p sans le son, jouée au survol ; la galerie reste au clic", accept: "video/*", small: true, test: function (x) { return /^video\//.test(x.type) || /\.(mov|mp4|m4v|mkv|avi)$/i.test(x.name); }, on: function (l) { doVid(l[0], hvOut); } }), hvOut]) : null]);
+      var gAw = el("div", {}, [el("span", { class: "label", text: "Prix et sélections" }), aw]);
+      // Projet de stills (Gus 09/12) : « Sous le film » monte sous les infos (à gauche), le vide laissé par l'aperçu et les vignettes à droite est comblé ; prix et sélections passent sous l'aperçu.
+      if (hasImgs()) box.appendChild(el("div", { class: "bmgrid" }, [el("div", {}, [gInfo, gEx]), el("div", {}, [gView, gAw])]));
+      else { box.appendChild(el("div", { class: "bmgrid" }, [gInfo, gView])); box.appendChild(el("div", { class: "bmgrid" }, [gEx, gAw])); }
       // Remplacer la vidéo (Gus 23/11) : lien Slate d'une vidéo (page « work » ou shots.re) → nouveau film complet et extrait ;
       // l'extrait choisi et l'image de vignette prise dans l'ancien film sont oubliés (ils ne correspondent plus). Depuis l'ordinateur :
       // quand notre hébergement (Amazon) sera branché.
