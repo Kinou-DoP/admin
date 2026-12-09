@@ -1095,6 +1095,7 @@
         // champ de texte. Espace = lecture / pause ; flèches = image par image (la vidéo s'arrête, pas de reprise toute seule).
         var onKey = function (e) {
           if (!document.body.contains(box)) { document.removeEventListener("keydown", onKey, true); return; }
+          if (document.querySelector(".bcropw")) return; // fenêtre de recadrage ouverte par-dessus : les flèches et les lettres sont à elle (Gus 09/12)
           if (e.target && e.target.matches && e.target.matches("textarea, input:not([type=range]):not([type=checkbox])") && (box.contains(e.target) || e.target.closest(".bmodal"))) return; // champ de la fenêtre ou d'une autre fenêtre ouverte (recherche d'un projet, etc.) : on laisse taper
           if (e.target && e.target.blur && e.target.matches && e.target.matches("input, textarea") && !box.contains(e.target) && !e.target.closest(".bmodal")) e.target.blur(); // seul le champ de recherche de la liste (dessous, hors fenêtre) ne doit pas prendre les lettres
           if (e.key === " ") { e.preventDefault(); e.stopPropagation(); if (document.activeElement && document.activeElement.blur && box.contains(document.activeElement)) document.activeElement.blur(); if (!e.repeat) toggle(); return; }
