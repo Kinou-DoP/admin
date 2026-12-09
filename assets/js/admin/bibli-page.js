@@ -276,6 +276,9 @@
       function diff() { // ce qui diffère des pages
         var e = {}; BIB_EK.forEach(function (k) { var a = k === "snip" && it._snipTmp ? it._snipSaved : it[k], b = base[k]; if (JSON.stringify(a === undefined ? null : a) !== JSON.stringify(b === undefined ? null : b)) e[k] = a === undefined ? null : a; });
         Object.keys(e).forEach(function (k) { if (e[k] === null && (k === "snip" || k === "crop" || k === "roles" || k === "awards" || k === "extras")) e[k] = null; });
+        // Réal et prod vont ensemble (Gus 09/12) : si l'un est retouché, l'autre est enregistré aussi, même vide. Sinon le site et les fiches relisaient le réal « absent »
+        // dans les lignes de la page, où la prod seule se trouvait en 1re ligne : elle s'affichait aussi comme réal.
+        if (e.dir !== undefined || e.prod !== undefined) { if (e.dir === undefined) e.dir = it.dir || ""; if (e.prod === undefined) e.prod = it.prod || ""; }
         return Object.keys(e).length ? e : null;
       }
       var L = { it: it, orig: { img: base.img, images: f.images }, files: libQ.files, local: opt.local, head: opt.head,

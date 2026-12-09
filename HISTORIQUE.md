@@ -554,3 +554,4 @@ remet à la réouverture de la même page (message « Modifications non publiée
 - 09/12 : vignette recadrée « Failed to fetch » (navigateur de Gus) : 3e essai par le relais du site (/api/media, CORS ouvert) à la place du fetch direct.
 - 09/12 : fiche chef op : crédits (réal, prod, chefs op, rôles) ajoutés dans « edit » visibles dès la fermeture de la fenêtre.
 - 09/12 : crédits d'une carte : une prod seule (réal vide) ne se recopie plus dans la case réal (lignes réal / prod lues par position).
+- 09/12 : prod saisie avec réal vide recopiée dans réal : `dir` et `prod` toujours enregistrés ensemble dans edits.json.
