@@ -11618,7 +11618,13 @@
         }
       },
       "dir": "Benjamin Bouhana",
-      "prod": "Canal +, Flab Prod"
+      "prod": "Canal +, Flab Prod",
+      "crop": {
+        "z": 1.33,
+        "x": 50,
+        "y": 50,
+        "t": false
+      }
     },
     "s11112": {
       "dir": "Nathan Robin",
