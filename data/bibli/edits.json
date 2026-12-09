@@ -10671,6 +10671,15 @@
       ],
       "snipVideo": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg4cg8qio8wsq/extrait.mp4",
       "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg4cg8qio8wsq/vignette-800.webp"
+    },
+    "s11125": {
+      "pend": {
+        "extrait": {
+          "path": "data/encode/rapide-1796820383194-fh147.json",
+          "id": "mxg4gouyooengi",
+          "key": "depot/27vk6gxwx5udpmj56icq/Homo-Faber-Mini-.mov"
+        }
+      }
     }
   }
 }
