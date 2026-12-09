@@ -4,9 +4,22 @@
       "id": "mxg5r1jsy4sv25",
       "kind": "extrait",
       "key": "depot/yjve3juayq6n3n3w9h7f/Quiet-Island-I-Don-t-Remember-Mini-.mp4",
-      "film": "s11137"
+      "film": "s11137",
+      "answer": {
+        "video": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg5r1jsy4sv25/extrait.mp4",
+        "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg5r1jsy4sv25/vignette-800.webp",
+        "img1600": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg5r1jsy4sv25/vignette-1600.webp",
+        "thumbT": 1,
+        "dur": 9.96,
+        "w": 1920,
+        "h": 1080,
+        "os": 12505043,
+        "gardé": true,
+        "key": "depot/yjve3juayq6n3n3w9h7f/Quiet-Island-I-Don-t-Remember-Mini-.mp4"
+      }
     }
   ],
   "at": "2026-12-09T13:22:25.816Z",
-  "by": "Gurvan"
+  "by": "Gurvan",
+  "doneAt": "2026-12-09T13:24:45.275Z"
 }
