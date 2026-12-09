@@ -1116,12 +1116,12 @@
       "src": "upload",
       "enc": {
         "path": "data/encode/film-1796817103027-0vqg1.json",
-        "id": "mxg2idv7cykboc",
-        "sending": true
+        "id": "mxg2idv7cykboc"
       },
       "size": 998927246,
       "at": "2026-12-09T11:51:43.027Z",
-      "by": "Gurvan"
+      "by": "Gurvan",
+      "mkey": "depot/i84xay9w7kwfq8i4vfru/Parveen-Savart-Le-nord-est-la-Music-Video-.mp4"
     }
   ]
 }
