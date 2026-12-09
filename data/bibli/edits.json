@@ -10864,6 +10864,27 @@
           "key": "depot/gwxwiazcykp3rpj2vfen/Louis-Vuitton-Mini-.mp4"
         }
       }
+    },
+    "s11119": {
+      "extras": [
+        {
+          "link": "https://kinou.slateapp.com/work/maison-kitsune-1-commercial",
+          "title": "Maison Kitsuné #1 (Commercial)",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/cdbb9eff-589a-4c9c-8faa-695526b4ccaf-0x1080.5000.mp4",
+          "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/11118/f702fcad-7eae-11f1-a349-0215583debcb.mp4",
+          "img": "https://images.slatecdn.net/llYZqeIVkn3FMsWdASp6E3dXj1eEPRjuN-DJtbeqMn0/w:1440/q:100/aHR0cHM6Ly9tZWRp/YS11cy13ZXN0c2xh/dGVhcHBjb20uczMu/dXMtd2VzdC0xLmFt/YXpvbmF3cy5jb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8x/MTExOC02YTU0Yjky/M2IwOGUzMC42MTc5/MjMyOC0wYjdlYjZh/MjlhZmU3MmVjZDli/YjI2NzE5MzVmMDhk/ZC5qcGc.webp"
+        },
+        {
+          "title": "Stills",
+          "stills": [
+            "https://d3toxii6rvamjf.cloudfront.net/depot/vw9qzv3ptn2n3r5yb2ma/001_o-jpg.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/vw9qzv3ptn2n3r5yb2ma/002_o-jpg.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/vw9qzv3ptn2n3r5yb2ma/003_o-jpg.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/vw9qzv3ptn2n3r5yb2ma/004_o-jpg.webp"
+          ],
+          "up": true
+        }
+      ]
     }
   }
 }
