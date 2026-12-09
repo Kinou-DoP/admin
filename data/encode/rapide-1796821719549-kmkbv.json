@@ -4,9 +4,22 @@
       "id": "mxg59bzxcjcno6",
       "kind": "extrait",
       "key": "depot/x6fggxddw2xhc4w7p2n3/Nuit-blanche-Mini-.mp4",
-      "film": "s11140"
+      "film": "s11140",
+      "answer": {
+        "video": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg59bzxcjcno6/extrait.mp4",
+        "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg59bzxcjcno6/vignette-800.webp",
+        "img1600": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg59bzxcjcno6/vignette-1600.webp",
+        "thumbT": 1,
+        "dur": 9.96,
+        "w": 1920,
+        "h": 1080,
+        "os": 13000107,
+        "gardé": true,
+        "key": "depot/x6fggxddw2xhc4w7p2n3/Nuit-blanche-Mini-.mp4"
+      }
     }
   ],
   "at": "2026-12-09T13:08:39.549Z",
-  "by": "Gurvan"
+  "by": "Gurvan",
+  "doneAt": "2026-12-09T13:09:30.414Z"
 }
