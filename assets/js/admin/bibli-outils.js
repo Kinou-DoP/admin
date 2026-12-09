@@ -362,6 +362,16 @@
       }).catch(function (e) { if (window.console) console.warn("Rôles du video club : demande non envoyée", e); });
     }, 4000);
   }
+  // Fichiers chez Amazon devenus inutiles et que le robot n'a pas pu effacer (il n'en a pas encore le droit) : notés dans le dépôt privé notes (bibli/a-supprimer.json),
+  // pour les supprimer plus tard d'un coup (feuille de route, section Sécurité). Une erreur ne gêne jamais le reste.
+  function aSupprimer(key, raison, size) {
+    if (!key) return Promise.resolve();
+    return nEdit("bibli/a-supprimer.json", function (t) {
+      var d = t ? JSON.parse(t) : { fichiers: [] }; d.fichiers = d.fichiers || [];
+      if (d.fichiers.some(function (x) { return x.key === key; })) return null;
+      d.fichiers.push({ key: key, raison: raison, size: size || 0, at: new Date().toISOString(), by: user && user.login || "" }); return json(d);
+    }, "À supprimer plus tard : " + raison + " (admin, " + (user && user.login || "") + ")").catch(function () {});
+  }
   function nEdit(path, fn, msg, tries) { // relit puis modifie (liste des bandes : plusieurs personnes)
     if (tries === undefined) return track(nEdit(path, fn, msg, 0), true);
     return nGet(path).then(function (t) {

@@ -45,6 +45,7 @@
           var res = {}; rs.forEach(function (d) { if (d && d.doneAt) (d.jobs || []).forEach(function (j) { res[j.id] = j; }); });
           var any = keys.some(function (k) { var x = fl[k]; return (x.enc && res[x.enc.id]) || vp(x).some(function (v) { return res[v.enc.id]; }) || (x.pend && Object.keys(x.pend).some(function (w) { return x.pend[w] && res[x.pend[w].id]; })); });
           if (!any) return;
+          var noteDel = [];
           return commit([{ path: BIB_EDITS, edit: function (t) {
             var O = t ? JSON.parse(t) : { films: {} }, n = 0; O.films = O.films || {};
             Object.keys(O.films).forEach(function (k) {
@@ -57,14 +58,14 @@
                   if (x.img && x.img !== r.answer.img) { x.hist = x.hist || {}; x.hist.img = [x.img].concat((x.hist.img || []).filter(function (u) { return u !== x.img; })).slice(0, 8); }
                   x.img = r.answer.img; x.thumbT = q.t;
                 } else if (r.answer && w === "extrait") {
-                  x.snipVideo = r.answer.video; if (!x.img && r.answer.img) x.img = r.answer.img;
+                  x.snipVideo = r.answer.video; if (!x.img && r.answer.img) x.img = r.answer.img; if (r.answer.gardé) noteDel.push([r.answer.key, r.answer.os]);
                 } else if (r.answer && w === "snip" && x.snip && x.snip.s === q.s && x.snip.d === q.d && JSON.stringify(x.snip.parts || null) === (q.pj || "null")) { x.snip.v = r.answer.video; x.snip.vf = q.from; }
                 delete x.pend[w];
               });
               if (x.pend && !Object.keys(x.pend).length) delete x.pend;
             });
             return n ? json(O) : null;
-          } }], "Video club : vidéo, vignette ou extrait prêt (admin, " + (user && user.login || "") + ")").then(function () { return bibLoad(true); }).then(function (d) { if (location.hash === "#/bibli") { adopt(d); draw(); } });
+          } }], "Video club : vidéo, vignette ou extrait prêt (admin, " + (user && user.login || "") + ")").then(function () { noteDel.forEach(function (x) { aSupprimer(x[0], "fichier envoyé d'un extrait importé", x[1]); }); return bibLoad(true); }).then(function (d) { if (location.hash === "#/bibli") { adopt(d); draw(); } });
         });
       }).catch(function () {});
     }
@@ -1275,6 +1276,7 @@
       // (pas de version web 1080p, pas d'original : un extrait n'est lu qu'au survol, les téléchargements de bandes sont ceux des films entiers).
       function applyExtract(a) {
         it.snipVideo = a.video; if (!it.img && a.img) it.img = a.img;
+        if (a.gardé) aSupprimer(a.key, "fichier envoyé d'un extrait importé", a.os);
         snipDiscard(); it.edited = true; chg(); prevSnip(); drawSnip();
       }
       function extWait(q) {
