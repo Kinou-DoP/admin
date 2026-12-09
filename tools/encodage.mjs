@@ -229,7 +229,24 @@ async function home(j, dir) {
   const tag = (parts.map((x) => Math.round(x.s * 1000) + "-" + Math.round(x.d * 1000)).join("_") + cTag(parts)).slice(0, 120);
   return { video: await put(out, "nous/accueil/" + j.id + "/" + tag + ".mp4", "video/mp4"), dur: r3(p.dur), parts: parts.map((x) => (x.c ? { s: r3(x.s), d: r3(x.d), c: x.c } : { s: r3(x.s), d: r3(x.d) })), mo: r3(fs.statSync(out).size / 1e6) };
 }
-const WORK = { film, edit, post, snip, thumb, home };
+// Extrait importé de l'ordinateur (Gus 09/12) : le fichier envoyé (master, gardé tel quel chez Amazon : c'est l'original) est compressé en un extrait 720p sans le son, avec sa vignette.
+// Pas de version web 1080p : un extrait n'est joué qu'au survol. { key } → { video, img, img1600, thumbT, dur, w, h, os }
+async function extrait(j, dir) {
+  if (!KEY.test(j.key || "")) throw new Error("fichier introuvable");
+  const master = join(dir, "master");
+  await must("aws", ["s3", "cp", "s3://" + BUCKET + "/" + j.key, master, "--only-show-errors"], "lecture du fichier");
+  const p = await probe(master);
+  if (!p.dur) throw new Error("vidéo illisible");
+  if (p.dur > 180) throw new Error("extrait de plus de 3 minutes : à importer comme un film");
+  const ex = join(dir, "extrait.mp4");
+  await must("ffmpeg", ["-y", "-v", "error", "-i", master, "-map", "0:v:0", "-an", "-fps_mode", "passthrough",
+    "-vf", "scale='min(1280,iw)':-2:flags=lanczos,format=yuv420p", "-c:v", "libx264", "-preset", "slow", "-crf", "24", "-maxrate", "3M", "-bufsize", "6M", "-movflags", "+faststart", ex], "extrait");
+  const base = "nous/" + j.id + "/", a = { video: await put(ex, base + "extrait.mp4", "video/mp4") };
+  const t = r3(Math.min(Math.max(0, p.dur - 0.05), Math.min(1, p.dur / 2))), im = await frames(ex, t, dir);
+  a.img = await put(im[800], base + "vignette-800.webp", "image/webp"); a.img1600 = await put(im[1600], base + "vignette-1600.webp", "image/webp");
+  return Object.assign(a, { thumbT: t, dur: r3(p.dur), w: p.w, h: p.h, os: fs.statSync(master).size, key: j.key });
+}
+const WORK = { film, edit, post, snip, thumb, home, extrait };
 
 // Enregistrement d'une demande (réponse, avancement) : un commit par-dessus la dernière version de main. On repart toujours de
 // main (fetch + reset) et on réécrit le fichier depuis la mémoire : jamais de rebase qui reste coincé (bug du 25/11 : identité git
