@@ -10494,13 +10494,8 @@
           "key": "s11131"
         }
       ],
-      "pend": {
-        "extrait": {
-          "path": "data/encode/rapide-1796819936796-wmt52.json",
-          "id": "mxg474f0sglmz5",
-          "key": "depot/f2hwzdxu8sqx8wwe9s8y/Ed-Mount-Silly-Songs-Mini-.mp4"
-        }
-      }
+      "snipVideo": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg474f0sglmz5/extrait.mp4",
+      "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg474f0sglmz5/vignette-800.webp"
     },
     "emxg2idv7cykboc": {
       "title": "Parveen Savart - Le nord est là",
