@@ -10459,7 +10459,14 @@
       ],
       "types": [
         "Music Video"
-      ]
+      ],
+      "pend": {
+        "thumb": {
+          "path": "data/encode/rapide-1796819297261-zionb.json",
+          "id": "mxg3tey5xxopsw",
+          "t": 133.333
+        }
+      }
     },
     "s11129": {
       "snipVideo": "https://raw.githubusercontent.com/Kinou-DoP/admin/main/data/bibli/vid/mxg2orbkfa8y.mp4",
