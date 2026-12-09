@@ -1866,7 +1866,7 @@
     function scCanvas(u, q, maxW) {
       var base = imgShow(u), plain = /^(data|blob):/.test(base);
       // Essais successifs : lecture neuve avec « CORS » (image déjà affichée sans CORS = canvas bloqué), puis l'adresse telle quelle, puis téléchargement en mémoire (fetch).
-      var tries = plain ? [base] : [base + (base.indexOf("?") > -1 ? "&" : "?") + "cors=1", base];
+      var tries = plain ? [base] : [base + (base.indexOf("?") > -1 ? "&" : "?") + "cors=1", base, SITE + "/api/media?u=" + encodeURIComponent(u)]; // dernier recours : le relais du site (Cloudflare) relit l'image avec l'autorisation CORS (Gus 09/12 : « Failed to fetch » sur son navigateur)
       function load(src) {
         return new Promise(function (ok, ko) { var im = new Image(); im.crossOrigin = "anonymous"; im.onload = function () { ok(im); }; im.onerror = function () { ko(new Error("image illisible")); }; im.src = src; });
       }
@@ -1876,8 +1876,8 @@
         c.getContext("2d").drawImage(im, im.naturalWidth * r.l, im.naturalHeight * r.t, cw, ch, 0, 0, c.width, c.height); c.toDataURL("image/webp", .5); return c; // lève une erreur si le canvas est protégé
       }
       var chain = tries.reduce(function (p, src) { return p.catch(function () { return load(src).then(draw); }); }, Promise.reject());
-      return chain.catch(function () {
-        return fetch(base, { mode: "cors" }).then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.blob(); }).then(function (bl) { var o = URL.createObjectURL(bl); return load(o).then(function (im) { var c = draw(im); URL.revokeObjectURL(o); return c; }); });
+      return chain.catch(function (e) {
+        throw e;
       }).catch(function (e) { throw new Error((e && e.message || "image illisible") + "\n\nImage : " + String(u).slice(0, 160)); });
     }
     function scCell(cell, c, u) { var q = scFor(c, u); cell.style.aspectRatio = q ? String(q.ar) : ""; scLayer(cell.firstChild, q); }

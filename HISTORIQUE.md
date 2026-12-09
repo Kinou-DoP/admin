@@ -551,3 +551,4 @@ remet à la réouverture de la même page (message « Modifications non publiée
 - 09/12 : fenêtre edit d'un projet de stills : « Sous le film » remonte sous les infos, prix sous l'aperçu (vide supprimé).
 - 09/12 : still glissé vers la vignette : le dépôt était refusé (dropEffect « copy » alors que le glisser est « move ») → corrigé, vérifié par un test de glisser-déposer.
 - 09/12 : vignette recadrée « image illisible » : chargement en 3 essais (CORS neuf, adresse telle quelle, fetch en mémoire) et l'alerte donne l'adresse de l'image.
+- 09/12 : vignette recadrée « Failed to fetch » (navigateur de Gus) : 3e essai par le relais du site (/api/media, CORS ouvert) à la place du fetch direct.
