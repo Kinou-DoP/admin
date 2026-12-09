@@ -10978,8 +10978,16 @@
       ]
     },
     "s11126": {
+      "dir": "Juliette Lavoix",
+      "prod": "Digital One",
+      "img": "https://d3toxii6rvamjf.cloudfront.net/depot/upyf9u7unxv6nuzsg382/011_o-jpg.webp",
       "snipVideo": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg4yzsx1bktm1/extrait.mp4",
       "snipJob": "mxg4yzsx1bktm1",
+      "hist": {
+        "img": [
+          "https://images.slatecdn.net/yyHryxBcfUKCZFcrBt1EuCFrBnlzayTT7iXKbT1gsMI/rs:fill:1440:810:1/q:80/aHR0cHM6Ly9tZWRp/YS11cy13ZXN0c2xh/dGVhcHBjb20uczMu/dXMtd2VzdC0xLmFt/YXpvbmF3cy5jb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8x/MTEyNi02YTU0Y2I4/NDZiZjI5MC44Mjgy/MzcyNC0xNjBlMGFk/M2NlYmM0YzNmMzFm/YzVhMWVjNjEzZDYz/YS5qcGc?v=1&format=webp"
+        ]
+      },
       "extras": [
         {
           "title": "Stills",
@@ -11010,9 +11018,7 @@
           ],
           "up": true
         }
-      ],
-      "dir": "Juliette Lavoix",
-      "prod": "Digital One"
+      ]
     },
     "s11116": {
       "snipVideo": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg55jbpzb7d3x/extrait.mp4",
