@@ -10607,6 +10607,13 @@
       ]
     },
     "s11130": {
+      "dir": "Léo Lacan",
+      "prod": "Omni",
+      "types": [
+        "Music Video"
+      ],
+      "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg474f0sglmz5/vignette-800.webp",
+      "snipVideo": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg474f0sglmz5/extrait.mp4",
       "crop": {
         "z": 1.31,
         "x": 50,
@@ -10622,7 +10629,23 @@
             "https://d3toxii6rvamjf.cloudfront.net/depot/hgzpdc92etnythcnwrpd/003_o-jpg.webp",
             "https://d3toxii6rvamjf.cloudfront.net/depot/hgzpdc92etnythcnwrpd/004_o-jpg.webp"
           ],
-          "up": true
+          "up": true,
+          "crop": {
+            "w": 1,
+            "h": 1,
+            "l": 0,
+            "t": 0,
+            "ar": 1.778,
+            "per": {
+              "https://d3toxii6rvamjf.cloudfront.net/depot/hgzpdc92etnythcnwrpd/003_o-jpg.webp": {
+                "w": 1,
+                "h": 0.7573182545699604,
+                "l": 0,
+                "t": 0.11982983741892006,
+                "ar": 2.347
+              }
+            }
+          }
         },
         {
           "title": "Ed Mount_Ep3",
@@ -10645,13 +10668,6 @@
           "img": "https://images.slatecdn.net/IN1v-7pLOOFsKy7kgvWxAbx6MB35qpIVGyY_fykaEZ8/rs:fill:1440:810:1/q:80/aHR0cHM6Ly9tZWRp/YS11cy13ZXN0c2xh/dGVhcHBjb20uczMu/dXMtd2VzdC0xLmFt/YXpvbmF3cy5jb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8x/MTEzMS02YTU0Y2I4/NDY4YWVhNy4wMzY0/MTk5Ni0yN2QxOThl/NmZmYzg1NDNhYzMy/ZDA2ZjU1ZmRmOGQy/MC5qcGc?v=1&format=webp",
           "key": "s11131"
         }
-      ],
-      "snipVideo": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg474f0sglmz5/extrait.mp4",
-      "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg474f0sglmz5/vignette-800.webp",
-      "dir": "Léo Lacan",
-      "prod": "Omni",
-      "types": [
-        "Music Video"
       ]
     },
     "emxg2idv7cykboc": {
