@@ -11074,8 +11074,19 @@
       ]
     },
     "s11116": {
+      "dir": "Nathan Robin",
+      "prod": "Talent & Partner",
+      "types": [
+        "commercial"
+      ],
+      "img": "https://d3toxii6rvamjf.cloudfront.net/depot/tb9xvhcwxt2k6ccj9a7p/005_o-jpg.webp",
       "snipVideo": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg55jbpzb7d3x/extrait.mp4",
       "snipJob": "mxg55jbpzb7d3x",
+      "hist": {
+        "img": [
+          "https://images.slatecdn.net/YTbQET5H91fBwvSA6FcK7T1WpWo5saFudVkSBUGmMQo/rs:fill:1440:810:1/q:80/aHR0cHM6Ly9tZWRp/YS11cy13ZXN0c2xh/dGVhcHBjb20uczMu/dXMtd2VzdC0xLmFt/YXpvbmF3cy5jb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8x/MTExNi02YTU0Yjkx/ZDIzYmU4Ny43NDY5/NDI0NC1jYmQ2MzI3/MWZiZjNjMGQ4OTk5/MzJkZTIyZWQwNTA1/Ny5qcGc?v=1&format=webp"
+        ]
+      },
       "extras": [
         {
           "link": "https://kinou.slateapp.com/work/louis-vuitton-1-commercial",
@@ -11110,12 +11121,7 @@
           ],
           "up": true
         }
-      ],
-      "types": [
-        "commercial"
-      ],
-      "dir": "Nathan Robin",
-      "prod": "Talent & Partner"
+      ]
     },
     "s11119": {
       "dir": "Nathan Robin",
