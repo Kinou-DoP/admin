@@ -11333,61 +11333,19 @@
         "tennis",
         "sport"
       ],
+      "img": "https://d3toxii6rvamjf.cloudfront.net/depot/ead8ryzg6ca6hz4z4hbn/003_o-png.webp",
       "snipVideo": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg7uc04ayfevl/extrait.mp4",
       "hovOnly": true,
       "snipJob": "mxg7uc04ayfevl",
       "hist": {
         "img": [
-          "https://d3toxii6rvamjf.cloudfront.net/depot/ead8ryzg6ca6hz4z4hbn/008_o-jpg.webp",
           "https://d3toxii6rvamjf.cloudfront.net/depot/ead8ryzg6ca6hz4z4hbn/003_o-png.webp",
-          "https://d3toxii6rvamjf.cloudfront.net/depot/ead8ryzg6ca6hz4z4hbn/002_o-png.webp",
-          "https://d3toxii6rvamjf.cloudfront.net/depot/ead8ryzg6ca6hz4z4hbn/001_o-png.webp"
-        ]
-      },
-      "scrop": {
-        "w": 1,
-        "h": 1,
-        "l": 0,
-        "t": 0,
-        "ar": 1.831,
-        "per": {
-          "https://d3toxii6rvamjf.cloudfront.net/depot/ead8ryzg6ca6hz4z4hbn/002_o-png.webp": {
-            "w": 1,
-            "h": 0.7311831353719147,
-            "l": 0,
-            "t": 0.13413992081543258,
-            "ar": 2.431
-          },
-          "https://d3toxii6rvamjf.cloudfront.net/depot/ead8ryzg6ca6hz4z4hbn/001_o-png.webp": {
-            "w": 1,
-            "h": 0.7311831353719147,
-            "l": 0,
-            "t": 0.13413992081543258,
-            "ar": 2.431
-          },
-          "https://d3toxii6rvamjf.cloudfront.net/depot/ead8ryzg6ca6hz4z4hbn/004_o-png.webp": {
-            "w": 1,
-            "h": 0.7311831353719147,
-            "l": 0,
-            "t": 0.13413992081543258,
-            "ar": 2.431
-          },
-          "https://d3toxii6rvamjf.cloudfront.net/depot/ead8ryzg6ca6hz4z4hbn/005_o-png.webp": {
-            "w": 1,
-            "h": 0.7311831353719147,
-            "l": 0,
-            "t": 0.13413992081543258,
-            "ar": 2.431
-          }
-        },
-        "presets": [
-          {
-            "n": "brup",
-            "l": 0,
-            "t": 0.13413992081543258,
-            "w": 1,
-            "h": 0.7311831353719147
-          }
+          "https://d3toxii6rvamjf.cloudfront.net/depot/ead8ryzg6ca6hz4z4hbn/007_o-jpg.webp",
+          "https://d3toxii6rvamjf.cloudfront.net/depot/ead8ryzg6ca6hz4z4hbn/001_o-png.webp",
+          "https://d3toxii6rvamjf.cloudfront.net/depot/ead8ryzg6ca6hz4z4hbn/009_o-jpg.webp",
+          "https://d3toxii6rvamjf.cloudfront.net/depot/ead8ryzg6ca6hz4z4hbn/008_o-jpg.webp",
+          "https://d3toxii6rvamjf.cloudfront.net/depot/ead8ryzg6ca6hz4z4hbn/006_o-jpg.webp",
+          "https://d3toxii6rvamjf.cloudfront.net/depot/ead8ryzg6ca6hz4z4hbn/002_o-png.webp"
         ]
       }
     },
