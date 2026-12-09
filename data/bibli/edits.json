@@ -10791,13 +10791,8 @@
       ]
     },
     "s11126": {
-      "pend": {
-        "extrait": {
-          "path": "data/encode/rapide-1796821237185-xh0ca.json",
-          "id": "mxg4yzsx1bktm1",
-          "key": "depot/58wi52rr4ugnn2tfsgfu/L-Art-du-geste-Mini-.mp4"
-        }
-      }
+      "snipVideo": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg4yzsx1bktm1/extrait.mp4",
+      "snipJob": "mxg4yzsx1bktm1"
     }
   }
 }
