@@ -11430,7 +11430,16 @@
         "h": 0.7438400743840073,
         "l": 0,
         "t": 0.12807996280799633,
-        "ar": 2.39
+        "ar": 2.39,
+        "per": {
+          "https://d3toxii6rvamjf.cloudfront.net/depot/ei72298jw6zae6vsd2za/003_o-jpg.webp": {
+            "w": 1,
+            "h": 1,
+            "l": 0,
+            "t": 0,
+            "ar": 1.778
+          }
+        }
       }
     }
   }
