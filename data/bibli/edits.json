@@ -13009,6 +13009,22 @@
           "from": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/d55f2ad2-dd79-47fa-a4da-cb8ea0e2b847-1280x720.2500.mp4"
         }
       }
+    },
+    "s4096": {
+      "snip": {
+        "s": 93.667,
+        "d": 4.792,
+        "parts": [
+          {
+            "s": 93.667,
+            "d": 4.792
+          },
+          {
+            "s": 112.167,
+            "d": 3.208
+          }
+        ]
+      }
     }
   }
 }
