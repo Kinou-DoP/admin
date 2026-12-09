@@ -10457,8 +10457,9 @@
       "dops": [
         "Léo Lacan"
       ],
-      "full": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg2jpb1vxbfo1/web.mp4",
-      "enc": null
+      "types": [
+        "Music Video"
+      ]
     },
     "s11129": {
       "snipVideo": "https://raw.githubusercontent.com/Kinou-DoP/admin/main/data/bibli/vid/mxg2orbkfa8y.mp4",
