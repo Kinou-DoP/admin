@@ -364,6 +364,26 @@
         "Campaign",
         "Health",
         "Prevention"
+      ],
+      "extras": [
+        {
+          "title": "Octobre Rose 1",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/85ca78b8-ac5f-4c90-8743-ef0cb27231f7-1280x720.2500.mp4",
+          "img": "https://images.slatecdn.net/rvlxZR-5OQ53E4ItnJwbNFVm0XI5O9Qqx7MMnryzFFs/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8x/ZDM5YTMzNC02MTc1/LTQwYWItYTg5YS1k/OGM5MDY0MmEzZjAv/Y2FwdHVyZS1kLWVj/cmFuLTIwMjItMTAt/MjgtYS0xNC4zMy41/OC5wbmc.webp",
+          "key": "s6425"
+        },
+        {
+          "title": "Octobre Rose 2",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/b3eb9e55-35bc-4eb3-b220-ec8a91b94462-1280x720.2500.mp4",
+          "img": "https://images.slatecdn.net/vFRywY00IIQ-A1iU9-5tl86vsOPFpaOoPJGdf8D2awc/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy9m/NTE4YTI2Ni03YjY0/LTRkNjktOGIwNS02/MGI0MmJlNTdhYjQv/Y2FwdHVyZS1kLWVj/cmFuLTIwMjItMTAt/MjgtYS0xNC4zNy4w/MS5wbmc.webp",
+          "key": "s6426"
+        },
+        {
+          "title": "Octobre Rose 3",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/f99ed491-011c-4e5b-92ac-47e7fc4da028-1280x720.2500.mp4",
+          "img": "https://images.slatecdn.net/Xos11RkRIdSp8RIElNN95k5MII532tbVhtgZmfWTzQs/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8y/ODMxZmUyNi0yN2M5/LTRiYzEtYjM5NS0z/NDljODVmMWY3MjIv/MTY2Njk2MDc4Mjgz/Ny5qcGc.webp",
+          "key": "s6427"
+        }
       ]
     },
     "6488": {
@@ -411,6 +431,20 @@
       "title": "Orange",
       "types": [
         "Commercial"
+      ],
+      "extras": [
+        {
+          "title": "Orange - Pierre et Mia",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/d82cc9ee-2de4-40d5-a32c-cb959b341eee-1280x720.2500.mp4",
+          "img": "https://images.slatecdn.net/VWJEmBBhJv21RhYkrOMdVS_D5h0dgLHHoZTaaehIuMs/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy83/NjhiZjUwNy0wZGMz/LTRkMDQtYjc4NC04/ZDMwYWZhYWM3ZTMv/MTY3OTA2MDg1NTMy/Ny5qcGc.webp",
+          "key": "s6971"
+        },
+        {
+          "title": "Orange - Lisa",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/a4a5547e-e092-4f7f-8eef-07e4e0dc4a18-1280x720.2500.mp4",
+          "img": "https://images.slatecdn.net/nk5wchSGqBE7tjsE3KWaSuywk88Dr2jDFUihZC0FdmY/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8w/OGUxZjRlOS1lM2E0/LTQ1YmUtYjg1OC03/OTJkNDM1NGU4MGQv/MTY3OTA2MDgzMjE0/NC5qcGc.webp",
+          "key": "s6970"
+        }
       ]
     },
     "6972": {
@@ -570,6 +604,29 @@
       "title": "PMU",
       "types": [
         "Commercial"
+      ],
+      "extras": [
+        {
+          "title": "PMU - Mireille",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/ff664577-5570-42af-83f9-060f014c35c9-1280x720.2500.mp4",
+          "video": "https://d3toxii6rvamjf.cloudfront.net/nous/mxgcpgw16xg3b2/extrait-25120.mp4",
+          "img": "https://images.slatecdn.net/Ypxwm-GNKfC-rhovjQBYPJr_DZaUPmmQbz9658JFxtc/rs:fill:1440:810:1/q:80/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy80/MWUwYzA2Yy1iYjhl/LTQwMzYtOTA4YS0w/YTczZmY0ZjRkODUv/MTY5OTk1NjQ5MTg5/MC5qcGc?v=1&format=webp",
+          "key": "s8011"
+        },
+        {
+          "title": "PMU - Hafid",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/390f9087-af7b-4312-a8ba-cd2a335a847b-1280x720.2500.mp4",
+          "video": "https://d3toxii6rvamjf.cloudfront.net/nous/mxgcrhdtm3zyyk/montage-27840-1640_16400-1400_7080-1440.mp4",
+          "img": "https://images.slatecdn.net/-65TSLNl6fRwIEr-zV03MmCoqfq_KTSMTFKHrPjQvNM/rs:fill:1440:810:1/q:80/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8x/NzEzMjBkNS0yYzJj/LTRjNzUtYTE1Ni01/Y2NhODYwMWU5Y2Qv/Y2FwdHVyZS1kLWVj/cmFuLTIwMjMtMTEt/MTQtYS0xMS4xMi4z/MS5wbmc?v=1&format=webp",
+          "key": "s8010"
+        },
+        {
+          "title": "PMU - Alex",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/21d8a574-9509-4782-8d1a-a24f24169200-1280x720.2500.mp4",
+          "video": "https://d3toxii6rvamjf.cloudfront.net/nous/mxgcsgjyzejzt7/extrait-8440.mp4",
+          "img": "https://images.slatecdn.net/S-xF0ab4XxMybzfSjQO3NHa_r7Q_NQk2ccXJ6uOVAO0/rs:fill:1440:810:1/q:80/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8x/ZTY0OTljYy1kNDM0/LTQ4MmYtYmNjOS00/MWI4ZDdmMjVmZmUv/Y2FwdHVyZS1kLWVj/cmFuLTIwMjMtMTEt/MTQtYS0xMS4xMS4x/NS5wbmc?v=1&format=webp",
+          "key": "s7971"
+        }
       ]
     },
     "8099": {
