@@ -7933,6 +7933,7 @@
       ]
     },
     "s11109": {
+      "dir": "Thibault Levet",
       "img": "https://d3toxii6rvamjf.cloudfront.net/depot/g3xexd9bxik8fkw8hbpb/005_o-jpg.webp",
       "snip": {
         "s": 11.56,
@@ -7967,6 +7968,12 @@
         "img": [
           "https://d3toxii6rvamjf.cloudfront.net/nous/mxg4etxlqdwj0s/vignette-800.webp"
         ]
+      },
+      "crop": {
+        "z": 1.09,
+        "x": 50,
+        "y": 50,
+        "t": false
       },
       "extras": [
         {
@@ -8003,13 +8010,7 @@
           ],
           "up": true
         }
-      ],
-      "crop": {
-        "z": 1.09,
-        "x": 50,
-        "y": 50,
-        "t": false
-      }
+      ]
     },
     "s11113": {
       "img": "https://d3toxii6rvamjf.cloudfront.net/depot/jpjd5zctz4hd7rxbw2wb/vignette.webp",
