@@ -12591,6 +12591,22 @@
           "from": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/e23322a5-2f31-40cb-ad0e-bf98b4e0af65-1280x720.2500.mp4"
         }
       }
+    },
+    "s5158": {
+      "snip": {
+        "s": 108.583,
+        "d": 5.459,
+        "parts": [
+          {
+            "s": 108.583,
+            "d": 5.459
+          },
+          {
+            "s": 72.583,
+            "d": 2.792
+          }
+        ]
+      }
     }
   }
 }
