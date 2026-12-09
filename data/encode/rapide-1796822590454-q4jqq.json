@@ -4,9 +4,22 @@
       "id": "mxg5rzzq82h0ow",
       "kind": "extrait",
       "key": "depot/zs5gex2f35aj8byxzvzf/Quiet-Island-Overflow-Mini-.mp4",
-      "film": "s11138"
+      "film": "s11138",
+      "answer": {
+        "video": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg5rzzq82h0ow/extrait.mp4",
+        "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg5rzzq82h0ow/vignette-800.webp",
+        "img1600": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg5rzzq82h0ow/vignette-1600.webp",
+        "thumbT": 1,
+        "dur": 9.984,
+        "w": 1920,
+        "h": 1080,
+        "os": 14744333,
+        "gardé": true,
+        "key": "depot/zs5gex2f35aj8byxzvzf/Quiet-Island-Overflow-Mini-.mp4"
+      }
     }
   ],
   "at": "2026-12-09T13:23:10.454Z",
-  "by": "Gurvan"
+  "by": "Gurvan",
+  "doneAt": "2026-12-09T13:25:13.113Z"
 }
