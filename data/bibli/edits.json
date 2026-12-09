@@ -10371,6 +10371,13 @@
       "types": [
         "Documentary"
       ],
+      "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg27voueo94pe/vignette-24385-800.webp",
+      "thumbT": 24.385,
+      "hist": {
+        "img": [
+          "https://d3toxii6rvamjf.cloudfront.net/nous/mxg1ndtl4ghvqq/vignette-800.webp"
+        ]
+      },
       "extras": [
         {
           "title": "Homo Faber",
@@ -10379,9 +10386,7 @@
           "img": "https://images.slatecdn.net/fGPDr2DGcHjbmKYEOoKv7kPIspKFPUmwgUXaupcZluo/rs:fill:1440:810:1/q:80/aHR0cHM6Ly9tZWRp/YS11cy13ZXN0c2xh/dGVhcHBjb20uczMu/dXMtd2VzdC0xLmFt/YXpvbmF3cy5jb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8x/MTEyNS02YTU0Y2I3/ZGRlM2FlMi45MzI0/MTM3MS01ZjMzMDMw/MGMzOTdjZThkYzdj/MWExNDZhMTg4Yzlh/Yy5qcGc?v=1&format=webp",
           "key": "s11125"
         }
-      ],
-      "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg27voueo94pe/vignette-24385-800.webp",
-      "thumbT": 24.385
+      ]
     },
     "s11130": {
       "crop": {
