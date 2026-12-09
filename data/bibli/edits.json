@@ -12233,8 +12233,7 @@
         "d": 5.4,
         "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mxgcysc38bk5ah/extrait-116040.mp4",
         "vf": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/d24742b2-3f47-4c11-a9d9-25e8577572ff-1280x720.2500.mp4"
-      },
-      "pend": {}
+      }
     },
     "s7364": {
       "snip": {
@@ -12260,8 +12259,7 @@
         ],
         "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mxgd0my77fljep/montage-33760-1160_39680-1320_48600-2200_51880-2720.mp4",
         "vf": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/696a25b5-0942-4979-97f0-8418aaa983c8-1280x720.2500.mp4"
-      },
-      "pend": {}
+      }
     },
     "s7321": {
       "snip": {
@@ -12279,8 +12277,7 @@
         ],
         "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mxgd1ir3ptlm2x/montage-63520-1440_75120-4360.mp4",
         "vf": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/fb6a8702-6a86-4670-9928-5548bd4a730b-1280x720.2500.mp4"
-      },
-      "pend": {}
+      }
     },
     "s7051": {
       "snip": {
@@ -12288,8 +12285,7 @@
         "d": 5,
         "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mxgd2d3oow0egz/extrait-79120.mp4",
         "vf": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1e480af6-f1b4-41d5-8218-9aa2886a8c3d-1280x720.2500.mp4"
-      },
-      "pend": {}
+      }
     },
     "s6727": {
       "snip": {
@@ -12308,17 +12304,9 @@
             "s": 85.76,
             "d": 3.96
           }
-        ]
-      },
-      "pend": {
-        "snip": {
-          "path": "data/encode/rapide-1796834940215-0hqbj.json",
-          "id": "mxgd4p4nhb1vwg",
-          "s": 37.44,
-          "d": 2.52,
-          "pj": "[{\"s\":37.44,\"d\":2.52},{\"s\":47.8,\"d\":1.76},{\"s\":85.76,\"d\":3.96}]",
-          "from": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/2ce96670-aee5-4b04-92ec-cfb3ddefed76-1280x720.2500.mp4"
-        }
+        ],
+        "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mxgd4p4nhb1vwg/montage-37440-2520_47800-1760_85760-3960.mp4",
+        "vf": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/2ce96670-aee5-4b04-92ec-cfb3ddefed76-1280x720.2500.mp4"
       }
     }
   }
