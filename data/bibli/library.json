@@ -1088,12 +1088,12 @@
       "src": "upload",
       "enc": {
         "path": "data/encode/film-1796815656633-0xqbr.json",
-        "id": "mxg1ndtl4ghvqq",
-        "sending": true
+        "id": "mxg1ndtl4ghvqq"
       },
       "size": 376116174,
       "at": "2026-12-09T11:27:36.632Z",
-      "by": "Gurvan"
+      "by": "Gurvan",
+      "mkey": "depot/gn8e5ub9dkr7ydcuqcy2/HFR26_ES-DEVLIN_16-9_DC_4K_v2.0.mov"
     }
   ]
 }
