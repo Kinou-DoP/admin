@@ -1296,6 +1296,10 @@
         b.addEventListener("drop", function (e) { e.preventDefault(); b.classList.remove("over"); var fl = [].filter.call(e.dataTransfer.files, function (x) { return x.type.indexOf(kind) === 0; }), f = fl[0]; if (f) onFile(multi ? fl : f); else pout.textContent = kind === "image" ? "Ce n'est pas une image." : "Ce n'est pas une vidéo."; });
         return b;
       }
+      // Zones de dépôt (Gus 09/12) à la place des petits boutons : on glisse le fichier, ou on clique pour le choisir.
+      function isVid(x) { return /^video\//.test(x.type) || /\.(mov|mp4|m4v|mkv|avi)$/i.test(x.name); }
+      function imgDrop() { return bigDrop({ title: "Glisse ici une image pour la vignette", sub: "ou clique pour la choisir sur l'ordinateur", accept: "image/*", small: true, test: function (x) { return /^image\//.test(x.type); }, on: function (l) { doImg(l[0]); } }); }
+      function vidDrop() { return bigDrop({ title: "Glisse ici une vidéo pour l'extrait", sub: "compressée en 720p sans le son ; ou clique pour la choisir", accept: "video/*", small: true, test: isVid, on: function (l) { doVid(l[0]); } }); }
       function doImg(f) {
         if (!f) return; pout.textContent = "Préparation de l'image…";
         compress(f).then(function (c) { setImg(imgPut("vignette.webp", c.base64, c.preview)); pout.textContent = "Vignette importée."; imgUp.value = ""; }, function (e) { pout.textContent = e.message; });
@@ -1595,7 +1599,7 @@
           } } }) : null])),
         el("div", {}, [el("span", { class: "label", text: "Aperçu et recadrage (survol = extrait ; cliquer ou bouger le curseur pour régler)" }), zwrap,
           player ? null : el("span", { class: "label", text: "Vignette" }), player ? null : thumbs, player ? null : frameBtn(),
-          player ? null : upBtn("⤒ Importer une image", imgUp, "image", doImg), player ? null : imgUp,
+          player ? null : imgDrop(),
           player ? null : histImgL, player ? null : histImg])]));
       box.appendChild(el("div", { class: "bmgrid" }, [
         el("div", {}, [el("span", { class: "label", text: "Sous le film : stills et autres vidéos" }), exBox, el("div", { class: "row exrow" }, [exFind, el("div", { class: "grow" }, [exIn]), exGo]),
@@ -1650,7 +1654,7 @@
         }, function (err) { delete encBusy[e.id]; rpOut.textContent = "Encodage : " + err.message; });
       }
       var rpBox = el("div", { class: "brepl", hidden: true }, [el("div", { class: "row" }, [el("div", { class: "grow" }, [rpIn]), rpGo]),
-        el("div", { class: "tlrow" }, [upBtn("⤒ Depuis l'ordinateur", rpFile, "video", rpUp), rpFile]),
+        bigDrop({ title: "Glisse ici la nouvelle vidéo", sub: "ou clique pour la choisir sur l'ordinateur", accept: "video/*", small: true, test: isVid, on: function (l) { rpUp(l[0]); } }),
         el("p", { class: "hint", text: "La vignette et l'extrait actuels sont gardés (mêmes temps) : « Valider » dans Vignette / Extrait les refait dans la nouvelle vidéo." }), rpBar, rpOut]);
       if (it.enc && !it.enc.error) { rpBox.hidden = false; rpOut.textContent = "Nouvelle vidéo : encodage en cours… (la fenêtre se met à jour toute seule)"; rpWait(); }
       // Le bouton accepte aussi une vidéo glissée depuis l'ordinateur (Gus 26/11).
@@ -1674,14 +1678,14 @@
         }
         var offImg = libF ? el("div", { class: "boff" }, [el("button", { type: "button", class: "blink", text: "★ En faire la vignette officielle du film", title: "Le film du video club prend cette vignette (sur le site et pour toutes les prochaines bandes)", on: { click: function () { official("img"); } } })]) : null;
         var offSnip = libF ? el("div", { class: "boff" }, [el("button", { type: "button", class: "blink", text: "★ En faire l'extrait officiel du film", title: "Le film du video club prend cet extrait (sur le site et pour toutes les prochaines bandes)", on: { click: function () { official("snip"); } } })]) : null;
-        thumbPane = el("div", { class: "ppane" }, [el("div", { class: "tlrow" }, [upBtn("⤒ Importer une image", imgUp, "image", doImg), imgUp, el("span", { class: "tlgrow" }), grabB]),
+        thumbPane = el("div", { class: "ppane" }, [imgDrop(), el("div", { class: "tlrow" }, [el("span", { class: "tlgrow" }), grabB]),
           el("span", { class: "label", text: "Ou une image du film" }), thumbs, frameBtn(), histImgL, histImg, offImg]);
         var montBtn = el("button", { type: "button", class: "btn primary montbtn", text: "✂ Ouvrir la fenêtre de montage", title: "Régler l'extrait (30 s au plus) : blocs, zoom, image par image", on: { click: function () {
           if (!it.full && !src) return; var p0 = parts() || (it.snip ? [{ s: it.snip.s, d: it.snip.d }] : null);
           montageWin([{ key: it.key, title: it.title || "Film", full: it.full || src, dur: dur }], { mode: "snip", max: MAXD, parts: p0 && p0.length ? p0.map(function (x) { return x.c ? { s: x.s, d: x.d, c: x.c } : { s: x.s, d: x.d }; }) : undefined, name: it.title,
             onSave: function (ps) { snipDraft(); it.snip = ps.length > 1 || ps[0].c ? { s: ps[0].s, d: ps[0].d, parts: ps } : { s: ps[0].s, d: ps[0].d }; delete it._sel; bi = -1; snipMark(); snipCommit(); prevSnip(); playExtract(); } });
         } } });
-        snipPane = el("div", { class: "ppane", hidden: true }, [snipCur, exPrev, montBtn, snipLine, el("div", { class: "tlrow" }, [upBtn("⤒ Importer un mp4", vidUp, "video", doVid), vidUp]), histSnipL, histSnip, offSnip]);
+        snipPane = el("div", { class: "ppane", hidden: true }, [snipCur, exPrev, montBtn, snipLine, vidDrop(), histSnipL, histSnip, offSnip]);
         box.appendChild(el("div", { class: "bplay" }, [ptabs, el("span", { class: "hint", text: "Image par image avec les flèches ← → (Maj = 1 s) · espace = lecture / pause · Z ou J = à l'envers, K = pause, L = lecture · I / O = début / fin de l'extrait · Entrée = ajouter le bloc" }), player, tl, tools, thumbPane, snipPane, pout, offOut]));
         // Versions de la vidéo (Gus 26/11, phase 2) : « Encodage 1 » (la vidéo encodée à l'import) et les « Edit n » faits avec « edit moi si tu peux ! » ; la case choisit celle
         // que le site et les bandes affichent (le fichier original reste chez Amazon). Un edit peut devenir un nouveau projet.
