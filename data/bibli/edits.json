@@ -11348,6 +11348,9 @@
         "Short Film"
       ],
       "img": "https://d3toxii6rvamjf.cloudfront.net/depot/me3dfwxq6vqfrju3xes2/007_o-jpg.webp",
+      "snipVideo": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg7uof5urn8db/extrait.mp4",
+      "hovOnly": true,
+      "snipJob": "mxg7uof5urn8db",
       "hist": {
         "img": [
           "https://d3toxii6rvamjf.cloudfront.net/depot/me3dfwxq6vqfrju3xes2/008_o-jpg.webp",
@@ -11359,23 +11362,7 @@
           "https://d3toxii6rvamjf.cloudfront.net/depot/me3dfwxq6vqfrju3xes2/003_o-jpg.webp",
           "https://d3toxii6rvamjf.cloudfront.net/depot/me3dfwxq6vqfrju3xes2/002_o-jpg.webp"
         ]
-      },
-      "crop": {
-        "z": 1.01,
-        "x": 50,
-        "y": 58.7,
-        "t": false
-      },
-      "scrop": {
-        "w": 1,
-        "h": 0.7422394911970347,
-        "l": 0,
-        "t": 0.12881707522533906,
-        "ar": 2.395
-      },
-      "snipVideo": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg7uof5urn8db/extrait.mp4",
-      "snipJob": "mxg7uof5urn8db",
-      "hovOnly": true
+      }
     },
     "imxg7o15r": {
       "title": "Jalen N'Gonda",
