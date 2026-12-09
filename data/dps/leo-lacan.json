@@ -648,9 +648,7 @@
       "full": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg2idv7cykboc/web.mp4",
       "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg2idv7cykboc/vignette-800.webp",
       "slate": "emxg2idv7cykboc",
-      "cat": "MUSIC VIDEO",
-      "featured": true,
-      "featuredOrder": 9
+      "cat": "MUSIC VIDEO"
     },
     {
       "title": "Parveen Savart - F. Poulenc - Fleurs (Music Video)",
@@ -666,7 +664,9 @@
       "full": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg2jpb1vxbfo1/web.mp4",
       "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg3tey5xxopsw/vignette-133333-800.webp",
       "slate": "emxg2jpb1vxbfo1",
-      "cat": "MUSIC VIDEO"
+      "cat": "MUSIC VIDEO",
+      "featured": true,
+      "featuredOrder": 9
     },
     {
       "title": "In Case of Fire - U Can't Poo (Music Video)",
