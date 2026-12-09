@@ -349,7 +349,11 @@
     sugBox.addEventListener("touchstart", function () { sugBox._touch = Date.now(); }, { passive: true }); // téléphone : le doigt sur une suggestion ne la fait plus disparaître avant le clic (le 1er clic tombait sur ce qu'il y a dessous, Gus 08/12)
     inp.addEventListener("blur", function () { setTimeout(function () { if (Date.now() - (sugBox._touch || 0) < 1500) return; sugBox.hidden = true; }, 150); }); // clic à côté : les suggestions se ferment (comme dans le video club)
     inp.addEventListener("focus", function () { suggest(); });
-    bibLoad().then(function (d) { data = d; draw(); inp.focus(); }, function (e) { info.textContent = "Video club indisponible : " + e.message; });
+    bibLoad().then(function (d) {
+      data = d; draw(); inp.focus();
+      // Film ajouté pendant qu'on travaille (Gus 09/12) : si la copie en mémoire a plus de 15 s, le video club est relu en arrière-plan et la liste se met à jour toute seule.
+      if (Date.now() - bibAt > 15000) bibLoad(true).then(function (d2) { if (!ov.isConnected || d2.partial) return; data = d2; draw(); }, function () {});
+    }, function (e) { info.textContent = "Video club indisponible : " + e.message; });
     return ov;
   }
   function extrasCtl(get, set, label, ctx, opt) {
@@ -427,6 +431,7 @@
       bibLoad().then(function (d) { var f = d.films.filter(function (y) { return y.key === key; })[0]; if (!f) return; var l = curList(); l.splice(at, 0, extraFromFilm(f)); save(l); });
     });
     draw();
+    box.redraw = draw; // la page du chef op redessine les lignes quand la fenêtre « edit » a changé les stills / vidéos dessous (Gus 09/12)
     return box;
   }
   function refreshSite(slug) {

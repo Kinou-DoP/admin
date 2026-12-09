@@ -16,7 +16,7 @@
   var BIB_SLATE = "bibli/slate.json"; // dépôt notes : tous les films de Slate (liste privée, 25/11)
   var BIB_LIB = "data/bibli/library.json", BIB_META = "bibli/meta.json", BANDS = "data/bandes/", BAND_PUB = "data/b/", BAND_KEY = "kinou-bande-draft";
   var BAND_NOTES = "bandes/", BAND_SALT = "kinou-bande-v1", BAND_IT = 150000, OG_SALT = "kinou-bande-og-v1", OG_IT = 100000; // OG : aperçu des liens (Cloudflare refuse plus de 100 000 tours)
-  var bibCache = null, bibKey = null, edUndo = new WeakMap();
+  var bibCache = null, bibAt = 0, bibKey = null, edUndo = new WeakMap();
   document.addEventListener("keydown", function (e) { if (bibKey) bibKey(e); });
   // Aperçu d'un film avec navigation (Gus 26/11) : ‹ › = film d'avant / d'après dans la liste affichée (flèches du clavier aussi),
   // « + » au milieu = ajouter à la bande active (video club) ou à l'onglet ouvert (« Modifier la sélection »). Échap / clic à côté.
@@ -186,7 +186,7 @@
         var nImg = order.filter(bibIsImg).length; if (nImg) sug["type|" + bnrm(BIB_IMG)] = { type: "type", value: BIB_IMG, n: nImg };
         origs = (r[8] && r[8].films) || {};
         var res = { films: order, sug: Object.keys(sug).map(function (k) { return sug[k]; }), lib: lib || { items: [] }, pages: pages };
-        if (!bad) bibCache = res; else res.partial = true; // lecture incomplète : pas gardée
+        if (!bad) { bibCache = res; bibAt = Date.now(); } else res.partial = true; // lecture incomplète : pas gardée
         return res;
       });
     });

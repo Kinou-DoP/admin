@@ -370,6 +370,12 @@
     bibLoad().then(function (d) {
       var byS = {}; d.films.forEach(function (f) { var id = sid(f); if (id && !byS[id]) byS[id] = f; });
       lib = { films: d.films, byS: byS, sug: d.sug }; drawLeft(); drawRight();
+      // Film ajouté au video club pendant qu'on travaille (Gus 09/12) : copie en mémoire de plus de 15 s → relue en arrière-plan, la liste se met à jour toute seule.
+      if (Date.now() - bibAt > 15000) bibLoad(true).then(function (d2) {
+        if (d2.partial || !box.isConnected) return;
+        var byS2 = {}; d2.films.forEach(function (f) { var id = sid(f); if (id && !byS2[id]) byS2[id] = f; });
+        lib = { films: d2.films, byS: byS2, sug: d2.sug }; drawLeft(); drawRight();
+      }, function () {});
     }, function (e) { results.textContent = ""; results.appendChild(el("p", { class: "empty", text: "Video club illisible : " + e.message })); });
   }
 
@@ -763,7 +769,9 @@
       var btn = e.currentTarget, lab0 = btn.textContent; btn.textContent = "…"; btn.disabled = true; var back = function () { btn.textContent = lab0; btn.disabled = false; }; // retour visuel pendant l'ouverture
       showBibli({ key: vcKey(c.slate), opened: back, ctx: state === fic ? "fiction" : state === spot ? "spotlight" : (state && state.slug) || "club", done: function (f) {
         // Valeurs de la fenêtre reprises tout de suite (enregistrées dans edits.json par la fenêtre elle-même).
-        if (f) { var x = vcFilms[vcKey(c.slate)] = Object.assign({}, vcFilms[vcKey(c.slate)]); ["img", "crop", "snip", "snipVideo", "video", "full"].forEach(function (k) { if (f[k] !== undefined) x[k] = f[k]; }); }
+        if (f) { var x = vcFilms[vcKey(c.slate)] = Object.assign({}, vcFilms[vcKey(c.slate)]); ["img", "crop", "snip", "snipVideo", "video", "full"].forEach(function (k) { if (f[k] !== undefined) x[k] = f[k]; });
+          // Stills et vidéos dessous modifiés dans la fenêtre (Gus 09/12) : la page les reprend aussi, sinon elle travaillait sur l'ancienne liste (stills invisibles, vidéo ajoutée ensuite écrasée).
+          if (f._orig && JSON.stringify(f.extras || null) !== JSON.stringify(f._orig.extras || null)) x.extras = f.extras ? JSON.parse(JSON.stringify(f.extras)) : null; }
         back(); after();
       } });
     } } });
@@ -902,7 +910,7 @@
     }
     var zoom = mkZoom();
     // Bouton « edit » (Gus 26/11) : sous la vidéo, sur fond blanc, collé à droite de la ligne de recadrage.
-    var editB = vcEditBtn(c, function () { paintThumb(); if (zoom._apply) zoom._apply(); else { var z2 = mkZoom(); zoom.replaceWith(z2); zoom = z2; zoomIn(zoom).appendChild(editB); } if (document.activeElement !== sub) sub.value = vcCredits(c).text; sync(); });
+    var editB = vcEditBtn(c, function () { paintThumb(); if (extras.redraw) extras.redraw(); if (zoom._apply) zoom._apply(); else { var z2 = mkZoom(); zoom.replaceWith(z2); zoom = z2; zoomIn(zoom).appendChild(editB); } if (document.activeElement !== sub) sub.value = vcCredits(c).text; sync(); });
     function zoomIn(z) { return z.classList.contains("zoom") ? z : z.querySelector(".zoom") || z; } // le bouton va dans la ligne « Recadrage », pas dans la case « aussi sur la vignette »
     zoomIn(zoom).appendChild(editB);
     card.appendChild(thumb); card.appendChild(zoom);
