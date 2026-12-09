@@ -10372,17 +10372,35 @@
         "Documentary"
       ],
       "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg27voueo94pe/vignette-24385-800.webp",
+      "snip": {
+        "s": 19.48,
+        "d": 2.24,
+        "parts": [
+          {
+            "s": 19.48,
+            "d": 2.24
+          },
+          {
+            "s": 22.56,
+            "d": 10.8
+          }
+        ],
+        "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg29idn352ga3/montage-19480-2240_22560-10800.mp4",
+        "vf": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg1ndtl4ghvqq/web.mp4"
+      },
       "thumbT": 24.385,
       "hist": {
         "img": [
           "https://d3toxii6rvamjf.cloudfront.net/nous/mxg1ndtl4ghvqq/vignette-800.webp"
+        ],
+        "snip": [
+          {
+            "s": 44.26,
+            "d": 5,
+            "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg1ndtl4ghvqq/extrait-44260.mp4",
+            "vf": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg1ndtl4ghvqq/web.mp4"
+          }
         ]
-      },
-      "crop": {
-        "z": 1.13,
-        "x": 50,
-        "y": 0,
-        "t": false
       },
       "extras": [
         {
