@@ -4,9 +4,22 @@
       "id": "mxg54lbww3fok3",
       "kind": "extrait",
       "key": "depot/e8355icwpvx39t6c9as8/Lenny-Kravitz-Mini-.mp4",
-      "film": "s11127"
+      "film": "s11127",
+      "answer": {
+        "video": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg54lbww3fok3/extrait.mp4",
+        "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg54lbww3fok3/vignette-800.webp",
+        "img1600": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg54lbww3fok3/vignette-1600.webp",
+        "thumbT": 1,
+        "dur": 11.68,
+        "w": 1920,
+        "h": 1080,
+        "os": 17445401,
+        "gardé": true,
+        "key": "depot/e8355icwpvx39t6c9as8/Lenny-Kravitz-Mini-.mp4"
+      }
     }
   ],
   "at": "2026-12-09T13:04:58.364Z",
-  "by": "Gurvan"
+  "by": "Gurvan",
+  "doneAt": "2026-12-09T13:05:55.129Z"
 }
