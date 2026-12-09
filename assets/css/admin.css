@@ -1491,3 +1491,4 @@ input.bcn { width: 90px; }
 .bigdrop.sm { min-height: 110px; padding: 16px; gap: 4px; }
 .bigdrop.sm .bdicon svg { width: 34px; height: 34px; }
 .drop.over { border-color: #ff9a3d; color: #ff9a3d; background-color: rgba(255,154,61,.10); }
+.bthumbs.over, .bzoomw.over { outline: 2px dashed #ff9a3d; outline-offset: 3px; }

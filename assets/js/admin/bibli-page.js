@@ -1298,7 +1298,7 @@
       }
       // Zones de dépôt (Gus 09/12) à la place des petits boutons : on glisse le fichier, ou on clique pour le choisir.
       function isVid(x) { return /^video\//.test(x.type) || /\.(mov|mp4|m4v|mkv|avi)$/i.test(x.name); }
-      function imgDrop() { return bigDrop({ title: "Glisse ici une image pour la vignette", sub: "ou clique pour la choisir sur l'ordinateur", accept: "image/*", small: true, test: function (x) { return /^image\//.test(x.type); }, on: function (l) { doImg(l[0]); } }); }
+      function imgDrop() { return stillDropOn(bigDrop({ title: "Glisse ici une image pour la vignette", sub: "ou un de tes stills du dessous ; ou clique pour choisir un fichier", accept: "image/*", small: true, test: function (x) { return /^image\//.test(x.type); }, on: function (l) { doImg(l[0]); } })); }
       function vidDrop() { return bigDrop({ title: "Glisse ici une vidéo pour l'extrait", sub: "compressée en 720p sans le son ; ou clique pour la choisir", accept: "video/*", small: true, test: isVid, on: function (l) { doVid(l[0]); } }); }
       function doImg(f) {
         if (!f) return; pout.textContent = "Préparation de l'image…";
@@ -1434,6 +1434,25 @@
         (it.extras || []).forEach(function (x) { if (!q && x.stills && x.stills.indexOf(u) > -1) q = scFor(scNorm(x.crop), u); });
         return q;
       }
+      // Un still devient la vignette (clic dans la liste, ou glissé depuis « Sous le film » vers la zone de droite) : avec son recadrage, c'est une vraie image découpée.
+      function pickStill(u, end) {
+        end = end || function () {}; var q = stillCrop(u);
+        if (!q) { setImg(u); end(); return; }
+        if (cropMade[u]) { setImg(cropMade[u]); end(); return; }
+        pout.className = "hint bwait"; pout.textContent = "Vignette : découpe de l'image recadrée…";
+        scCanvas(u, q, 1600).then(function (c) {
+          var d = c.toDataURL("image/webp", .86), url = imgPut("vignette-" + Date.now().toString(36) + ".webp", d.split(",")[1], d);
+          cropMade[u] = url; setImg(url); pout.className = "hint bok"; pout.textContent = "✓ Vignette recadrée.";
+        }, function (e) { pout.className = "hint berr"; pout.textContent = "Vignette recadrée impossible : " + e.message; }).then(end);
+      }
+      function stillDropOn(z) { // zone qui accepte un still glissé depuis la liste « Sous le film »
+        function ok(e) { return e.dataTransfer && [].indexOf.call(e.dataTransfer.types, "text/x-kinou-still") > -1; }
+        ["dragenter", "dragover"].forEach(function (ev) { z.addEventListener(ev, function (e) { if (!ok(e)) return; e.preventDefault(); e.dataTransfer.dropEffect = "copy"; z.classList.add("over"); }); });
+        z.addEventListener("dragleave", function (e) { if (!z.contains(e.relatedTarget)) z.classList.remove("over"); });
+        z.addEventListener("drop", function (e) { if (!ok(e)) return; e.preventDefault(); e.stopPropagation(); z.classList.remove("over"); var u = e.dataTransfer.getData("text/x-kinou-still"); if (u) pickStill(u); });
+        return z;
+      }
+      stillDropOn(thumbs); stillDropOn(zwrap);
       function drawThumbs() {
         thumbs.textContent = "";
         var exS = []; (it.extras || []).forEach(function (x) { exS = exS.concat(x.stills || []); }); // stills sous le film aussi
@@ -1445,15 +1464,8 @@
           if (q) {
             b.classList.add("crop");
             scCanvas(u, q, 360).then(function (c) { b.style.backgroundImage = 'url("' + c.toDataURL("image/webp", .8) + '")'; }, function () { b.style.backgroundImage = 'url("' + u + '")'; });
-            b.addEventListener("click", function () {
-              if (cropMade[u]) { setImg(cropMade[u]); return; }
-              b.disabled = true;
-              scCanvas(u, q, 1600).then(function (c) {
-                var d = c.toDataURL("image/webp", .86), url = imgPut("vignette-" + Date.now().toString(36) + ".webp", d.split(",")[1], d);
-                cropMade[u] = url; b.disabled = false; setImg(url);
-              }, function (e) { b.disabled = false; pout.className = "hint berr"; pout.textContent = "Vignette recadrée impossible : " + e.message; });
-            });
-          } else b.addEventListener("click", function () { setImg(u); });
+          }
+          b.addEventListener("click", function () { b.disabled = true; pickStill(u, function () { b.disabled = false; }); });
           thumbs.appendChild(b);
         });
       }
@@ -1533,10 +1545,10 @@
       function stillGrid(x, key, crop) { // images d'un groupe (x[key], « stills » par défaut) : glisser pour changer l'ordre, × pour retirer ; crop : recadrage montré
         key = key || "stills"; var g = el("div", { class: "bstgrid" }), from = -1, arr = x[key];
         arr.forEach(function (u, k) {
-          var c = el("div", { class: "bstl", draggable: "true", title: "Glisser pour changer l'ordre" }, [el("i", { class: "bsi", style: 'background-image:url("' + imgShow(u) + '")' }),
+          var c = el("div", { class: "bstl", draggable: "true", title: "Glisser pour changer l'ordre, ou vers la vignette (à droite) pour la prendre comme vignette" }, [el("i", { class: "bsi", style: 'background-image:url("' + imgShow(u) + '")' }),
             el("button", { type: "button", class: "bx", text: "×", title: "Retirer cette image", on: { click: function () { arr.splice(k, 1); it.edited = true; chg(); drawEx(); drawThumbs(); } } })]);
           var nc = scNorm(crop); if (scFor(nc, u)) scCell(c, nc, u);
-          c.addEventListener("dragstart", function (e) { from = k; e.dataTransfer.effectAllowed = "move"; e.dataTransfer.setData("text/plain", "st"); c.classList.add("drag"); });
+          c.addEventListener("dragstart", function (e) { from = k; e.dataTransfer.effectAllowed = "move"; e.dataTransfer.setData("text/plain", "st"); e.dataTransfer.setData("text/x-kinou-still", u); c.classList.add("drag"); });
           c.addEventListener("dragend", function () { c.classList.remove("drag"); });
           c.addEventListener("dragover", function (e) { if (from < 0) return; e.preventDefault(); c.classList.add("over"); });
           c.addEventListener("dragleave", function () { c.classList.remove("over"); });
@@ -1548,7 +1560,7 @@
       function cropBtn(urls, title, get, set) { // petit carré « recadrer » : ouvre la fenêtre de recadrage de ces images
         var cur = scNorm(get()), has = cur && (scBase(cur) || Object.keys(cur.per || {}).length);
         return el("button", { type: "button", class: "bx bcropb" + (has ? " on" : ""), text: "▣", title: scLabel(cur) + " : recadrer toutes les images", on: { click: function () {
-          cropWin(title, urls, get(), function (c) { set(c); it.edited = true; chg(); drawEx(); });
+          cropWin(title, urls, get(), function (c) { set(c); cropMade = {}; it.edited = true; chg(); drawEx(); drawThumbs(); });
         } } });
       }
       var exGo = el("button", { type: "button", class: "btn bplus", title: "Ajouter ce lien sous le film", text: "+", on: { click: function () {
@@ -1557,7 +1569,7 @@
           function (e) { exGo.disabled = false; exOut.textContent = "Lecture impossible : " + (e.message || "Slate ne répond pas"); });
       } } });
       var exFind = el("button", { type: "button", class: "btn ghost bplus", text: "🔍", title: "Chercher un film dans le video club et l'ajouter sous ce film", on: { click: function () {
-        bibPicker("Ajouter sous le film", function (f) { it.extras = it.extras || []; it.extras.push(extraFromFilm(f)); it.edited = true; chg(); drawEx(); }, { dop: (it.dops || [])[0], exclude: function (f) { return f.key === it.key || (it.extras || []).some(function (x) { return x.key && x.key === f.key; }); } });
+        bibPicker("Ajouter sous le film", function (f) { it.extras = it.extras || []; rowsFromFilm(f).forEach(function (n) { it.extras.push(n); }); it.edited = true; chg(); drawEx(); }, { dop: (it.dops || [])[0], exclude: function (f) { return f.key === it.key || (it.extras || []).some(function (x) { return x.key && x.key === f.key; }); } });
       } } });
       exIn.addEventListener("keydown", function (e) { if (e.key === "Enter") exGo.click(); });
       drawEx();
