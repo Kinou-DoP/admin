@@ -201,7 +201,16 @@
     "11125": {
       "zoom": 1.36,
       "zoomThumb": true,
-      "title": "Homo Faber"
+      "title": "Homo Faber",
+      "extras": [
+        {
+          "title": "Homo Faber",
+          "full": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg1ndtl4ghvqq/web.mp4",
+          "video": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg29idn352ga3/montage-19480-2240_22560-10800.mp4",
+          "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg27voueo94pe/vignette-24385-800.webp",
+          "key": "emxg1ndtl4ghvqq"
+        }
+      ]
     },
     "11126": {
       "title": "L'art du geste"
