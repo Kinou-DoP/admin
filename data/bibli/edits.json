@@ -10624,13 +10624,9 @@
           "key": "s11136"
         }
       ],
-      "pend": {
-        "extrait": {
-          "path": "data/encode/rapide-1796821865893-vbv7q.json",
-          "id": "mxg5cgx14e6lwz",
-          "key": "depot/sseeywyw2nv2qtfmmju6/Parveen-2-Mini-.mp4"
-        }
-      }
+      "snipVideo": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg5cgx14e6lwz/extrait.mp4",
+      "snipJob": "mxg5cgx14e6lwz",
+      "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg5cgx14e6lwz/vignette-800.webp"
     },
     "emxg2jpb1vxbfo1": {
       "title": "Pierre de Maere & Eva • La grande vie",
