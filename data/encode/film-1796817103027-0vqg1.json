@@ -4,13 +4,26 @@
       "id": "mxg2idv7cykboc",
       "kind": "film",
       "key": "depot/i84xay9w7kwfq8i4vfru/Parveen-Savart-Le-nord-est-la-Music-Video-.mp4",
-      "progress": {
-        "step": "vignette",
-        "pct": 0
+      "answer": {
+        "full": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg2idv7cykboc/web.mp4",
+        "ws": 177053127,
+        "video": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg2idv7cykboc/extrait-114133.mp4",
+        "snip": {
+          "s": 114.133,
+          "d": 5
+        },
+        "thumbT": 115.133,
+        "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg2idv7cykboc/vignette-800.webp",
+        "img1600": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg2idv7cykboc/vignette-1600.webp",
+        "dur": 171.2,
+        "w": 3840,
+        "h": 2160,
+        "os": 998927246
       }
     }
   ],
   "at": "2026-12-09T11:52:29.490Z",
   "by": "Gurvan",
-  "startedAt": "2026-12-09T12:00:36.591Z"
+  "startedAt": "2026-12-09T12:00:36.591Z",
+  "doneAt": "2026-12-09T12:07:38.133Z"
 }
