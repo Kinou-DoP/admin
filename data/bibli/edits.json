@@ -10967,13 +10967,9 @@
           "up": true
         }
       ],
-      "pend": {
-        "extrait": {
-          "path": "data/encode/rapide-1796821755967-vg62g.json",
-          "id": "mxg5a43jvqbfhc",
-          "key": "depot/79ku464gd295nru5qn59/Parveen-1-Mini-.mp4"
-        }
-      }
+      "snipVideo": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg5a43jvqbfhc/extrait.mp4",
+      "snipJob": "mxg5a43jvqbfhc",
+      "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg5a43jvqbfhc/vignette-800.webp"
     }
   }
 }
