@@ -10731,13 +10731,8 @@
           "up": true
         }
       ],
-      "pend": {
-        "extrait": {
-          "path": "data/encode/rapide-1796820722241-nvhv4.json",
-          "id": "mxg4nygwbtifs9",
-          "key": "depot/pcq4v792tshyhrq4u4qv/In-Case-of-Fire-Mini-.mp4"
-        }
-      }
+      "snipVideo": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg4nygwbtifs9/extrait.mp4",
+      "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg4nygwbtifs9/vignette-800.webp"
     }
   }
 }
