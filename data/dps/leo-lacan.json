@@ -53,7 +53,23 @@
       ]
     },
     "11111": {
-      "title": "Glenfiddich x MrPorter"
+      "title": "Glenfiddich x MrPorter",
+      "extras": [
+        {
+          "title": "Glenfiddich - Gran Reserva",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/7f39b4ef-5ebb-42e9-8b9f-c351e9da514a-0x1080.5000.mp4",
+          "video": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg4etxlqdwj0s/extrait.mp4",
+          "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg4etxlqdwj0s/vignette-800.webp",
+          "key": "s11109"
+        },
+        {
+          "title": "Glenfiddich - Grand Cru",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1ffe2368-6db4-482b-b71e-cbd82059e028-0x1080.5000.mp4",
+          "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/11110/8e352ad6-7eae-11f1-a349-0215583debcb.mp4",
+          "img": "https://d3toxii6rvamjf.cloudfront.net/depot/jsbqnwp5zmch9saw3wjk/vignette.webp",
+          "key": "s11110"
+        }
+      ]
     },
     "11112": {
       "zoom": 1.03,
