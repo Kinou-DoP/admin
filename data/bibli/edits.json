@@ -10931,13 +10931,9 @@
           "up": true
         }
       ],
-      "pend": {
-        "extrait": {
-          "path": "data/encode/rapide-1796821719549-kmkbv.json",
-          "id": "mxg59bzxcjcno6",
-          "key": "depot/x6fggxddw2xhc4w7p2n3/Nuit-blanche-Mini-.mp4"
-        }
-      }
+      "snipVideo": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg59bzxcjcno6/extrait.mp4",
+      "snipJob": "mxg59bzxcjcno6",
+      "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg59bzxcjcno6/vignette-800.webp"
     },
     "s11136": {
       "pend": {
