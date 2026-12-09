@@ -4,9 +4,22 @@
       "id": "mxg5sv5rqrochs",
       "kind": "extrait",
       "key": "depot/8gyxgauz6d2gjepgzscy/Sema-Mini-.mp4",
-      "film": "s11141"
+      "film": "s11141",
+      "answer": {
+        "video": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg5sv5rqrochs/extrait.mp4",
+        "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg5sv5rqrochs/vignette-800.webp",
+        "img1600": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg5sv5rqrochs/vignette-1600.webp",
+        "thumbT": 1,
+        "dur": 9.96,
+        "w": 1920,
+        "h": 1080,
+        "os": 11766403,
+        "gardé": true,
+        "key": "depot/8gyxgauz6d2gjepgzscy/Sema-Mini-.mp4"
+      }
     }
   ],
   "at": "2026-12-09T13:23:50.847Z",
-  "by": "Gurvan"
+  "by": "Gurvan",
+  "doneAt": "2026-12-09T13:26:34.789Z"
 }
