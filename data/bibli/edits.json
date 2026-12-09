@@ -10825,6 +10825,15 @@
     "s11126": {
       "snipVideo": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg4yzsx1bktm1/extrait.mp4",
       "snipJob": "mxg4yzsx1bktm1"
+    },
+    "s11116": {
+      "pend": {
+        "extrait": {
+          "path": "data/encode/rapide-1796821542421-ls90s.json",
+          "id": "mxg55jbpzb7d3x",
+          "key": "depot/gwxwiazcykp3rpj2vfen/Louis-Vuitton-Mini-.mp4"
+        }
+      }
     }
   }
 }
