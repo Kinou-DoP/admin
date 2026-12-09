@@ -10621,7 +10621,14 @@
             "https://d3toxii6rvamjf.cloudfront.net/depot/wexvhtdz4hmihr4izybt/016_o-jpg.webp",
             "https://d3toxii6rvamjf.cloudfront.net/depot/wexvhtdz4hmihr4izybt/017_o-jpg.webp"
           ],
-          "up": true
+          "up": true,
+          "crop": {
+            "w": 0.9303034969673994,
+            "h": 1,
+            "l": 0.03475644427596664,
+            "t": 0,
+            "ar": 1.654
+          }
         }
       ]
     }
