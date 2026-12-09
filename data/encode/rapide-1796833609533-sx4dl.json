@@ -1,0 +1,27 @@
+{
+  "jobs": [
+    {
+      "id": "mxgcc6d9okvldx",
+      "kind": "snip",
+      "src": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/aea22fda-669c-4672-b7ea-5fbc889d6312-1280x720.2500.mp4",
+      "s": 19.28,
+      "d": 2.04,
+      "parts": [
+        {
+          "s": 19.28,
+          "d": 2.04
+        },
+        {
+          "s": 6.76,
+          "d": 1.6
+        },
+        {
+          "s": 26.32,
+          "d": 1.68
+        }
+      ]
+    }
+  ],
+  "at": "2026-12-09T16:26:49.533Z",
+  "by": "Gurvan"
+}
