@@ -9906,6 +9906,12 @@
         ],
         "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mxenrv3zi4ralb/montage-40800-3680_47160-1640_65320-1000_66880-1880_53080-1640.mp4",
         "vf": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/9ca6ec2c-1829-4fee-bead-2d90e7ab04c3-1280x720.2500.mp4"
+      },
+      "crop": {
+        "z": 1.4,
+        "x": 50,
+        "y": 50,
+        "t": false
       }
     },
     "emxel1c80bvbmun": {
