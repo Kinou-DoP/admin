@@ -12972,6 +12972,32 @@
         "img": [
           "https://images.slatecdn.net/TTyAN203afZnbL1LtybfJbzwDP4lLTEo_9NdCkRc8ZM/rs:fill:1440:810:1/q:80/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8x/NTk3NzYwNjE0MjI3/L29tb2guanBn?v=1&format=webp"
         ]
+      },
+      "snip": {
+        "s": 195,
+        "d": 1.44,
+        "parts": [
+          {
+            "s": 195,
+            "d": 1.44
+          },
+          {
+            "s": 174.52,
+            "d": 1.44
+          },
+          {
+            "s": 176.4,
+            "d": 0.76
+          },
+          {
+            "s": 178.68,
+            "d": 1.2
+          },
+          {
+            "s": 180.56,
+            "d": 1.48
+          }
+        ]
       }
     }
   }
