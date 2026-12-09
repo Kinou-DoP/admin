@@ -12138,18 +12138,11 @@
     "s4085": {
       "snip": {
         "s": 32.96,
-        "d": 3.48
+        "d": 3.48,
+        "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mxgcofqkrkpwkc/extrait-32960.mp4",
+        "vf": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/b6ad8b30-e6fa-430e-a581-daedc3471b73-1280x720.2500.mp4"
       },
-      "pend": {
-        "snip": {
-          "path": "data/encode/rapide-1796834181549-nmm9b.json",
-          "id": "mxgcofqkrkpwkc",
-          "s": 32.96,
-          "d": 3.48,
-          "pj": "null",
-          "from": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/b6ad8b30-e6fa-430e-a581-daedc3471b73-1280x720.2500.mp4"
-        }
-      }
+      "pend": {}
     },
     "s4093": {
       "snip": {
