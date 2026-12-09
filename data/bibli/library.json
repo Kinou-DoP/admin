@@ -1086,14 +1086,26 @@
       "dops": [],
       "cats": [],
       "src": "upload",
-      "enc": {
-        "path": "data/encode/film-1796815656633-0xqbr.json",
-        "id": "mxg1ndtl4ghvqq"
-      },
       "size": 376116174,
       "at": "2026-12-09T11:27:36.632Z",
       "by": "Gurvan",
-      "mkey": "depot/gn8e5ub9dkr7ydcuqcy2/HFR26_ES-DEVLIN_16-9_DC_4K_v2.0.mov"
+      "mkey": "depot/gn8e5ub9dkr7ydcuqcy2/HFR26_ES-DEVLIN_16-9_DC_4K_v2.0.mov",
+      "full": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg1ndtl4ghvqq/web.mp4",
+      "video": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg1ndtl4ghvqq/extrait-44260.mp4",
+      "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg1ndtl4ghvqq/vignette-800.webp",
+      "img1600": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg1ndtl4ghvqq/vignette-1600.webp",
+      "thumbT": 45.26,
+      "snip": {
+        "s": 44.26,
+        "d": 5,
+        "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg1ndtl4ghvqq/extrait-44260.mp4",
+        "vf": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg1ndtl4ghvqq/web.mp4"
+      },
+      "dur": 66.389,
+      "w": 3840,
+      "h": 2160,
+      "ws": 41471867,
+      "os": 376116174
     }
   ]
 }
