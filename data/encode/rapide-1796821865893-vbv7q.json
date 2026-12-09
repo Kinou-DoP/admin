@@ -4,9 +4,22 @@
       "id": "mxg5cgx14e6lwz",
       "kind": "extrait",
       "key": "depot/sseeywyw2nv2qtfmmju6/Parveen-2-Mini-.mp4",
-      "film": "emxg2idv7cykboc"
+      "film": "emxg2idv7cykboc",
+      "answer": {
+        "video": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg5cgx14e6lwz/extrait.mp4",
+        "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg5cgx14e6lwz/vignette-800.webp",
+        "img1600": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg5cgx14e6lwz/vignette-1600.webp",
+        "thumbT": 1,
+        "dur": 9.963,
+        "w": 1920,
+        "h": 1080,
+        "os": 15045133,
+        "gardé": true,
+        "key": "depot/sseeywyw2nv2qtfmmju6/Parveen-2-Mini-.mp4"
+      }
     }
   ],
   "at": "2026-12-09T13:11:05.893Z",
-  "by": "Gurvan"
+  "by": "Gurvan",
+  "doneAt": "2026-12-09T13:12:48.363Z"
 }
