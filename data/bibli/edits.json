@@ -8048,7 +8048,27 @@
         "img": [
           "https://images.slatecdn.net/jgow8pHox7055He7jEFDopx150VFLbPAya6Cx8harZU/rs:fill:1440:810:1/q:80/aHR0cHM6Ly9tZWRp/YS11cy13ZXN0c2xh/dGVhcHBjb20uczMu/dXMtd2VzdC0xLmFt/YXpvbmF3cy5jb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8x/MTExMy02YTU0Yjkx/ZDIyMWRhOC4wNTYx/MDQxNy1iN2ZmNjJl/NzljMGY4ZmJkNmEw/Yzk1YTRlZDFmMGRh/Zi5qcGc?v=1&format=webp"
         ]
-      }
+      },
+      "extras": [
+        {
+          "title": "Stills",
+          "stills": [
+            "https://d3toxii6rvamjf.cloudfront.net/depot/k7ei7scfmkdvd58ifzdb/001_o-jpg.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/k7ei7scfmkdvd58ifzdb/002_o-jpg.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/k7ei7scfmkdvd58ifzdb/003_o-jpg.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/k7ei7scfmkdvd58ifzdb/004_o-jpg.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/k7ei7scfmkdvd58ifzdb/005_o-jpg.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/k7ei7scfmkdvd58ifzdb/006_o-jpg.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/k7ei7scfmkdvd58ifzdb/007_o-jpg.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/k7ei7scfmkdvd58ifzdb/008_o-jpg.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/k7ei7scfmkdvd58ifzdb/009_o-jpg.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/k7ei7scfmkdvd58ifzdb/010_o-jpg.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/k7ei7scfmkdvd58ifzdb/011_o-jpg.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/k7ei7scfmkdvd58ifzdb/012_o-jpg.webp"
+          ],
+          "up": true
+        }
+      ]
     },
     "s11199": {
       "dir": "Mark Mylod",
