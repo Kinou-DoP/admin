@@ -10930,7 +10930,14 @@
           ],
           "up": true
         }
-      ]
+      ],
+      "pend": {
+        "extrait": {
+          "path": "data/encode/rapide-1796821719549-kmkbv.json",
+          "id": "mxg59bzxcjcno6",
+          "key": "depot/x6fggxddw2xhc4w7p2n3/Nuit-blanche-Mini-.mp4"
+        }
+      }
     }
   }
 }
