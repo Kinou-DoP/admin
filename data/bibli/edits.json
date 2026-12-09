@@ -12723,6 +12723,12 @@
         ],
         "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mxgdn0pdv1ykk8/montage-176542-1333_179125-3917_192625-3500.mp4",
         "vf": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/e23322a5-2f31-40cb-ad0e-bf98b4e0af65-1280x720.2500.mp4"
+      },
+      "crop": {
+        "z": 1.11,
+        "x": 50,
+        "y": 50,
+        "t": false
       }
     },
     "s5158": {
