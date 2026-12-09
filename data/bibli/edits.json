@@ -11001,6 +11001,8 @@
       ]
     },
     "s11128": {
+      "snipVideo": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg5qc4hctnbgl/extrait.mp4",
+      "snipJob": "mxg5qc4hctnbgl",
       "extras": [
         {
           "title": "Stills",
@@ -11021,10 +11023,7 @@
           ],
           "up": true
         }
-      ],
-      "snipVideo": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg5qc4hctnbgl/extrait.mp4",
-      "snipJob": "mxg5qc4hctnbgl",
-      "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg5qc4hctnbgl/vignette-800.webp"
+      ]
     },
     "s11137": {
       "extras": [
