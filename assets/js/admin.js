@@ -154,15 +154,16 @@
   // de page (`flushSaves`) ; tant qu'il reste un enregistrement en cours ou prévu, fermer / recharger l'onglet demande
   // confirmation (`beforeunload`). Pastille en bas à gauche (`#saving`) : « Enregistrement… », « Enregistré », « Pas enregistré ».
   // `soon(clé, fn, ms)` remplace les setTimeout des enregistrements automatiques ; `track(promesse)` compte un enregistrement.
-  var saves = { n: 0, timers: {}, ok: 0, err: "" }, savesEl = null, savesHide = 0;
+  var saves = { n: 0, timers: {}, ok: 0, err: "", up: {}, sent: 0 }, savesEl = null, savesHide = 0;
   function savesUI() {
     if (!savesEl) { savesEl = el("div", { id: "saving", "aria-live": "polite" }); savesEl.addEventListener("click", function () { saves.err = ""; savesUI(); }); document.body.appendChild(savesEl); }
-    var busy = savesPending();
+    var busy = savesPending(), ups = Object.keys(saves.up), pct = ups.length ? Math.round(ups.reduce(function (a, k) { return a + saves.up[k]; }, 0) / ups.length * 100) : 0;
     clearTimeout(savesHide);
-    savesEl.className = busy ? "busy" : saves.err ? "err" : saves.ok ? "ok" : "";
-    savesEl.textContent = busy ? "Enregistrement…" : saves.err ? "Pas enregistré : " + saves.err : saves.ok ? "Enregistré" : "";
+    // Trois états clairs (Gus 09/12) : fichier en train de partir (page à garder ouverte), enregistrement dans GitHub (quelques secondes), tout est parti (on peut fermer, le robot continue seul).
+    savesEl.className = busy ? "busy" : saves.err ? "err" : saves.ok || saves.sent ? "ok" : "";
+    savesEl.textContent = ups.length ? "Envoi du fichier chez Amazon : " + pct + " % · garde la page ouverte" : busy ? "Enregistrement…" : saves.err ? "Pas enregistré : " + saves.err : saves.sent ? "Envoyé · tu peux fermer, le robot continue" : saves.ok ? "Enregistré · tu peux fermer" : "";
     savesEl.title = saves.err ? "Cliquer pour fermer" : "";
-    if (!busy && saves.ok && !saves.err) savesHide = setTimeout(function () { saves.ok = 0; savesUI(); }, 2500);
+    if (!busy && (saves.ok || saves.sent) && !saves.err) savesHide = setTimeout(function () { saves.ok = 0; saves.sent = 0; savesUI(); }, saves.sent ? 8000 : 3500);
   }
   function savesPending() { return saves.n > 0 || Object.keys(saves.timers).length > 0; }
   function track(p, quiet) {

@@ -32,3 +32,6 @@ Note de tâche : à lire seulement quand la tâche touche ce sujet. Règles gén
   récupération, sorties, notes internes restent utilisables (dépôt notes).
 - Ajouter une personne : l'inviter dans l'organisation Kinou-DoP, rôle **Write** sur `admin`, `site` et `notes`, puis elle crée sa clé
   (approbation éventuelle : organisation → Settings → Personal access tokens → Pending requests).
+
+### Pastille en bas à gauche (Gus 09/12)
+`#saving` (admin.js, `savesUI`) a trois états : « Envoi du fichier chez Amazon : N % · garde la page ouverte » (un fichier part de l'ordinateur : `upload()` remplit `saves.up`, fermer l'onglet l'interromprait, le navigateur demande confirmation), « Enregistrement… » (écriture dans GitHub, quelques secondes), puis « Envoyé · tu peux fermer, le robot continue » (8 s) ou « Enregistré · tu peux fermer ». Une fois le fichier envoyé, l'encodage tourne tout seul chez GitHub / Amazon ; ce qui est rangé à la réponse du robot l'est à la prochaine ouverture du video club (`extRescue`, `encCheckEdits`).

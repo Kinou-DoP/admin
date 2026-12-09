@@ -49,11 +49,13 @@
   function upload(f, prog) {
     var sk = "kinou-up:" + f.name + ":" + f.size + ":" + f.lastModified, st = null, n = Math.max(1, Math.ceil(f.size / UP_PART)), etags = {}, urls = {}, live = {}, base = 0;
     function size(k) { return k < n ? UP_PART : f.size - (n - 1) * UP_PART; }
-    function report() { var s = base; Object.keys(live).forEach(function (k) { s += live[k]; }); if (prog) prog(Math.min(1, s / f.size)); }
+    function report() { var s = base; Object.keys(live).forEach(function (k) { s += live[k]; }); saves.up[sk] = Math.min(1, s / f.size); savesUI(); if (prog) prog(Math.min(1, s / f.size)); }
     try { st = JSON.parse(localStorage.getItem(sk) || "null"); } catch (e) {}
     var begin = st ? depot({ op: "list", key: st.key, uploadId: st.uploadId }).then(function (d) {
       (d.parts || []).forEach(function (p) { if (p.size === size(p.n)) { etags[p.n] = p.etag; base += p.size; } }); return st;
     }, function () { etags = {}; base = 0; return null; }) : Promise.resolve(null);
+    var upEnd = function (ok) { delete saves.up[sk]; if (ok) saves.sent = 1; savesUI(); };
+    saves.up[sk] = 0; savesUI();
     return track(begin.then(function (s) {
       return s || depot({ op: "start", name: f.name, size: f.size }).then(function (d) { var x = { key: d.key, uploadId: d.uploadId }; try { localStorage.setItem(sk, JSON.stringify(x)); } catch (e) {} return x; });
     }).then(function (s) {
@@ -84,7 +86,7 @@
       return Promise.all([worker(), worker(), worker()]);
     }).then(function () {
       return depot({ op: "complete", key: st.key, uploadId: st.uploadId, parts: Object.keys(etags).map(function (k) { return { n: +k, etag: etags[k] }; }) });
-    }).then(function (d) { try { localStorage.removeItem(sk); } catch (e) {} return d.key; }), true);
+    }).then(function (d) { try { localStorage.removeItem(sk); } catch (e) {} return d.key; }).then(function (k) { upEnd(true); return k; }, function (e) { upEnd(false); throw e; }), true);
   }
   // Demande au robot d'encodage (data/encode/<film|rapide>-….json, workflow encodage.yml) ; encWait relit le fichier jusqu'à la réponse.
   var encBusy = {}; // encodages déjà attendus dans cette page (par id)
