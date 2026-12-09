@@ -57,7 +57,7 @@
                   if (x.img && x.img !== r.answer.img) { x.hist = x.hist || {}; x.hist.img = [x.img].concat((x.hist.img || []).filter(function (u) { return u !== x.img; })).slice(0, 8); }
                   x.img = r.answer.img; x.thumbT = q.t;
                 } else if (r.answer && w === "extrait") {
-                  x.snipVideo = r.answer.video; if (r.answer.key) x.snipOrig = r.answer.key; if (!x.img && r.answer.img) x.img = r.answer.img;
+                  x.snipVideo = r.answer.video; if (!x.img && r.answer.img) x.img = r.answer.img;
                 } else if (r.answer && w === "snip" && x.snip && x.snip.s === q.s && x.snip.d === q.d && JSON.stringify(x.snip.parts || null) === (q.pj || "null")) { x.snip.v = r.answer.video; x.snip.vf = q.from; }
                 delete x.pend[w];
               });
@@ -1271,10 +1271,10 @@
         if (!f) return; pout.textContent = "Préparation de l'image…";
         compress(f).then(function (c) { setImg(imgPut("vignette.webp", c.base64, c.preview)); pout.textContent = "Vignette importée."; imgUp.value = ""; }, function (e) { pout.textContent = e.message; });
       }
-      // Extrait importé de l'ordinateur (Gus 09/12) : le fichier part chez Amazon (gardé tel quel : c'est l'original, celui des téléchargements de bandes), le robot
-      // en tire un extrait 720p sans le son + une vignette (pas de version web 1080p) ; l'extrait n'est lu qu'au survol.
+      // Extrait importé de l'ordinateur (Gus 09/12) : le fichier part chez Amazon, le robot en tire un extrait 720p sans le son + une vignette, puis supprime le fichier envoyé
+      // (pas de version web 1080p, pas d'original : un extrait n'est lu qu'au survol, les téléchargements de bandes sont ceux des films entiers).
       function applyExtract(a) {
-        it.snipVideo = a.video; if (a.key) it.snipOrig = a.key; if (!it.img && a.img) it.img = a.img;
+        it.snipVideo = a.video; if (!it.img && a.img) it.img = a.img;
         snipDiscard(); it.edited = true; chg(); prevSnip(); drawSnip();
       }
       function extWait(q) {
@@ -1517,7 +1517,7 @@
         ip.appendChild(document.createTextNode(l.join(" · ")));
         // Étiquettes des versions que nous avons de cette vidéo (Gus 09/12) : original, film entier compressé 1080p, extrait léger 720p, versions éditées (bout à bout, edit).
         var tg = [], nEd = (it.versions || []).length + (m.montage ? 1 : 0);
-        if (m.size || m.os || it.snipOrig || m.mkey) tg.push(["Original", "Fichier d'origine gardé chez nous : c'est celui que téléchargent les producteurs"]);
+        if (m.size || m.os || m.mkey) tg.push(["Original", "Fichier d'origine gardé chez nous : c'est celui que téléchargent les producteurs"]);
         if (it.full) tg.push(["Compressée 1080p", "Film entier compressé : lu dans le lecteur du site"]);
         if (it.snipVideo || (it.snip && it.snip.v)) tg.push(["Extrait 720p", "Petit extrait sans le son : lu au survol du site et dans les bandes"]);
         if (nEd) tg.push(["Édité" + (nEd > 1 ? " × " + nEd : ""), "Version(s) montée(s) à partir de la vidéo (bout à bout, edit)"]);

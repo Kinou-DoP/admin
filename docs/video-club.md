@@ -174,7 +174,7 @@ Note de tâche : à lire seulement quand la tâche touche ce sujet. Règles gén
 - **Import de plusieurs vidéos** (Gus 27/11) : indépendantes par défaut ; case « Lier ces N vidéos entre elles » en haut de la fenêtre d'import (`setLinked` dans `importFilms`) pour leur donner un `grp` commun (ordre, crédits, bout à bout).
 
 ## Extrait importé de l'ordinateur (Gus 09/12)
-« Importer un mp4 » (onglet extrait de la fenêtre d'un film) : le fichier part chez Amazon par `upload()` (gardé tel quel, clé `depot/…` = **l'original**, `snipOrig` dans edits.json, repris comme `orig` des bandes pour le téléchargement),
-le robot d'encodage (`kind: "extrait"`, file `rapide`) en tire un extrait **720p sans le son** + une vignette (`snipVideo`, `img` si vide) ; **pas de version web 1080p**. Réponse appliquée par la fenêtre (`extWait`) ou, fenêtre fermée,
-par `encCheckEdits` (`pend.extrait`). 3 minutes au plus, 1 Go au plus. Avant : mp4 déposé tel quel dans `data/bibli/vid/` (dépôt GitHub, 20 Mo au plus) : les anciens restent lus.
-Étiquettes de la fenêtre (`infoFile`) : Original · Compressée 1080p (`full`) · Extrait 720p (`snipVideo` / `snip.v`) · Édité (`versions`, bout à bout).
+« Importer un mp4 » (onglet extrait de la fenêtre d'un film) : le fichier part chez Amazon par `upload()`, le robot d'encodage (`kind: "extrait"`, file `rapide`) en tire un extrait **720p sans le son** + une vignette
+(`snipVideo`, `img` si vide), puis **supprime le fichier envoyé** (un extrait n'a pas d'original : les téléchargements de bandes sont ceux des films entiers ; si le rôle du robot ne peut pas supprimer, le fichier reste, sans gêne).
+**Pas de version web 1080p.** Réponse appliquée par la fenêtre (`extWait`) ou, fenêtre fermée, par `encCheckEdits` (`pend.extrait`). 3 minutes au plus, 1 Go au plus. Avant : mp4 déposé tel quel dans `data/bibli/vid/`
+(dépôt GitHub, 20 Mo au plus) : les anciens restent lus. Étiquettes de la fenêtre (`infoFile`) : Original · Compressée 1080p (`full`) · Extrait 720p (`snipVideo` / `snip.v`) · Édité (`versions`, bout à bout).
