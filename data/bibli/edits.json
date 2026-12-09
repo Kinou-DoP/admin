@@ -11813,18 +11813,11 @@
     "s6678": {
       "snip": {
         "s": 24.76,
-        "d": 4.08
+        "d": 4.08,
+        "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mxgb2lmzq88ovp/extrait-24760.mp4",
+        "vf": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/d94c6c57-5fa0-4a9d-a1fe-07048aab9497-1280x720.2500.mp4"
       },
-      "pend": {
-        "snip": {
-          "path": "data/encode/rapide-1796831483148-6x9cu.json",
-          "id": "mxgb2lmzq88ovp",
-          "s": 24.76,
-          "d": 4.08,
-          "pj": "null",
-          "from": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/d94c6c57-5fa0-4a9d-a1fe-07048aab9497-1280x720.2500.mp4"
-        }
-      }
+      "pend": {}
     },
     "s6492": {
       "snip": {
