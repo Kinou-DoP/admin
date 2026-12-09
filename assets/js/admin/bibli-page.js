@@ -1854,7 +1854,7 @@
       paintPresets(); selMsg();
       // Flèches ← → : image précédente / suivante ; Ctrl / Cmd + A : toute la bande (sauf dans un champ de texte).
       function onKey(e) {
-        var tg = e.target; if (tg && /^(INPUT|TEXTAREA|SELECT)$/.test(tg.tagName)) return;
+        var tg = e.target; if (tg && (/^(TEXTAREA|SELECT)$/.test(tg.tagName) || (tg.tagName === "INPUT" && !/^(range|checkbox|radio|button)$/i.test(tg.type)))) return; // (le curseur de zoom gardait les flèches quand on venait de le tirer, Gus 09/12)
         if (e.key === "ArrowLeft" || e.key === "ArrowRight") { e.preventDefault(); var n = (k + (e.key === "ArrowRight" ? 1 : -1) + urls.length) % urls.length; sel = {}; sel[n] = 1; anchor = n; selMsg(); go(n); }
         else if ((e.metaKey || e.ctrlKey) && (e.key === "a" || e.key === "A")) { e.preventDefault(); sel = {}; urls.forEach(function (z, i) { sel[i] = 1; }); paintStrip(); selMsg(); }
       }
