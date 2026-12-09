@@ -11656,6 +11656,11 @@
       "types": [
         "Series"
       ],
+      "images": [
+        "https://d3toxii6rvamjf.cloudfront.net/depot/ei72298jw6zae6vsd2za/001_o-jpg.webp",
+        "https://d3toxii6rvamjf.cloudfront.net/depot/ei72298jw6zae6vsd2za/003_o-jpg.webp",
+        "https://d3toxii6rvamjf.cloudfront.net/depot/ei72298jw6zae6vsd2za/002_o-jpg.webp"
+      ],
       "img": "https://d3toxii6rvamjf.cloudfront.net/depot/4zexzx56k4a2f5yja8af/vignette-mxg8y4hq.webp",
       "snipVideo": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg82n328qeww7/extrait.mp4",
       "hovOnly": true,
@@ -11666,6 +11671,12 @@
           "https://d3toxii6rvamjf.cloudfront.net/depot/ei72298jw6zae6vsd2za/002_o-jpg.webp",
           "https://d3toxii6rvamjf.cloudfront.net/depot/ei72298jw6zae6vsd2za/001_o-jpg.webp"
         ]
+      },
+      "crop": {
+        "z": 1.33,
+        "x": 50,
+        "y": 50,
+        "t": false
       },
       "scrop": {
         "w": 1,
@@ -11682,14 +11693,6 @@
             "ar": 1.778
           }
         }
-      },
-      "dir": "Benjamin Bouhana",
-      "prod": "Canal +, Flab Prod",
-      "crop": {
-        "z": 1.33,
-        "x": 50,
-        "y": 50,
-        "t": false
       }
     },
     "s11112": {
