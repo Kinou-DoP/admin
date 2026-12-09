@@ -10373,7 +10373,6 @@
       "types": [
         "Documentary"
       ],
-      "full": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg1ndtl4ghvqq/web.mp4",
       "extras": [
         {
           "title": "Homo Faber",
@@ -10383,7 +10382,13 @@
           "key": "s11125"
         }
       ],
-      "enc": null
+      "pend": {
+        "thumb": {
+          "path": "data/encode/rapide-1796816612910-ssdkf.json",
+          "id": "mxg27voueo94pe",
+          "t": 24.385
+        }
+      }
     },
     "s11130": {
       "crop": {
