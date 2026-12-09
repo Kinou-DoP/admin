@@ -231,6 +231,14 @@
     Object.keys(n).forEach(function (k) { if (n[k] === undefined || n[k] === "" || n[k] === null) delete n[k]; });
     return n;
   }
+  // Film ajouté sous un autre (Gus 09/12) : sa ligne vidéo, puis une ligne par galerie de stills qu'il a lui-même sous lui (copiées, ensuite libres : on les déplace, on les retire).
+  function rowsFromFilm(f) {
+    var r = [extraFromFilm(f)];
+    if (r[0].stills) return r;
+    (f.extras || []).forEach(function (x) { if (x && x.stills && x.stills.length && !x.hide) r.push({ title: x.title || (f.title ? f.title + " · stills" : "Stills"), stills: x.stills.slice(), cols: x.cols ? Object.assign({}, x.cols) : undefined }); });
+    r.forEach(function (n) { Object.keys(n).forEach(function (k) { if (n[k] === undefined) delete n[k]; }); });
+    return r;
+  }
   // Lien d'une de nos bandes ou d'un film partagé (…/b/<code>) → films. Un film seul est retrouvé par son code (notes/bandes/films.json),
   // une bande par son fichier (notes/bandes/<code>.json). Renvoie null si ce n'est pas un lien de chez nous.
   function ourCode(link) { var m = /\/b\/\??([a-z0-9]{9})(?![a-z0-9])/i.exec(String(link || "")); return m && !/shots\.re|slt\.re|slateapp/i.test(link) ? m[1].toLowerCase() : null; }
@@ -397,9 +405,9 @@
       input.addEventListener("keydown", function (e) { if (e.key === "Enter") load(true); });
       if (!x) {
         var find = el("button", { type: "button", class: "xbtn xfind", title: "Chercher un film dans le video club et l'ajouter", text: "🔍 Rechercher", on: { click: function () {
-          bibPicker("Ajouter sous le film", function (f) { var l = curList(); l.push(extraFromFilm(f)); save(l); }, opt && opt.picker ? { dop: opt.picker.dop, exclude: function (f) { return opt.picker.exclude(f) || curList().some(function (x) { return x.key && x.key === f.key; }); } } : undefined);
+          bibPicker("Ajouter sous le film", function (f) { var l = curList().concat(rowsFromFilm(f)); save(l); }, opt && opt.picker ? { dop: opt.picker.dop, exclude: function (f) { return opt.picker.exclude(f) || curList().some(function (x) { return x.key && x.key === f.key; }); } } : undefined);
         } } });
-        return el("div", { class: "xrow add" }, [el("div", { class: "xline" }, [input, find, opt && opt.sim && typeof simPill === "function" ? simPill(opt.sim, list, function (f) { var l = curList(); l.push(extraFromFilm(f)); save(l); }) : ""]), st]);
+        return el("div", { class: "xrow add" }, [el("div", { class: "xline" }, [input, find, opt && opt.sim && typeof simPill === "function" ? simPill(opt.sim, list, function (f) { var l = curList().concat(rowsFromFilm(f)); save(l); }) : ""]), st]);
       }
       function move(k) { var j = i + k; if (j < 0 || j >= list.length) return; list.splice(j, 0, list.splice(i, 1)[0]); save(list); }
       var up = el("button", { type: "button", class: "xbtn", title: "Monter", text: "↑", on: { click: function () { move(-1); } } });
@@ -430,7 +438,7 @@
       box.appendChild(row(null, list.length, list));
     }
     xDropZone(box, function (from, to) { var l = curList(); l.splice(to, 0, l.splice(from, 1)[0]); save(l); }, function (key, at) {
-      bibLoad().then(function (d) { var f = d.films.filter(function (y) { return y.key === key; })[0]; if (!f) return; var l = curList(); l.splice(at, 0, extraFromFilm(f)); save(l); });
+      bibLoad().then(function (d) { var f = d.films.filter(function (y) { return y.key === key; })[0]; if (!f) return; var l = curList(); l.splice.apply(l, [at, 0].concat(rowsFromFilm(f))); save(l); });
     });
     draw();
     box.redraw = draw; // la page du chef op redessine les lignes quand la fenêtre « edit » a changé les stills / vidéos dessous (Gus 09/12)
