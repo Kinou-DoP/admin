@@ -771,7 +771,13 @@
         // Valeurs de la fenêtre reprises tout de suite (enregistrées dans edits.json par la fenêtre elle-même).
         if (f) { var x = vcFilms[vcKey(c.slate)] = Object.assign({}, vcFilms[vcKey(c.slate)]); ["img", "crop", "snip", "snipVideo", "video", "full"].forEach(function (k) { if (f[k] !== undefined) x[k] = f[k]; });
           // Stills et vidéos dessous modifiés dans la fenêtre (Gus 09/12) : la page les reprend aussi, sinon elle travaillait sur l'ancienne liste (stills invisibles, vidéo ajoutée ensuite écrasée).
-          if (f._orig && JSON.stringify(f.extras || null) !== JSON.stringify(f._orig.extras || null)) x.extras = f.extras ? JSON.parse(JSON.stringify(f.extras)) : null; }
+          if (f._orig && JSON.stringify(f.extras || null) !== JSON.stringify(f._orig.extras || null)) x.extras = f.extras ? JSON.parse(JSON.stringify(f.extras)) : null;
+          // Crédits (réal, prod, chefs op, rôles) et types modifiés dans la fenêtre (Gus 09/12) : la carte les montre dès la fermeture, sans recharger la page.
+          // Seulement ce qui a vraiment changé dans la fenêtre (f._orig = valeurs des pages avant retouche) : le reste continue de venir de la page.
+          if (f._orig) ["dir", "prod", "dops", "roles", "types"].forEach(function (k) {
+            if (JSON.stringify(f[k] === undefined ? null : f[k]) === JSON.stringify(f._orig[k] === undefined ? null : f._orig[k])) return;
+            if (f[k] === undefined) delete x[k]; else x[k] = JSON.parse(JSON.stringify(f[k]));
+          }); }
         back(); after();
         // Extrait / vignette demandés au robot et pas encore prêts à la fermeture (Gus 09/12 : la fiche gardait l'ancien extrait) : on relit edits.json toutes les 6 s
         // (le résultat est rangé par la fenêtre ou par le video club) et la carte se met à jour dès qu'il est là.
