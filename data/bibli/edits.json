@@ -11022,13 +11022,9 @@
           "up": true
         }
       ],
-      "pend": {
-        "extrait": {
-          "path": "data/encode/rapide-1796822512865-rmhk2.json",
-          "id": "mxg5qc4hctnbgl",
-          "key": "depot/ukkvq4e8hwrsrdawkzjy/PolG-Mini-.mp4"
-        }
-      }
+      "snipVideo": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg5qc4hctnbgl/extrait.mp4",
+      "snipJob": "mxg5qc4hctnbgl",
+      "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg5qc4hctnbgl/vignette-800.webp"
     },
     "s11137": {
       "extras": [
