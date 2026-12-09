@@ -58,7 +58,7 @@
                   if (x.img && x.img !== r.answer.img) { x.hist = x.hist || {}; x.hist.img = [x.img].concat((x.hist.img || []).filter(function (u) { return u !== x.img; })).slice(0, 8); }
                   x.img = r.answer.img; x.thumbT = q.t;
                 } else if (r.answer && w === "extrait") {
-                  x.snipVideo = r.answer.video; if (!x.img && r.answer.img) x.img = r.answer.img; if (r.answer.gardé) noteDel.push([r.answer.key, r.answer.os]);
+                  x.snipVideo = r.answer.video; x.snipJob = q.id; if (!x.img && r.answer.img) x.img = r.answer.img; if (r.answer.gardé) noteDel.push([r.answer.key, r.answer.os]);
                 } else if (r.answer && w === "snip" && x.snip && x.snip.s === q.s && x.snip.d === q.d && JSON.stringify(x.snip.parts || null) === (q.pj || "null")) { x.snip.v = r.answer.video; x.snip.vf = q.from; }
                 delete x.pend[w];
               });
@@ -69,10 +69,36 @@
         });
       }).catch(function () {});
     }
+    // Rattrapage des extraits importés (Gus 09/12 : certains n'étaient pas enregistrés) : la demande au robot garde le film visé (`film`) ; si la réponse est prête mais n'a été rangée nulle part
+    // (la liste « en attente » du film a été écrasée par un enregistrement d'une autre fenêtre), on la range ici, une fois à l'ouverture du video club. `snipJob` = demande déjà rangée (un extrait retiré ensuite ne revient pas).
+    var rescued = false;
+    function extRescue() {
+      if (rescued || !canWeb) return Promise.resolve(); rescued = true;
+      return gh("/repos/" + REPO + "/contents/data/encode?ref=" + BRANCH).then(function (l) {
+        var fs2 = (l || []).filter(function (x) { var m = /^rapide-(\d+)-/.exec(x.name); return m && Date.now() - +m[1] < 3 * 864e5; }).slice(-40);
+        return Promise.all(fs2.map(function (x) { return readFile("data/encode/" + x.name).catch(function () { return null; }); }));
+      }).then(function (ds) {
+        var res = []; ds.forEach(function (d) { if (d && d.doneAt) (d.jobs || []).forEach(function (j) { if (j.kind === "extrait" && j.film && j.answer && j.answer.video) res.push(j); }); });
+        if (!res.length) return;
+        return readFile(BIB_EDITS).then(function (o) {
+          var F = (o && o.films) || {}, todo = res.filter(function (j) { var x = F[j.film]; return !(x && (x.snipVideo || x.snipJob === j.id)); });
+          if (!todo.length) return;
+          return commit([{ path: BIB_EDITS, edit: function (t) {
+            var O = t ? JSON.parse(t) : { films: {} }, n = 0; O.films = O.films || {};
+            todo.forEach(function (j) {
+              var x = O.films[j.film] = O.films[j.film] || {}; if (x.snipVideo || x.snipJob === j.id) return;
+              x.snipVideo = j.answer.video; x.snipJob = j.id; if (!x.img && j.answer.img) x.img = j.answer.img; n++;
+              if (x.pend && x.pend.extrait && x.pend.extrait.id === j.id) { delete x.pend.extrait; if (!Object.keys(x.pend).length) delete x.pend; }
+            });
+            return n ? json(O) : null;
+          } }], "Video club : extrait importé retrouvé (admin, " + (user && user.login || "") + ")").then(function () { return bibLoad(true); }).then(function (d) { if (location.hash === "#/bibli") { adopt(d); draw(); } });
+        });
+      }).catch(function () {});
+    }
     function x_pend() { return (data.films || []).some(function (x) { return x.pend; }); }
     function encCheck() {
       clearTimeout(encT); if (!canWeb) return Promise.resolve();
-      encCheckEdits();
+      encCheckEdits(); extRescue();
       return readFile(BIB_LIB).then(function (l) {
         var wait = ((l && l.items) || []).filter(function (x) { return x.enc && !x.enc.error && !x.enc.sending && !x.full; });
         if (!wait.length) return;
@@ -1274,14 +1300,14 @@
       }
       // Extrait importé de l'ordinateur (Gus 09/12) : le fichier part chez Amazon, le robot en tire un extrait 720p sans le son + une vignette, puis supprime le fichier envoyé
       // (pas de version web 1080p, pas d'original : un extrait n'est lu qu'au survol, les téléchargements de bandes sont ceux des films entiers).
-      function applyExtract(a) {
-        it.snipVideo = a.video; if (!it.img && a.img) it.img = a.img;
+      function applyExtract(a, id) {
+        it.snipVideo = a.video; if (id) it.snipJob = id; if (!it.img && a.img) it.img = a.img;
         if (a.gardé) aSupprimer(a.key, "fichier envoyé d'un extrait importé", a.os);
         snipDiscard(); it.edited = true; chg(); prevSnip(); drawSnip();
       }
       function extWait(q) {
         pout.className = "hint bwait"; pout.textContent = "⟳ Extrait en cours de compression (≈ 1 min) : tu peux fermer cette fenêtre ou changer de page, il s'appliquera tout seul.";
-        pendWatch("extrait", q, function (a) { applyExtract(a); if (pout.isConnected) { pout.className = "hint bok"; pout.textContent = "✓ Extrait prêt (720p sans le son) : il remplace l'extrait pris dans le film."; } },
+        pendWatch("extrait", q, function (a) { applyExtract(a, q.id); if (pout.isConnected) { pout.className = "hint bok"; pout.textContent = "✓ Extrait prêt (720p sans le son) : il remplace l'extrait pris dans le film."; } },
           function (e) { if (pout.isConnected) { pout.className = "hint berr"; pout.textContent = "Extrait pas fait : " + e.message; } });
       }
       function doVid(f) {
@@ -1291,7 +1317,7 @@
         pout.className = "hint bwait"; pout.textContent = "Envoi chez Amazon… 0 %";
         upload(f, function (p) { if (pout.isConnected) pout.textContent = "Envoi chez Amazon… " + Math.round(p * 100) + " %"; }).then(function (key) {
           var id = encId(); pout.textContent = "Demande au robot…";
-          return encAsk("rapide", [{ id: id, kind: "extrait", key: key }]).then(function (path) { var q = { path: path, id: id, key: key }; pendSet("extrait", q); vidUp.value = ""; extWait(q); });
+          return encAsk("rapide", [{ id: id, kind: "extrait", key: key, film: lib ? it.key : undefined }]).then(function (path) { var q = { path: path, id: id, key: key }; pendSet("extrait", q); vidUp.value = ""; extWait(q); });
         }).catch(function (e) { vidUp.value = ""; if (pout.isConnected) { pout.className = "hint berr"; pout.textContent = "Extrait pas envoyé : " + e.message; } });
       }
       // Capture d'une image du film. Vidéo de l'ordinateur (blob, pendant l'envoi) : dessinée directement dans le navigateur.
