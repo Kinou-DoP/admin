@@ -10574,8 +10574,7 @@
         ],
         "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mxgawvyccsvkbd/montage-61120-2240_69200-440_30480-3320.mp4",
         "vf": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/15893452-69a5-4358-94bc-67babe254c98-1280x720.2500.mp4"
-      },
-      "pend": {}
+      }
     },
     "emxg1ndtl4ghvqq": {
       "title": "Homo Faber",
@@ -11859,8 +11858,7 @@
         "d": 9.76,
         "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mxgaxr2qdg8ehs/extrait-13840.mp4",
         "vf": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/e9c9e5b7-a6e6-403c-9bcc-6910c3dbcf8a-1280x720.2500.mp4"
-      },
-      "pend": {}
+      }
     },
     "s5817": {
       "snip": {
@@ -11886,8 +11884,7 @@
         ],
         "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mxgb1i4amfm7ru/montage-50760-920_44720-640_38920-880_45360-1160.mp4",
         "vf": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/cb3d93a1-28c3-4ff5-807d-04448d7379c4-1280x720.2500.mp4"
-      },
-      "pend": {}
+      }
     },
     "s6678": {
       "snip": {
@@ -11895,8 +11892,7 @@
         "d": 4.08,
         "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mxgb2lmzq88ovp/extrait-24760.mp4",
         "vf": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/d94c6c57-5fa0-4a9d-a1fe-07048aab9497-1280x720.2500.mp4"
-      },
-      "pend": {}
+      }
     },
     "s6492": {
       "snip": {
@@ -11918,8 +11914,7 @@
         ],
         "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mxgb4j3xt266on/montage-67040-1400_68840-880_18920-1960.mp4",
         "vf": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/480372cd-8842-46e3-8148-ed1d5befc6d7-1280x720.2500.mp4"
-      },
-      "pend": {}
+      }
     },
     "s6368": {
       "snip": {
@@ -11934,17 +11929,9 @@
             "s": 20.84,
             "d": 3.4
           }
-        ]
-      },
-      "pend": {
-        "snip": {
-          "path": "data/encode/rapide-1796833062068-4hc6l.json",
-          "id": "mxgc0fxvxfkub8",
-          "s": 27.08,
-          "d": 2.04,
-          "pj": "[{\"s\":27.08,\"d\":2.04},{\"s\":20.84,\"d\":3.4}]",
-          "from": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/944b41f9-1503-4e18-8efa-ed787d288149-1280x720.2500.mp4"
-        }
+        ],
+        "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mxgc0fxvxfkub8/montage-27080-2040_20840-3400.mp4",
+        "vf": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/944b41f9-1503-4e18-8efa-ed787d288149-1280x720.2500.mp4"
       }
     }
   }
