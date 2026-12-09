@@ -11125,7 +11125,14 @@
           ],
           "up": true
         }
-      ]
+      ],
+      "pend": {
+        "extrait": {
+          "path": "data/encode/rapide-1796822630847-iomwg.json",
+          "id": "mxg5sv5rqrochs",
+          "key": "depot/8gyxgauz6d2gjepgzscy/Sema-Mini-.mp4"
+        }
+      }
     }
   }
 }
