@@ -12830,6 +12830,16 @@
             "d": 3.12
           }
         ]
+      },
+      "pend": {
+        "snip": {
+          "path": "data/encode/rapide-1796837374500-bm0ab.json",
+          "id": "mxgekvfn43t99m",
+          "s": 39.56,
+          "d": 1.8,
+          "pj": "[{\"s\":39.56,\"d\":1.8},{\"s\":71.56,\"d\":3.96},{\"s\":127.8,\"d\":1.96},{\"s\":146.92,\"d\":3.12}]",
+          "from": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1a461a7c-fcad-4d7e-aa96-107f1862d8a8-1280x720.2500.mp4"
+        }
       }
     }
   }
