@@ -10795,7 +10795,18 @@
       ]
     },
     "s11129": {
+      "dir": "Léo Lacan",
+      "prod": "Born Bad Records",
+      "types": [
+        "Music Video"
+      ],
+      "img": "https://d3toxii6rvamjf.cloudfront.net/depot/cpmqadwtxxehpwutcpt8/014_o-jpg.webp",
       "snipVideo": "https://raw.githubusercontent.com/Kinou-DoP/admin/main/data/bibli/vid/mxg2orbkfa8y.mp4",
+      "hist": {
+        "img": [
+          "https://images.slatecdn.net/nheT1n8-qcTIHIQjbEIE5Ejd0Wv-WuFaADQ5xpcJgtI/rs:fill:1440:810:1/q:80/aHR0cHM6Ly9tZWRp/YS11cy13ZXN0c2xh/dGVhcHBjb20uczMu/dXMtd2VzdC0xLmFt/YXpvbmF3cy5jb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8x/MTEyOS02YTU0Y2I3/ZTFhMzgzOC4zMjc3/NTcwOS03YmViODlk/OWQ0MzBlMjZkYTBk/MWM2OGU2YmEyODVj/Ni5qcGc?v=1&format=webp"
+        ]
+      },
       "extras": [
         {
           "title": "Stills",
@@ -10819,11 +10830,6 @@
           ],
           "up": true
         }
-      ],
-      "dir": "Léo Lacan",
-      "prod": "Born Bad Records",
-      "types": [
-        "Music Video"
       ]
     },
     "s11131": {
