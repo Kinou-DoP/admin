@@ -4,13 +4,26 @@
       "id": "mxg2jpb1vxbfo1",
       "kind": "film",
       "key": "depot/57gjermrivews882wbe6/Pierre-de-Maere-Eva-La-grande-vie-Music-Video-.mov",
-      "progress": {
-        "step": "vignette",
-        "pct": 0
+      "answer": {
+        "full": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg2jpb1vxbfo1/web.mp4",
+        "ws": 113053524,
+        "video": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg2jpb1vxbfo1/extrait-103964.mp4",
+        "snip": {
+          "s": 103.964,
+          "d": 5
+        },
+        "thumbT": 104.964,
+        "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg2jpb1vxbfo1/vignette-800.webp",
+        "img1600": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg2jpb1vxbfo1/vignette-1600.webp",
+        "dur": 155.947,
+        "w": 3840,
+        "h": 2160,
+        "os": 897060600
       }
     }
   ],
   "at": "2026-12-09T11:53:21.033Z",
   "by": "Gurvan",
-  "startedAt": "2026-12-09T12:07:39.886Z"
+  "startedAt": "2026-12-09T12:07:39.886Z",
+  "doneAt": "2026-12-09T12:13:09.345Z"
 }
