@@ -12720,6 +12720,26 @@
         "vf": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/dcd1aee4-69c8-4a08-9ffa-fdbed7a8e0fd-1280x720.2500.mp4"
       },
       "pend": {}
+    },
+    "s4109": {
+      "snip": {
+        "s": 83.32,
+        "d": 0.96,
+        "parts": [
+          {
+            "s": 83.32,
+            "d": 0.96
+          },
+          {
+            "s": 113.8,
+            "d": 1.28
+          },
+          {
+            "s": 121.56,
+            "d": 2.16
+          }
+        ]
+      }
     }
   }
 }
