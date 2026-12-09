@@ -8136,6 +8136,10 @@
           ],
           "up": true
         }
+      ],
+      "dir": "",
+      "types": [
+        "commercial"
       ]
     },
     "s11127": {
@@ -8171,7 +8175,9 @@
         }
       ],
       "snipVideo": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg54lbww3fok3/extrait.mp4",
-      "snipJob": "mxg54lbww3fok3"
+      "snipJob": "mxg54lbww3fok3",
+      "dir": "Marie Meyer",
+      "prod": "Netflix, Fambo"
     },
     "s11107": {
       "dir": "Samuel Grandchamp",
@@ -8208,6 +8214,9 @@
           ],
           "up": true
         }
+      ],
+      "types": [
+        "commercial"
       ]
     },
     "s11110": {
@@ -10637,7 +10646,12 @@
         }
       ],
       "snipVideo": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg474f0sglmz5/extrait.mp4",
-      "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg474f0sglmz5/vignette-800.webp"
+      "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg474f0sglmz5/vignette-800.webp",
+      "dir": "Léo Lacan",
+      "prod": "Omni",
+      "types": [
+        "Music Video"
+      ]
     },
     "emxg2idv7cykboc": {
       "title": "Parveen Savart - Le nord est là",
@@ -10740,7 +10754,9 @@
           ],
           "up": true
         }
-      ]
+      ],
+      "dir": "Edie Blanchard",
+      "prod": "Cinq7"
     },
     "s11129": {
       "snipVideo": "https://raw.githubusercontent.com/Kinou-DoP/admin/main/data/bibli/vid/mxg2orbkfa8y.mp4",
@@ -10767,6 +10783,11 @@
           ],
           "up": true
         }
+      ],
+      "dir": "Léo Lacan",
+      "prod": "Born Bad Records",
+      "types": [
+        "Music Video"
       ]
     },
     "s11131": {
@@ -10824,7 +10845,12 @@
         }
       ],
       "snipVideo": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg4cg8qio8wsq/extrait.mp4",
-      "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg4cg8qio8wsq/vignette-800.webp"
+      "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg4cg8qio8wsq/vignette-800.webp",
+      "dir": "Léo Lacan",
+      "prod": "Omni",
+      "types": [
+        "Music Video"
+      ]
     },
     "s11125": {
       "extras": [
@@ -10857,7 +10883,9 @@
         }
       ],
       "snipVideo": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg4gouyooengi/extrait.mp4",
-      "snipJob": "mxg4gouyooengi"
+      "snipJob": "mxg4gouyooengi",
+      "dir": "Thibault Levet",
+      "prod": "Digital Luxury Group"
     },
     "s11134": {
       "snipVideo": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg4rx69bqjkzd/extrait.mp4",
@@ -10876,6 +10904,11 @@
           ],
           "up": true
         }
+      ],
+      "dir": "Solène Rigot & Étienne Bardoux D'angelo",
+      "prod": "Les filmeuses",
+      "types": [
+        "Music Video"
       ]
     },
     "s11135": {
@@ -10908,6 +10941,11 @@
           ],
           "up": true
         }
+      ],
+      "dir": "Marie Meyer",
+      "prod": "Fambo",
+      "types": [
+        "Music Video"
       ]
     },
     "s11126": {
@@ -10943,7 +10981,9 @@
           ],
           "up": true
         }
-      ]
+      ],
+      "dir": "Juliette Lavoix",
+      "prod": "Digital One"
     },
     "s11116": {
       "snipVideo": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg55jbpzb7d3x/extrait.mp4",
@@ -10982,11 +11022,14 @@
           ],
           "up": true
         }
+      ],
+      "types": [
+        "commercial"
       ]
     },
     "s11119": {
       "dir": "Nathan Robin",
-      "prod": "Talent and Partner",
+      "prod": "Talent & Partner",
       "types": [
         "commercial"
       ],
@@ -11012,7 +11055,7 @@
     },
     "s11118": {
       "dir": "Nathan Robin",
-      "prod": "Talent and Partner",
+      "prod": "Talent & Partner",
       "types": [
         "commercial"
       ],
@@ -11066,7 +11109,9 @@
         }
       ],
       "snipVideo": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg59bzxcjcno6/extrait.mp4",
-      "snipJob": "mxg59bzxcjcno6"
+      "snipJob": "mxg59bzxcjcno6",
+      "dir": "Augustin Arnal",
+      "prod": "Horus"
     },
     "s11136": {
       "snipVideo": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg5a43jvqbfhc/extrait.mp4",
@@ -11098,6 +11143,9 @@
             "https://d3toxii6rvamjf.cloudfront.net/depot/bh8pb8tqhrr2yduagmki/006_o-jpg.webp"
           ]
         }
+      ],
+      "types": [
+        "Music Video"
       ]
     },
     "s11128": {
@@ -11123,7 +11171,9 @@
           ],
           "up": true
         }
-      ]
+      ],
+      "dir": "Mei Fa Tan",
+      "prod": "Montreux Media Ventures"
     },
     "s11137": {
       "dir": "Léo Lacan",
@@ -11238,7 +11288,12 @@
         }
       ],
       "snipVideo": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg5rzzq82h0ow/extrait.mp4",
-      "snipJob": "mxg5rzzq82h0ow"
+      "snipJob": "mxg5rzzq82h0ow",
+      "dir": "Léo Lacan",
+      "prod": "Quiet Island",
+      "types": [
+        "Music Video"
+      ]
     },
     "s11141": {
       "extras": [
@@ -11269,7 +11324,9 @@
         "x": 50,
         "y": 50,
         "t": true
-      }
+      },
+      "dir": "Örs Batmaz",
+      "prod": "Örs Batmaz"
     },
     "s11121": {
       "dir": "Marie Meyer",
@@ -11319,7 +11376,9 @@
           ],
           "up": true
         }
-      ]
+      ],
+      "dir": "Elias Ben Khalifa",
+      "prod": "ECAL"
     },
     "s11122": {
       "dir": "Thibault Levet",
@@ -11387,7 +11446,10 @@
       "dir": "Nathan Robin",
       "prod": "Talent & Partner",
       "client": "Louis Vuitton",
-      "cshow": false
+      "cshow": false,
+      "types": [
+        "commercial"
+      ]
     },
     "imxg7g5d0": {
       "title": "Hublot x Novak Djokovic",
@@ -11410,7 +11472,9 @@
           "https://d3toxii6rvamjf.cloudfront.net/depot/ead8ryzg6ca6hz4z4hbn/008_o-jpg.webp",
           "https://d3toxii6rvamjf.cloudfront.net/depot/ead8ryzg6ca6hz4z4hbn/002_o-png.webp"
         ]
-      }
+      },
+      "dir": "Thibault Levet",
+      "prod": "Digital Luxury Group"
     },
     "imxg7lzwb": {
       "title": "Immortel.le",
@@ -11451,7 +11515,9 @@
         "l": 0,
         "t": 0.12840114564906074,
         "ar": 2.386
-      }
+      },
+      "dir": "Éléonore Bürki",
+      "prod": "ECAL"
     },
     "imxg7o15r": {
       "title": "Jalen N'Gonda",
@@ -11498,11 +11564,39 @@
             "ar": 1.778
           }
         }
-      }
+      },
+      "dir": "Benjamin Bouhana",
+      "prod": "Canal +, Flab Prod"
     },
     "s11112": {
       "dir": "Nathan Robin",
-      "prod": "Talent and Partner",
+      "prod": "Talent & Partner",
+      "types": [
+        "commercial"
+      ]
+    },
+    "s11139": {
+      "dir": "Léo Lacan",
+      "prod": "Montreux Jazz Festival",
+      "types": [
+        "Music Video"
+      ]
+    },
+    "s11124": {
+      "dir": "Léo Lacan",
+      "prod": "Montreux Media Ventures"
+    },
+    "s11111": {
+      "types": [
+        "commercial"
+      ]
+    },
+    "s11114": {
+      "types": [
+        "commercial"
+      ]
+    },
+    "s11117": {
       "types": [
         "commercial"
       ]
