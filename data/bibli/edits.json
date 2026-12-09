@@ -7997,7 +7997,13 @@
           ],
           "up": true
         }
-      ]
+      ],
+      "crop": {
+        "z": 1.09,
+        "x": 50,
+        "y": 50,
+        "t": false
+      }
     },
     "s11113": {
       "img": "https://d3toxii6rvamjf.cloudfront.net/depot/jpjd5zctz4hd7rxbw2wb/vignette.webp",
