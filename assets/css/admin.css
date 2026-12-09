@@ -1473,3 +1473,7 @@ input.bcn { width: 90px; }
   .bmfit .hctl { flex-wrap: nowrap; gap: 3px; } .bmfit .hctl .btn { padding-left: 7px; padding-right: 7px; font-size: 12px; flex: 0 0 auto; }
   .hctl .hicon { padding: 8px 8px; } .hctl .hplay { min-width: 0; } .hundo { padding: 6px 8px; }
 }
+
+/* Étiquettes des versions d'une vidéo (original, compressée 1080p, extrait 720p, édité) */
+.btags { display: inline-flex; flex-wrap: wrap; gap: 6px; margin-left: 10px; vertical-align: middle; }
+.btag { font-family: var(--kinou-sans); font-size: 10px; letter-spacing: .14em; text-transform: uppercase; padding: 2px 8px; border: 1px solid var(--faint); border-radius: 3px; color: var(--dim); white-space: nowrap; }

@@ -56,6 +56,8 @@
                 if (r.answer && w === "thumb") {
                   if (x.img && x.img !== r.answer.img) { x.hist = x.hist || {}; x.hist.img = [x.img].concat((x.hist.img || []).filter(function (u) { return u !== x.img; })).slice(0, 8); }
                   x.img = r.answer.img; x.thumbT = q.t;
+                } else if (r.answer && w === "extrait") {
+                  x.snipVideo = r.answer.video; if (r.answer.key) x.snipOrig = r.answer.key; if (!x.img && r.answer.img) x.img = r.answer.img;
                 } else if (r.answer && w === "snip" && x.snip && x.snip.s === q.s && x.snip.d === q.d && JSON.stringify(x.snip.parts || null) === (q.pj || "null")) { x.snip.v = r.answer.video; x.snip.vf = q.from; }
                 delete x.pend[w];
               });
@@ -1269,17 +1271,26 @@
         if (!f) return; pout.textContent = "Préparation de l'image…";
         compress(f).then(function (c) { setImg(imgPut("vignette.webp", c.base64, c.preview)); pout.textContent = "Vignette importée."; imgUp.value = ""; }, function (e) { pout.textContent = e.message; });
       }
+      // Extrait importé de l'ordinateur (Gus 09/12) : le fichier part chez Amazon (gardé tel quel : c'est l'original, celui des téléchargements de bandes), le robot
+      // en tire un extrait 720p sans le son + une vignette (pas de version web 1080p) ; l'extrait n'est lu qu'au survol.
+      function applyExtract(a) {
+        it.snipVideo = a.video; if (a.key) it.snipOrig = a.key; if (!it.img && a.img) it.img = a.img;
+        snipDiscard(); it.edited = true; chg(); prevSnip(); drawSnip();
+      }
+      function extWait(q) {
+        pout.className = "hint bwait"; pout.textContent = "⟳ Extrait en cours de compression (≈ 1 min) : tu peux fermer cette fenêtre ou changer de page, il s'appliquera tout seul.";
+        pendWatch("extrait", q, function (a) { applyExtract(a); if (pout.isConnected) { pout.className = "hint bok"; pout.textContent = "✓ Extrait prêt (720p sans le son) : il remplace l'extrait pris dans le film."; } },
+          function (e) { if (pout.isConnected) { pout.className = "hint berr"; pout.textContent = "Extrait pas fait : " + e.message; } });
+      }
       function doVid(f) {
         if (!f) return;
-        if (f.size > 20e6) { pout.textContent = "Vidéo trop lourde (20 Mo au plus pour un extrait)."; vidUp.value = ""; return; }
-        pout.textContent = "Préparation de la vidéo…"; var fr = new FileReader();
-        fr.onload = function () {
-          var path = "data/bibli/vid/" + Date.now().toString(36) + Math.random().toString(36).slice(2, 6) + ".mp4";
-          files.push({ path: path, base64: fr.result.split(",")[1] }); it.snipVideo = rawURL(path);
-          snipDiscard(); it.edited = true; chg(); prevSnip(); drawSnip();
-          pout.textContent = "Extrait importé (" + Math.round(f.size / 1e5) / 10 + " Mo) : il remplace l'extrait pris dans le film."; vidUp.value = "";
-        };
-        fr.readAsDataURL(f);
+        if (!canWeb) { pout.textContent = "Lecture seule : cette clé ne peut pas envoyer de vidéo."; vidUp.value = ""; return; }
+        if (f.size > 1e9) { pout.textContent = "Vidéo trop lourde (1 Go au plus pour un extrait)."; vidUp.value = ""; return; }
+        pout.className = "hint bwait"; pout.textContent = "Envoi chez Amazon… 0 %";
+        upload(f, function (p) { if (pout.isConnected) pout.textContent = "Envoi chez Amazon… " + Math.round(p * 100) + " %"; }).then(function (key) {
+          var id = encId(); pout.textContent = "Demande au robot…";
+          return encAsk("rapide", [{ id: id, kind: "extrait", key: key }]).then(function (path) { var q = { path: path, id: id, key: key }; pendSet("extrait", q); vidUp.value = ""; extWait(q); });
+        }).catch(function (e) { vidUp.value = ""; if (pout.isConnected) { pout.className = "hint berr"; pout.textContent = "Extrait pas envoyé : " + e.message; } });
       }
       // Capture d'une image du film. Vidéo de l'ordinateur (blob, pendant l'envoi) : dessinée directement dans le navigateur.
       // Vidéo en ligne (notre CloudFront ou Slate) : le navigateur n'a pas le droit de copier l'image (pas d'en-tête CORS) et la
@@ -1504,6 +1515,13 @@
         if (m.w) l.push(m.w + "×" + m.h); if (m.dur) l.push(Math.floor(m.dur / 60) + " min " + String(Math.round(m.dur % 60)).padStart(2, "0") + " s");
         var ip = el("p", { class: "hint binfo" }); if (m.grpN > 1) { ip.appendChild(linkIcon(m.grpN)); ip.appendChild(document.createTextNode(" Liée à " + (m.grpN - 1) + " autre" + (m.grpN > 2 ? "s" : "") + " vidéo" + (m.grpN > 2 ? "s" : "") + " (importées ensemble) · ")); }
         ip.appendChild(document.createTextNode(l.join(" · ")));
+        // Étiquettes des versions que nous avons de cette vidéo (Gus 09/12) : original, film entier compressé 1080p, extrait léger 720p, versions éditées (bout à bout, edit).
+        var tg = [], nEd = (it.versions || []).length + (m.montage ? 1 : 0);
+        if (m.size || m.os || it.snipOrig || m.mkey) tg.push(["Original", "Fichier d'origine gardé chez nous : c'est celui que téléchargent les producteurs"]);
+        if (it.full) tg.push(["Compressée 1080p", "Film entier compressé : lu dans le lecteur du site"]);
+        if (it.snipVideo || (it.snip && it.snip.v)) tg.push(["Extrait 720p", "Petit extrait sans le son : lu au survol du site et dans les bandes"]);
+        if (nEd) tg.push(["Édité" + (nEd > 1 ? " × " + nEd : ""), "Version(s) montée(s) à partir de la vidéo (bout à bout, edit)"]);
+        if (tg.length) ip.appendChild(el("span", { class: "btags" }, tg.map(function (t) { return el("span", { class: "btag", title: t[1], text: t[0] }); })));
         if (m.grpN > 1 && lib && lib.montage) ip.appendChild(el("button", { type: "button", class: "btn ghost bmontb", text: "▦ Créer un bout à bout", title: "Assembler les vidéos liées (fenêtre de montage, export 1080p avec le son)", on: { click: lib.montage } }));
         return ip;
       }

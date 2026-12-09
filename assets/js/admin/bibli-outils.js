@@ -12,7 +12,7 @@
   // a un), le fichier du dépôt public est illisible et son nom ne dit rien. L'original et la liste des bandes (avec les mots de
   // passe) sont dans le dépôt privé notes (bandes/<code>.json, bandes/index.json). Chiffrement : bandSeal (même code dans
   // b/index.html du site). Anciennes bandes (19/11, data/bandes/, en clair) : lues encore, converties au premier changement.
-  var BIB_EDITS = "data/bibli/edits.json", BIB_EK = ["title", "dir", "prod", "dops", "roles", "types", "full", "video", "images", "img", "snip", "snipVideo", "thumbT", "hist", "crop", "extras", "awards", "enc", "pend", "client", "cshow", "hidden", "versions", "vsel", "vbase", "vname", "scrop", "scols", "ipos", "ihide", "grp", "gi"];
+  var BIB_EDITS = "data/bibli/edits.json", BIB_EK = ["title", "dir", "prod", "dops", "roles", "types", "full", "video", "images", "img", "snip", "snipVideo", "snipOrig", "thumbT", "hist", "crop", "extras", "awards", "enc", "pend", "client", "cshow", "hidden", "versions", "vsel", "vbase", "vname", "scrop", "scols", "ipos", "ihide", "grp", "gi"];
   var BIB_SLATE = "bibli/slate.json"; // dépôt notes : tous les films de Slate (liste privée, 25/11)
   var BIB_LIB = "data/bibli/library.json", BIB_META = "bibli/meta.json", BANDS = "data/bandes/", BAND_PUB = "data/b/", BAND_KEY = "kinou-bande-draft";
   var BAND_NOTES = "bandes/", BAND_SALT = "kinou-bande-v1", BAND_IT = 150000, OG_SALT = "kinou-bande-og-v1", OG_IT = 100000; // OG : aperçu des liens (Cloudflare refuse plus de 100 000 tours)
@@ -230,7 +230,7 @@
   function snipOk(x, c) { if (x._snipTmp) { if (x._snipSaved) c.snip = x._snipSaved; else delete c.snip; } return c; }
   // Fichiers ORIGINAUX pour les boutons Download des bandes (Gus 02/12) : films de Slate = chemin de l'original (notes/bibli/originaux.json, privé) ; films envoyés depuis l'ordinateur = leur master (mkey).
   var origs = {};
-  function bibOrigOf(f) { if (f.mkey) return NOUS_CDN + f.mkey; var k = f.slate && origs[String(f.slate)]; return k ? NOUS_CDN + k : ""; }
+  function bibOrigOf(f) { if (f.mkey) return NOUS_CDN + f.mkey; if (f.snipOrig) return NOUS_CDN + f.snipOrig; var k = f.slate && origs[String(f.slate)]; return k ? NOUS_CDN + k : ""; }
   function bibOrigForItem(it) { var f = bibCache && bibCache.films.filter(function (x) { return x.key === it.key; })[0]; return it.orig || bibOrigOf(f || it); } // film du video club retrouvé par sa clé (mkey), sinon par son id Slate
   function bibDirs(f) { return String(f.dir || "").split(/\s*,\s*|\s+&\s+/).filter(Boolean); }
   function bibProds(f) { return String(f.prod || "").split(/\s*,\s*/).filter(Boolean); } // plusieurs prods = séparées par une virgule
@@ -269,7 +269,7 @@
   }
   function bandItem(f) { // copie d'un film dans la bande : la bande ne dépend plus de la bibliothèque (retouches propres à la bande)
     var o = { key: f.key, slate: f.slate, title: f.title, dir: f.dir, prod: f.prod, dops: f.dops.slice(), cats: f.cats.slice(), types: (f.types || []).slice(), video: f.video, full: f.full, img: f.img };
-    var og = bibOrigOf(f); if (og && f.full) o.orig = og; // fichier original (téléchargement de la bande)
+    var og = bibOrigOf(f); if (og && (f.full || f.snipOrig)) o.orig = og; // fichier original (téléchargement de la bande)
     if (f.images && f.images.length && (f.ihide || []).indexOf("club") < 0) o.images = f.images.slice();
     if (f.extras && f.extras.length) o.extras = JSON.parse(JSON.stringify(f.extras)).filter(function (x) { return !xHidden(x, "club") && !x.self; }).map(function (x) { delete x.hide; return x; }); // lignes masquées dans le video club : pas dans les bandes
     if (f.awards) o.awards = f.awards;
