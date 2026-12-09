@@ -10460,7 +10460,40 @@
         "x": 50,
         "y": 50,
         "t": true
-      }
+      },
+      "extras": [
+        {
+          "title": "Ed Mount_Ep3",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/318d557a-7048-4e2f-af67-d3523ef052ab-0x1080.5000.mp4",
+          "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/11133/dea315a5-7eaf-11f1-a349-0215583debcb.mp4",
+          "img": "https://images.slatecdn.net/bBVAXOlTZjQgOaH7dzLkJhk7smjEw5EqrJ2ttZs1s1U/rs:fill:1440:810:1/q:80/aHR0cHM6Ly9tZWRp/YS11cy13ZXN0c2xh/dGVhcHBjb20uczMu/dXMtd2VzdC0xLmFt/YXpvbmF3cy5jb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8x/MTEzMy02YTU0Y2I4/NzAxZGIzNi45ODMx/MjE2NC05YjFhYjQ5/OGY2ODIxN2RjYjBk/ZTBlNDIyNGRjMjYw/Zi5qcGc?v=1&format=webp",
+          "key": "s11133"
+        },
+        {
+          "title": "Ed Mount_Ep2",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/66f11cf0-9d4d-4911-ad6f-281e48c9006a-0x1080.5000.mp4",
+          "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/11132/d4c02b42-7eaf-11f1-a349-0215583debcb.mp4",
+          "img": "https://images.slatecdn.net/yCKUutKWsO_urZIW08kYcC-57k2nVHzA-XdpbppR3BM/rs:fill:1440:810:1/q:80/aHR0cHM6Ly9tZWRp/YS11cy13ZXN0c2xh/dGVhcHBjb20uczMu/dXMtd2VzdC0xLmFt/YXpvbmF3cy5jb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8x/MTEzMi02YTU0Y2I4/NDY0NjEwOC4yOTgx/MzE2Ny04MmM1OWI2/NTI5MzllZGMyYmU4/NzQwMzdlZmU2MGYz/My5qcGc?v=1&format=webp",
+          "key": "s11132"
+        },
+        {
+          "title": "Ed Mount_Ep1",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/472aa6c0-7166-4973-bd25-841704d494ad-0x1080.5000.mp4",
+          "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/11131/b6040a5a-7eaf-11f1-a349-0215583debcb.mp4",
+          "img": "https://images.slatecdn.net/IN1v-7pLOOFsKy7kgvWxAbx6MB35qpIVGyY_fykaEZ8/rs:fill:1440:810:1/q:80/aHR0cHM6Ly9tZWRp/YS11cy13ZXN0c2xh/dGVhcHBjb20uczMu/dXMtd2VzdC0xLmFt/YXpvbmF3cy5jb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8x/MTEzMS02YTU0Y2I4/NDY4YWVhNy4wMzY0/MTk5Ni0yN2QxOThl/NmZmYzg1NDNhYzMy/ZDA2ZjU1ZmRmOGQy/MC5qcGc?v=1&format=webp",
+          "key": "s11131"
+        },
+        {
+          "title": "Stills",
+          "stills": [
+            "https://d3toxii6rvamjf.cloudfront.net/depot/hgzpdc92etnythcnwrpd/001_o-jpg.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/hgzpdc92etnythcnwrpd/002_o-jpg.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/hgzpdc92etnythcnwrpd/003_o-jpg.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/hgzpdc92etnythcnwrpd/004_o-jpg.webp"
+          ],
+          "up": true
+        }
+      ]
     },
     "emxg2idv7cykboc": {
       "title": "Parveen Savart - Le nord est là",
