@@ -8111,6 +8111,38 @@
         "img": [
           "https://images.slatecdn.net/78w18Uj-5VS_HaH9ofZBoPmNyQaEtDNf9G_YU0oClD0/rs:fill:1440:810:1/q:80/aHR0cHM6Ly9tZWRp/YS11cy13ZXN0c2xh/dGVhcHBjb20uczMu/dXMtd2VzdC0xLmFt/YXpvbmF3cy5jb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8x/MTEyNy02YTU0Y2I3/ZTEyNzRjNS4xMjc4/MzY1Ny1hZTcwODE3/Y2RjZTY2ZWZiNjEy/ODMxMmVlOTE5OTUy/YS5qcGc?v=1&format=webp"
         ]
+      },
+      "extras": [
+        {
+          "title": "Stills",
+          "stills": [
+            "https://d3toxii6rvamjf.cloudfront.net/depot/8i49akye7f3siyywxu7q/001_o-png.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/8i49akye7f3siyywxu7q/002_o-jpg.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/8i49akye7f3siyywxu7q/003_o-jpg.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/8i49akye7f3siyywxu7q/004_o-jpg.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/8i49akye7f3siyywxu7q/005_o-jpg.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/8i49akye7f3siyywxu7q/006_o-jpg.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/8i49akye7f3siyywxu7q/007_o-jpg.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/8i49akye7f3siyywxu7q/008_o-jpg.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/8i49akye7f3siyywxu7q/009_o-jpg.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/8i49akye7f3siyywxu7q/010_o-jpg.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/8i49akye7f3siyywxu7q/011_o-jpg.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/8i49akye7f3siyywxu7q/012_o-jpg.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/8i49akye7f3siyywxu7q/013_o-jpg.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/8i49akye7f3siyywxu7q/014_o-jpg.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/8i49akye7f3siyywxu7q/015_o-jpg.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/8i49akye7f3siyywxu7q/016_o-jpg.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/8i49akye7f3siyywxu7q/017_o-jpg.webp"
+          ],
+          "up": true
+        }
+      ],
+      "pend": {
+        "extrait": {
+          "path": "data/encode/rapide-1796821498364-zw8uz.json",
+          "id": "mxg54lbww3fok3",
+          "key": "depot/e8355icwpvx39t6c9as8/Lenny-Kravitz-Mini-.mp4"
+        }
       }
     },
     "s11107": {
