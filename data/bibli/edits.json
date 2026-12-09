@@ -11200,8 +11200,16 @@
       "prod": "QUATRIÈME RUE & BELLE SYMPHONIE"
     },
     "s11128": {
+      "dir": "Mei Fa Tan",
+      "prod": "Montreux Media Ventures",
+      "img": "https://d3toxii6rvamjf.cloudfront.net/depot/7kybgwjp6dbsstiznj4b/004_o-jpg.webp",
       "snipVideo": "https://d3toxii6rvamjf.cloudfront.net/nous/mxg5qc4hctnbgl/extrait.mp4",
       "snipJob": "mxg5qc4hctnbgl",
+      "hist": {
+        "img": [
+          "https://images.slatecdn.net/Q-wVy1Yt3HZ_Vao8b4vQrhTFG5f6qyBvHH5nCd3cSAw/rs:fill:1440:810:1/q:80/aHR0cHM6Ly9tZWRp/YS11cy13ZXN0c2xh/dGVhcHBjb20uczMu/dXMtd2VzdC0xLmFt/YXpvbmF3cy5jb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8x/MTEyOC02YTU0Y2I3/ZTE2N2E3OS4yNTYz/NTAzOC00ZDM5ZDFk/ZTc3OTkwMmNkMTAz/ZWFkYWJiODA4MDdm/MS5qcGc?v=1&format=webp"
+        ]
+      },
       "extras": [
         {
           "title": "Stills",
@@ -11222,9 +11230,7 @@
           ],
           "up": true
         }
-      ],
-      "dir": "Mei Fa Tan",
-      "prod": "Montreux Media Ventures"
+      ]
     },
     "s11137": {
       "dir": "Léo Lacan",
