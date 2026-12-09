@@ -11328,16 +11328,19 @@
     },
     "imxg7g5d0": {
       "title": "Hublot x Novak Djokovic",
-      "dir": "Thibault Levet",
-      "prod": "Digital Luxury Group",
-      "dops": [
-        "Léo Lacan"
-      ],
       "types": [
         "commercial",
         "tennis",
         "sport"
-      ]
+      ],
+      "pend": {
+        "extrait": {
+          "path": "data/encode/rapide-1796826058565-b6gen.json",
+          "id": "mxg7uc04ayfevl",
+          "key": "depot/2izebmpc9b9hwch4h59y/Hublot-x-Djokovic-Mini-.mp4",
+          "hov": true
+        }
+      }
     },
     "imxg7lzwb": {
       "title": "Immortel.le",
