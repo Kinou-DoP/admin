@@ -11285,6 +11285,11 @@
     "s11122": {
       "dir": "Thibault Levet",
       "prod": "Digital Luxury Group",
+      "types": [
+        "commercial",
+        "luxe",
+        "bijoux"
+      ],
       "extras": [
         {
           "link": "https://kinou.slateapp.com/work/van-cleef-arpels-2-commercial",
