@@ -1731,7 +1731,17 @@
             }
           }
         }
-      ]
+      ],
+      "pend": {
+        "snip": {
+          "path": "data/encode/rapide-1796995437090-49typ.json",
+          "id": "mxj0opb64bjyz4",
+          "s": 56.417,
+          "d": 0.292,
+          "pj": "[{\"s\":56.417,\"d\":0.292},{\"s\":57.583,\"d\":0.917},{\"s\":59.667,\"d\":2.458},{\"s\":63.75,\"d\":3.542}]",
+          "from": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/7630d708-44bd-43e0-babf-c03c96d36062-1280x720.2500.mp4"
+        }
+      }
     },
     "emwz0yuxwxipr04": {
       "title": "Garnier Fructis",
