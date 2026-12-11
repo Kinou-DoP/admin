@@ -13374,7 +13374,13 @@
           ],
           "key": "s10588"
         }
-      ]
+      ],
+      "crop": {
+        "z": 1.32,
+        "x": 48.3,
+        "y": 0,
+        "t": false
+      }
     },
     "emxivprethud1tt": {
       "full": "https://d3toxii6rvamjf.cloudfront.net/nous/mxivprethud1tt/web.mp4",
