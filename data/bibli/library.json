@@ -1298,12 +1298,12 @@
       "src": "upload",
       "enc": {
         "path": "data/encode/film-1797008491634-0r9f1.json",
-        "id": "mxj8gi9evjgwb5",
-        "sending": true
+        "id": "mxj8gi9evjgwb5"
       },
       "size": 394296941,
       "at": "2026-12-11T17:01:31.634Z",
-      "by": "Gurvan"
+      "by": "Gurvan",
+      "mkey": "depot/9k24ffqh7mnkuzsqjkdr/SCH_ROMANEECONTI_GRADE_MASTER_14h.mp4"
     }
   ]
 }
