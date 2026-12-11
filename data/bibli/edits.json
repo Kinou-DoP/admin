@@ -13458,7 +13458,13 @@
             "ar": 2.007
           }
         }
-      ]
+      ],
+      "crop": {
+        "z": 1.14,
+        "x": 50,
+        "y": 50,
+        "t": false
+      }
     },
     "emxivm9cfuw8pk1": {
       "title": "Apparences •  Bande Annonce",
