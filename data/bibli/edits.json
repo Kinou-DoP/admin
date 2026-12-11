@@ -13291,7 +13291,8 @@
     },
     "s8055": {
       "types": [
-        "Narrative"
+        "Narrative",
+        "Series"
       ]
     }
   }
