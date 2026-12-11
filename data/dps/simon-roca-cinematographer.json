@@ -6,94 +6,105 @@
     "4705": {
       "title": "Si Le Vent Tombe",
       "info": {
-        "year": "2021",
-        "runtime": "100",
+        "year": "2020",
+        "runtime": "100 min",
         "starring": "Grégoire Colin, Hayk Bakhryan, Arman Navasardyan, Davit Hakobyan",
         "auto": [
-          "year",
-          "runtime",
           "starring"
         ],
         "autoSrc": [
           "https://www.allocine.fr/film/fichefilm_gen_cfilm=267319.html",
           "https://en.wikipedia.org/wiki/Should_the_Wind_Drop",
           "https://www.festival-cannes.com/fr/films/si-le-vent-tombe"
-        ]
+        ],
+        "synopsisEn": "An engineer must decide whether to reopen the airport in Nagorno Karabakh.",
+        "ratio": "1.85"
       }
     },
     "4706": {
       "title": "Curiosa",
       "info": {
         "year": "2019",
-        "runtime": "107",
+        "runtime": "107 min",
         "starring": "Noémie Merlant, Niels Schneider, Benjamin Lavernhe",
         "auto": [
           "year",
-          "runtime",
           "starring"
         ],
         "autoSrc": [
           "https://www.allocine.fr/film/fichefilm_gen_cfilm=260368.html",
           "https://en.unifrance.org/movie/45471/curiosa",
           "https://www.slate.fr/story/175248/cinema-curiosa-lou-jeunet"
-        ]
+        ],
+        "synopsisEn": "A passionate love story set against a backdrop of sexual freedom, loosely based on the relationship between 19th-century authors Pierre Louÿs and Marie de Régnier.",
+        "ratio": "1.85"
       }
     },
     "4707": {
-      "title": "Sophia Antipolis"
+      "title": "Sophia Antipolis",
+      "info": {
+        "synopsisEn": "Sophia Antipolis: a technopole on the French Riviera, a place where dreams should come true. But fear and despair lurk beneath the surface. Under a deceitful sun, five lives map out the haunting story of a young woman: Sophia.",
+        "runtime": "98 min",
+        "ratio": "1.66",
+        "year": "2018"
+      }
     },
     "4712": {
       "title": "9 Doigts",
       "info": {
         "year": "2017",
-        "runtime": "99",
+        "runtime": "99 min",
         "starring": "Paul Hamy, Damien Bonnard, Pascal Greggory, Gaspard Ulliel",
         "auto": [
           "year",
-          "runtime",
           "starring"
         ],
         "autoSrc": [
           "https://www.unifrance.org/film/42793/9-doigts",
           "https://cinando.com/en/Film/9_fingers_353435/Detail",
           "https://cineuropa.org/film/331254"
-        ]
+        ],
+        "synopsisEn": "Magloire starts running with no luggage and no future until he meets a dying man from whom he inherits a fortune. Subsequently, Magloire is chased by a gang and becomes not only their hostage, but also their accomplice.",
+        "ratio": "1.85"
       }
     },
     "4713": {
       "title": "La Loi de la Jungle",
       "info": {
         "year": "2016",
-        "runtime": "99",
+        "runtime": "99 min",
         "starring": "Vincent Macaigne, Vimala Pons, Pascal Légitimus, Mathieu Amalric",
         "auto": [
           "year",
-          "runtime",
           "starring"
         ],
         "autoSrc": [
           "https://en.wikipedia.org/wiki/La_Loi_de_la_jungle",
           "https://unifrance.org/film/41010/la-loi-de-la-jungle",
           "https://cineuropa.org/en/film/306581"
-        ]
+        ],
+        "synopsisEn": "Marc Châtaigne, a trainee at the Ministry of the Standrard, is sent to French Guyana to prepare the construction of Guyaneige, the first indoor ski station of Amazonia."
       }
     },
     "4714": {
       "title": "La Fille du 14 Juillet",
       "info": {
         "year": "2013",
-        "runtime": "88",
+        "runtime": "88 min",
         "starring": "Vimala Pons, Vincent Macaigne, Grégoire Tachnakian, Marie-Lorna Vaconsin",
         "auto": [
           "year",
-          "runtime",
           "starring"
         ],
         "autoSrc": [
           "https://en.wikipedia.org/wiki/La_Fille_du_14_juillet",
           "https://www.unifrance.org/film/33125/la-fille-du-14-juillet",
           "https://www.offi.fr/cinema/evenement/la-fille-du-14-juillet-49335.html"
-        ]
+        ],
+        "synopsisEn": "Hector, who met Truquette at the Louvre on July 14, has only one concern since then: seduce this girl. The best way to do so is by taking her to the sea. Pator, his friend, is accompanying him along with Truquette's girlfriend, Charlotte.",
+        "ratio": "1.85",
+        "camera": "Arriflex 16 SR3",
+        "lenses": "Panavision Primo and Angenieux HR Lenses"
       }
     },
     "4718": {
@@ -103,26 +114,25 @@
       "title": "Papa Oom Mow Mow",
       "info": {
         "year": "2014",
-        "runtime": "30",
+        "runtime": "30 min",
         "starring": "Jules Ritmanic, Hermine Dos Santos, Eva Lallier, Marlon Chappat",
         "auto": [
           "year",
-          "runtime",
           "starring"
         ],
         "autoSrc": [
           "https://thetvdb.com/movies/papa-oom-mow-mow"
-        ]
+        ],
+        "ratio": "1.85"
       }
     },
     "4721": {
       "title": "Un Toit pour mes Vieux Os",
       "info": {
         "year": "2014",
-        "runtime": "21",
+        "runtime": "22 min",
         "auto": [
-          "year",
-          "runtime"
+          "year"
         ],
         "autoSrc": [
           "https://www.cnc.fr/professionnels/visas-et-classification/132114",
@@ -134,53 +144,56 @@
       "title": "Ennui Ennui",
       "info": {
         "year": "2013",
-        "runtime": "34",
+        "runtime": "34 min",
         "starring": "Laetitia Dosch, Edith Scob, Omid Rawendah",
         "auto": [
           "year",
-          "runtime",
           "starring"
         ],
         "autoSrc": [
           "https://en.unifrance.org/movie/37417/ennui-ennui",
           "https://www.cnc.fr/professionnels/visas-et-classification/137632"
-        ]
+        ],
+        "synopsisEn": "While the french ambassadress to Afghanistan is in the middle of disarmament negotiations with a Kuchi Nomad tribe, her daughter, Cleo, is Kidnapped by Afghanistan's only female warlord",
+        "ratio": "2.35"
       }
     },
     "5251": {
       "title": "Kandisha",
       "info": {
         "year": "2020",
-        "runtime": "85",
+        "runtime": "85 min",
         "starring": "Mériem Sarolie, Walid Afkir, Suzy Bemba, Mathilde Lamusse",
         "auto": [
           "year",
-          "runtime",
           "starring"
         ],
         "autoSrc": [
           "https://en.wikipedia.org/wiki/Kandisha_(2020_film)",
           "https://www.unifrance.org/film/48562/kandisha",
           "https://cineuropa.org/film/393543"
-        ]
+        ],
+        "synopsisEn": "Learning of an ancient Moroccan legend, three friends summon a powerful female entity with an insatiable thirst for revenge.",
+        "ratio": "2.39"
       }
     },
     "5510": {
       "title": "La Pièce Rapportée",
       "info": {
         "year": "2021",
-        "runtime": "86",
+        "runtime": "86 min",
         "starring": "Josiane Balasko, Anaïs Demoustier, Philippe Katerine, Philippe Duquesne, William Lebghil",
         "auto": [
           "year",
-          "runtime",
           "starring"
         ],
         "autoSrc": [
           "https://www.offi.fr/cinema/evenement/la-piece-rapportee-80356.html",
           "https://www.unifrance.org/film/49080/la-piece-rapportee",
           "https://cineuropa.org/en/film/390097"
-        ]
+        ],
+        "synopsisEn": "Paul Château Têtard, 48, falls in love with a young woman working as a counter clerk in the subway. When he plans to marry her, his mother launches a private detective on her tracks to prove that she's cheating on her son.",
+        "ratio": "1.85"
       }
     },
     "8055": {
@@ -189,25 +202,29 @@
         "platforms": "France TV",
         "year": "2024",
         "episodes": "6",
-        "runtime": "52 min"
+        "runtime": "52 min",
+        "synopsisEn": "A group of friends stumbles upon a Ouija board during a summer vacation and unknowingly summons a vengeful spirit. As strange and deadly events unfold, they must uncover the spirit's dark past to survive.",
+        "camera": "RED Monstro",
+        "lenses": "Gemini and Leitz SUMMILUX-C lenses"
       }
     },
     "8437": {
       "title": "Le Mangeaur d'Âmes",
       "info": {
         "year": "2024",
-        "runtime": "108",
+        "runtime": "108 min",
         "starring": "Paul Hamy, Virginie Ledoyen, Sandrine Bonnaire, Francis Renaud, Malik Zidi",
         "auto": [
           "year",
-          "runtime",
           "starring"
         ],
         "autoSrc": [
           "https://cineuropa.org/en/film/460271",
           "https://labocine.com/films/le-mangeur-dames-the-soul-eater",
           "https://2024.fantasiafestival.com/en/film/the-soul-eater"
-        ]
+        ],
+        "synopsisEn": "When violent and gruesome deaths starts plaguing a small mountain village, an old legend about a malevolent creature resurfaces.",
+        "ratio": "2.35"
       }
     },
     "10396": {
@@ -232,8 +249,13 @@
       ],
       "info": {
         "year": "2025",
-        "platforms": "M6"
-      }
+        "platforms": "M6",
+        "synopsisEn": "Retired clerk Esther is diagnosed with Alzheimer's. Now, she sets out to get bloody revenge on criminals who have evaded the law - before she forgets.",
+        "ratio": "1.85",
+        "camera": "Leitz Summilux-C Lenses",
+        "episodes": "4"
+      },
+      "title": "Mémoire Vive"
     },
     "10397": {
       "title": "Mémoire Vive"
@@ -278,8 +300,11 @@
       ],
       "info": {
         "year": "2026",
-        "platforms": "France TV"
-      }
+        "platforms": "France TV",
+        "synopsisEn": "Set between Bordeaux and Île-de-France, the story centers on a police investigation triggered by a murder. Beyond the mystery, the series examines how the pursuit of aesthetic perfection has become a social phenomenon.",
+        "episodes": "4"
+      },
+      "title": "Apparences"
     }
   },
   "about": {
