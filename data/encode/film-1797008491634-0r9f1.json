@@ -3,9 +3,14 @@
     {
       "id": "mxj8gi9evjgwb5",
       "kind": "film",
-      "key": "depot/9k24ffqh7mnkuzsqjkdr/SCH_ROMANEECONTI_GRADE_MASTER_14h.mp4"
+      "key": "depot/9k24ffqh7mnkuzsqjkdr/SCH_ROMANEECONTI_GRADE_MASTER_14h.mp4",
+      "progress": {
+        "step": "lecture",
+        "pct": 0
+      }
     }
   ],
   "at": "2026-12-11T17:01:51.625Z",
-  "by": "Gurvan"
+  "by": "Gurvan",
+  "startedAt": "2026-12-11T17:02:34.525Z"
 }
