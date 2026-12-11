@@ -1268,14 +1268,26 @@
       "dops": [],
       "cats": [],
       "src": "upload",
-      "enc": {
-        "path": "data/encode/film-1796986925007-0hymf.json",
-        "id": "mxivm9cfuw8pk1"
-      },
       "size": 20123935,
       "at": "2026-12-11T11:02:05.007Z",
       "by": "Gurvan",
-      "mkey": "depot/kzy84i54xfnsj23fxtss/La-bande-annonce-Extrait-video-Apparences.mp4"
+      "mkey": "depot/kzy84i54xfnsj23fxtss/La-bande-annonce-Extrait-video-Apparences.mp4",
+      "full": "https://d3toxii6rvamjf.cloudfront.net/nous/mxivm9cfuw8pk1/web.mp4",
+      "video": "https://d3toxii6rvamjf.cloudfront.net/nous/mxivm9cfuw8pk1/extrait-34005.mp4",
+      "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mxivm9cfuw8pk1/vignette-800.webp",
+      "img1600": "https://d3toxii6rvamjf.cloudfront.net/nous/mxivm9cfuw8pk1/vignette-1600.webp",
+      "thumbT": 35.005,
+      "snip": {
+        "s": 34.005,
+        "d": 5,
+        "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mxivm9cfuw8pk1/extrait-34005.mp4",
+        "vf": "https://d3toxii6rvamjf.cloudfront.net/nous/mxivm9cfuw8pk1/web.mp4"
+      },
+      "dur": 51.008,
+      "w": 1920,
+      "h": 1080,
+      "ws": 21763736,
+      "os": 20123935
     }
   ]
 }
