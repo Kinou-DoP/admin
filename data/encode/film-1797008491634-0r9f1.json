@@ -4,13 +4,26 @@
       "id": "mxj8gi9evjgwb5",
       "kind": "film",
       "key": "depot/9k24ffqh7mnkuzsqjkdr/SCH_ROMANEECONTI_GRADE_MASTER_14h.mp4",
-      "progress": {
-        "step": "vignette",
-        "pct": 0
+      "answer": {
+        "full": "https://d3toxii6rvamjf.cloudfront.net/nous/mxj8gi9evjgwb5/web.mp4",
+        "ws": 158115753,
+        "video": "https://d3toxii6rvamjf.cloudfront.net/nous/mxj8gi9evjgwb5/extrait-105413.mp4",
+        "snip": {
+          "s": 105.413,
+          "d": 5
+        },
+        "thumbT": 106.413,
+        "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mxj8gi9evjgwb5/vignette-800.webp",
+        "img1600": "https://d3toxii6rvamjf.cloudfront.net/nous/mxj8gi9evjgwb5/vignette-1600.webp",
+        "dur": 158.12,
+        "w": 3840,
+        "h": 2160,
+        "os": 394296941
       }
     }
   ],
   "at": "2026-12-11T17:01:51.625Z",
   "by": "Gurvan",
-  "startedAt": "2026-12-11T17:02:34.525Z"
+  "startedAt": "2026-12-11T17:02:34.525Z",
+  "doneAt": "2026-12-11T17:06:57.344Z"
 }
