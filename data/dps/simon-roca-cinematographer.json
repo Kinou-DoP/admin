@@ -229,7 +229,11 @@
           ],
           "key": "s10397"
         }
-      ]
+      ],
+      "info": {
+        "year": "2025",
+        "platforms": "M6"
+      }
     },
     "10397": {
       "title": "Mémoire Vive"
@@ -271,7 +275,11 @@
           ],
           "key": "s10588"
         }
-      ]
+      ],
+      "info": {
+        "year": "2026",
+        "platforms": "France TV"
+      }
     }
   },
   "about": {
@@ -407,6 +415,16 @@
       "cat": "SERIE / TV"
     },
     {
+      "title": "Ouija - DOP mood",
+      "sub": "Thomas Bourguignon\nKwaï Production",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/84c35db0-b7d0-4a73-9e03-b4337150a591-1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/tIeogKygb9apkn8Htzzp2EhMF-NUkCIZ8gx3aAmE5Zw/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy9l/YzE4ZWZhNC02Yzll/LTQ1NGItOWNiYS1k/ZTc3OTlhMTEyMmIv/Y2FwdHVyZS1kLWVj/cmFuLTIwMjMtMTEt/MjMtYS0xNy4xNi40/MS5wbmc.webp",
+      "slate": 8055,
+      "cat": "SERIE / TV",
+      "featured": true,
+      "featuredOrder": 2
+    },
+    {
       "title": "Ennui Ennui (short film sample)",
       "sub": "Gabriel Abrantes\nLes Films du Bélier",
       "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/05e8f092-73e1-4d8a-9c8d-9830c7f3d132-1280x720.2500.mp4",
@@ -453,16 +471,6 @@
       "img": "https://images.slatecdn.net/vFV6h6UusGgP9lx2r0vJ_B0S63I3DRJcMmQ6uFY_E2Q/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy9i/OWZhNTI3Yi1lMGQ3/LTRmYzEtOWI1ZS0x/MTNmY2FmNzFkNmMv/Y2FwdHVyZS1kLWVj/cmFuLTIwMjEtMDct/MDYtYS0xOC4xMC4z/MC5wbmc.webp",
       "slate": 5166,
       "cat": "MUSIC VIDEO"
-    },
-    {
-      "title": "Ouija - DOP mood",
-      "sub": "Thomas Bourguignon\nKwaï Production",
-      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/84c35db0-b7d0-4a73-9e03-b4337150a591-1280x720.2500.mp4",
-      "img": "https://images.slatecdn.net/tIeogKygb9apkn8Htzzp2EhMF-NUkCIZ8gx3aAmE5Zw/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy9l/YzE4ZWZhNC02Yzll/LTQ1NGItOWNiYS1k/ZTc3OTlhMTEyMmIv/Y2FwdHVyZS1kLWVj/cmFuLTIwMjMtMTEt/MjMtYS0xNy4xNi40/MS5wbmc.webp",
-      "slate": 8055,
-      "cat": "",
-      "featured": true,
-      "featuredOrder": 2
     }
   ]
 }
