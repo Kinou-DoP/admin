@@ -1635,7 +1635,37 @@
         "x": 50,
         "y": 50,
         "t": false
-      }
+      },
+      "extras": [
+        {
+          "title": "Stills",
+          "stills": [
+            "https://d3toxii6rvamjf.cloudfront.net/depot/kxt7zgv9tx4xaspbjigw/001_o-jpg.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/kxt7zgv9tx4xaspbjigw/002_o-jpg.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/kxt7zgv9tx4xaspbjigw/003_o-jpg.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/kxt7zgv9tx4xaspbjigw/004_o-jpg.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/kxt7zgv9tx4xaspbjigw/005_o-jpg.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/kxt7zgv9tx4xaspbjigw/006_o-jpg.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/kxt7zgv9tx4xaspbjigw/007_o-jpg.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/kxt7zgv9tx4xaspbjigw/008_o-jpg.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/kxt7zgv9tx4xaspbjigw/009_o-jpg.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/kxt7zgv9tx4xaspbjigw/010_o-jpg.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/kxt7zgv9tx4xaspbjigw/011_o-jpg.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/kxt7zgv9tx4xaspbjigw/012_o-jpg.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/kxt7zgv9tx4xaspbjigw/013_o-jpg.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/kxt7zgv9tx4xaspbjigw/014_o-jpg.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/kxt7zgv9tx4xaspbjigw/015_o-jpg.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/kxt7zgv9tx4xaspbjigw/016_o-jpg.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/kxt7zgv9tx4xaspbjigw/017_o-jpg.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/kxt7zgv9tx4xaspbjigw/018_o-jpg.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/kxt7zgv9tx4xaspbjigw/019_o-jpg.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/kxt7zgv9tx4xaspbjigw/020_o-jpg.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/kxt7zgv9tx4xaspbjigw/021_o-jpg.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/kxt7zgv9tx4xaspbjigw/022_o-jpg.webp"
+          ],
+          "up": true
+        }
+      ]
     },
     "emwz0yuxwxipr04": {
       "title": "Garnier Fructis",
