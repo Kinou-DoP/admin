@@ -14134,14 +14134,9 @@
         "Black and white",
         "noir et blanc"
       ],
-      "pend": {
-        "thumb": {
-          "path": "data/encode/rapide-1797011188032-9e7er.json",
-          "id": "mxja2atc6fwbjb",
-          "t": 107.85
-        }
-      },
-      "dir": ""
+      "dir": "",
+      "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mxja2atc6fwbjb/vignette-107850-800.webp",
+      "thumbT": 107.85
     }
   }
 }
