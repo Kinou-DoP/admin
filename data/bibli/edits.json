@@ -13601,6 +13601,26 @@
         "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mxiycjpinjuipy/montage-18708-1834_21500-1625_29000-1000_30667-4042.mp4",
         "vf": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/880e6e8f-de46-4b3c-ad34-5a02d39b1a06-1280x720.2500.mp4"
       }
+    },
+    "s4706": {
+      "snip": {
+        "s": 68.917,
+        "d": 1.333,
+        "parts": [
+          {
+            "s": 68.917,
+            "d": 1.333
+          },
+          {
+            "s": 11.167,
+            "d": 1.5
+          },
+          {
+            "s": 15.583,
+            "d": 3.126
+          }
+        ]
+      }
     }
   }
 }
