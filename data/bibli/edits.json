@@ -13425,7 +13425,14 @@
             "https://d3toxii6rvamjf.cloudfront.net/depot/vukxvggybry5494vjmir/023_o-jpg.webp",
             "https://d3toxii6rvamjf.cloudfront.net/depot/vukxvggybry5494vjmir/024_o-jpg.webp"
           ],
-          "up": true
+          "up": true,
+          "crop": {
+            "w": 1,
+            "h": 0.885852921560888,
+            "l": 0,
+            "t": 0.05741040682718346,
+            "ar": 2.007
+          }
         }
       ]
     },
