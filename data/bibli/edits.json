@@ -13893,6 +13893,12 @@
         "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mxiz2y5uvi7hbo/montage-21583-1042_29042-417_23875-1250_25667-1125_28292-750_37333-1084_46333-751_65000-917_68208-4417.mp4",
         "vf": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/2d2fa25e-e063-41a0-beb4-209bbb8ba137-1280x720.2500.mp4"
       },
+      "crop": {
+        "z": 1.35,
+        "x": 50,
+        "y": 50,
+        "t": false
+      },
       "extras": [
         {
           "title": "Stills",
@@ -13959,15 +13965,16 @@
             "https://d3toxii6rvamjf.cloudfront.net/depot/euce7dbdbij8akk5w8z3/060_o-jpg.webp",
             "https://d3toxii6rvamjf.cloudfront.net/depot/euce7dbdbij8akk5w8z3/061_o-jpg.webp"
           ],
-          "up": true
+          "up": true,
+          "crop": {
+            "w": 1,
+            "h": 0.9743419963582188,
+            "l": 0,
+            "t": 0.011594382828450036,
+            "ar": 2.39
+          }
         }
-      ],
-      "crop": {
-        "z": 1.35,
-        "x": 50,
-        "y": 50,
-        "t": false
-      }
+      ]
     },
     "s4712": {
       "snip": {
