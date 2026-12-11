@@ -40,7 +40,13 @@
       "title": "La Pièce Rapportée"
     },
     "8055": {
-      "title": "Ouija"
+      "title": "Ouija",
+      "info": {
+        "platforms": "France TV",
+        "year": "2024",
+        "episodes": "6",
+        "runtime": "52 min"
+      }
     },
     "8437": {
       "title": "Le Mangeaur d'Âmes"
@@ -66,7 +72,8 @@
         "url": "https://www.imdb.com/name/nm1469672/"
       }
     ],
-    "instagram": "https://www.instagram.com/simonroca.dop/"
+    "instagram": "https://www.instagram.com/simonroca.dop/",
+    "cv": "cv/CV-Simon-Roca.pdf"
   },
   "categories": [
     "FEATURED",
@@ -115,7 +122,7 @@
       "slate": 5251,
       "cat": "FEATURE FILM",
       "featured": true,
-      "featuredOrder": 4
+      "featuredOrder": 9
     },
     {
       "title": "La Fille du 14 Juillet (feature film trailer)",
@@ -173,7 +180,7 @@
       "slate": 4705,
       "cat": "FEATURE FILM",
       "featured": true,
-      "featuredOrder": 9
+      "featuredOrder": 4
     },
     {
       "title": "Apparences - Stills",
