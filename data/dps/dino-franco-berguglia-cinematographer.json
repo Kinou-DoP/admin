@@ -478,14 +478,6 @@
       "slate": 9041
     },
     {
-      "title": "Pauline Grandeur Nature - Bande Annonce",
-      "sub": "Nadège de Benoit Luthy\nBOX PRODUCTION (SWITZERLAND)",
-      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/0e5135ec-dc35-40c0-8dd3-092773598602-1280x720.2500.mp4",
-      "img": "https://images.slatecdn.net/2w-hUwBmnPaxQpEXeHrl6Cc36B16u8pzKh2UY6DS_ZQ/rs:fill:1440:810:1/q:80/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy84/NTQxNDJiZi0yOWI1/LTQ3N2MtYWNlOS0x/YzE2ZWQ2YmRjMzcv/cGduLTIyLWdyYW5k/ZS0xMDI0eDUxMi5q/cGc?v=1&format=webp",
-      "cat": "NARRATIVE",
-      "slate": 8345
-    },
-    {
       "title": "Bête Noire Stills",
       "sub": "Joffrey Monteiro-Noël\nGood Seed",
       "img": "https://images.slatecdn.net/fqbdgFSjAn0WzSbaEKSrsp0n9DmJbqH2aEBhhT0Vjbs/rs:fill:1440:810:1/q:80/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy9k/MDIxNzQwMC02OTg0/LTRlMTktYTUxMi05/ZThlYTEzYTI4ZDMv/c3RpbGwtMjAyNS0w/My0yMC0wOTAzNTgt/MS4xMC4xLnQtZ3Jh/bmRlLTc2OHg1MTIu/anBlZw?v=1&format=webp",
@@ -493,6 +485,26 @@
       "slate": 9553,
       "featured": true,
       "featuredOrder": 8
+    },
+    {
+      "title": "Loups Garous - Saison 1",
+      "sub": "Benjamin Bouhana\nCanal +, Flab Prod\nco-DoP Léo Lacan",
+      "img": "https://d3toxii6rvamjf.cloudfront.net/depot/4zexzx56k4a2f5yja8af/vignette-mxg8y4hq.webp",
+      "stills": [
+        "https://d3toxii6rvamjf.cloudfront.net/depot/ei72298jw6zae6vsd2za/001_o-jpg.webp",
+        "https://d3toxii6rvamjf.cloudfront.net/depot/ei72298jw6zae6vsd2za/003_o-jpg.webp",
+        "https://d3toxii6rvamjf.cloudfront.net/depot/ei72298jw6zae6vsd2za/002_o-jpg.webp"
+      ],
+      "slate": "imxg80fo2",
+      "cat": "NARRATIVE"
+    },
+    {
+      "title": "Pauline Grandeur Nature - Bande Annonce",
+      "sub": "Nadège de Benoit Luthy\nBOX PRODUCTION (SWITZERLAND)",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/0e5135ec-dc35-40c0-8dd3-092773598602-1280x720.2500.mp4",
+      "img": "https://images.slatecdn.net/2w-hUwBmnPaxQpEXeHrl6Cc36B16u8pzKh2UY6DS_ZQ/rs:fill:1440:810:1/q:80/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy84/NTQxNDJiZi0yOWI1/LTQ3N2MtYWNlOS0x/YzE2ZWQ2YmRjMzcv/cGduLTIyLWdyYW5k/ZS0xMDI0eDUxMi5q/cGc?v=1&format=webp",
+      "cat": "NARRATIVE",
+      "slate": 8345
     },
     {
       "title": "Fairplay - Trailer",
