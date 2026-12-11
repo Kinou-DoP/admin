@@ -13564,6 +13564,12 @@
           "https://images.slatecdn.net/RBP9535rcyboRx5W4wcD9DQwunSo61h9t_pKD8D_PlM/w:1440/q:100/aHR0cHM6Ly9tZWRp/YS11cy13ZXN0c2xh/dGVhcHBjb20uczMu/dXMtd2VzdC0xLmFt/YXpvbmF3cy5jb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8x/MDM5Ni02OTdhMjFl/MTg3MDNiOS4wNTg5/Mzk2My00YzRlZjRk/ZmY4OWVkZDJhN2Iy/MmE2ZGEzZTc0MDA5/Ny5qcGc.webp"
         ]
       },
+      "crop": {
+        "z": 1.06,
+        "x": 50,
+        "y": 50,
+        "t": false
+      },
       "extras": [
         {
           "title": "Mémoire Vive (tv serie stills)",
@@ -13580,15 +13586,16 @@
             "https://images.slatecdn.net/4BjoNf_Nx-aBTK6SHFp44ndjIwB2qDgmEIqnHFikfkU/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8z/MGIzYzM0OC0wOWRj/LTRhMzUtODA4ZS00/MzU2MmYyYzJmOGEv/bXYtc3RpbGxzLXNp/bW9ucm9jYS02OS5w/bmc.webp",
             "https://images.slatecdn.net/SDEU0JIO8N4uEX2tt_xrJGvurcj6FGftdM0b_oMFQd0/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy82/ZGRjNTYyYy04YjQ4/LTQwY2ItYmU3Zi1l/NzBhYTRlMTE0NDUv/bXYtc3RpbGxzLXNp/bW9ucm9jYS05Mi5w/bmc.webp"
           ],
-          "key": "s10397"
+          "key": "s10397",
+          "crop": {
+            "w": 1,
+            "h": 0.857869091206054,
+            "l": 0,
+            "t": 0.0697622191068585,
+            "ar": 1.865
+          }
         }
-      ],
-      "crop": {
-        "z": 1.06,
-        "x": 50,
-        "y": 50,
-        "t": false
-      }
+      ]
     },
     "s5510": {
       "snip": {
