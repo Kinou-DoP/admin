@@ -14188,8 +14188,13 @@
         "New York",
         "Lifestyle"
       ],
-      "full": "https://d3toxii6rvamjf.cloudfront.net/nous/mxn9psa54qzrzz/web.mp4",
-      "enc": null,
+      "pend": {
+        "thumb": {
+          "path": "data/encode/rapide-1797252719180-cxp7m.json",
+          "id": "mxn9v5fw6b8f3w",
+          "t": 26.581
+        }
+      },
       "client": "Boss",
       "cshow": false
     }
