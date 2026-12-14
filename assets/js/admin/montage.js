@@ -485,20 +485,31 @@ function montageWin(films, opt) {
   }
   function drawExp() {
     if (EX) { drawExpHome(); return; } if (SNIP) { drawExpSnip(); return; }
-    exp.textContent = ""; var sr = sources(), sum = sr.reduce(function (a, f) { return a + (f.size || 0); }, 0), hasM = sr.every(function (f) { return f.mkey && f.size; }), over = sum > MONT_MAX;
-    var canOrig = hasM && !over; if (!canOrig) quality = "web";
+    exp.textContent = ""; var sr = sources(), sum = sr.reduce(function (a, f) { return a + (f.size || 0); }, 0), hasM = sr.every(function (f) { return (f.mkey || f.sending) && f.size; }), over = sum > MONT_MAX, loc = sr.some(function (f) { return f.local; });
+    var canOrig = hasM && !over; if (!canOrig) quality = "web"; if (loc) quality = "original"; // vidéo de l'ordinateur (Gus 14/12) : pas de version web, le robot coupe dans l'original envoyé en arrière-plan
     var rO = el("input", { type: "radio", name: "mq", disabled: canOrig ? null : true }), rW = el("input", { type: "radio", name: "mq" });
     rO.checked = quality === "original"; rW.checked = quality === "web";
     rO.addEventListener("change", function () { quality = "original"; }); rW.addEventListener("change", function () { quality = "web"; });
     exp.appendChild(nameI); nameI.classList.add("hxtitle"); exp.appendChild(el("span", { class: "label", text: "Export" }));
     exp.appendChild(el("label", { class: "bck" + (canOrig ? "" : " off") }, [rO, " Depuis les originaux (meilleure qualité) · " + (hasM ? gb(sum) + " d'originaux" : "originaux pas retrouvés")]));
-    exp.appendChild(el("label", { class: "bck" }, [rW, " Depuis les versions compressées (plus rapide, qualité des versions web)"]));
+    if (!loc) exp.appendChild(el("label", { class: "bck" }, [rW, " Depuis les versions compressées (plus rapide, qualité des versions web)"]));
+    var ups = sr.filter(function (f) { return f.local && f.sending; });
+    if (ups.length) { var upl = el("p", { class: "hint" }); exp.appendChild(upl); var upi = setInterval(function () { if (!upl.isConnected) { clearInterval(upi); return; } upl.textContent = ups.map(function (f) { return f.upErr ? "Envoi interrompu : " + f.upErr : f.mkey ? "✓ Vidéo envoyée chez Amazon" : "Envoi de la vidéo chez Amazon : " + Math.floor((f.up || 0) * 100) + " % · garde la page ouverte"; }).join(" · "); }, 400); }
     if (over) exp.appendChild(el("p", { class: "hint berr", text: "Plus de 10 Go d'originaux (" + gb(sum) + ") : utiliser la version compressée (la limite évite une facture Amazon plus élevée)." }));
     exp.appendChild(el("p", { class: "hint", text: "Sortie : 1080p avec le son. Le robot met environ autant de temps que la durée du montage." + (opt.mode === "version" ? " La nouvelle version « Edit n » apparaît sous la vidéo (encodage en cours)." : " Le nouveau projet apparaît dans le video club (« encodage en cours ») et se renomme comme les autres.") }));
     var go = el("button", { type: "button", class: "btn primary", text: opt.mode === "version" ? "Exporter comme nouvelle version" : "Exporter le montage", disabled: blocks.length ? null : true, on: { click: function () { doExport(go); } } }); exp.appendChild(go);
   }
   function doExport(btn) {
     var name = nameI.value.trim() || "Montage", lab0 = btn.textContent; btn.disabled = true; btn.textContent = "Envoi au robot…";
+    var ups = sources().filter(function (f) { return f.local && f.sending && !f.mkey; }); // vidéo de l'ordinateur pas encore envoyée : on attend la fin de l'envoi
+    if (ups.length) {
+      var wi = setInterval(function () { btn.textContent = "Envoi de la vidéo… " + Math.floor(Math.min.apply(null, ups.map(function (f) { return f.up || 0; })) * 100) + " %"; }, 400);
+      Promise.all(ups.map(function (f) { return f.sending; })).then(function () { clearInterval(wi); btn.textContent = "Envoi au robot…"; doExport2(btn, name, lab0); }, function (e) { clearInterval(wi); btn.disabled = false; btn.textContent = lab0; alert("Vidéo pas envoyée : " + e.message); });
+      return;
+    }
+    doExport2(btn, name, lab0);
+  }
+  function doExport2(btn, name, lab0) {
     var q = quality, id = encId(), by = user && user.login || "", parts = blocks.map(function (b) { var p = withCrop({ s: r3(b.s), d: r3(b.d) }, b); if (q === "original") p.key = b.f.mkey; else p.src = b.f.full; return p; });
     var fail = function (e) { btn.disabled = false; btn.textContent = lab0; alert("Pas envoyé : " + e.message); };
     if (opt.mode === "version") { // nouvelle version de la même vidéo : le robot ne refait que le fichier (pas d'extrait ni de vignette), la demande est suivie dans la fiche

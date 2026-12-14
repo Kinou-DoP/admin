@@ -557,3 +557,4 @@ remet à la réouverture de la même page (message « Modifications non publiée
 - 09/12 : prod saisie avec réal vide recopiée dans réal : `dir` et `prod` toujours enregistrés ensemble dans edits.json.
 - 09/12 : Léo Lacan : réal, prod (toujours les deux ensemble) et types commercial / Music Video remplis dans edits.json d'après son PDF de crédits ; « Talent and Partner » normalisé en « Talent & Partner ».
 - 09/12 : film (projet d'images ou galerie de stills) ajouté sous un autre : son recadrage (`crop`) et ses colonnes viennent avec (`extraFromFilm`, `rowsFromFilm`).
+- 14/12 : « Monter une vidéo sans l'encoder » (petite zone dans « + Vidéo ») : montage sur la vidéo de l'ordinateur, seul le montage est encodé (`montLocal`, `montageWin` film local).

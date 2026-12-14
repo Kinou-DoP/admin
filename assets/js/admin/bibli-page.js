@@ -2195,9 +2195,27 @@
       } } });
       // Depuis l'ordinateur (Gus 26/11) : une ou plusieurs vidéos d'un même projet → fenêtre d'import (importFilms).
       var finB = bigDrop({ title: "Glisse ici une ou plusieurs vidéos", sub: "ou clique pour les choisir sur l'ordinateur", accept: "video/*", multiple: true, test: function (x) { return /^video\//.test(x.type) || /\.(mov|mxf|mp4|m4v|avi|mkv)$/i.test(x.name); }, on: function (l) { mo.remove(); importFilms(l); } });
+      // Monter sans encoder (Gus 14/12) : la vidéo n'entre pas dans le video club ; on règle le montage (blocs, recadrage) dessus dans le navigateur, seul le montage est encodé.
+      var montB = bigDrop({ small: true, title: "Monter une vidéo sans l'encoder", sub: "glisse-la ici : fenêtre de montage (blocs, recadrage) ; seul ton montage est encodé", accept: "video/*", test: function (x) { return /^video\//.test(x.type) || /\.(mov|mp4|m4v|webm)$/i.test(x.name); }, on: function (l) { mo.remove(); montLocal(l[0]); } });
       var chk = el("p", { class: "hint", text: "Plusieurs vidéos : elles entrent une par une dans le video club, indépendantes (crédits de la 1re repris). Une case en haut de la fenêtre permet de les lier entre elles. 10 Go au plus par vidéo." });
       var mo = modal("Ajouter une vidéo", [el("span", { class: "label", text: "Depuis Slate" }), el("div", { class: "row" }, [el("div", { class: "grow" }, [link]), go, goB]), out,
-        el("span", { class: "label", text: "Depuis l'ordinateur" }), finB, chk]); guardDrop(mo);
+        el("span", { class: "label", text: "Depuis l'ordinateur" }), finB, montB, chk]); guardDrop(mo);
+    }
+    // Montage d'une vidéo de l'ordinateur sans l'encoder : lue sur place (fenêtre de montage), l'original part chez Amazon en arrière-plan
+    // (le robot coupe dedans à l'export) ; le montage devient un nouveau projet du video club, la vidéo entière n'y entre pas.
+    function montLocal(file) {
+      if (!canWeb) { alert("Lecture seule : cette clé ne peut pas ajouter au video club."); return; }
+      if (file.size > 10e9) { alert("Plus de 10 Go : trop gros pour être monté ici."); return; }
+      var url = URL.createObjectURL(file), v = el("video", { preload: "metadata", muted: true });
+      v.addEventListener("error", function () { URL.revokeObjectURL(url); alert("Le navigateur ne sait pas lire cette vidéo (ProRes, MXF…) : utilise plutôt « Glisse ici une ou plusieurs vidéos » ou une version mp4."); });
+      v.addEventListener("loadedmetadata", function () {
+        var dur = v.duration; if (!isFinite(dur) || !dur) { alert("Durée de la vidéo illisible."); return; }
+        var title = file.name.replace(/\.[a-z0-9]+$/i, "").replace(/[_]+/g, " ").replace(/\s+/g, " ").trim() || "Montage", f = { key: "l" + encId(), title: title, full: url, dur: dur, size: file.size, local: true, up: 0, dops: [], types: [] };
+        f.sending = upload(file, function (p) { f.up = p; }).then(function (key) { f.mkey = key; }, function (e) { f.upErr = e.message; throw e; });
+        f.sending.catch(function () {});
+        montageWin([f], { name: title, onCreated: function () { bibLoad(true).then(function (d) { adopt(d); draw(); encCheck(); }); } });
+      });
+      v.src = url;
     }
     // Fenêtre d'import de vidéos de l'ordinateur (Gus 26/11) : chaque vidéo entre tout de suite dans le video club (« Encodage en
     // cours… ») et la fenêtre d'infos du film s'ouvre (titre, crédits, vignette, extrait réglés sur la vidéo de l'ordinateur pendant
