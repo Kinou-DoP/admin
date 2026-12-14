@@ -1380,14 +1380,26 @@
       "dops": [],
       "cats": [],
       "src": "upload",
-      "enc": {
-        "path": "data/encode/film-1797267701817-02jmo.json",
-        "id": "mxnisa49k13zff"
-      },
       "size": 27764708,
       "at": "2026-12-14T17:01:41.817Z",
       "by": "Gurvan",
-      "mkey": "depot/2dzp9n95wcnu37cpdcyf/WhatsApp-Video-2026-12-14-at-16.10.33.mp4"
+      "mkey": "depot/2dzp9n95wcnu37cpdcyf/WhatsApp-Video-2026-12-14-at-16.10.33.mp4",
+      "full": "https://d3toxii6rvamjf.cloudfront.net/nous/mxnisa49k13zff/web.mp4",
+      "video": "https://d3toxii6rvamjf.cloudfront.net/nous/mxnisa49k13zff/extrait-153150.mp4",
+      "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mxnisa49k13zff/vignette-800.webp",
+      "img1600": "https://d3toxii6rvamjf.cloudfront.net/nous/mxnisa49k13zff/vignette-1600.webp",
+      "thumbT": 154.15,
+      "snip": {
+        "s": 153.15,
+        "d": 5,
+        "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mxnisa49k13zff/extrait-153150.mp4",
+        "vf": "https://d3toxii6rvamjf.cloudfront.net/nous/mxnisa49k13zff/web.mp4"
+      },
+      "dur": 229.725,
+      "w": 800,
+      "h": 480,
+      "ws": 31404908,
+      "os": 27764708
     }
   ]
 }
