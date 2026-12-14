@@ -14188,12 +14188,12 @@
         "New York",
         "Lifestyle"
       ],
-      "pend": {
-        "thumb": {
-          "path": "data/encode/rapide-1797252719180-cxp7m.json",
-          "id": "mxn9v5fw6b8f3w",
-          "t": 26.581
-        }
+      "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mxn9v5fw6b8f3w/vignette-26581-800.webp",
+      "thumbT": 26.581,
+      "hist": {
+        "img": [
+          "https://d3toxii6rvamjf.cloudfront.net/nous/mxn9psa54qzrzz/vignette-800.webp"
+        ]
       },
       "client": "Boss",
       "cshow": false
