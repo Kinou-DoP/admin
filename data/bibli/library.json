@@ -1352,14 +1352,26 @@
       "dops": [],
       "cats": [],
       "src": "upload",
-      "enc": {
-        "path": "data/encode/film-1797252468845-0az3i.json",
-        "id": "mxn9psa54qzrzz"
-      },
       "size": 183849384,
       "at": "2026-12-14T12:47:48.845Z",
       "by": "Gurvan",
-      "mkey": "depot/3kjqvixcjeriju8p26wx/boss_nyc_2026_v2-2160p-.mp4"
+      "mkey": "depot/3kjqvixcjeriju8p26wx/boss_nyc_2026_v2-2160p-.mp4",
+      "full": "https://d3toxii6rvamjf.cloudfront.net/nous/mxn9psa54qzrzz/web.mp4",
+      "video": "https://d3toxii6rvamjf.cloudfront.net/nous/mxn9psa54qzrzz/extrait-41713.mp4",
+      "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mxn9psa54qzrzz/vignette-800.webp",
+      "img1600": "https://d3toxii6rvamjf.cloudfront.net/nous/mxn9psa54qzrzz/vignette-1600.webp",
+      "thumbT": 42.713,
+      "snip": {
+        "s": 41.713,
+        "d": 5,
+        "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mxn9psa54qzrzz/extrait-41713.mp4",
+        "vf": "https://d3toxii6rvamjf.cloudfront.net/nous/mxn9psa54qzrzz/web.mp4"
+      },
+      "dur": 62.57,
+      "w": 2880,
+      "h": 2160,
+      "ws": 61282143,
+      "os": 183849384
     }
   ]
 }
