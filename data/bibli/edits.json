@@ -14302,6 +14302,16 @@
         "y": 50,
         "t": true
       },
+      "pend": {
+        "snip": {
+          "path": "data/encode/rapide-1797269979210-rxv35.json",
+          "id": "mxnk53d646r0jt",
+          "s": 54.517,
+          "d": 1.016,
+          "pj": "[{\"s\":54.517,\"d\":1.016},{\"s\":52.733,\"d\":1.451},{\"s\":160.4,\"d\":1.567},{\"s\":204.6,\"d\":1.2},{\"s\":207.867,\"d\":2.466},{\"s\":212.8,\"d\":1.75}]",
+          "from": "https://d3toxii6rvamjf.cloudfront.net/nous/mxnixjzdlbdokv/web.mp4"
+        }
+      },
       "client": "Huawei",
       "cshow": false,
       "prod": ""
