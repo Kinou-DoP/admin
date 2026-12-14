@@ -1354,12 +1354,12 @@
       "src": "upload",
       "enc": {
         "path": "data/encode/film-1797252468845-0az3i.json",
-        "id": "mxn9psa54qzrzz",
-        "sending": true
+        "id": "mxn9psa54qzrzz"
       },
       "size": 183849384,
       "at": "2026-12-14T12:47:48.845Z",
-      "by": "Gurvan"
+      "by": "Gurvan",
+      "mkey": "depot/3kjqvixcjeriju8p26wx/boss_nyc_2026_v2-2160p-.mp4"
     }
   ]
 }
