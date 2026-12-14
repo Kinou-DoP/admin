@@ -14251,12 +14251,12 @@
         "smartphone",
         "Lifestyle"
       ],
-      "pend": {
-        "thumb": {
-          "path": "data/encode/rapide-1797269781351-qs930.json",
-          "id": "mxnk0up36x6trd",
-          "t": 54.824
-        }
+      "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mxnk0up36x6trd/vignette-54824-800.webp",
+      "thumbT": 54.824,
+      "hist": {
+        "img": [
+          "https://d3toxii6rvamjf.cloudfront.net/nous/mxnixjzdlbdokv/vignette-800.webp"
+        ]
       },
       "client": "Huawei",
       "cshow": false,
