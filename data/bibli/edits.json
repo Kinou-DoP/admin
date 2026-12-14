@@ -14150,12 +14150,12 @@
         "car",
         "camera rig"
       ],
-      "pend": {
-        "thumb": {
-          "path": "data/encode/rapide-1797252192892-d8a3w.json",
-          "id": "mxn9jvcsz5ltxd",
-          "t": 12.89
-        }
+      "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mxn9jvcsz5ltxd/vignette-12890-800.webp",
+      "thumbT": 12.89,
+      "hist": {
+        "img": [
+          "https://d3toxii6rvamjf.cloudfront.net/nous/mxn9bl4jd8coca/vignette-800.webp"
+        ]
       },
       "client": "Renault",
       "cshow": false,
