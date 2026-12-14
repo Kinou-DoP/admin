@@ -4,13 +4,26 @@
       "id": "mxn9psa54qzrzz",
       "kind": "film",
       "key": "depot/3kjqvixcjeriju8p26wx/boss_nyc_2026_v2-2160p-.mp4",
-      "progress": {
-        "step": "vignette",
-        "pct": 0
+      "answer": {
+        "full": "https://d3toxii6rvamjf.cloudfront.net/nous/mxn9psa54qzrzz/web.mp4",
+        "ws": 61282143,
+        "video": "https://d3toxii6rvamjf.cloudfront.net/nous/mxn9psa54qzrzz/extrait-41713.mp4",
+        "snip": {
+          "s": 41.713,
+          "d": 5
+        },
+        "thumbT": 42.713,
+        "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mxn9psa54qzrzz/vignette-800.webp",
+        "img1600": "https://d3toxii6rvamjf.cloudfront.net/nous/mxn9psa54qzrzz/vignette-1600.webp",
+        "dur": 62.57,
+        "w": 2880,
+        "h": 2160,
+        "os": 183849384
       }
     }
   ],
   "at": "2026-12-14T12:47:56.143Z",
   "by": "Gurvan",
-  "startedAt": "2026-12-14T12:48:45.894Z"
+  "startedAt": "2026-12-14T12:48:45.894Z",
+  "doneAt": "2026-12-14T12:50:31.823Z"
 }
