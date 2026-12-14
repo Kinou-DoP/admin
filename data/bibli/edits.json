@@ -14177,11 +14177,6 @@
     },
     "emxn9psa54qzrzz": {
       "title": "Boss FW26",
-      "dir": "Cole Borgstadt",
-      "prod": "Studio Lou",
-      "dops": [
-        "Jenna Huskisson"
-      ],
       "types": [
         "commercial",
         "Campaign Film",
@@ -14223,6 +14218,25 @@
           }
         ]
       },
+      "extras": [
+        {
+          "title": "Stills",
+          "stills": [
+            "https://d3toxii6rvamjf.cloudfront.net/depot/dm77s6y9q9jzfsv36nyj/001_o-jpg.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/dm77s6y9q9jzfsv36nyj/002_o-jpg.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/dm77s6y9q9jzfsv36nyj/003_o-jpg.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/dm77s6y9q9jzfsv36nyj/004_o-jpg.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/dm77s6y9q9jzfsv36nyj/005_o-jpg.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/dm77s6y9q9jzfsv36nyj/006_o-jpg.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/dm77s6y9q9jzfsv36nyj/007_o-jpg.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/dm77s6y9q9jzfsv36nyj/008_o-jpg.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/dm77s6y9q9jzfsv36nyj/009_o-jpg.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/dm77s6y9q9jzfsv36nyj/010_o-jpg.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/dm77s6y9q9jzfsv36nyj/011_o-jpg.webp"
+          ],
+          "up": true
+        }
+      ],
       "client": "Boss",
       "cshow": false
     }
