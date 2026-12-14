@@ -14251,6 +14251,13 @@
         "smartphone",
         "Lifestyle"
       ],
+      "pend": {
+        "thumb": {
+          "path": "data/encode/rapide-1797269781351-qs930.json",
+          "id": "mxnk0up36x6trd",
+          "t": 54.824
+        }
+      },
       "client": "Huawei",
       "cshow": false,
       "prod": ""
