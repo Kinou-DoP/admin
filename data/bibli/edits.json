@@ -14145,7 +14145,9 @@
         "Neel Potgieter"
       ],
       "types": [
-        "commercial"
+        "commercial",
+        "Studio",
+        "car"
       ],
       "dir": ""
     }
