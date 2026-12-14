@@ -14189,10 +14189,36 @@
         "Lifestyle"
       ],
       "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mxn9v5fw6b8f3w/vignette-26581-800.webp",
+      "snip": {
+        "s": 25.943,
+        "d": 1.043,
+        "parts": [
+          {
+            "s": 25.943,
+            "d": 1.043
+          },
+          {
+            "s": 32.991,
+            "d": 3.254
+          },
+          {
+            "s": 47.839,
+            "d": 1.627
+          }
+        ]
+      },
       "thumbT": 26.581,
       "hist": {
         "img": [
           "https://d3toxii6rvamjf.cloudfront.net/nous/mxn9psa54qzrzz/vignette-800.webp"
+        ],
+        "snip": [
+          {
+            "s": 41.713,
+            "d": 5,
+            "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mxn9psa54qzrzz/extrait-41713.mp4",
+            "vf": "https://d3toxii6rvamjf.cloudfront.net/nous/mxn9psa54qzrzz/web.mp4"
+          }
         ]
       },
       "client": "Boss",
