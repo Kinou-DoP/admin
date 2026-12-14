@@ -3,9 +3,14 @@
     {
       "id": "mxnisa49k13zff",
       "kind": "film",
-      "key": "depot/2dzp9n95wcnu37cpdcyf/WhatsApp-Video-2026-12-14-at-16.10.33.mp4"
+      "key": "depot/2dzp9n95wcnu37cpdcyf/WhatsApp-Video-2026-12-14-at-16.10.33.mp4",
+      "progress": {
+        "step": "lecture",
+        "pct": 0
+      }
     }
   ],
   "at": "2026-12-14T17:01:47.316Z",
-  "by": "Gurvan"
+  "by": "Gurvan",
+  "startedAt": "2026-12-14T17:02:23.149Z"
 }
