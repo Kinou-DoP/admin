@@ -14151,6 +14151,7 @@
         "camera rig"
       ],
       "client": "Renault",
+      "cshow": false,
       "dir": ""
     }
   }
