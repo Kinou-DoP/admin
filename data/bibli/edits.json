@@ -14248,8 +14248,10 @@
       ],
       "types": [
         "commercial",
-        "smartphone"
+        "smartphone",
+        "Lifestyle"
       ],
+      "client": "Huawei",
       "prod": ""
     }
   }
