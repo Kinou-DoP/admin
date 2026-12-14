@@ -14151,10 +14151,22 @@
         "camera rig"
       ],
       "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mxn9jvcsz5ltxd/vignette-12890-800.webp",
+      "snip": {
+        "s": 12.84,
+        "d": 5.44
+      },
       "thumbT": 12.89,
       "hist": {
         "img": [
           "https://d3toxii6rvamjf.cloudfront.net/nous/mxn9bl4jd8coca/vignette-800.webp"
+        ],
+        "snip": [
+          {
+            "s": 20.047,
+            "d": 5,
+            "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mxn9bl4jd8coca/extrait-20047.mp4",
+            "vf": "https://d3toxii6rvamjf.cloudfront.net/nous/mxn9bl4jd8coca/web.mp4"
+          }
         ]
       },
       "client": "Renault",
