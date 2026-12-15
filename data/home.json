@@ -145,6 +145,10 @@
         "at": "2026-12-01T17:14:14.213Z",
         "mo": 2.274
       }
+    },
+    "null": {
+      "film": "Boss FW26",
+      "legend": "Cole Borgstadt\nStudio Lou"
     }
   },
   "slides": [
@@ -338,7 +342,10 @@
       "client": "Boss",
       "cshow": false,
       "libEdited": true,
-      "hay": "boss fw26 cole borgstadt studio lou boss jenna huskisson commercial commercial campaign film new york lifestyle"
+      "hay": "boss fw26 cole borgstadt studio lou boss jenna huskisson commercial commercial campaign film new york lifestyle",
+      "film": "Boss FW26",
+      "legend": "Cole Borgstadt\nStudio Lou",
+      "legendOwn": true
     },
     {
       "slate": 11559,
