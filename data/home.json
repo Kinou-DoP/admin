@@ -147,8 +147,9 @@
       }
     },
     "null": {
-      "film": "Boss FW26",
-      "legend": "Cole Borgstadt\nStudio Lou"
+      "film": "Boss",
+      "legend": "Cole Borgstadt\nStudio Lou",
+      "song": "FW26"
     }
   },
   "slides": [
@@ -343,9 +344,10 @@
       "cshow": false,
       "libEdited": true,
       "hay": "boss fw26 cole borgstadt studio lou boss jenna huskisson commercial commercial campaign film new york lifestyle",
-      "film": "Boss FW26",
+      "film": "Boss",
       "legend": "Cole Borgstadt\nStudio Lou",
-      "legendOwn": true
+      "legendOwn": true,
+      "song": "FW26"
     },
     {
       "slate": 11559,
