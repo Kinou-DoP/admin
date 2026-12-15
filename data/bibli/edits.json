@@ -14177,6 +14177,7 @@
     },
     "emxn9psa54qzrzz": {
       "title": "Boss FW26",
+      "dir": "",
       "types": [
         "commercial",
         "Campaign Film",
@@ -14238,7 +14239,8 @@
         }
       ],
       "client": "Boss",
-      "cshow": false
+      "cshow": false,
+      "prod": "Studio Lou"
     },
     "emxnixjzdlbdokv": {
       "title": "Huawei",
