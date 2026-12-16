@@ -706,7 +706,12 @@
             "vf": "https://d3toxii6rvamjf.cloudfront.net/nous/mwxgq59g3y3nbm/web.mp4"
           }
         ]
-      }
+      },
+      "dir": "Séraphin Maroy",
+      "prod": "Fauve Film",
+      "dops": [
+        "Chris Alessi"
+      ]
     },
     "s11554": {
       "extras": [
@@ -770,7 +775,12 @@
             "vf": "https://d3toxii6rvamjf.cloudfront.net/nous/mwxgq59h49hbuq/web.mp4"
           }
         ]
-      }
+      },
+      "dir": "Séraphin Maroy",
+      "prod": "Fauve Film",
+      "dops": [
+        "Chris Alessi"
+      ]
     },
     "emwxgq59i1rcn44": {
       "title": "Camille Lellouche • Prince de ma ville",
@@ -10607,7 +10617,10 @@
           ]
         }
       ],
-      "client": "CITEO"
+      "client": "CITEO",
+      "dops": [
+        "Léo Schrepel"
+      ]
     },
     "s9571": {
       "snip": {
@@ -14238,7 +14251,12 @@
         }
       ],
       "client": "Boss",
-      "cshow": false
+      "cshow": false,
+      "dir": "Cole Borgstadt",
+      "prod": "Studio Lou",
+      "dops": [
+        "Jenna Huskisson"
+      ]
     },
     "emxnixjzdlbdokv": {
       "title": "Huawei",
@@ -14682,6 +14700,18 @@
           "key": "emxq1tgxd1schct"
         }
       ]
+    },
+    "emxnisa49k13zff": {
+      "dir": "Limin Wang",
+      "dops": [
+        "Laurent Rodriguez"
+      ],
+      "types": [
+        "commercial"
+      ]
+    },
+    "emxel1fbo52zt7v": {
+      "dir": "Nicolas Vimenet"
     }
   }
 }
