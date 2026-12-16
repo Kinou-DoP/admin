@@ -256,6 +256,22 @@
         libPatch(m, patch); memCred(m.key, m);
       });
     }
+    // Crédits repris d'un autre film du video club (Gus 16/12) : quand on relie un film à k-recup (projet sans réal / prod) ou qu'on ajoute un film sous un autre (loupe),
+    // les champs vides prennent ceux du film déjà renseigné (fichier commun des infos). Ne remplace jamais un crédit déjà écrit. Renvoie true si quelque chose a changé.
+    function credFill(it, src) {
+      if (!src || src === it) return false; var ch = false;
+      if (!it.dir && src.dir) { it.dir = src.dir; ch = true; }
+      if (!it.prod && src.prod) { it.prod = src.prod; ch = true; }
+      if (!(it.dops || []).filter(Boolean).length && (src.dops || []).filter(Boolean).length) { it.dops = src.dops.slice(); if (src.roles) it.roles = JSON.parse(JSON.stringify(src.roles)); ch = true; }
+      return ch;
+    }
+    // Film du video club qui a des crédits et qui est relié au même projet k-recup, sinon qui porte le même titre.
+    function credSource(it, pj) {
+      if (!data) return null; var ok = function (f) { return f && f.key !== it.key && (f.dir || f.prod); };
+      var l = (pj.films || []).map(function (k) { return filmOf(k); }).filter(ok); if (l.length) return l[0];
+      var ts = [pj.title].concat(pj.aka || [], [it.title]).map(function (x) { return bnrm(x || ""); }).filter(Boolean);
+      return data.films.filter(function (f) { if (!ok(f)) return false; var t = bnrm(f.title || ""); return t && ts.some(function (x) { return x === t || (x.length > 5 && (t.indexOf(x) === 0 || x.indexOf(t) === 0)); }); })[0] || null;
+    }
     // Appliquer une retouche d'une bande au film du video club (Gus 23/11 : « en faire la vignette / l'extrait officiel ») :
     // mêmes infos que la fenêtre du film (edits.json, seulement ce qui diffère des pages), reprises par les prochaines bandes.
     function libPatch(f, patch) {
@@ -569,34 +585,10 @@
       foot.appendChild(msg);
       setState(save.state); undoBtns();
     }
-    // Aperçus de liens de TOUTES les bandes et de tous les films partagés seuls (Gus 16/12 : les anciens liens n'avaient pas l'image JPEG pour WhatsApp) :
-    // l'image est refaite à partir du film (ogJpeg), le fichier d'aperçu réécrit ; le reste de la bande n'est pas touché. Un seul commit.
-    function ogRegen(btn) {
-      if (!canWeb) return alert("Lecture seule : cette clé ne peut pas écrire.");
-      if (!data) return alert("Le video club n'est pas encore chargé : réessaie dans quelques secondes.");
-      var lab = btn.textContent, by = user && user.login || ""; btn.disabled = true; btn.textContent = "Lecture des bandes…";
-      Promise.all([bandsList(), nGet(BAND_NOTES + "films.json").then(function (t) { return t ? JSON.parse(t) : {}; })]).then(function (r) {
-        var jobs = [];
-        r[0].filter(function (b) { return !b.legacy; }).forEach(function (b) { jobs.push(function () {
-          return nGet(BAND_NOTES + b.code + ".json").then(function (t) { var d = t ? JSON.parse(t) : null; return d && !d.bundle ? ogSeal(d.code || b.code, { title: d.title, items: d.items || [] }, d.pw || "") : null; }); }); });
-        Object.keys(r[1]).forEach(function (k) { var x = r[1][k], f = filmOf(k); if (f && x && x.code) jobs.push(function () { return ogSeal(x.code, sharePayload(f, false), ""); }); });
-        var out = [], n = 0, i = 0;
-        function worker() { if (i >= jobs.length) return Promise.resolve(); var j = jobs[i++]; return j().catch(function () { return null; }).then(function (f) { if (f) out.push(f); btn.textContent = "Aperçus : " + (++n) + " / " + jobs.length; return worker(); }); }
-        return Promise.all([worker(), worker(), worker()]).then(function () { return out; });
-      }).then(function (files) {
-        if (!files.length) throw new Error("rien à écrire");
-        btn.textContent = "Enregistrement…";
-        return commit(files, "Aperçus de liens régénérés : " + files.length + " (admin, " + by + ")").then(function () { return files.length; });
-      }).then(function (n) { btn.disabled = false; btn.textContent = lab; alert(n + " aperçus de liens refaits. Pour revoir un lien dans WhatsApp, ajoute ?a=1 à la fin."); },
-        function (e) { btn.disabled = false; btn.textContent = lab; alert("Pas fait : " + e.message); });
-    }
     function drawOld() {
       // Recherche par nom (Gus 23/11 : la liste va vite grandir).
       var q2 = el("input", { type: "search", class: "boldq", placeholder: "Chercher une bande…", autocomplete: "off", value: st.oldQ || "" });
       var box = el("div", { class: "bold" }, [el("p", { class: "hint", text: "Chargement…" })]); right.appendChild(q2);
-      var ogB = el("button", { type: "button", class: "btn ghost", text: "Refaire les aperçus de liens", title: "Refait l'image d'aperçu (WhatsApp…) de toutes les bandes et de tous les films partagés : à faire une fois pour les anciens liens" });
-      ogB.addEventListener("click", function () { if (confirm("Refaire l'image d'aperçu de tous les liens (bandes et films partagés) ?\n\nÇa prend quelques minutes : garde la page ouverte.")) ogRegen(ogB); });
-      right.appendChild(ogB);
       // Une seule liste (Gus 27/11), sans catégories : nos bandes puis les onglets des pages du site, tous au même format ; la recherche les filtre ensemble.
       right.appendChild(box);
       bandsList().then(function (l) {
@@ -1614,7 +1606,9 @@
           function (e) { exGo.disabled = false; exOut.textContent = "Lecture impossible : " + (e.message || "Slate ne répond pas"); });
       } } });
       var exFind = el("button", { type: "button", class: "btn ghost bplus", text: "🔍", title: "Chercher un film dans le video club et l'ajouter sous ce film", on: { click: function () {
-        bibPicker("Ajouter sous le film", function (f) { it.extras = it.extras || []; rowsFromFilm(f).forEach(function (n) { it.extras.push(n); }); it.edited = true; chg(); drawEx(); }, { dop: (it.dops || [])[0], exclude: function (f) { return f.key === it.key || (it.extras || []).some(function (x) { return x.key && x.key === f.key; }); } });
+        bibPicker("Ajouter sous le film", function (f) { it.extras = it.extras || []; rowsFromFilm(f).forEach(function (n) { it.extras.push(n); }); it.edited = true;
+          if (lib && credFill(it, filmOf(f.key) || f)) { lib.onChange(); var f3 = filmOf(it.key); close(); setTimeout(function () { if (f3) libEdit(f3, { local: lib.local, head: lib.head }); }, 220); return; } // crédits vides : repris du film ajouté, fenêtre rouverte
+          chg(); drawEx(); }, { dop: (it.dops || [])[0], exclude: function (f) { return f.key === it.key || (it.extras || []).some(function (x) { return x.key && x.key === f.key; }); } });
       } } });
       exIn.addEventListener("keydown", function (e) { if (e.key === "Enter") exGo.click(); });
       drawEx();
@@ -1892,8 +1886,9 @@
         var rcOk = function () { return typeof projRead === "function" ? (proj ? Promise.resolve(proj) : projRead()) : Promise.reject(new Error("récupération indisponible")); };
         var rcApply = function (pj) {
           var q = JSON.parse(JSON.stringify(pj)), key = vcKey(it.key);
-          it.dir = (pj.directors || []).join(", "); it.prod = pj.prod || "";
+          if ((pj.directors || []).length) it.dir = pj.directors.join(", "); if (pj.prod) it.prod = pj.prod; // k-recup fait foi quand il a l'info ; s'il ne l'a pas, on garde celle du film
           if (!(it.dops || []).filter(Boolean).length) it.dops = (pj.dops || []).map(function (d) { return rcBase(d); }).filter(Boolean);
+          credFill(it, credSource(it, pj)); // projet sans réal / prod : repris d'un autre film du video club (même projet ou même titre)
           q.films = (q.films || []).filter(function (x) { return x !== key; }).concat(key); q.filmsBy = "human"; delete q.filmsProches; q._fl = true;
           if (rcck.checked) { q.recovered = true; if (q.recup && q.recup.statut) q.recup.statut = "Récupéré"; }
           var olds = [], news = [q];
