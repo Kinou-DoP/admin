@@ -14416,7 +14416,9 @@
             "s": 35.744,
             "d": 2.962
           }
-        ]
+        ],
+        "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mxq1zfe983u4k0/montage-17851-1502_19895-1126_35744-2962.mp4",
+        "vf": "https://d3toxii6rvamjf.cloudfront.net/nous/mxq1tgxd1schct/web.mp4"
       },
       "thumbT": 17.888,
       "hist": {
@@ -14431,16 +14433,6 @@
             "vf": "https://d3toxii6rvamjf.cloudfront.net/nous/mxq1tgxd1schct/web.mp4"
           }
         ]
-      },
-      "pend": {
-        "snip": {
-          "path": "data/encode/rapide-1797420880305-245dm.json",
-          "id": "mxq1zfe983u4k0",
-          "s": 17.851,
-          "d": 1.502,
-          "pj": "[{\"s\":17.851,\"d\":1.502},{\"s\":19.895,\"d\":1.126},{\"s\":35.744,\"d\":2.962}]",
-          "from": "https://d3toxii6rvamjf.cloudfront.net/nous/mxq1tgxd1schct/web.mp4"
-        }
       }
     }
   }
