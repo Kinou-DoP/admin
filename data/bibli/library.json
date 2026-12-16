@@ -1627,12 +1627,12 @@
       "src": "upload",
       "enc": {
         "path": "data/encode/film-1797441318354-0ecdy.json",
-        "id": "mxqe5hhuay9flh",
-        "sending": true
+        "id": "mxqe5hhuay9flh"
       },
       "size": 39723047,
       "at": "2026-12-16T17:15:18.354Z",
-      "by": "Gurvan"
+      "by": "Gurvan",
+      "mkey": "depot/q94anyqg2jj3cj2unmsz/HARRY-POTTER-Bande-Annonce-officielle-VF-HBO-Max.mp4"
     }
   ]
 }
