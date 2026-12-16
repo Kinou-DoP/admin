@@ -570,3 +570,4 @@ remet à la réouverture de la même page (message « Modifications non publiée
 - 16/12 : vidéos liées (importées ensemble) : les crédits (réal, prod, chefs op, rôles, types) changés sur l'une sont repris par les liées qui n'avaient rien ou les mêmes (`grpShare`) ; crédits saisis gardés en mémoire (`libQ.mem`) pour qu'une relecture du video club arrivée en retard (fin d'import / d'encodage) ne les remette plus à zéro (`adopt`).
 - 16/12 : fenêtre d'un film Slate : « Ajouté sur Slate le … » et « Fichier d'origine : … » (poids et date lus dans notes/bibli/slate-infos.json, privé, tiré de l'export Slate du 24/11).
 - 16/12 : spotlight et fiction (admin) : section « Bande Slate » (lien, « Relire la bande ») retirée, comme sur l'accueil ; la sélection se fait avec « Modifier la sélection ».
+- 16/12 : fenêtre « Modifier la sélection » : colonnes à largeur fixe (`.selgrid` minmax(0, 1fr)) ; la liste de gauche ne rétrécit plus quand le video club finit de charger à droite.
