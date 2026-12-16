@@ -14311,7 +14311,6 @@
     "emxpzn1b5uaatts": {
       "title": "Orelsan • Yoroï ft. Thomas Bangalter",
       "dir": "Quentin Deronzier",
-      "prod": "La Pac",
       "dops": [
         "Julien Lascar"
       ],
@@ -14321,7 +14320,8 @@
       "full": "https://d3toxii6rvamjf.cloudfront.net/nous/mxpzn1b5uaatts/web.mp4",
       "enc": null,
       "client": "Orelsan",
-      "cshow": false
+      "cshow": false,
+      "prod": ""
     },
     "s10300": {
       "awards": "Or • Événements saisonniers, Effie France 2026",
