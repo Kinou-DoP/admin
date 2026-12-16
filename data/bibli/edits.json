@@ -14549,7 +14549,9 @@
         "commercial",
         "Fashion",
         "edito"
-      ]
+      ],
+      "client": "Vogue",
+      "cshow": false
     }
   }
 }
