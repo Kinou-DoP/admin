@@ -14567,7 +14567,9 @@
             "s": 55.56,
             "d": 2.44
           }
-        ]
+        ],
+        "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mxq5bsr6g8xv3y/montage-12440-1680_48840-840_55560-2440.mp4",
+        "vf": "https://d3toxii6rvamjf.cloudfront.net/nous/mxq4ckwaxu9gys/web.mp4"
       },
       "thumbT": 12.247,
       "hist": {
@@ -14582,16 +14584,6 @@
             "vf": "https://d3toxii6rvamjf.cloudfront.net/nous/mxq4ckwaxu9gys/web.mp4"
           }
         ]
-      },
-      "pend": {
-        "snip": {
-          "path": "data/encode/rapide-1797426496338-ybefz.json",
-          "id": "mxq5bsr6g8xv3y",
-          "s": 12.44,
-          "d": 1.68,
-          "pj": "[{\"s\":12.44,\"d\":1.68},{\"s\":48.84,\"d\":0.84},{\"s\":55.56,\"d\":2.44}]",
-          "from": "https://d3toxii6rvamjf.cloudfront.net/nous/mxq4ckwaxu9gys/web.mp4"
-        }
       },
       "client": "Vogue",
       "cshow": false
