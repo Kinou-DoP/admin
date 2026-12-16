@@ -74,7 +74,6 @@
         delete home.reel;
       }, publishHome, renderHome);
     } } }));
-    view.appendChild(el("p", { class: "lead", text: "Les 10 premiers films d'une bande Slate défilent sur l'accueil, dans l'ordre de la bande." }));
     var input = el("input", { type: "url", class: "nodirty", placeholder: "Lien de la bande Slate (kinou.slateapp.com/… ou shots.re/…)", value: home.reel || "" });
     var imp = el("button", { class: "btn primary", text: home.reel ? "Rafraîchir" : "Importer" }), st = el("p", { class: "hint" });
     function load() {
@@ -94,12 +93,9 @@
     imp.addEventListener("click", load);
     input.addEventListener("keydown", function (e) { if (e.key === "Enter") load(); });
     input.addEventListener("input", function () { imp.textContent = input.value.trim() === home.reel ? "Rafraîchir" : "Importer"; });
-    view.appendChild(el("section", {}, [el("h2", { text: "Bande Slate" }),
-      el("div", { class: "row" }, [el("div", { class: "grow" }, [input]), imp]), st,
-      el("p", { class: "hint", text: "« Rafraîchir » relit la bande (ordre, films) en gardant vos corrections." })]));
+    // Bande Slate (import / « Rafraîchir ») retirée de l'accueil (Gus 16/12) : on ne s'en sert plus, la sélection se fait avec « Modifier la sélection ».
     var sec = el("section", {}, [el("h2", { text: "Films de l'accueil" })]), grid = el("div", { class: "films" });
-    if (!home.slides.length) sec.appendChild(el("p", { class: "empty", text: "Importez une bande Slate." }));
-    else if (!home.reel) sec.appendChild(el("p", { class: "hint", text: "Accueil actuel (saisi à la main) : importez une bande Slate pour le remplacer." }));
+    if (!home.slides.length) sec.appendChild(el("p", { class: "empty", text: "Ajoute des films avec « Modifier la sélection »." }));
     home.slides.forEach(function (sl) { grid.appendChild(slideCard(sl)); });
     sec.appendChild(grid); view.appendChild(sec);
     bar.hidden = false; seeLink.href = SITE_VIEW + "/"; seeLink.hidden = false;
@@ -226,7 +222,7 @@
         thumb.appendChild(hv);
       });
       thumb.addEventListener("mouseleave", hstop);
-      var sum = [sl.start !== undefined ? "Extrait HD " + fmtT(sl.start) + " → " + fmtT(sl.start + D) : "Extrait Slate"];
+      var sum = [sl.start !== undefined ? "Extrait HD " + fmtT(sl.start) + " → " + fmtT(sl.start + D) : "Extrait video club"];
       if (sl.zoom > 1) sum.push("recadrage " + Math.round(sl.zoom * 100) + " %");
       if (sl.phoneX !== undefined) sum.push("cadrage téléphone");
       var edit = el("button", { type: "button", class: "btn", text: "Éditer la vidéo" });
