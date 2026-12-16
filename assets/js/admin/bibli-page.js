@@ -569,10 +569,34 @@
       foot.appendChild(msg);
       setState(save.state); undoBtns();
     }
+    // Aperçus de liens de TOUTES les bandes et de tous les films partagés seuls (Gus 16/12 : les anciens liens n'avaient pas l'image JPEG pour WhatsApp) :
+    // l'image est refaite à partir du film (ogJpeg), le fichier d'aperçu réécrit ; le reste de la bande n'est pas touché. Un seul commit.
+    function ogRegen(btn) {
+      if (!canWeb) return alert("Lecture seule : cette clé ne peut pas écrire.");
+      if (!data) return alert("Le video club n'est pas encore chargé : réessaie dans quelques secondes.");
+      var lab = btn.textContent, by = user && user.login || ""; btn.disabled = true; btn.textContent = "Lecture des bandes…";
+      Promise.all([bandsList(), nGet(BAND_NOTES + "films.json").then(function (t) { return t ? JSON.parse(t) : {}; })]).then(function (r) {
+        var jobs = [];
+        r[0].filter(function (b) { return !b.legacy; }).forEach(function (b) { jobs.push(function () {
+          return nGet(BAND_NOTES + b.code + ".json").then(function (t) { var d = t ? JSON.parse(t) : null; return d && !d.bundle ? ogSeal(d.code || b.code, { title: d.title, items: d.items || [] }, d.pw || "") : null; }); }); });
+        Object.keys(r[1]).forEach(function (k) { var x = r[1][k], f = filmOf(k); if (f && x && x.code) jobs.push(function () { return ogSeal(x.code, sharePayload(f, false), ""); }); });
+        var out = [], n = 0, i = 0;
+        function worker() { if (i >= jobs.length) return Promise.resolve(); var j = jobs[i++]; return j().catch(function () { return null; }).then(function (f) { if (f) out.push(f); btn.textContent = "Aperçus : " + (++n) + " / " + jobs.length; return worker(); }); }
+        return Promise.all([worker(), worker(), worker()]).then(function () { return out; });
+      }).then(function (files) {
+        if (!files.length) throw new Error("rien à écrire");
+        btn.textContent = "Enregistrement…";
+        return commit(files, "Aperçus de liens régénérés : " + files.length + " (admin, " + by + ")").then(function () { return files.length; });
+      }).then(function (n) { btn.disabled = false; btn.textContent = lab; alert(n + " aperçus de liens refaits. Pour revoir un lien dans WhatsApp, ajoute ?a=1 à la fin."); },
+        function (e) { btn.disabled = false; btn.textContent = lab; alert("Pas fait : " + e.message); });
+    }
     function drawOld() {
       // Recherche par nom (Gus 23/11 : la liste va vite grandir).
       var q2 = el("input", { type: "search", class: "boldq", placeholder: "Chercher une bande…", autocomplete: "off", value: st.oldQ || "" });
       var box = el("div", { class: "bold" }, [el("p", { class: "hint", text: "Chargement…" })]); right.appendChild(q2);
+      var ogB = el("button", { type: "button", class: "btn ghost", text: "Refaire les aperçus de liens", title: "Refait l'image d'aperçu (WhatsApp…) de toutes les bandes et de tous les films partagés : à faire une fois pour les anciens liens" });
+      ogB.addEventListener("click", function () { if (confirm("Refaire l'image d'aperçu de tous les liens (bandes et films partagés) ?\n\nÇa prend quelques minutes : garde la page ouverte.")) ogRegen(ogB); });
+      right.appendChild(ogB);
       // Une seule liste (Gus 27/11), sans catégories : nos bandes puis les onglets des pages du site, tous au même format ; la recherche les filtre ensemble.
       right.appendChild(box);
       bandsList().then(function (l) {
