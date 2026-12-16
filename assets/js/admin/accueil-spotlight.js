@@ -65,9 +65,11 @@
     view.appendChild(el("button", { type: "button", class: "btn primary selbtn", text: "Modifier la sélection", on: { click: function () {
       pageSel("Accueil", (home.slides || []).map(function (sl) { return Object.assign({ title: sl.film }, sl); }), function (l) {
         home.slides = l.map(function (x) {
-          if (x.src) { var y = Object.assign({}, x); delete y.title; delete y.cat; return y; }
-          var dps = (x.dops || []).map(dpOf), src = { film: x.title || "", song: "", legend: "", dps: dps };
-          var sl = { slate: x.slate, video: x.video, img: x.img, src: src, film: src.film, song: "", legend: "", dps: dps }; if (x.full) sl.full = x.full; return sl;
+          // Une slide déjà sur l'accueil a `src` = objet ; un film du video club a `src` = texte (« upload », « slate »…) : c'est un film neuf (Gus 16/12 : « Boss » était recopié tel quel, sans chef op ni crédits).
+          if (x.src && typeof x.src === "object") { var y = Object.assign({}, x); delete y.title; delete y.cat; return y; }
+          var id = x.slate || x.key; // import sans Slate (« e… », « i… ») : sa clé du video club sert d'identifiant
+          var dps = (x.dops || []).map(dpOf), lg = [x.dir, x.prod].filter(Boolean).join("\n"), src = { film: x.title || "", song: "", legend: lg, dps: dps };
+          var sl = { slate: id, video: x.snipVideo || x.video, img: x.img, src: src, film: src.film, song: "", legend: lg, dps: dps }; if (x.full) sl.full = x.full; return sl;
         });
         delete home.reel;
       }, publishHome, renderHome);
