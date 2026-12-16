@@ -4,13 +4,26 @@
       "id": "mxq4ckwaxu9gys",
       "kind": "film",
       "key": "depot/ae27pc7kaa8ez98dqqhu/VOGUE-TURKEY-FINAL.mp4",
-      "progress": {
-        "step": "vignette",
-        "pct": 0
+      "answer": {
+        "full": "https://d3toxii6rvamjf.cloudfront.net/nous/mxq4ckwaxu9gys/web.mp4",
+        "ws": 86950821,
+        "video": "https://d3toxii6rvamjf.cloudfront.net/nous/mxq4ckwaxu9gys/extrait-39333.mp4",
+        "snip": {
+          "s": 39.333,
+          "d": 5
+        },
+        "thumbT": 40.333,
+        "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mxq4ckwaxu9gys/vignette-800.webp",
+        "img1600": "https://d3toxii6rvamjf.cloudfront.net/nous/mxq4ckwaxu9gys/vignette-1600.webp",
+        "dur": 59,
+        "w": 2880,
+        "h": 2160,
+        "os": 347496193
       }
     }
   ],
   "at": "2026-12-16T12:41:06.086Z",
   "by": "Gurvan",
-  "startedAt": "2026-12-16T12:41:56.955Z"
+  "startedAt": "2026-12-16T12:41:56.955Z",
+  "doneAt": "2026-12-16T12:44:02.798Z"
 }
