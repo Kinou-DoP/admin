@@ -1,6 +1,7 @@
 // Fiche d'un chef op (2/3) : films, sélection, recadrage, portée, téléphone, filmCard
 // (Portée globale partagée avec les autres fichiers de assets/js/ ; ordre de chargement : voir index.html.)
 
+  var ficGenre = ""; // filtre de genre de la page fiction
   function filmsSection() {
     var sec = el("section", {}, [el("h2", { text: "Films" })]);
     if (!slate) {
@@ -34,8 +35,18 @@
       sec.appendChild(el("label", { class: "showsw" }, [sw, el("i"), el("span", { text: "Présentation vidéo + stills" }),
         el("small", { text: on ? "Sur le site, chaque projet de « " + curCat + " » : la vidéo en grand, ses 6 premiers stills autour (ajoutez un lien de stills sous chaque film)." : "" })]));
     }
+    // Page fiction : filtre par genre (Gus 16/12) : Feature film / Series / Short film / Documentary / pas encore classé.
+    var gOf = function (c) { var o = state === fic && state.overrides && state.overrides[c.slate]; return (o && o.genre) || ""; };
+    if (state === fic) {
+      var gl = [["", "Tous"], ["FEATURE FILM", "Feature"], ["SERIES", "Series"], ["SHORT FILM", "Short"], ["DOCUMENTARY", "Documentary"], ["-", "Sans genre"]], gn = {};
+      slate.clips.forEach(function (c) { var g = gOf(c) || "-"; gn[g] = (gn[g] || 0) + 1; });
+      var gr = el("div", { class: "tabs ficgenres" });
+      gl.forEach(function (x) { if (x[0] && !gn[x[0]]) return; var b = el("button", { text: x[1] + (x[0] ? " (" + gn[x[0]] + ")" : ""), class: x[0] === ficGenre ? "on" : "" }); b.addEventListener("click", function () { ficGenre = x[0]; sec.replaceWith(filmsSection()); }); gr.appendChild(b); });
+      sec.appendChild(gr);
+    }
     var seen = {};
     var list = slate.clips.filter(function (c) {
+      if (state === fic && ficGenre && (gOf(c) || "-") !== ficGenre) return false;
       if (curCat === "ALL") { if (seen[c.slate]) return false; seen[c.slate] = true; return true; }
       if (curCat === "FEATURED") { if (!c.featured || seen[c.slate]) return false; seen[c.slate] = true; return true; } // un film n'apparaît qu'une fois dans FEATURED, même s'il est dans plusieurs onglets (Gus 03/12)
       return c.cat === curCat;

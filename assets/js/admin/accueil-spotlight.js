@@ -15,10 +15,23 @@
   }
   // Film du video club → film de spotlight / fiction (même forme que ce qu'écrivait le robot depuis la bande Slate).
   function pageFilm(f) {
-    var o = { slate: f.slate, title: f.title || "" }, sub = [f.dir, f.prod].filter(Boolean).join("\n");
+    var o = { slate: f.slate || f.key, title: f.title || "" }, sub = [f.dir, f.prod].filter(Boolean).join("\n");
     if (sub) o.sub = sub; if (f.video) o.video = f.video; if (f.full) o.full = f.full; if (f.img) o.img = f.img;
     o.cats = (f.types || []).slice(); o.artists = (f.dops || []).slice();
     if (f.images && f.images.length && !f.video && !f.full) o.images = f.images.slice();
+    return o;
+  }
+  // Film du video club ajouté à spotlight / fiction : film de page (pageFilm) + ce que la page range à part, dans `overrides` (Gus 16/12 : crédits et prix des films importés n'arrivaient pas) :
+  // prix du film (info.awards, lignes du video club) et, pour la fiction, le genre déduit des types (Short film → SHORT FILM…).
+  function ficGenreOf(types) {
+    var t = (types || []).map(function (x) { return String(x).toLowerCase(); }).join(" | ");
+    return /short|court/.test(t) ? "SHORT FILM" : /series|série|serie/.test(t) ? "SERIES" : /documentary|documentaire/.test(t) ? "DOCUMENTARY" : /feature|long m/.test(t) ? "FEATURE FILM" : "";
+  }
+  function pageFilmAdd(f, ov, withGenre) {
+    var o = pageFilm(f), id = String(o.slate), x = ov[id] || {}, aw = Array.isArray(f.awards) ? f.awards.join("\n") : String(f.awards || "").trim();
+    if (aw && !(x.info && x.info.awards)) x.info = Object.assign({}, x.info, { awards: aw });
+    if (withGenre && !x.genre) { var g = ficGenreOf(f.types); if (g) x.genre = g; }
+    if (Object.keys(x).length) ov[id] = x;
     return o;
   }
   function pageSel(title, list, set, publishFn, renderFn, top) { // « Modifier la sélection » d'une page à liste unique (Gus 26/11)
@@ -294,7 +307,7 @@
     histInit({ get: function () { return { data: spot }; }, set: function (h) { spot = JSON.parse(h.data); renderSpot(); } });
     view.appendChild(el("h1", { text: "Spotlight" }));
     view.appendChild(el("button", { type: "button", class: "btn primary selbtn", text: "Modifier la sélection", on: { click: function () {
-      pageSel("Spotlight", spot.films || [], function (l) { spot.films = l.map(function (f) { return f.cats ? f : pageFilm(f); }); delete spot.reel; delete spot.readError; }, publishSpot, renderSpot, true); // films ajoutés en haut (Gus 26/11)
+      pageSel("Spotlight", spot.films || [], function (l) { spot.films = l.map(function (f) { return f.artists ? f : pageFilmAdd(f, spot.overrides = spot.overrides || {}, false); }); delete spot.reel; delete spot.readError; }, publishSpot, renderSpot, true); // films ajoutés en haut (Gus 26/11)
     } } }));
     view.appendChild(el("p", { class: "lead", text: "Les films de tous les chefs op, sur la page Spotlight du site : onglet ALL (tous les films, dans l'ordre de la sélection) puis un onglet par catégorie." }));
     // Bande Slate

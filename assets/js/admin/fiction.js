@@ -270,7 +270,7 @@
     histInit({ get: function () { return { data: fic, refs: Object.assign({}, pending) }; }, set: function (h) { fic = JSON.parse(h.data); pending = Object.assign({}, h.refs); renderFic(); } });
     view.appendChild(el("h1", { text: "Fiction" }));
     view.appendChild(el("button", { type: "button", class: "btn primary selbtn", text: "Modifier la sélection", on: { click: function () {
-      pageSel("Fiction", fic.films || [], function (l) { fic.films = l.map(function (f) { return f.cats ? f : pageFilm(f); }); delete fic.reel; delete fic.readError; }, publishFic, renderFic, true);
+      pageSel("Fiction", fic.films || [], function (l) { fic.films = l.map(function (f) { return f.artists ? f : pageFilmAdd(f, fic.overrides = fic.overrides || {}, true); }); delete fic.reel; delete fic.readError; }, publishFic, renderFic, true);
     } } }));
     view.appendChild(el("p", { class: "lead", text: "Les films de fiction. Pour chaque film : son onglet (New release, Coming soon, Past release), son genre et ses plateformes (affichés à la sélection), , sa date de sortie (affichée au survol dans New releases et Coming soon), son affiche et ses stills." }));
     var input = el("input", { type: "url", class: "nodirty", placeholder: "Lien de la bande Slate (shots.re/… ou kinou.slateapp.com/…)", value: fic.reel || "" });
