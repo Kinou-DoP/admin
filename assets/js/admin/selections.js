@@ -227,8 +227,7 @@
       var chosen = {}, order = [];
       function choose(f, on) { if (on && !chosen[f.key]) { chosen[f.key] = f; order.push(f.key); } if (!on) { delete chosen[f.key]; order = order.filter(function (k) { return k !== f.key; }); } }
       xs.forEach(function (x) { (x.links || []).forEach(function (l) { var f = bib.films.filter(function (g) { return String(g.slate) === String(l.slate); })[0]; if (f) choose(f, true); }); });
-      var x0 = xs[0], q = el("input", { type: "search", class: "nodirty", placeholder: "Titre du film, chef op, réalisateur, production…", value: ficTitle(x0.title || "") });
-      var res = el("div", { class: "selres" }), pick = el("div", { class: "sellinked" }), msg = el("span", { class: "fmsg" });
+      var x0 = xs[0], pick = el("div", { class: "sellinked" }), msg = el("span", { class: "fmsg" });
       function films() { return bib.films.filter(function (f) { return f.slate && linkPages(f).length; }); }
       function where(f) { return linkPages(f).map(function (p) { return p.slug === "fiction" ? "page fiction" : "fiche " + p.name; }).join(", "); }
       var projBy = {}; ((proj && proj.projects) || []).forEach(function (p) { (p.films || []).forEach(function (k) { if (!projBy[k]) projBy[k] = p; }); });
@@ -251,20 +250,11 @@
           pick.appendChild(el("span", { class: "sellink" }, [el("strong", { text: f.title }), el("small", { text: where(f) }),
             el("button", { type: "button", class: "selx", title: "Retirer", text: "×", on: { click: function () { choose(f, false); drawPick(); search(); } } })])); });
       }
-      function search() {
-        // Tolérant : les films qui ont le plus de mots de la recherche d'abord (« L'une des leurs » trouve « Une des leurs »).
-        var w = tw(q.value).filter(function (v) { return v.length > 1; }); res.textContent = "";
-        if (!w.length) return;
-        var need = w.length <= 2 ? w.length : Math.ceil(w.length * 0.6);
-        var l = films().map(function (f) { var h = " " + sortNrm(f.hay) + " ", sc = 0; w.forEach(function (v) { if (h.indexOf(" " + v) > -1) sc++; }); return { f: f, sc: sc }; })
-          .filter(function (o) { return o.sc >= need; }).sort(function (a, b) { return b.sc - a.sc; }).map(function (o) { return o.f; });
-        if (!l.length) res.appendChild(el("p", { class: "hint", text: "Aucun film du video club ne correspond." }));
-        l.slice(0, 10).forEach(function (f) {
-          res.appendChild(el("button", { type: "button", class: "selpick" + (chosen[f.key] ? " on" : ""), on: { click: function () { choose(f, !chosen[f.key]); drawPick(); search(); } } },
-            [el("strong", { text: (chosen[f.key] ? "✓ " : "") + f.title }), el("small", { text: [f.dir, f.dops.join(", "), where(f), projBy[f.key] ? "projet « " + projBy[f.key].title + " » (" + (selProjInfo(projBy[f.key]) || "récupération") + ")" : ""].filter(Boolean).join(" · ") })]));
-        });
+      function search() {} // la recherche est maintenant la fenêtre du video club (bibPicker, Gus 16/12)
+      function openPicker() {
+        bibPicker("Relier « " + (x0.title || "") + " » à un ou plusieurs films du video club", function (f) { choose(f, true); drawPick(); },
+          { dop: rcBase((x0.dops || [])[0] || ""), exclude: function (f) { return !(f.slate && linkPages(f).length); }, done: function (f) { return !!chosen[f.key]; } });
       }
-      q.addEventListener("input", search);
       var label = (x0.title || "Sans titre") + (xs.length > 1 ? " (" + xs.length + " trouvailles)" : " — " + x0.festName);
       // Les autres trouvailles du même film (même projet, sinon même titre), confirmées ou à vérifier : reliées aussi (case cochée).
       var ids0 = {}; xs.forEach(function (x) { ids0[x.id] = 1; });
@@ -272,7 +262,8 @@
       var also = sibs.length ? el("label", { class: "rcag" }, [el("input", { type: "checkbox", class: "nodirty", checked: true }),
         "Relier aussi les " + sibs.length + " autre" + (sibs.length > 1 ? "s" : "") + " sélection" + (sibs.length > 1 ? "s" : "") + " ou prix de « " + (x0.title || "") + " »"]) : null;
       var form2 = el("article", { class: "fcard fedit seladd" }, [
-        el("label", { class: "field" }, [el("span", { class: "label", text: "Relier « " + label + " » à un ou plusieurs films de notre video club" }), q, res]),
+        el("div", { class: "field" }, [el("span", { class: "label", text: "Relier « " + label + " » à un ou plusieurs films de notre video club" }),
+          el("button", { type: "button", class: "btn", text: "Chercher dans le video club…", on: { click: openPicker } })]),
         pbox,
         el("p", { class: "hint", text: "Le prix ira sur ces films (fiche du chef op, page fiction), au lieu d'être rapproché par le titre." }),
         pick, also,
@@ -292,7 +283,7 @@
         } } }),
           el("button", { type: "button", class: "btn ghost", text: "Annuler", on: { click: function () { form2.remove(); } } }), msg])
       ]);
-      at.after(form2); q.focus(); search(); drawPick();
+      at.after(form2); drawPick();
     }
     function prodOf(x) { var p = proj && proj.projects && proj.projects.filter(function (q) { return q.id === x.project; })[0]; return p && p.prod || ""; }
     function more(list, n, key, redraw) { // « Afficher plus » quand la liste dépasse

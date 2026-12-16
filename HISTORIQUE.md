@@ -558,3 +558,4 @@ remet à la réouverture de la même page (message « Modifications non publiée
 - 09/12 : Léo Lacan : réal, prod (toujours les deux ensemble) et types commercial / Music Video remplis dans edits.json d'après son PDF de crédits ; « Talent and Partner » normalisé en « Talent & Partner ».
 - 09/12 : film (projet d'images ou galerie de stills) ajouté sous un autre : son recadrage (`crop`) et ses colonnes viennent avec (`extraFromFilm`, `rowsFromFilm`).
 - 14/12 : « Monter une vidéo sans l'encoder » (petite zone dans « + Vidéo ») : montage sur la vidéo de l'ordinateur, seul le montage est encodé (`montLocal`, `montageWin` film local).
+- 2026-12-16 : « Nos sélections » › Relier à un film : la recherche est la fenêtre du video club (`bibPicker`, `opt.done` marque les films déjà choisis) ; import (vidéos et images) : bloc « film de k-recup » en haut de la fenêtre d'infos (copie réal / prod, relie le film au projet, case « Passer en Récupéré » cochée par défaut).

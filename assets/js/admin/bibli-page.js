@@ -1830,6 +1830,40 @@
       }
       box.appendChild(el("div", { class: "fwbtns bedfoot" }, [el("button", { type: "button", class: "btn primary", text: "OK", on: { click: close } }), el("span", { class: "bur" }, [euB, erB])]));
       if (lib && lib.head) box.insertBefore(lib.head, box.firstChild); // import : onglets des vidéos + avancement de l'envoi / l'encodage
+      // Import : chercher le film dans k-recup (Gus 16/12) : copie réal, prod (et chefs op si vides), relie le film au projet et, case cochée, le passe en « Récupéré ».
+      if (lib && lib.head) {
+        var rcq = el("input", { type: "search", class: "nodirty", placeholder: "Film de k-recup : titre, réal, prod, chef op…" }), rcres = el("div", { class: "selres" }), rcmsg = el("span", { class: "fmsg" });
+        var rcck = el("input", { type: "checkbox", class: "nodirty", checked: true }), rcdone = null;
+        var rcbox = el("div", { class: "field bimprc" }, [el("span", { class: "label", text: "Relier à un film de k-recup (copie réal et prod)" }), rcq,
+          el("label", { class: "rcag" }, [rcck, "Passer le film en « Récupéré » dans k-recup"]), rcres, rcmsg]);
+        var rcOk = function () { return typeof projRead === "function" ? (proj ? Promise.resolve(proj) : projRead()) : Promise.reject(new Error("récupération indisponible")); };
+        var rcApply = function (pj) {
+          var q = JSON.parse(JSON.stringify(pj)), key = vcKey(it.key);
+          it.dir = (pj.directors || []).join(", "); it.prod = pj.prod || "";
+          if (!(it.dops || []).filter(Boolean).length) it.dops = (pj.dops || []).map(function (d) { return rcBase(d); }).filter(Boolean);
+          q.films = (q.films || []).filter(function (x) { return x !== key; }).concat(key); q.filmsBy = "human"; delete q.filmsProches; q._fl = true;
+          if (rcck.checked) { q.recovered = true; if (q.recup && q.recup.statut) q.recup.statut = "Récupéré"; }
+          rcmsg.textContent = "Enregistrement dans k-recup…";
+          rcSaveLog([pj], [q], (q.title || q.id) + " ↔ " + (it.title || key) + (rcck.checked ? " → Récupéré" : "")).then(function () {
+            lib.onChange(); var f2 = filmOf(it.key); close(); // fenêtre rouverte avec les crédits copiés
+            setTimeout(function () { if (f2) libEdit(f2, { local: lib.local, head: lib.head }); }, 220);
+          }, function (er) { rcmsg.textContent = "Pas enregistré dans k-recup : " + er.message; });
+        };
+        var rcFind = function () {
+          var w = bnrm(rcq.value).split(/\s+/).filter(Boolean); rcres.textContent = ""; if (!w.length) return;
+          rcOk().then(function () {
+            var l = (proj.projects || []).filter(function (pj) { var h = bnrm([pj.title, (pj.aka || []).join(" "), (pj.directors || []).join(" "), pj.prod, (pj.dops || []).join(" ")].join(" ")); return w.every(function (x) { return h.indexOf(x) > -1; }); })
+              .sort(function (a, b2) { return String(b2.start || "").localeCompare(String(a.start || "")); });
+            if (!l.length) rcres.appendChild(el("p", { class: "hint", text: "Aucun film de k-recup ne correspond." }));
+            l.slice(0, 8).forEach(function (pj) {
+              rcres.appendChild(el("button", { type: "button", class: "selpick", on: { click: function () { rcApply(pj); } } },
+                [el("strong", { text: pj.title || "(sans titre)" }), el("small", { text: [(pj.directors || []).join(", "), pj.prod, (pj.dops || []).join(", "), pj.start && String(pj.start).slice(0, 4), rcSt(pj)].filter(Boolean).join(" · ") })]));
+            });
+          }, function (er) { rcres.appendChild(el("p", { class: "hint", text: "k-recup indisponible : " + er.message })); });
+        };
+        rcq.addEventListener("input", rcFind); rcq.addEventListener("focus", function () { rcOk().catch(function () {}); });
+        box.insertBefore(rcbox, lib.head.nextSibling);
+      }
       ov.appendChild(box); document.body.appendChild(ov); eBtns();
     }
 
