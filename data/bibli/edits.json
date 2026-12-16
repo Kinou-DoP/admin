@@ -14500,7 +14500,18 @@
       "enc": null
     },
     "emxq2xaljnmhshw": {
-      "title": "H&M Awareness 1B 16x9 10"
+      "title": "H&M Awareness",
+      "dir": "Casper Sejersen",
+      "prod": "The Curated",
+      "dops": [
+        "Audrey Biche"
+      ],
+      "types": [
+        "commercial",
+        "sport"
+      ],
+      "client": "H&M",
+      "cshow": false
     }
   }
 }
