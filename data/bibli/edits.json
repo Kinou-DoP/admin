@@ -14550,12 +14550,12 @@
         "Fashion",
         "edito"
       ],
-      "pend": {
-        "thumb": {
-          "path": "data/encode/rapide-1797426365582-iymjt.json",
-          "id": "mxq58zv2zxvvbo",
-          "t": 12.247
-        }
+      "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mxq58zv2zxvvbo/vignette-12247-800.webp",
+      "thumbT": 12.247,
+      "hist": {
+        "img": [
+          "https://d3toxii6rvamjf.cloudfront.net/nous/mxq4ckwaxu9gys/vignette-800.webp"
+        ]
       },
       "client": "Vogue",
       "cshow": false
