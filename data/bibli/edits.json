@@ -14399,8 +14399,13 @@
         "Fiction",
         "narrative"
       ],
-      "full": "https://d3toxii6rvamjf.cloudfront.net/nous/mxq1tgxd1schct/web.mp4",
-      "enc": null
+      "pend": {
+        "thumb": {
+          "path": "data/encode/rapide-1797420792979-vkyw2.json",
+          "id": "mxq1xk0j5tbg9i",
+          "t": 17.888
+        }
+      }
     }
   }
 }
