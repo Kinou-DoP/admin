@@ -14400,10 +14400,36 @@
         "narrative"
       ],
       "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mxq1xk0j5tbg9i/vignette-17888-800.webp",
+      "snip": {
+        "s": 17.851,
+        "d": 1.502,
+        "parts": [
+          {
+            "s": 17.851,
+            "d": 1.502
+          },
+          {
+            "s": 19.895,
+            "d": 1.126
+          },
+          {
+            "s": 35.744,
+            "d": 2.962
+          }
+        ]
+      },
       "thumbT": 17.888,
       "hist": {
         "img": [
           "https://d3toxii6rvamjf.cloudfront.net/nous/mxq1tgxd1schct/vignette-800.webp"
+        ],
+        "snip": [
+          {
+            "s": 38.094,
+            "d": 5,
+            "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mxq1tgxd1schct/extrait-38094.mp4",
+            "vf": "https://d3toxii6rvamjf.cloudfront.net/nous/mxq1tgxd1schct/web.mp4"
+          }
         ]
       }
     }
