@@ -1764,7 +1764,7 @@
         }
       ]
     },
-    "null": {
+    "emxq1tgxd1schct": {
       "title": "Black Egg",
       "genre": "SHORT FILM",
       "extras": [
@@ -1777,7 +1777,13 @@
           ],
           "key": "s11502"
         }
-      ]
+      ],
+      "info": {
+        "awards": "Official selection • U.S. Fiction Short Films, Sundance Film Festival 2027"
+      }
+    },
+    "10387": {
+      "genre": "SHORT FILM"
     }
   },
   "films": [
@@ -1993,121 +1999,20 @@
       ]
     },
     {
-      "key": "emxq1tgxd1schct",
-      "slate": null,
+      "slate": "emxq1tgxd1schct",
       "title": "Black Egg • Trailer",
-      "dir": "Gus Reed",
-      "prod": "Tara Austin",
-      "dops": [
-        "Audrey Biche"
-      ],
+      "sub": "Gus Reed\nTara Austin",
+      "video": "https://d3toxii6rvamjf.cloudfront.net/nous/mxq1tgxd1schct/extrait-38094.mp4",
+      "full": "https://d3toxii6rvamjf.cloudfront.net/nous/mxq1tgxd1schct/web.mp4",
+      "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mxq1xk0j5tbg9i/vignette-17888-800.webp",
       "cats": [
-        "NARRATIVE"
-      ],
-      "types": [
         "Short Film",
         "Fiction",
         "narrative"
       ],
-      "video": "https://d3toxii6rvamjf.cloudfront.net/nous/mxq1tgxd1schct/extrait-38094.mp4",
-      "full": "https://d3toxii6rvamjf.cloudfront.net/nous/mxq1tgxd1schct/web.mp4",
-      "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mxq1xk0j5tbg9i/vignette-17888-800.webp",
-      "images": null,
-      "pages": [
-        {
-          "slug": "audrey-biche",
-          "name": "Audrey Biche"
-        }
-      ],
-      "at": "2026-12-16T11:30:02.353Z",
-      "snip": {
-        "s": 17.851,
-        "d": 1.502,
-        "parts": [
-          {
-            "s": 17.851,
-            "d": 1.502
-          },
-          {
-            "s": 19.895,
-            "d": 1.126
-          },
-          {
-            "s": 35.744,
-            "d": 2.962
-          }
-        ],
-        "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mxq1zfe983u4k0/montage-17851-1502_19895-1126_35744-2962.mp4",
-        "vf": "https://d3toxii6rvamjf.cloudfront.net/nous/mxq1tgxd1schct/web.mp4"
-      },
-      "size": 82467342,
-      "ws": 24882514,
-      "os": 82467342,
-      "dur": 57.14,
-      "w": 1920,
-      "h": 1080,
-      "by": "Gurvan",
-      "mkey": "depot/9ayzqatgk6d59fkh9qb9/Black-Egg-Trailer.mov",
-      "src": "upload",
-      "extras": [
-        {
-          "title": "Black Egg (stills)",
-          "stills": [
-            "https://images.slatecdn.net/8q7R6hLbpUX8HO3ifizDPxdEKnVS9gfSWrCQg_Odioc/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9pbGx1c3Ry/YXRpb24vYzVhYWE0/NmUtNmEwYi00ZTMw/LThjOTQtNTUxODJh/N2U3OTFlLzJiODZi/OC0yZmYyMzFiYzFh/NzA0OTg3YWEwZjY4/Y2NhODA1M2EwYS1t/djIucG5n.webp",
-            "https://images.slatecdn.net/TCCn28U_JAaSY0wDCRnaYVlUF-hLF-i0eIv3z_lzcqw/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9pbGx1c3Ry/YXRpb24vNzdmOGFm/NGItMGNmNS00OTEw/LWI5NTgtNGQ2NjE0/YzVmMzk4LzJiODZi/OC1iZTZmMWY0MWJh/MmE0NDVjYTU4NDlh/NWJkNGMzYTAzMi1t/djIuanBn.webp",
-            "https://images.slatecdn.net/_hEc-nNSnf2Cbq-YTOsbCru-jJrAnU1H3oxDVcEyZ4o/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9pbGx1c3Ry/YXRpb24vMDQ3MDI3/OGMtZWMxYi00YTk1/LWIyOWQtYzhkMjZl/MWZkYmE0LzJiODZi/OC1lYzc0MTYwMWI4/NGI0MGExYjQ1ZGM3/ZGRlMzBmODk5YS1t/djIuanBn.webp"
-          ],
-          "key": "s11502"
-        }
-      ],
-      "awards": "Official selection • U.S. Fiction Short Films, Sundance Film Festival 2027",
-      "_orig": {
-        "title": "Black Egg Trailer",
-        "dir": "Gus Reed",
-        "prod": "Tara Austin",
-        "dops": [
-          "Audrey Biche"
-        ],
-        "types": [],
-        "full": "https://d3toxii6rvamjf.cloudfront.net/nous/mxq1tgxd1schct/web.mp4",
-        "video": "https://d3toxii6rvamjf.cloudfront.net/nous/mxq1tgxd1schct/extrait-38094.mp4",
-        "images": null,
-        "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mxq1tgxd1schct/vignette-800.webp",
-        "snip": {
-          "s": 38.094,
-          "d": 5,
-          "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mxq1tgxd1schct/extrait-38094.mp4",
-          "vf": "https://d3toxii6rvamjf.cloudfront.net/nous/mxq1tgxd1schct/web.mp4"
-        },
-        "extras": [
-          {
-            "title": "Black Egg (stills)",
-            "stills": [
-              "https://images.slatecdn.net/8q7R6hLbpUX8HO3ifizDPxdEKnVS9gfSWrCQg_Odioc/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9pbGx1c3Ry/YXRpb24vYzVhYWE0/NmUtNmEwYi00ZTMw/LThjOTQtNTUxODJh/N2U3OTFlLzJiODZi/OC0yZmYyMzFiYzFh/NzA0OTg3YWEwZjY4/Y2NhODA1M2EwYS1t/djIucG5n.webp",
-              "https://images.slatecdn.net/TCCn28U_JAaSY0wDCRnaYVlUF-hLF-i0eIv3z_lzcqw/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9pbGx1c3Ry/YXRpb24vNzdmOGFm/NGItMGNmNS00OTEw/LWI5NTgtNGQ2NjE0/YzVmMzk4LzJiODZi/OC1iZTZmMWY0MWJh/MmE0NDVjYTU4NDlh/NWJkNGMzYTAzMi1t/djIuanBn.webp",
-              "https://images.slatecdn.net/_hEc-nNSnf2Cbq-YTOsbCru-jJrAnU1H3oxDVcEyZ4o/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9pbGx1c3Ry/YXRpb24vMDQ3MDI3/OGMtZWMxYi00YTk1/LWIyOWQtYzhkMjZl/MWZkYmE0LzJiODZi/OC1lYzc0MTYwMWI4/NGI0MGExYjQ1ZGM3/ZGRlMzBmODk5YS1t/djIuanBn.webp"
-            ],
-            "key": "s11502"
-          }
-        ],
-        "awards": "Official selection • U.S. Fiction Short Films, Sundance Film Festival 2027"
-      },
-      "thumbT": 17.888,
-      "hist": {
-        "img": [
-          "https://d3toxii6rvamjf.cloudfront.net/nous/mxq1tgxd1schct/vignette-800.webp"
-        ],
-        "snip": [
-          {
-            "s": 38.094,
-            "d": 5,
-            "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mxq1tgxd1schct/extrait-38094.mp4",
-            "vf": "https://d3toxii6rvamjf.cloudfront.net/nous/mxq1tgxd1schct/web.mp4"
-          }
-        ]
-      },
-      "libEdited": true,
-      "hay": "black egg • trailer gus reed tara austin audrey biche narrative short film fiction narrative"
+      "artists": [
+        "Audrey Biche"
+      ]
     },
     {
       "slate": 10415,
@@ -2125,24 +2030,17 @@
       ]
     },
     {
-      "key": "s10387",
       "slate": 10387,
       "title": "Chez Alfred",
-      "dir": "Anaïde Rozam",
-      "prod": "Une Fille Productions",
-      "dops": [
-        "Fabien Faure"
-      ],
+      "sub": "Anaïde Rozam\nUne Fille Productions",
+      "img": "https://images.slatecdn.net/UYbNycmojfTfOyuaIXFd0tSpllQKZXPo8NAlq7D6lo0/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy9h/YmMxNGY2Yi04ZWRj/LTQyMjAtYTAwNS01/ZGU1MzQ2ZmI2Y2Mv/c3RpbGxzLWNoZXot/YWxmcmVkLWZhYmll/bi1mYXVyZS0yLmpw/Zw.webp",
       "cats": [
-        "SHORT FILM"
-      ],
-      "types": [
         "Short Film",
         "narrative"
       ],
-      "video": "",
-      "full": "",
-      "img": "https://images.slatecdn.net/UYbNycmojfTfOyuaIXFd0tSpllQKZXPo8NAlq7D6lo0/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy9h/YmMxNGY2Yi04ZWRj/LTQyMjAtYTAwNS01/ZGU1MzQ2ZmI2Y2Mv/c3RpbGxzLWNoZXot/YWxmcmVkLWZhYmll/bi1mYXVyZS0yLmpw/Zw.webp",
+      "artists": [
+        "Fabien Faure"
+      ],
       "images": [
         "https://images.slatecdn.net/UYbNycmojfTfOyuaIXFd0tSpllQKZXPo8NAlq7D6lo0/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy9h/YmMxNGY2Yi04ZWRj/LTQyMjAtYTAwNS01/ZGU1MzQ2ZmI2Y2Mv/c3RpbGxzLWNoZXot/YWxmcmVkLWZhYmll/bi1mYXVyZS0yLmpw/Zw.webp",
         "https://images.slatecdn.net/FZIOg7ipO9hbXKZsjAuEMMqNrYrlbwfqfAwQ_oMUNJI/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy85/M2FmMzAyOC0wYWQ3/LTQzMzAtOWNhZC0y/OTc0NTNkMDJmMWMv/c3RpbGxzLWNoZXot/YWxmcmVkLWZhYmll/bi1mYXVyZS01Lmpw/Zw.webp",
@@ -2167,15 +2065,7 @@
         "https://images.slatecdn.net/iDsW37Ff3cNHw1gBP7ClmNWZFpSLFj5pJDcsx2m8ycA/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy80/YWNhZTZlZS1mNmFh/LTQxN2QtYTUyNS1h/Nzg0MjdiNzVlMWMv/c3RpbGxzLWNoZXot/YWxmcmVkLWZhYmll/bi1mYXVyZS04NC5q/cGc.webp",
         "https://images.slatecdn.net/Ki41VP2-ahgJr_frPlrTtkPbx2V9F1LIcoUc1kl_bSU/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy82/MzVmYjQxOC1iZWZl/LTRlMGMtYWE5Zi03/OWUzZWIyYzQyZGMv/c3RpbGxzLWNoZXot/YWxmcmVkLWZhYmll/bi1mYXVyZS04OC5q/cGc.webp",
         "https://images.slatecdn.net/NdyqECrRtiu9Jx29Gj556Ns2mHbpfGbNyh3bmTRh4io/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy80/MTM4MTg1NS03OTky/LTRjZWQtYmFhNC0x/NzU1MWZmYTBjYTkv/c3RpbGxzLWNoZXot/YWxmcmVkLWZhYmll/bi1mYXVyZS5qcGc.webp"
-      ],
-      "pages": [
-        {
-          "slug": "fabien-faure-cinematographer",
-          "name": "Fabien Faure"
-        }
-      ],
-      "at": "2026-01-26",
-      "hay": "chez alfred anaide rozam une fille productions fabien faure short film short film narrative image images stills still photo photos"
+      ]
     },
     {
       "slate": 11253,
