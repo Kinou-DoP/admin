@@ -14320,6 +14320,13 @@
       ],
       "full": "https://d3toxii6rvamjf.cloudfront.net/nous/mxpzn1b5uaatts/web.mp4",
       "enc": null,
+      "pend": {
+        "thumb": {
+          "path": "data/encode/rapide-1797418088263-7lby4.json",
+          "id": "mxq0bl1jg52gud",
+          "t": 218.526
+        }
+      },
       "client": "Orelsan",
       "cshow": false
     },
