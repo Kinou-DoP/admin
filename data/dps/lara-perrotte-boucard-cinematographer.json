@@ -318,7 +318,20 @@
         "Short Film",
         "Trailer",
         "narrative"
-      ]
+      ],
+      "info": {
+        "awards": "Best Drama, The Shortest Nights 2026\nOfficial selection • International Shorts (compétition Best International Short Film), Palm Springs International ShortFest 2026\nOfficial selection, Vancouver Asian Film Festival 2026\nOfficial selection, San Jose International Short Film Festival 2026\nOfficial selection, Short'Up Rouen Film Festival 2026\nOfficial selection, Coronado Island Film Festival 2026\nOfficial selection, Durham Region International Film Festival 2026\nOfficial selection, Dinard Festival du film britannique et irlandais 2026",
+        "awardsFrom": {
+          "6d17767634e5": "Best Drama, The Shortest Nights 2026",
+          "f06b1f0dc938": "Official selection • International Shorts (compétition Best International Short Film), Palm Springs International ShortFest 2026",
+          "111bbbce6708": "Official selection, Vancouver Asian Film Festival 2026",
+          "9064c13af026": "Official selection, San Jose International Short Film Festival 2026",
+          "cfe3026c506e": "Official selection, Short'Up Rouen Film Festival 2026",
+          "fc971ed86b13": "Official selection, Coronado Island Film Festival 2026",
+          "744852ff8e4d": "Official selection, Durham Region International Film Festival 2026",
+          "c61fdbf1718f": "Official selection, Dinard Festival du film britannique et irlandais 2026"
+        }
+      }
     },
     "10405": {
       "zoom": 1.08,
