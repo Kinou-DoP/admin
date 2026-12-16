@@ -3,9 +3,14 @@
     {
       "id": "mxqe5hhuay9flh",
       "kind": "film",
-      "key": "depot/q94anyqg2jj3cj2unmsz/HARRY-POTTER-Bande-Annonce-officielle-VF-HBO-Max.mp4"
+      "key": "depot/q94anyqg2jj3cj2unmsz/HARRY-POTTER-Bande-Annonce-officielle-VF-HBO-Max.mp4",
+      "progress": {
+        "step": "lecture",
+        "pct": 0
+      }
     }
   ],
   "at": "2026-12-16T17:15:28.041Z",
-  "by": "Gurvan"
+  "by": "Gurvan",
+  "startedAt": "2026-12-16T17:16:13.543Z"
 }
