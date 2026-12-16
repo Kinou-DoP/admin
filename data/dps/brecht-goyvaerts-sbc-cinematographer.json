@@ -286,7 +286,13 @@
       "types": [
         "Feature Film",
         "narrative"
-      ]
+      ],
+      "info": {
+        "awards": "Official selection • Plus Parcours, Film Fest Gent 2024",
+        "awardsFrom": {
+          "7d61103e8f3e": "Official selection • Plus Parcours, Film Fest Gent 2024"
+        }
+      }
     },
     "9288": {
       "types": [
