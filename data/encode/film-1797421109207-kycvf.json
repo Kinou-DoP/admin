@@ -4,9 +4,14 @@
       "id": "mxq24c0nqeotco",
       "kind": "film",
       "key": "depot/fhpvtni48vgmdvrp46nv/BICHE-Narrative-Reel-27_V4.mov",
-      "web": true
+      "web": true,
+      "progress": {
+        "step": "lecture",
+        "pct": 0
+      }
     }
   ],
   "at": "2026-12-16T11:38:29.207Z",
-  "by": "Gurvan"
+  "by": "Gurvan",
+  "startedAt": "2026-12-16T11:39:35.028Z"
 }
