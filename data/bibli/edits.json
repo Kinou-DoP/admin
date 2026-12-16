@@ -14551,10 +14551,36 @@
         "edito"
       ],
       "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mxq58zv2zxvvbo/vignette-12247-800.webp",
+      "snip": {
+        "s": 12.44,
+        "d": 1.68,
+        "parts": [
+          {
+            "s": 12.44,
+            "d": 1.68
+          },
+          {
+            "s": 48.84,
+            "d": 0.84
+          },
+          {
+            "s": 55.56,
+            "d": 2.44
+          }
+        ]
+      },
       "thumbT": 12.247,
       "hist": {
         "img": [
           "https://d3toxii6rvamjf.cloudfront.net/nous/mxq4ckwaxu9gys/vignette-800.webp"
+        ],
+        "snip": [
+          {
+            "s": 39.333,
+            "d": 5,
+            "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mxq4ckwaxu9gys/extrait-39333.mp4",
+            "vf": "https://d3toxii6rvamjf.cloudfront.net/nous/mxq4ckwaxu9gys/web.mp4"
+          }
         ]
       },
       "client": "Vogue",
