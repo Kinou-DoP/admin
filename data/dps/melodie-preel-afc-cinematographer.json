@@ -265,7 +265,13 @@
       "types": [
         "Narrative"
       ],
-      "zoom": 1.08
+      "zoom": 1.08,
+      "info": {
+        "awards": "Official selection • Hors compétition, Canneseries 2024",
+        "awardsFrom": {
+          "c8b211447c99": "Official selection • Hors compétition, Canneseries 2024"
+        }
+      }
     },
     "8519": {
       "types": [
