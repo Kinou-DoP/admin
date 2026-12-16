@@ -289,7 +289,7 @@
         el("div", { class: "fwbtns" }, [el("button", { type: "button", class: "btn primary", text: "Enregistrer", on: { click: function (e) {
           var list = also && also.firstChild.checked ? xs.concat(sibs) : xs;
           var links = [];
-          order.forEach(function (k) { var f = chosen[k], ps = linkPages(f); ps.forEach(function (p) { links.push({ page: p.slug, slate: String(f.slate), title: f.title }); });
+          order.forEach(function (k) { var f = chosen[k], ps = linkPages(f); ps.forEach(function (p) { links.push({ page: p.slug, slate: String(f.slate || f.key), title: f.title }); });
             if (!ps.length) links.push({ page: "vc", slate: String(f.slate || f.key), title: f.title }); }); // film sans fiche : le prix va sur le film du video club (data/bibli/edits.json)
           var bs = JSON.parse(JSON.stringify(list)), ys = list.map(function (x) {
             var y = JSON.parse(JSON.stringify(x)); if (links.length) y.links = links; else delete y.links;
