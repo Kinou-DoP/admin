@@ -14480,7 +14480,10 @@
         "Audrey Biche"
       ],
       "types": [
-        "commercial"
+        "commercial",
+        "sport",
+        "ski",
+        "snow"
       ],
       "client": "H&M",
       "cshow": false
