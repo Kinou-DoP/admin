@@ -4,13 +4,26 @@
       "id": "mxq1tgxd1schct",
       "kind": "film",
       "key": "depot/9ayzqatgk6d59fkh9qb9/Black-Egg-Trailer.mov",
-      "progress": {
-        "step": "vignette",
-        "pct": 0
+      "answer": {
+        "full": "https://d3toxii6rvamjf.cloudfront.net/nous/mxq1tgxd1schct/web.mp4",
+        "ws": 24882514,
+        "video": "https://d3toxii6rvamjf.cloudfront.net/nous/mxq1tgxd1schct/extrait-38094.mp4",
+        "snip": {
+          "s": 38.094,
+          "d": 5
+        },
+        "thumbT": 39.094,
+        "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mxq1tgxd1schct/vignette-800.webp",
+        "img1600": "https://d3toxii6rvamjf.cloudfront.net/nous/mxq1tgxd1schct/vignette-1600.webp",
+        "dur": 57.14,
+        "w": 1920,
+        "h": 1080,
+        "os": 82467342
       }
     }
   ],
   "at": "2026-12-16T11:30:08.596Z",
   "by": "Gurvan",
-  "startedAt": "2026-12-16T11:30:43.784Z"
+  "startedAt": "2026-12-16T11:30:43.784Z",
+  "doneAt": "2026-12-16T11:32:11.908Z"
 }
