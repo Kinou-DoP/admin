@@ -5,13 +5,18 @@
       "kind": "film",
       "key": "depot/fhpvtni48vgmdvrp46nv/BICHE-Narrative-Reel-27_V4.mov",
       "web": true,
-      "progress": {
-        "step": "web",
-        "pct": 0
+      "answer": {
+        "full": "https://d3toxii6rvamjf.cloudfront.net/nous/mxq24c0nqeotco/web.mp4",
+        "ws": 44926357,
+        "dur": 72.322,
+        "w": 1920,
+        "h": 1080,
+        "os": 108997173
       }
     }
   ],
   "at": "2026-12-16T11:38:29.207Z",
   "by": "Gurvan",
-  "startedAt": "2026-12-16T11:39:35.028Z"
+  "startedAt": "2026-12-16T11:39:35.028Z",
+  "doneAt": "2026-12-16T11:40:52.676Z"
 }
