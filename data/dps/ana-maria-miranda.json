@@ -95,6 +95,23 @@
   ],
   "clips": [
     {
+      "title": "Vogue Turkey x Cartier",
+      "sub": "Tansi Makele\nMyself Production",
+      "video": "https://d3toxii6rvamjf.cloudfront.net/nous/mxq4ckwaxu9gys/extrait-39333.mp4",
+      "full": "https://d3toxii6rvamjf.cloudfront.net/nous/mxq4ckwaxu9gys/web.mp4",
+      "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mxq58zv2zxvvbo/vignette-12247-800.webp",
+      "slate": "emxq4ckwaxu9gys",
+      "cat": "COMMERCIAL"
+    },
+    {
+      "title": "Numéro Netherland",
+      "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/11495/8c702340-d6df-11f1-a349-0215583debcb.mp4",
+      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/a924266c-c464-40fd-97f3-860d0465d90a-0x1080.5000.mp4",
+      "img": "https://images.slatecdn.net/uEzpXlaclQNCqvsiLAkoRIXk8Zy5ZSIxV_megwa1qBE/rs:fill:1440:810:1/q:80/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy83/OTU2YzVmZi1hY2Iw/LTRkNTEtYmNlOS00/MzI0ODllYjcxNjEv/MTc5MzYzOTEzNjI5/Ni5qcGc?v=1&format=webp",
+      "cat": "COMMERCIAL",
+      "slate": 11495
+    },
+    {
       "title": "Vogue • Türkiye",
       "sub": "Ana Maria Miranda\nvogue",
       "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/11338/dd04bad2-c25b-11f1-a349-0215583debcb.mp4",
@@ -104,14 +121,6 @@
       "slate": 11338,
       "featured": true,
       "featuredOrder": 4
-    },
-    {
-      "title": "Numéro Netherland",
-      "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/11495/8c702340-d6df-11f1-a349-0215583debcb.mp4",
-      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/a924266c-c464-40fd-97f3-860d0465d90a-0x1080.5000.mp4",
-      "img": "https://images.slatecdn.net/uEzpXlaclQNCqvsiLAkoRIXk8Zy5ZSIxV_megwa1qBE/rs:fill:1440:810:1/q:80/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy83/OTU2YzVmZi1hY2Iw/LTRkNTEtYmNlOS00/MzI0ODllYjcxNjEv/MTc5MzYzOTEzNjI5/Ni5qcGc?v=1&format=webp",
-      "cat": "COMMERCIAL",
-      "slate": 11495
     },
     {
       "title": "Juliette Has A Gun • Purple Trouble",
