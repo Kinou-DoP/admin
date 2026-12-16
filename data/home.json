@@ -159,7 +159,7 @@
       },
       "legend": "Fred de Pontcharra\nObvious"
     },
-    "null": {
+    "emxn9psa54qzrzz": {
       "film": "Boss",
       "legend": "Cole Borgstadt\nStudio Lou",
       "song": "FW26"
@@ -245,95 +245,31 @@
       }
     },
     {
-      "key": "emxn9psa54qzrzz",
-      "slate": null,
-      "dir": "Cole Borgstadt",
-      "prod": "Studio Lou",
-      "dops": [
-        "Jenna Huskisson"
-      ],
-      "cats": [
-        "COMMERCIAL"
-      ],
-      "types": [
-        "commercial",
-        "Campaign Film",
-        "New York",
-        "Lifestyle"
-      ],
+      "slate": "emxn9psa54qzrzz",
       "video": "https://d3toxii6rvamjf.cloudfront.net/nous/mxn9psa54qzrzz/extrait-41713.mp4",
-      "full": "https://d3toxii6rvamjf.cloudfront.net/nous/mxn9psa54qzrzz/web.mp4",
       "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mxn9v5fw6b8f3w/vignette-26581-800.webp",
-      "images": null,
-      "pages": [
-        {
-          "slug": "jenna-huskisson",
-          "name": "Jenna Huskisson"
-        }
-      ],
-      "at": "2026-12-14T12:47:48.845Z",
-      "snip": {
-        "s": 25.943,
-        "d": 1.043,
-        "parts": [
+      "full": "https://d3toxii6rvamjf.cloudfront.net/nous/mxn9psa54qzrzz/web.mp4",
+      "src": {
+        "film": "Boss",
+        "song": "FW26",
+        "legend": "Cole Borgstadt\nStudio Lou",
+        "dps": [
           {
-            "s": 25.943,
-            "d": 1.043
-          },
-          {
-            "s": 32.991,
-            "d": 3.254
-          },
-          {
-            "s": 47.839,
-            "d": 1.627
-          }
-        ],
-        "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mxna777cy3k2i4/montage-25943-1043_32991-3254_47839-1627.mp4",
-        "vf": "https://d3toxii6rvamjf.cloudfront.net/nous/mxn9psa54qzrzz/web.mp4"
-      },
-      "size": 183849384,
-      "ws": 61282143,
-      "os": 183849384,
-      "dur": 62.57,
-      "w": 2880,
-      "h": 2160,
-      "by": "Gurvan",
-      "mkey": "depot/3kjqvixcjeriju8p26wx/boss_nyc_2026_v2-2160p-.mp4",
-      "src": "upload",
-      "_orig": {
-        "title": "boss nyc 2026 v2 (2160p)",
-        "dir": "Cole Borgstadt",
-        "prod": "Studio Lou",
-        "dops": [
-          "Jenna Huskisson"
-        ],
-        "types": [],
-        "full": "https://d3toxii6rvamjf.cloudfront.net/nous/mxn9psa54qzrzz/web.mp4",
-        "video": "https://d3toxii6rvamjf.cloudfront.net/nous/mxn9psa54qzrzz/extrait-41713.mp4",
-        "images": null,
-        "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mxn9psa54qzrzz/vignette-800.webp",
-        "snip": {
-          "s": 41.713,
-          "d": 5,
-          "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mxn9psa54qzrzz/extrait-41713.mp4",
-          "vf": "https://d3toxii6rvamjf.cloudfront.net/nous/mxn9psa54qzrzz/web.mp4"
-        }
-      },
-      "thumbT": 26.581,
-      "hist": {
-        "img": [
-          "https://d3toxii6rvamjf.cloudfront.net/nous/mxn9psa54qzrzz/vignette-800.webp"
-        ],
-        "snip": [
-          {
-            "s": 41.713,
-            "d": 5,
-            "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mxn9psa54qzrzz/extrait-41713.mp4",
-            "vf": "https://d3toxii6rvamjf.cloudfront.net/nous/mxn9psa54qzrzz/web.mp4"
+            "name": "Jenna Huskisson",
+            "slug": "jenna-huskisson"
           }
         ]
       },
+      "film": "Boss",
+      "song": "FW26",
+      "legend": "Cole Borgstadt\nStudio Lou",
+      "dps": [
+        {
+          "name": "Jenna Huskisson",
+          "slug": "jenna-huskisson"
+        }
+      ],
+      "legendOwn": true,
       "extras": [
         {
           "title": "Stills",
@@ -353,10 +289,19 @@
           "up": true
         }
       ],
-      "client": "Boss",
-      "cshow": false,
-      "libEdited": true,
-      "hay": "boss fw26 cole borgstadt studio lou boss jenna huskisson commercial commercial campaign film new york lifestyle"
+      "hist": {
+        "img": [
+          "https://d3toxii6rvamjf.cloudfront.net/nous/mxn9psa54qzrzz/vignette-800.webp"
+        ],
+        "snip": [
+          {
+            "s": 41.713,
+            "d": 5,
+            "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mxn9psa54qzrzz/extrait-41713.mp4",
+            "vf": "https://d3toxii6rvamjf.cloudfront.net/nous/mxn9psa54qzrzz/web.mp4"
+          }
+        ]
+      }
     },
     {
       "slate": 11559,
