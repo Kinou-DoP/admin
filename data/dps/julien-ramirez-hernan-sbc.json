@@ -649,7 +649,15 @@
           "img": "https://images.slatecdn.net/0X3thh8ArSDYfJTJh0KYgxkIcrnmr0Sghn0wPZKfNgw/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy9j/ZDZmMTcwZC1kODhl/LTQ4OWQtOWU4NC0x/NjY2ODBlMjA1NTcv/Y2FwdHVyZS1kLWVj/cmFuLTIwMjQtMDgt/MjctYS0xMS4zMC41/NC5wbmc.webp",
           "key": "s8981"
         }
-      ]
+      ],
+      "info": {
+        "awards": "Prix du jury citoyen, Love International Film Festival 2025\nPrix du meilleur acteur (Marco Luraschi), Festival du Film Francophone d'Angoulême 2024\nOfficial selection • Avant-premières, Arras Film Festival 2024",
+        "awardsFrom": {
+          "8ee5fb61ca4a": "Prix du jury citoyen, Love International Film Festival 2025",
+          "5bf154be792a": "Prix du meilleur acteur (Marco Luraschi), Festival du Film Francophone d'Angoulême 2024",
+          "3e268ed65d34": "Official selection • Avant-premières, Arras Film Festival 2024"
+        }
+      }
     },
     "9746": {
       "zoom": 1.37
