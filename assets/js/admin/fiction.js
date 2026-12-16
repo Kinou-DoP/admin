@@ -272,7 +272,7 @@
     view.appendChild(el("button", { type: "button", class: "btn primary selbtn", text: "Modifier la sélection", on: { click: function () {
       pageSel("Fiction", fic.films || [], function (l) { fic.films = l.map(function (f) { return f.cats ? f : pageFilm(f); }); delete fic.reel; delete fic.readError; }, publishFic, renderFic, true);
     } } }));
-    view.appendChild(el("p", { class: "lead", text: "Une bande Slate des films de fiction. Pour chaque film : son onglet (New release, Coming soon, Past release), son genre et ses plateformes (affichés à la sélection), , sa date de sortie (affichée au survol dans New releases et Coming soon), son affiche et ses stills." }));
+    view.appendChild(el("p", { class: "lead", text: "Les films de fiction. Pour chaque film : son onglet (New release, Coming soon, Past release), son genre et ses plateformes (affichés à la sélection), , sa date de sortie (affichée au survol dans New releases et Coming soon), son affiche et ses stills." }));
     var input = el("input", { type: "url", class: "nodirty", placeholder: "Lien de la bande Slate (shots.re/… ou kinou.slateapp.com/…)", value: fic.reel || "" });
     var st = el("p", { class: "hint" });
     st.textContent = fic.readError ? "Dernière lecture impossible : " + fic.readError
@@ -302,8 +302,8 @@
         })();
       }, function (e) { st.textContent = e.message; imp.disabled = false; });
     });
-    view.appendChild(el("section", {}, [el("h2", { text: "Bande Slate" }), el("div", { class: "row" }, [el("div", { class: "grow" }, [input]), imp]), st]));
-    view.appendChild((fic.films || []).length ? filmsSection() : el("section", {}, [el("h2", { text: "Films" }), el("p", { class: "empty", text: "Pas encore de films : relisez la bande." })]));
+    // Section « Bande Slate » (lien + « Relire la bande ») retirée (Gus 16/12) : la sélection se fait avec « Modifier la sélection ».
+    view.appendChild((fic.films || []).length ? filmsSection() : el("section", {}, [el("h2", { text: "Films" }), el("p", { class: "empty", text: "Pas encore de films : ajoute-en avec « Modifier la sélection »." })]));
     bar.hidden = false;
     seeLink.href = SITE_VIEW + "/#fiction"; seeLink.hidden = false; ficBadge();
     if (flash) status(flash, "ok"); else if (dirty) touch(); else status("");

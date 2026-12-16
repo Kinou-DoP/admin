@@ -296,7 +296,7 @@
     view.appendChild(el("button", { type: "button", class: "btn primary selbtn", text: "Modifier la sélection", on: { click: function () {
       pageSel("Spotlight", spot.films || [], function (l) { spot.films = l.map(function (f) { return f.cats ? f : pageFilm(f); }); delete spot.reel; delete spot.readError; }, publishSpot, renderSpot, true); // films ajoutés en haut (Gus 26/11)
     } } }));
-    view.appendChild(el("p", { class: "lead", text: "Une bande Slate de films de tous les chefs op, sur la page Spotlight du site : onglet ALL (tous les films, dans l'ordre de la bande) puis un onglet par catégorie." }));
+    view.appendChild(el("p", { class: "lead", text: "Les films de tous les chefs op, sur la page Spotlight du site : onglet ALL (tous les films, dans l'ordre de la sélection) puis un onglet par catégorie." }));
     // Bande Slate
     var input = el("input", { type: "url", class: "nodirty", placeholder: "Lien de la bande Slate (shots.re/… ou kinou.slateapp.com/…)", value: spot.reel || "https://shots.re/206850" });
     var st = el("p", { class: "hint" });
@@ -328,7 +328,7 @@
         })();
       }, function (e) { st.textContent = e.message; imp.disabled = false; });
     });
-    view.appendChild(el("section", {}, [el("h2", { text: "Bande Slate" }), el("div", { class: "row" }, [el("div", { class: "grow" }, [input]), imp]), st]));
+    // Section « Bande Slate » (lien + « Relire la bande ») retirée (Gus 16/12) : la sélection se fait avec « Modifier la sélection ».
     // Onglets
     var catsIn = el("input", { type: "text", value: spot.categories.join(", ") });
     catsIn.addEventListener("input", function () {
@@ -344,7 +344,7 @@
     flash = "";
   }
   function spotFilms() {
-    if (!(spot.films || []).length) return el("div", { class: "spotfilms" }, [el("section", {}, [el("h2", { text: "Films" }), el("p", { class: "empty", text: "Pas encore de films : relisez la bande." })])]);
+    if (!(spot.films || []).length) return el("div", { class: "spotfilms" }, [el("section", {}, [el("h2", { text: "Films" }), el("p", { class: "empty", text: "Pas encore de films : ajoute-en avec « Modifier la sélection »." })])]);
     return el("div", { class: "spotfilms" }, [filmsSection()]);
   }
   // Publication : on repart du fichier en ligne (films lus par le robot entre-temps) et on n'y écrit que le lien, les onglets
