@@ -14372,7 +14372,10 @@
           "key": "s11502"
         }
       ],
-      "awards": "Official selection • U.S. Fiction Short Films, Sundance Film Festival 2027"
+      "awards": "Official selection • U.S. Fiction Short Films, Sundance Film Festival 2027",
+      "awardsFrom": {
+        "b2fbc831195b": "Official selection • U.S. Fiction Short Films, Sundance Film Festival 2027"
+      }
     },
     "s10722": {
       "awards": "Nominated, Best Cinematography • Music Video, Prix AFC 2027\nNominated, Mise en Lumière Award, Prix AFC 2027",
