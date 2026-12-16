@@ -34,7 +34,13 @@
       ]
     },
     "11034": {
-      "title": "Marinette"
+      "title": "Marinette",
+      "info": {
+        "awards": "Official selection, Festival International du Film Politique de Carcassonne (FIFP) 2027",
+        "awardsFrom": {
+          "ff3876e441d8": "Official selection, Festival International du Film Politique de Carcassonne (FIFP) 2027"
+        }
+      }
     },
     "11037": {
       "title": "Le Portail"

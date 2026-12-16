@@ -817,7 +817,13 @@
         "key": "emxekczzgk1xau5",
         "img": "https://d3toxii6rvamjf.cloudfront.net/depot/cta4s9xpkrfgjgzfvigj/vignette.webp"
       },
-      "title": "GLITCH"
+      "title": "GLITCH",
+      "info": {
+        "awards": "Official selection, Festival du court métrage de Clermont-Ferrand 2026",
+        "awardsFrom": {
+          "a563e3c15e6b": "Official selection, Festival du court métrage de Clermont-Ferrand 2026"
+        }
+      }
     },
     "emxel81nsmd4vd4": {
       "title": "Voyage à Santarem"
