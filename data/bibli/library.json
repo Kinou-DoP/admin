@@ -1496,7 +1496,9 @@
       "w": 1920,
       "h": 1080,
       "ws": 8050290,
-      "os": 37476506
+      "os": 37476506,
+      "grp": "gmxq2t328",
+      "gi": 0
     },
     {
       "key": "emxq2q6g3mcvnwf",
@@ -1512,7 +1514,9 @@
       "size": 37664929,
       "at": "2026-12-16T11:55:28.418Z",
       "by": "Gurvan",
-      "mkey": "depot/niv7rj347n8jtw2pm9h6/2026_H-M_SKI_SOFT_AND_SKI_16x9_03_SOFT_MOVE_10sec.mp4"
+      "mkey": "depot/niv7rj347n8jtw2pm9h6/2026_H-M_SKI_SOFT_AND_SKI_16x9_03_SOFT_MOVE_10sec.mp4",
+      "grp": "gmxq2t328",
+      "gi": 1
     }
   ]
 }
