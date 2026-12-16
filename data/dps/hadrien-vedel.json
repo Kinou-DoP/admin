@@ -1041,7 +1041,13 @@
         "Documentary",
         "Narrative"
       ],
-      "zoomPos": "50% 52.3%"
+      "zoomPos": "50% 52.3%",
+      "info": {
+        "awards": "Official selection, Festival International du Film Politique de Carcassonne (FIFP) 2027",
+        "awardsFrom": {
+          "9424a1195ca5": "Official selection, Festival International du Film Politique de Carcassonne (FIFP) 2027"
+        }
+      }
     },
     "11145": {
       "zoom": 1.05,
