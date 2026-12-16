@@ -1451,12 +1451,12 @@
       "src": "upload",
       "enc": {
         "path": "data/encode/film-1797420602353-0ce81.json",
-        "id": "mxq1tgxd1schct",
-        "sending": true
+        "id": "mxq1tgxd1schct"
       },
       "size": 82467342,
       "at": "2026-12-16T11:30:02.353Z",
-      "by": "Gurvan"
+      "by": "Gurvan",
+      "mkey": "depot/9ayzqatgk6d59fkh9qb9/Black-Egg-Trailer.mov"
     }
   ]
 }
