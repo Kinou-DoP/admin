@@ -285,7 +285,13 @@
       "types": [
         "Narrative",
         "TV Serie"
-      ]
+      ],
+      "info": {
+        "awards": "Nominated, Meilleure série de 26 minutes, Festival de la Fiction de La Rochelle 2023",
+        "awardsFrom": {
+          "49910f46c0bb": "Nominated, Meilleure série de 26 minutes, Festival de la Fiction de La Rochelle 2023"
+        }
+      }
     },
     "8567": {
       "zoom": 1.25,
