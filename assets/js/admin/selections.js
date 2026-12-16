@@ -132,6 +132,24 @@
     });
     return ch ? json(d) : null;
   }
+  // Films du video club sans fiche (liens `page: "vc"`) : les prix vont dans `awards` du film (data/bibli/edits.json), même règles que sur les fiches.
+  function awVc(text, ok, all) {
+    if (!text) return null;
+    var d = JSON.parse(text), fl = d.films = d.films || {}, ch = false, keys = {};
+    all.forEach(function (x) { (x.links || []).forEach(function (l) { if (l.page === "vc") keys[vcKey(l.slate)] = 1; }); });
+    Object.keys(fl).forEach(function (k) { if (fl[k] && fl[k].awardsFrom) keys[k] = 1; });
+    Object.keys(keys).forEach(function (k) {
+      var mine = ok.filter(function (x) { return (x.links || []).some(function (l) { return l.page === "vc" && vcKey(l.slate) === k; }); });
+      var e = fl[k] || {}, ov = {}; ov[k] = { info: { awards: e.awards, awardsFrom: e.awardsFrom, awardsHidden: e.awardsHidden } };
+      Object.keys(ov[k].info).forEach(function (z) { if (ov[k].info[z] === undefined) delete ov[k].info[z]; });
+      if (!awApply(ov, k, mine)) return;
+      var i = ov[k].info, n = Object.assign({}, e);
+      ["awards", "awardsFrom", "awardsHidden"].forEach(function (z) { if (i[z] && (!Array.isArray(i[z]) || i[z].length)) n[z] = i[z]; else delete n[z]; });
+      if (Object.keys(n).length) fl[k] = n; else delete fl[k];
+      ch = true;
+    });
+    return ch ? json(d) : null;
+  }
   var awT = 0, awBusy = null;
   function awardsSoon() { soon("awards", awardsSync, 1500); }
   function awardsSync() {
@@ -153,6 +171,7 @@
           : (x.dops || []).some(function (n) { return sortNrm(rcBase(n)) === sortNrm(rcBase(name)); }); });
         files.push({ path: "data/dps/" + sl + ".json", edit: function (t) { var r = awFile(t, mine, false, sl); if (r) awDone[sl] = 1; return r; } });
       });
+      files.push({ path: BIB_EDITS, edit: function (t) { return awVc(t, ok, sel.found); } });
       return commit(files, "Prix & sélections des films mis à jour depuis Nos sélections (admin, " + user.login + ")");
     }).then(function (r) {
       if (note) { note.textContent = r ? "Site : prix & sélections des films mis à jour." : "Site : prix & sélections à jour."; note.className = "awnote hint ok"; }
@@ -252,10 +271,8 @@
       }
       function search() {} // la recherche est maintenant la fenêtre du video club (bibPicker, Gus 16/12)
       function openPicker() {
-        bibPicker("Relier « " + (x0.title || "") + " » à un ou plusieurs films du video club", function (f) {
-            if (!linkPages(f).length) { alert("« " + f.title + " » est au video club mais sur aucune fiche ni la page fiction : le prix ne pourrait pas s'afficher. Ajoute d'abord le film à la fiche du chef op (website ▸ la fiche ▸ Modifier la sélection), puis reviens le relier."); return; }
-            choose(f, true); drawPick(); },
-          { dop: rcBase((x0.dops || [])[0] || ""), exclude: function (f) { return !f.slate; }, note: function (f) { return linkPages(f).length ? "" : "⚠ sur aucune fiche"; }, done: function (f) { return !!chosen[f.key]; } });
+        bibPicker("Relier « " + (x0.title || "") + " » à un ou plusieurs films du video club", function (f) { choose(f, true); drawPick(); },
+          { dop: rcBase((x0.dops || [])[0] || ""), exclude: function (f) { return !f.slate; }, note: function (f) { return linkPages(f).length ? "" : "pas sur une fiche : le prix ira sur le film du video club"; }, done: function (f) { return !!chosen[f.key]; } });
       }
       var label = (x0.title || "Sans titre") + (xs.length > 1 ? " (" + xs.length + " trouvailles)" : " — " + x0.festName);
       // Les autres trouvailles du même film (même projet, sinon même titre), confirmées ou à vérifier : reliées aussi (case cochée).
@@ -272,7 +289,8 @@
         el("div", { class: "fwbtns" }, [el("button", { type: "button", class: "btn primary", text: "Enregistrer", on: { click: function (e) {
           var list = also && also.firstChild.checked ? xs.concat(sibs) : xs;
           var links = [];
-          order.forEach(function (k) { var f = chosen[k]; linkPages(f).forEach(function (p) { links.push({ page: p.slug, slate: String(f.slate), title: f.title }); }); });
+          order.forEach(function (k) { var f = chosen[k], ps = linkPages(f); ps.forEach(function (p) { links.push({ page: p.slug, slate: String(f.slate), title: f.title }); });
+            if (!ps.length) links.push({ page: "vc", slate: String(f.slate), title: f.title }); }); // film sans fiche : le prix va sur le film du video club (data/bibli/edits.json)
           var bs = JSON.parse(JSON.stringify(list)), ys = list.map(function (x) {
             var y = JSON.parse(JSON.stringify(x)); if (links.length) y.links = links; else delete y.links;
             y.linkBy = user && user.login || ""; y.linkAt = new Date().toISOString(); return y; });

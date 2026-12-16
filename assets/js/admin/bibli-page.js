@@ -1834,8 +1834,18 @@
       if (lib && lib.head) {
         var rcq = el("input", { type: "search", class: "nodirty", placeholder: "Film de k-recup : titre, réal, prod, chef op…" }), rcres = el("div", { class: "selres" }), rcmsg = el("span", { class: "fmsg" });
         var rcck = el("input", { type: "checkbox", class: "nodirty", checked: true }), rcdone = null;
-        var rcbox = el("div", { class: "field bimprc" }, [el("span", { class: "label", text: "Relier à un film de k-recup (copie réal et prod)" }), rcq,
-          el("label", { class: "rcag" }, [rcck, "Passer le film en « Récupéré » dans k-recup"]), rcres, rcmsg]);
+        var rcinfo = el("p", { class: "hint rcnow" }), rcsearch = el("div", {}, [rcq, el("label", { class: "rcag" }, [rcck, "Passer le film en « Récupéré » dans k-recup"]), rcres]);
+        var rcbox = el("div", { class: "field bimprc" }, [el("span", { class: "label", text: "Relier à un film de k-recup (copie réal et prod)" }), rcinfo, rcsearch, rcmsg]);
+        var rcLinked = function () { var k = vcKey(it.key); return ((proj && proj.projects) || []).filter(function (q) { return (q.films || []).indexOf(k) > -1; }); };
+        var rcShow = function () { // en haut : le projet k-recup auquel ce film est déjà relié (Gus 16/12), avec « Changer »
+          var l = rcLinked(); rcinfo.textContent = "";
+          if (!l.length) { rcinfo.textContent = "Ce film n'est relié à aucun projet de k-recup."; rcsearch.hidden = false; return; }
+          rcsearch.hidden = true;
+          l.forEach(function (q) {
+            rcinfo.appendChild(el("span", {}, ["Relié au projet k-recup « ", el("strong", { text: q.title || q.id }), " » · " + [(q.directors || []).join(", "), q.prod, rcSt(q)].filter(Boolean).join(" · ") + " "]));
+          });
+          rcinfo.appendChild(el("button", { type: "button", class: "btn", text: "Changer", on: { click: function () { rcsearch.hidden = false; rcq.focus(); } } }));
+        };
         var rcOk = function () { return typeof projRead === "function" ? (proj ? Promise.resolve(proj) : projRead()) : Promise.reject(new Error("récupération indisponible")); };
         var rcApply = function (pj) {
           var q = JSON.parse(JSON.stringify(pj)), key = vcKey(it.key);
@@ -1843,8 +1853,14 @@
           if (!(it.dops || []).filter(Boolean).length) it.dops = (pj.dops || []).map(function (d) { return rcBase(d); }).filter(Boolean);
           q.films = (q.films || []).filter(function (x) { return x !== key; }).concat(key); q.filmsBy = "human"; delete q.filmsProches; q._fl = true;
           if (rcck.checked) { q.recovered = true; if (q.recup && q.recup.statut) q.recup.statut = "Récupéré"; }
+          var olds = [], news = [q];
+          rcLinked().filter(function (o) { return o.id !== pj.id; }).forEach(function (o) { // film déjà relié à un autre projet : on le détache, et on propose de le remettre « pas récupéré »
+            var o2 = JSON.parse(JSON.stringify(o)); o2.films = (o2.films || []).filter(function (x) { return x !== key; }); o2._fl = true; o2.filmsBy = "human";
+            if (rcSt(o) === "Récupéré" && confirm("« " + (o.title || o.id) + " » est passé en « Récupéré » grâce à ce film. Le remettre en « Pas commencé » ?\n\nOK = le décocher · Annuler = le laisser récupéré")) { o2.recovered = false; if (o2.recup && o2.recup.statut) o2.recup.statut = "Pas commencé"; }
+            olds.push(o); news.push(o2);
+          });
           rcmsg.textContent = "Enregistrement dans k-recup…";
-          rcSaveLog([pj], [q], (q.title || q.id) + " ↔ " + (it.title || key) + (rcck.checked ? " → Récupéré" : "")).then(function () {
+          rcSaveLog([pj].concat(olds), news, (q.title || q.id) + " ↔ " + (it.title || key) + (rcck.checked ? " → Récupéré" : "")).then(function () {
             lib.onChange(); var f2 = filmOf(it.key); close(); // fenêtre rouverte avec les crédits copiés
             setTimeout(function () { if (f2) libEdit(f2, { local: lib.local, head: lib.head }); }, 220);
           }, function (er) { rcmsg.textContent = "Pas enregistré dans k-recup : " + er.message; });
@@ -1862,6 +1878,7 @@
           }, function (er) { rcres.appendChild(el("p", { class: "hint", text: "k-recup indisponible : " + er.message })); });
         };
         rcq.addEventListener("input", rcFind); rcq.addEventListener("focus", function () { rcOk().catch(function () {}); });
+        rcOk().then(rcShow, function () { rcinfo.textContent = ""; });
         box.insertBefore(rcbox, lib.head.nextSibling);
       }
       ov.appendChild(box); document.body.appendChild(ov); eBtns();
