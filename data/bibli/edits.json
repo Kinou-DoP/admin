@@ -14478,7 +14478,12 @@
     "emxq2q6g2bvqrjs": {
       "dops": [
         "Audrey Biche"
-      ]
+      ],
+      "types": [
+        "commercial"
+      ],
+      "client": "H&M",
+      "cshow": false
     }
   }
 }
