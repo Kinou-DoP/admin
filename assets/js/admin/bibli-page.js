@@ -1607,9 +1607,10 @@
       }
       function fsz(n) { return n >= 1e9 ? (n / 1e9).toFixed(1).replace(".", ",") + " Go" : Math.max(1, Math.round(n / 1e6)) + " Mo"; }
       function infoFile(m) {
-        m = m || {}; var l = [];
-        if (m.slate && (m.date || m.at)) l.push("Date sur Slate : " + fdate(m.date || String(m.at).slice(0, 10))); else if (m.at) l.push("Importé le " + fdate(String(m.at).slice(0, 10)) + (m.by ? " par " + m.by : ""));
-        if (m.size) l.push("Fichier d'origine : " + fsz(m.size) + (m.ws ? " → version web " + fsz(m.ws) + " (" + Math.round((1 - m.ws / m.size) * 100) + " % de moins)" : (m.os ? "" : " → version web en préparation")));
+        m = m || {}; var l = [], si = m.slate && slateInfos[String(m.slate)]; // poids et date de création sur Slate (export du 24/11, notes)
+        if (si && !m.size && si[0]) m = Object.assign({}, m, { size: si[0] });
+        if (m.slate && (si && si[1] || m.date || m.at)) l.push("Ajouté sur Slate le " + fdate(si && si[1] || m.date || String(m.at).slice(0, 10))); else if (m.at) l.push("Importé le " + fdate(String(m.at).slice(0, 10)) + (m.by ? " par " + m.by : ""));
+        if (m.size) l.push("Fichier d'origine : " + fsz(m.size) + (m.ws ? " → version web " + fsz(m.ws) + " (" + Math.round((1 - m.ws / m.size) * 100) + " % de moins)" : (m.os || m.slate ? "" : " → version web en préparation")));
         else if (m.ws) l.push("Version web : " + fsz(m.ws));
         if (m.w) l.push(m.w + "×" + m.h); if (m.dur) l.push(Math.floor(m.dur / 60) + " min " + String(Math.round(m.dur % 60)).padStart(2, "0") + " s");
         var ip = el("p", { class: "hint binfo" }); if (m.grpN > 1) { ip.appendChild(linkIcon(m.grpN)); ip.appendChild(document.createTextNode(" Liée à " + (m.grpN - 1) + " autre" + (m.grpN > 2 ? "s" : "") + " vidéo" + (m.grpN > 2 ? "s" : "") + " (importées ensemble) · ")); }

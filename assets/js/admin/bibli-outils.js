@@ -130,7 +130,9 @@
       // Tous les films de Slate (Gus 25/11), y compris ceux qui ne sont sur aucune page : liste privée du dépôt notes
       // (bibli/slate.json : titres, crédits, clients, adresses ; jamais dans ce dépôt public). Sans accès à notes : pages seules.
       gh("/repos/" + NOTES_REPO + "/contents/" + BIB_SLATE, { raw: true, allow404: true }).then(function (t) { return t ? JSON.parse(t) : null; }).catch(function () { bad++; return null; }),
-      gh("/repos/" + NOTES_REPO + "/contents/bibli/originaux.json", { raw: true, allow404: true }).then(function (t) { return t ? JSON.parse(t) : null; }).catch(function () { return null; })]).then(function (r) {
+      gh("/repos/" + NOTES_REPO + "/contents/bibli/originaux.json", { raw: true, allow404: true }).then(function (t) { return t ? JSON.parse(t) : null; }).catch(function () { return null; }),
+      // Poids de l'original et date de création sur Slate (Gus 16/12) : notes/bibli/slate-infos.json (privé), pour la fenêtre d'un film Slate.
+      gh("/repos/" + NOTES_REPO + "/contents/bibli/slate-infos.json", { raw: true, allow404: true }).then(function (t) { return t ? JSON.parse(t) : null; }).catch(function () { return null; })]).then(function (r) {
       var idx = r[0], lib = r[4], meta = (r[5] && r[5].films) || {}, edits = (r[6] && r[6].films) || {};
       ((lib && lib.items) || []).slice().reverse().forEach(function (it) { add(it, null); });
       return Promise.all((idx.dps || []).map(function (d) { return raw("dps/" + d.slug + ".json").then(function (f) { return [d, f]; }); })).then(function (fs) {
@@ -184,7 +186,7 @@
           bibProds(f).forEach(function (x) { put("prod", x); }); put("client", f.client); f.types.forEach(function (c) { put("type", c); }); f.cats.forEach(function (c) { put("cat", c); });
         });
         var nImg = order.filter(bibIsImg).length; if (nImg) sug["type|" + bnrm(BIB_IMG)] = { type: "type", value: BIB_IMG, n: nImg };
-        origs = (r[8] && r[8].films) || {};
+        origs = (r[8] && r[8].films) || {}; slateInfos = (r[9] && r[9].films) || {};
         var res = { films: order, sug: Object.keys(sug).map(function (k) { return sug[k]; }), lib: lib || { items: [] }, pages: pages };
         if (!bad) { bibCache = res; bibAt = Date.now(); } else res.partial = true; // lecture incomplète : pas gardée
         return res;
@@ -229,7 +231,7 @@
   // Extrait en cours de réglage pas encore validé (Gus 22/11 : « Valider ») : jamais enregistré, on garde l'extrait validé.
   function snipOk(x, c) { if (x._snipTmp) { if (x._snipSaved) c.snip = x._snipSaved; else delete c.snip; } return c; }
   // Fichiers ORIGINAUX pour les boutons Download des bandes (Gus 02/12) : films de Slate = chemin de l'original (notes/bibli/originaux.json, privé) ; films envoyés depuis l'ordinateur = leur master (mkey).
-  var origs = {};
+  var origs = {}, slateInfos = {};
   function bibOrigOf(f) { if (f.mkey) return NOUS_CDN + f.mkey; var k = f.slate && origs[String(f.slate)]; return k ? NOUS_CDN + k : ""; }
   function bibOrigForItem(it) { var f = bibCache && bibCache.films.filter(function (x) { return x.key === it.key; })[0]; return it.orig || bibOrigOf(f || it); } // film du video club retrouvé par sa clé (mkey), sinon par son id Slate
   function bibDirs(f) { return String(f.dir || "").split(/\s*,\s*|\s+&\s+/).filter(Boolean); }
