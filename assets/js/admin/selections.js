@@ -214,7 +214,7 @@
       if (pf.length && bib.films.some(function (f) { return pf.indexOf(f.key) > -1 && linkPages(f).length; })) return true;
       var k = x.id + "|" + x.title + "|" + (x.dops || []).join(",");
       if (plc[k] !== undefined) return plc[k];
-      if (!bibT) bibT = bib.films.filter(function (f) { return f.slate && linkPages(f).length; }).map(function (f) {
+      if (!bibT) bibT = bib.films.filter(function (f) { return linkPages(f).length; }).map(function (f) {
         var t = String(f.title || ""); return { f: f, c: [ficTitle(t), t.replace(/[•|]/g, " "), ficTitle(t.replace(/\s*\([^)]*\)/g, " "))].map(tw) };
       });
       var ts = awTitles(x).map(tw), dn = (x.dops || []).map(function (n) { return sortNrm(rcBase(n)); });
@@ -247,7 +247,7 @@
       function choose(f, on) { if (on && !chosen[f.key]) { chosen[f.key] = f; order.push(f.key); } if (!on) { delete chosen[f.key]; order = order.filter(function (k) { return k !== f.key; }); } }
       xs.forEach(function (x) { (x.links || []).forEach(function (l) { var f = bib.films.filter(function (g) { return String(g.slate) === String(l.slate); })[0]; if (f) choose(f, true); }); });
       var x0 = xs[0], pick = el("div", { class: "sellinked" }), msg = el("span", { class: "fmsg" });
-      function films() { return bib.films.filter(function (f) { return f.slate && linkPages(f).length; }); }
+      function films() { return bib.films.filter(function (f) { return linkPages(f).length; }); }
       function where(f) { return linkPages(f).map(function (p) { return p.slug === "fiction" ? "page fiction" : "fiche " + p.name; }).join(", "); }
       var projBy = {}; ((proj && proj.projects) || []).forEach(function (p) { (p.films || []).forEach(function (k) { if (!projBy[k]) projBy[k] = p; }); });
       // Le projet de cette trouvaille : où il en est (récupération) et ses films du video club, à choisir en un clic.

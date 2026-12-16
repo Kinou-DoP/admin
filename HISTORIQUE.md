@@ -566,3 +566,4 @@ remet à la réouverture de la même page (message « Modifications non publiée
 - 16/12 (nuit) : « Relier à un film » (Nos sélections) : les films ajoutés au video club par import (sans numéro Slate, ex. la bande-annonce de Black Egg) étaient cachés ; ils sont proposés, lien `page: "vc"` avec leur clé.
 - 17/12 : Nos sélections : petit triangle après « À vérifier » pour cacher / montrer la liste (mémorisé dans le navigateur).
 - 17/12 : Nos sélections : lien d'un film importé (sans numéro Slate) vers une fiche : on écrit sa clé au lieu de « null » (Black Egg ne se posait pas sur la fiche d'Audrey Biche).
+- 17/12 : tour des endroits qui exigeaient un numéro Slate : « Nos sélections » (détection « Sans lien ») prend maintenant aussi les films importés (clé à nous) ; robots et fiches vérifiés, rien d'autre à changer.
