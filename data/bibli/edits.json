@@ -14439,7 +14439,25 @@
       }
     },
     "s10435": {
-      "full": "https://d3toxii6rvamjf.cloudfront.net/nous/mxq24c0nqeotco/web.mp4"
+      "full": "https://d3toxii6rvamjf.cloudfront.net/nous/mxq24c0nqeotco/web.mp4",
+      "snip": {
+        "s": 17.768,
+        "d": 2.169,
+        "parts": [
+          {
+            "s": 17.768,
+            "d": 2.169
+          },
+          {
+            "s": 25.817,
+            "d": 2.545
+          },
+          {
+            "s": 37.329,
+            "d": 3.379
+          }
+        ]
+      }
     }
   }
 }
