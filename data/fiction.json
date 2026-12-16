@@ -645,6 +645,9 @@
         }
       }
     },
+    "10387": {
+      "genre": "SHORT FILM"
+    },
     "10391": {
       "zoom": 1.14,
       "genre": "DOCUMENTARY",
@@ -1779,11 +1782,11 @@
         }
       ],
       "info": {
-        "awards": "Official selection • U.S. Fiction Short Films, Sundance Film Festival 2027"
+        "awards": "Official selection • U.S. Fiction Short Films, Sundance Film Festival 2027",
+        "awardsFrom": {
+          "b2fbc831195b": "Official selection • U.S. Fiction Short Films, Sundance Film Festival 2027"
+        }
       }
-    },
-    "10387": {
-      "genre": "SHORT FILM"
     }
   },
   "films": [
