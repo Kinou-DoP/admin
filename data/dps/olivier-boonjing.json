@@ -142,7 +142,7 @@
         "narrative"
       ],
       "info": {
-        "awards": "Grand Prix, Brussels International Film Festival (BRIFF) 2026\nPrix du scénario, Festival de Cannes 2026\nPrix CST de l artiste-technicien (montage, Nicolas Rumpl), Festival de Cannes 2026\nOfficial selection • Compétition officielle, Festival de Cannes 2026\nOfficial selection, Festival Premiers Plans 2026\nPrix Louis-Delluc, Prix Louis-Delluc 2026\nNominated, Meilleur film, Prix Lumières 2027\nNominated, Meilleure mise en scène, Prix Lumières 2027\nNominated, Meilleur scénario, Prix Lumières 2027\nNominated, Meilleur acteur (Swann Arlaud), Prix Lumières 2027\nNominated, Meilleure image (Olivier Boonjing), Prix Lumières 2027",
+        "awards": "Grand Prix, Brussels International Film Festival (BRIFF) 2026\nPrix du scénario, Festival de Cannes 2026\nPrix CST de l artiste-technicien (montage, Nicolas Rumpl), Festival de Cannes 2026\nOfficial selection • Compétition officielle, Festival de Cannes 2026\nOfficial selection, Festival Premiers Plans 2026\nPrix Louis-Delluc, Prix Louis-Delluc 2026\nNominated, Meilleur film, Prix Lumières 2027\nNominated, Meilleure mise en scène, Prix Lumières 2027\nNominated, Meilleur scénario, Prix Lumières 2027\nNominated, Meilleur acteur (Swann Arlaud), Prix Lumières 2027\nNominated, Meilleure image (Olivier Boonjing), Prix Lumières 2027\nNominated, Prix Louis-Delluc, Prix Louis-Delluc 2026\nOfficial selection, Festival International du Film Politique de Carcassonne (FIFP) 2027\nOfficial selection • Compétition Visages de la francophonie, cinemania 2026",
         "awardsFrom": {
           "754142c87fbd": "Grand Prix, Brussels International Film Festival (BRIFF) 2026",
           "acfbccdf2db1": "Prix du scénario, Festival de Cannes 2026",
@@ -154,7 +154,10 @@
           "f76a4939f72b": "Nominated, Meilleure mise en scène, Prix Lumières 2027",
           "48f3a8237e2d": "Nominated, Meilleur scénario, Prix Lumières 2027",
           "d11129a4db49": "Nominated, Meilleur acteur (Swann Arlaud), Prix Lumières 2027",
-          "b3229b47b918": "Nominated, Meilleure image (Olivier Boonjing), Prix Lumières 2027"
+          "b3229b47b918": "Nominated, Meilleure image (Olivier Boonjing), Prix Lumières 2027",
+          "3606edec8d44": "Nominated, Prix Louis-Delluc, Prix Louis-Delluc 2026",
+          "03c95d562d43": "Official selection, Festival International du Film Politique de Carcassonne (FIFP) 2027",
+          "d68c979bbfc3": "Official selection • Compétition Visages de la francophonie, cinemania 2026"
         }
       },
       "extras": [
