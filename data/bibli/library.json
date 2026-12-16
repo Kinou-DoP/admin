@@ -1599,12 +1599,12 @@
       "src": "upload",
       "enc": {
         "path": "data/encode/film-1797424853194-094hh.json",
-        "id": "mxq4ckwaxu9gys",
-        "sending": true
+        "id": "mxq4ckwaxu9gys"
       },
       "size": 347496193,
       "at": "2026-12-16T12:40:53.194Z",
-      "by": "Gurvan"
+      "by": "Gurvan",
+      "mkey": "depot/ae27pc7kaa8ez98dqqhu/VOGUE-TURKEY-FINAL.mp4"
     }
   ]
 }
