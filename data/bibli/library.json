@@ -1423,12 +1423,12 @@
       "src": "upload",
       "enc": {
         "path": "data/encode/film-1797416942945-0q6e3.json",
-        "id": "mxpzn1b5uaatts",
-        "sending": true
+        "id": "mxpzn1b5uaatts"
       },
       "size": 1182765161,
       "at": "2026-12-16T10:29:02.945Z",
-      "by": "Gurvan"
+      "by": "Gurvan",
+      "mkey": "depot/5dbfk6rya8y2qzpg9an8/YOROI_GRADE_261215_MASTER_H264.mp4"
     }
   ]
 }
