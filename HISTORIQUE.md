@@ -567,3 +567,4 @@ remet à la réouverture de la même page (message « Modifications non publiée
 - 17/12 : Nos sélections : petit triangle après « À vérifier » pour cacher / montrer la liste (mémorisé dans le navigateur).
 - 17/12 : Nos sélections : lien d'un film importé (sans numéro Slate) vers une fiche : on écrit sa clé au lieu de « null » (Black Egg ne se posait pas sur la fiche d'Audrey Biche).
 - 17/12 : tour des endroits qui exigeaient un numéro Slate : « Nos sélections » (détection « Sans lien ») prend maintenant aussi les films importés (clé à nous) ; robots et fiches vérifiés, rien d'autre à changer.
+- 16/12 : vidéos liées (importées ensemble) : les crédits (réal, prod, chefs op, rôles, types) changés sur l'une sont repris par les liées qui n'avaient rien ou les mêmes (`grpShare`) ; crédits saisis gardés en mémoire (`libQ.mem`) pour qu'une relecture du video club arrivée en retard (fin d'import / d'encodage) ne les remette plus à zéro (`adopt`).

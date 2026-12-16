@@ -239,6 +239,22 @@
     function adopt(d) {
       data = d;
       [libQ.sent, libQ.todo].forEach(function (m) { Object.keys(m || {}).forEach(function (k) { var f = filmOf(k), e = m[k]; if (f && e) { bibApply(f, e); bibHay(f); } }); });
+      // Crédits saisis pendant cette session (Gus 16/12 : après un import de plusieurs vidéos, une relecture du video club arrivée en retard remettait les crédits à zéro) : ils passent avant une lecture plus ancienne.
+      Object.keys(libQ.mem || {}).forEach(function (k) { var f = filmOf(k); if (f) { bibApply(f, libQ.mem[k]); bibHay(f); } });
+    }
+    var CRED_K = ["title", "dir", "prod", "dops", "roles", "types"];
+    function memCred(key, src) { libQ.mem = libQ.mem || {}; var m = {}; CRED_K.forEach(function (k) { if (src[k] !== undefined) m[k] = JSON.parse(JSON.stringify(src[k])); }); libQ.mem[key] = m; }
+    // Vidéos liées (importées ensemble) : les crédits sont communs (Gus 16/12). Quand on change les crédits de l'une, les vidéos liées qui n'avaient rien (ou les mêmes crédits qu'avant) les reçoivent aussi.
+    function grpShare(f, before) {
+      if (!f.grp) return;
+      var CK = ["dir", "prod", "dops", "roles", "types"], js = function (o) { return JSON.stringify(CK.map(function (k) { var v = o[k]; return k === "dops" || k === "types" ? (v || []).filter(Boolean) : v === undefined ? (k === "roles" ? {} : "") : v; })); };
+      if (js(f) === js(before)) return;
+      var emptyC = function (o) { return !o.dir && !o.prod && !(o.dops || []).filter(Boolean).length; };
+      data.films.forEach(function (m) {
+        if (m === f || m.grp !== f.grp || !(emptyC(m) || js(m) === js(before))) return;
+        var patch = {}; CK.forEach(function (k) { patch[k] = JSON.parse(JSON.stringify(f[k] === undefined ? (k === "dops" || k === "types" ? [] : k === "roles" ? undefined : "") : f[k])); });
+        libPatch(m, patch); memCred(m.key, m);
+      });
     }
     // Appliquer une retouche d'une bande au film du video club (Gus 23/11 : « en faire la vignette / l'extrait officiel ») :
     // mêmes infos que la fenêtre du film (edits.json, seulement ce qui diffère des pages), reprises par les prochaines bandes.
@@ -296,14 +312,16 @@
               if (kb.join() !== ki.join()) { grpOrder(f.grp, ki); base.extras = JSON.parse(JSON.stringify(it.extras)).map(function (x) { delete x.hide; return x; }); }
             }
           }
-          var e = diff(), keep = f._orig;
+          var e = diff(), keep = f._orig, before = {}; ["dir", "prod", "dops", "roles", "types"].forEach(function (k) { before[k] = f[k] === undefined ? undefined : JSON.parse(JSON.stringify(f[k])); });
           if (!keep) { f._orig = {}; BIB_EK.forEach(function (k) { f._orig[k] = base[k] === undefined ? undefined : JSON.parse(JSON.stringify(base[k])); }); }
           BIB_EK.forEach(function (k) { var v = k === "snip" && it._snipTmp ? it._snipSaved : it[k]; f[k] = v === undefined ? undefined : JSON.parse(JSON.stringify(v)); });
           f.dops = (f.dops || []).filter(Boolean); f.types = f.types || []; f.libEdited = !!e; bibHay(f);
           libQ.todo[f.key] = e; soon("libEdits", libSaveEdits, 1500);
+          memCred(f.key, f); var cur = filmOf(f.key); if (cur && cur !== f) { bibApply(cur, libQ.mem[f.key]); bibHay(cur); } // film relu entre-temps : l'objet affiché reçoit les crédits aussi
+          grpShare(f, before);
         },
         onClose: function () { unsoon("libEdits"); runSave(libSaveEdits); if (emb) emb.done(f); else draw(); },
-        reset: function () { ["title", "dir", "prod", "dops", "roles", "types", "client", "cshow", "extras", "awards"].forEach(function (k) { f[k] = base[k] === undefined ? undefined : JSON.parse(JSON.stringify(base[k])); }); f.dops = f.dops || []; f.types = f.types || []; f.libEdited = false; bibHay(f); libQ.todo[f.key] = null; }
+        reset: function () { ["title", "dir", "prod", "dops", "roles", "types", "client", "cshow", "extras", "awards"].forEach(function (k) { f[k] = base[k] === undefined ? undefined : JSON.parse(JSON.stringify(base[k])); }); f.dops = f.dops || []; f.types = f.types || []; f.libEdited = false; bibHay(f); libQ.todo[f.key] = null; if (libQ.mem) delete libQ.mem[f.key]; }
       };
       // Plusieurs vidéos d'un même projet (Gus 26/11) : une vidéo sans crédits reprend ceux de la 1re.
       if (cr && empty) { ["dir", "prod", "dops", "roles", "types"].forEach(function (k) { if (cr[k] !== undefined) it[k] = JSON.parse(JSON.stringify(cr[k])); }); L.onChange(); }
