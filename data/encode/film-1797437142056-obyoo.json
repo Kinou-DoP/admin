@@ -5,13 +5,18 @@
       "kind": "film",
       "key": "depot/bmcanrr8qqrumzxismip/Dior_Montage_v31.mp4",
       "web": true,
-      "progress": {
-        "step": "web",
-        "pct": 0
+      "answer": {
+        "full": "https://d3toxii6rvamjf.cloudfront.net/nous/mxqbnz1j43z6z9/web.mp4",
+        "ws": 45710735,
+        "dur": 63.104,
+        "w": 1920,
+        "h": 1080,
+        "os": 93424781
       }
     }
   ],
   "at": "2026-12-16T16:05:42.056Z",
   "by": "Gurvan",
-  "startedAt": "2026-12-16T16:06:24.015Z"
+  "startedAt": "2026-12-16T16:06:24.015Z",
+  "doneAt": "2026-12-16T16:07:25.507Z"
 }
