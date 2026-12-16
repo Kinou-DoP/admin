@@ -333,11 +333,14 @@
       box.appendChild(el("p", { class: "hint selrobot", text: (nf ? nf + " films déjà cherchés par Claude" : "Claude n'a pas encore cherché nos films (chaque nuit vers 3 h, 25 films)") + (sel.at ? " · pages des festivals lues le " + fdate(sel.at.slice(0, 10)) + " (" + pages + ")" : "") }));
       box.appendChild(el("div", { class: "fchips" }, [el("button", { type: "button", class: "btn fadd", text: "+ Ajouter une sélection ou un prix", on: { click: function (e) { add(e.target); } } })]));
       // 1. À vérifier, groupé par film.
-      var s1 = el("section", {}, [el("h2", { text: "À vérifier · " + nw.length })]);
+      // Petit triangle après le titre : cache / montre la liste (Gus 17/12 ; mémorisé dans ce navigateur).
+      var hideNew = false; try { hideNew = localStorage.getItem("kinou-sel-hidenew") === "1"; } catch (e) {}
+      var s1 = el("section", {}, [el("h2", {}, ["À vérifier · " + nw.length + " ", el("button", { type: "button", class: "selfold", title: hideNew ? "Montrer les sélections à vérifier" : "Cacher les sélections à vérifier", text: hideNew ? "▸" : "▾", on: { click: function () {
+        try { localStorage.setItem("kinou-sel-hidenew", hideNew ? "0" : "1"); } catch (e) {} draw(); } } })])]);
       if (!nw.length) s1.appendChild(el("p", { class: "hint", text: "Rien à vérifier pour l'instant." }));
       var byP = {}, keys = [];
       nw.forEach(function (x) { var k = x.project || x.title; if (!byP[k]) { byP[k] = []; keys.push(k); } byP[k].push(x); });
-      keys.forEach(function (k) { s1.appendChild(filmBox(byP[k])); });
+      if (!hideNew) keys.forEach(function (k) { s1.appendChild(filmBox(byP[k])); });
       box.appendChild(s1);
       // 2. Nos sélections confirmées, deux onglets (Gus 22/11) : « Toutes » et « Récent » (festival ou prix des 4 derniers mois, d'après
       // sa date ; sans date exacte : pas dans Récent, sauf ajout à la main récent). Catégories, filtres et recherche valent pour les deux.
