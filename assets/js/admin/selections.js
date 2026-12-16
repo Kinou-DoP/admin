@@ -252,8 +252,10 @@
       }
       function search() {} // la recherche est maintenant la fenêtre du video club (bibPicker, Gus 16/12)
       function openPicker() {
-        bibPicker("Relier « " + (x0.title || "") + " » à un ou plusieurs films du video club", function (f) { choose(f, true); drawPick(); },
-          { dop: rcBase((x0.dops || [])[0] || ""), exclude: function (f) { return !(f.slate && linkPages(f).length); }, done: function (f) { return !!chosen[f.key]; } });
+        bibPicker("Relier « " + (x0.title || "") + " » à un ou plusieurs films du video club", function (f) {
+            if (!linkPages(f).length) { alert("« " + f.title + " » est au video club mais sur aucune fiche ni la page fiction : le prix ne pourrait pas s'afficher. Ajoute d'abord le film à la fiche du chef op (website ▸ la fiche ▸ Modifier la sélection), puis reviens le relier."); return; }
+            choose(f, true); drawPick(); },
+          { dop: rcBase((x0.dops || [])[0] || ""), exclude: function (f) { return !f.slate; }, note: function (f) { return linkPages(f).length ? "" : "⚠ sur aucune fiche"; }, done: function (f) { return !!chosen[f.key]; } });
       }
       var label = (x0.title || "Sans titre") + (xs.length > 1 ? " (" + xs.length + " trouvailles)" : " — " + x0.festName);
       // Les autres trouvailles du même film (même projet, sinon même titre), confirmées ou à vérifier : reliées aussi (case cochée).

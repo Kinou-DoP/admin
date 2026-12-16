@@ -342,7 +342,7 @@
       list.textContent = ""; info.textContent = all.length ? all.length + " film" + (all.length > 1 ? "s" : "") + " · clique pour ajouter, ou glisse vers la liste" : "Aucun film";
       l.forEach(function (f) {
         var th = el("i", { class: "bpth" }); if (f.img) th.style.backgroundImage = 'url("' + imgShow(f.img) + '")';
-        var r = el("div", { class: "bpr", draggable: "true", title: "Cliquer pour ajouter · glisser pour placer" }, [th, el("span", { class: "bpt" }, [f.title || "(sans titre)", el("small", { text: [bibDirs(f).join(", "), f.dops.join(" & ")].filter(Boolean).join(" · ") })])]);
+        var r = el("div", { class: "bpr", draggable: "true", title: "Cliquer pour ajouter · glisser pour placer" }, [th, el("span", { class: "bpt" }, [f.title || "(sans titre)", el("small", { text: [bibDirs(f).join(", "), f.dops.join(" & "), opt && opt.note ? opt.note(f) : ""].filter(Boolean).join(" · ") })])]);
         if (opt && opt.done && opt.done(f)) r.classList.add("bpdone");
         r.addEventListener("click", function () { pick(f); r.classList.add("bpdone"); });
         r.addEventListener("dragstart", function (e) { e.dataTransfer.effectAllowed = "copy"; e.dataTransfer.setData("text/x-kinou-film", f.key); });
