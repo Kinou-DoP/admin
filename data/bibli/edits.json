@@ -14320,6 +14320,28 @@
       ],
       "full": "https://d3toxii6rvamjf.cloudfront.net/nous/mxpzn1b5uaatts/web.mp4",
       "img": "https://d3toxii6rvamjf.cloudfront.net/nous/mxq0bl1jg52gud/vignette-218526-800.webp",
+      "snip": {
+        "s": 236.36,
+        "d": 1.76,
+        "parts": [
+          {
+            "s": 236.36,
+            "d": 1.76
+          },
+          {
+            "s": 240.56,
+            "d": 2.08
+          },
+          {
+            "s": 216.32,
+            "d": 1.24
+          },
+          {
+            "s": 218.36,
+            "d": 1.2
+          }
+        ]
+      },
       "thumbT": 218.526,
       "enc": null,
       "client": "Orelsan",
