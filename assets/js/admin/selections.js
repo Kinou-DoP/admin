@@ -272,7 +272,7 @@
       function search() {} // la recherche est maintenant la fenêtre du video club (bibPicker, Gus 16/12)
       function openPicker() {
         bibPicker("Relier « " + (x0.title || "") + " » à un ou plusieurs films du video club", function (f) { choose(f, true); drawPick(); },
-          { dop: rcBase((x0.dops || [])[0] || ""), exclude: function (f) { return !f.slate; }, note: function (f) { return linkPages(f).length ? "" : "pas sur une fiche : le prix ira sur le film du video club"; }, done: function (f) { return !!chosen[f.key]; } });
+          { dop: rcBase((x0.dops || [])[0] || ""), note: function (f) { return linkPages(f).length ? "" : "pas sur une fiche : le prix ira sur le film du video club"; }, done: function (f) { return !!chosen[f.key]; } });
       }
       var label = (x0.title || "Sans titre") + (xs.length > 1 ? " (" + xs.length + " trouvailles)" : " — " + x0.festName);
       // Les autres trouvailles du même film (même projet, sinon même titre), confirmées ou à vérifier : reliées aussi (case cochée).
@@ -290,7 +290,7 @@
           var list = also && also.firstChild.checked ? xs.concat(sibs) : xs;
           var links = [];
           order.forEach(function (k) { var f = chosen[k], ps = linkPages(f); ps.forEach(function (p) { links.push({ page: p.slug, slate: String(f.slate), title: f.title }); });
-            if (!ps.length) links.push({ page: "vc", slate: String(f.slate), title: f.title }); }); // film sans fiche : le prix va sur le film du video club (data/bibli/edits.json)
+            if (!ps.length) links.push({ page: "vc", slate: String(f.slate || f.key), title: f.title }); }); // film sans fiche : le prix va sur le film du video club (data/bibli/edits.json)
           var bs = JSON.parse(JSON.stringify(list)), ys = list.map(function (x) {
             var y = JSON.parse(JSON.stringify(x)); if (links.length) y.links = links; else delete y.links;
             y.linkBy = user && user.login || ""; y.linkAt = new Date().toISOString(); return y; });
