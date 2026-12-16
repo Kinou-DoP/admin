@@ -3,9 +3,14 @@
     {
       "id": "mxq1tgxd1schct",
       "kind": "film",
-      "key": "depot/9ayzqatgk6d59fkh9qb9/Black-Egg-Trailer.mov"
+      "key": "depot/9ayzqatgk6d59fkh9qb9/Black-Egg-Trailer.mov",
+      "progress": {
+        "step": "lecture",
+        "pct": 0
+      }
     }
   ],
   "at": "2026-12-16T11:30:08.596Z",
-  "by": "Gurvan"
+  "by": "Gurvan",
+  "startedAt": "2026-12-16T11:30:43.784Z"
 }
