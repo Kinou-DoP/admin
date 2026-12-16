@@ -14530,8 +14530,12 @@
     "s11494": {
       "dops": [
         "Ana Maria Miranda",
-        "Kenza Meunier"
-      ]
+        "Kenza Meunier",
+        ""
+      ],
+      "roles": {
+        "Kenza Meunier": "Editor"
+      }
     }
   }
 }
