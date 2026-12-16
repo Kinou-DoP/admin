@@ -14833,6 +14833,12 @@
           }
         ]
       },
+      "crop": {
+        "z": 1.24,
+        "x": 50,
+        "y": 50,
+        "t": false
+      },
       "extras": [
         {
           "title": "Harry Potter and the Philosophers Stone | Stills",
