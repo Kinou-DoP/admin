@@ -304,10 +304,26 @@
   // Aperçu des liens (WhatsApp, mail…) : petit fichier à part { title, img } (image du 1er film), chiffré avec le code comme la bande mais en 100 000 tours,
   // car le serveur de l'aperçu (Cloudflare) ne sait pas faire plus. Bande avec mot de passe : fichier vide (rien n'est révélé).
   function ogKeys(code) { return pbkdf(code, OG_SALT, 384, OG_IT).then(function (b) { return { id: hex16(b), key: b.slice(16, 48) }; }); }
+  // Image d'aperçu en JPEG 1200 × 630 (Gus 16/12 : WhatsApp ne montre pas les vignettes WebP) : fabriquée ici dans le navigateur (canvas), envoyée chez Amazon (dossier depot/<hasard>/), une fois par image par session ;
+  // son adresse (`jpg`) est écrite dans le fichier d'aperçu, que le serveur d'aperçu préfère à la vignette WebP.
+  var ogJpgs = {};
+  function ogJpeg(src) {
+    if (ogJpgs[src]) return ogJpgs[src];
+    function load(u) { return new Promise(function (ok, no) { var im = new Image(); im.crossOrigin = "anonymous"; im.onload = function () { ok(im); }; im.onerror = function () { no(new Error("image illisible")); }; im.src = u; }); }
+    var sep = src.indexOf("?") < 0 ? "?" : "&";
+    return ogJpgs[src] = load(src + sep + "cors=1").catch(function () { return load(SITE + "/api/media?u=" + encodeURIComponent(src)); }).then(function (im) {
+      var W = 1200, H = 630, cv = document.createElement("canvas"); cv.width = W; cv.height = H; var cx = cv.getContext("2d");
+      var sc = Math.max(W / im.naturalWidth, H / im.naturalHeight), w = im.naturalWidth * sc, h = im.naturalHeight * sc;
+      cx.fillStyle = "#000"; cx.fillRect(0, 0, W, H); cx.drawImage(im, (W - w) / 2, (H - h) / 2, w, h);
+      return new Promise(function (ok) { cv.toBlob(ok, "image/jpeg", 0.86); });
+    }).then(function (bl) {
+      return new Promise(function (ok, no) { var fr = new FileReader(); fr.onload = function () { ok(fr.result.split(",")[1]); }; fr.onerror = no; fr.readAsDataURL(bl); });
+    }).then(function (b64) { var url = imgPut("apercu.jpg", b64); return imgWait().then(function () { return url; }); }).catch(function () { delete ogJpgs[src]; return ""; });
+  }
   function ogSeal(code, payload, pw) {
     var first = (payload && !payload.bundle && !pw && payload.items || []).filter(function (x) { return x && x.section === undefined && (x.img || (x.images && x.images[0])); })[0];
     var o = first ? { title: payload.title || "", img: first.img || first.images[0] } : {};
-    return ogKeys(code).then(function (k) {
+    return (o.img ? ogJpeg(o.img) : Promise.resolve("")).then(function (j) { if (j) o.jpg = j; return ogKeys(code); }).then(function (k) {
       return crypto.subtle.importKey("raw", k.key, "AES-GCM", false, ["encrypt"]).then(function (key) {
         var iv = crypto.getRandomValues(new Uint8Array(12));
         return crypto.subtle.encrypt({ name: "AES-GCM", iv: iv }, key, new TextEncoder().encode(JSON.stringify(o))).then(function (d) {
