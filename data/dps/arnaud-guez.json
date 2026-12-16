@@ -15,7 +15,13 @@
     },
     "10761": {
       "title": "La Danse des Renards",
-      "zoom": 1.2
+      "zoom": 1.2,
+      "info": {
+        "awards": "Nominated, Best Cinematography • First or Second Feature, Prix AFC 2027",
+        "awardsFrom": {
+          "f2bc03a9ab13": "Nominated, Best Cinematography • First or Second Feature, Prix AFC 2027"
+        }
+      }
     },
     "10762": {
       "title": "Le Goût Framboise",
