@@ -1557,14 +1557,14 @@
       "src": "upload",
       "enc": {
         "path": "data/encode/film-1797422460392-15teq.json",
-        "id": "mxq2xalkiey2nh",
-        "sending": true
+        "id": "mxq2xalkiey2nh"
       },
       "size": 37811669,
       "at": "2026-12-16T12:01:00.391Z",
       "by": "Gurvan",
       "grp": "gmxq2xc76",
-      "gi": 1
+      "gi": 1,
+      "mkey": "depot/gb4exs7b7yqkyaz53xsd/SS50263P02_Consideration-2B_16x9_10.mp4"
     }
   ]
 }
