@@ -1479,12 +1479,12 @@
       "src": "upload",
       "enc": {
         "path": "data/encode/film-1797422128418-0ee4q.json",
-        "id": "mxq2q6g2bvqrjs",
-        "sending": true
+        "id": "mxq2q6g2bvqrjs"
       },
       "size": 37476506,
       "at": "2026-12-16T11:55:28.418Z",
-      "by": "Gurvan"
+      "by": "Gurvan",
+      "mkey": "depot/mr6tju3jv623rumxpsbt/2026_H-M_SKI_SOFT_AND_SKI_16x9_02_OFF_PIST_10sec.mp4"
     },
     {
       "key": "emxq2q6g3mcvnwf",
