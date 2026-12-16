@@ -1539,14 +1539,14 @@
       "src": "upload",
       "enc": {
         "path": "data/encode/film-1797422460391-0mxi7.json",
-        "id": "mxq2xaljnmhshw",
-        "sending": true
+        "id": "mxq2xaljnmhshw"
       },
       "size": 37880731,
       "at": "2026-12-16T12:01:00.391Z",
       "by": "Gurvan",
       "grp": "gmxq2xc76",
-      "gi": 0
+      "gi": 0,
+      "mkey": "depot/8c4pht55vdsqkzxtmzvs/SS50263P02_Awareness-1B_16x9_10.mp4"
     },
     {
       "key": "emxq2xalkiey2nh",
