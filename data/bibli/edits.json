@@ -14340,20 +14340,12 @@
             "s": 218.36,
             "d": 1.2
           }
-        ]
+        ],
+        "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mxq0quouephu0m/montage-236360-1760_240560-2080_216320-1240_218360-1200.mp4",
+        "vf": "https://d3toxii6rvamjf.cloudfront.net/nous/mxpzn1b5uaatts/web.mp4"
       },
       "thumbT": 218.526,
       "enc": null,
-      "pend": {
-        "snip": {
-          "path": "data/encode/rapide-1797418800607-4l4ck.json",
-          "id": "mxq0quouephu0m",
-          "s": 236.36,
-          "d": 1.76,
-          "pj": "[{\"s\":236.36,\"d\":1.76},{\"s\":240.56,\"d\":2.08},{\"s\":216.32,\"d\":1.24},{\"s\":218.36,\"d\":1.2}]",
-          "from": "https://d3toxii6rvamjf.cloudfront.net/nous/mxpzn1b5uaatts/web.mp4"
-        }
-      },
       "client": "Orelsan",
       "cshow": false
     },
