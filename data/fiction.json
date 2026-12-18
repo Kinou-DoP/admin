@@ -361,7 +361,24 @@
         "awardsFrom": {
           "f01097ed545d": "Nominated, Czech Lion • Meilleure série TV, Czech Lion Awards 2026",
           "aeb1389d5e40": "Nominated, Sun in a Net • Meilleur téléfilm, mini-série ou série, Sun in a Net Awards 2026"
-        }
+        },
+        "year": "2025",
+        "episodes": "3",
+        "runtime": "55",
+        "platforms": "Canal+",
+        "starring": "Miroslav Donutil",
+        "auto": [
+          "year",
+          "episodes",
+          "runtime",
+          "platforms",
+          "starring"
+        ],
+        "autoSrc": [
+          "https://www.filmcenter.gov.cz/en/news/technology-should-serve-the-story",
+          "https://www.justwatch.com/fr/serie/moloch",
+          "https://www.mediaguru.cz/cesky-thriller-moloch-zverejnil-teaser-odstartuje-na-canal"
+        ]
       }
     },
     "10117": {
