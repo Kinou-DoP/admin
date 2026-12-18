@@ -13,7 +13,17 @@
         "awardsFrom": {
           "4d67fa934708": "Nominated, Outstanding Cinematography for a Series (One Hour) • épisode « Harvest », Primetime Emmy Awards 2025",
           "d6e340cd97cc": "Outstanding Achievement in Cinematography • Episode of a One-Hour Regular Series (ex aequo) • épisode « I Have Friends Everywhere », ASC Awards 2026"
-        }
+        },
+        "camera": "Sony Venice (Panavised)",
+        "lenses": "Panavision Ultra Vista 1.6x anamorphic, T Series",
+        "auto": [
+          "camera",
+          "lenses"
+        ],
+        "autoSrc": [
+          "https://www.panavision.com/highlights/highlights-detail/roundtable-with-andor-season-2-cinematographers"
+        ],
+        "platforms": "Disney +"
       }
     },
     "9878": {
@@ -105,7 +115,19 @@
         "awards": "Official selection • Film d'ouverture, Festival européen du film fantastique de Strasbourg 2026",
         "awardsFrom": {
           "e860a861d4d6": "Official selection • Film d'ouverture, Festival européen du film fantastique de Strasbourg 2026"
-        }
+        },
+        "year": "2025",
+        "runtime": "99",
+        "starring": "Jean Dujardin, Marie-Josée Croze",
+        "auto": [
+          "year",
+          "runtime",
+          "starring"
+        ],
+        "autoSrc": [
+          "https://www.pathe.fr/films/l-homme-qui-retrecit-42609",
+          "https://www.allocine.fr/film/fichefilm_gen_cfilm%3D321151.html"
+        ]
       }
     },
     "9979": {
@@ -1553,7 +1575,8 @@
         "HBO max"
       ],
       "info": {
-        "year": "2026"
+        "year": "2026",
+        "platforms": "HBO max"
       },
       "extras": [
         {
