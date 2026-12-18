@@ -9,7 +9,21 @@
       "types": [
         "Short  Film Trailer"
       ],
-      "zoom": 1.36
+      "zoom": 1.36,
+      "info": {
+        "year": "2014",
+        "runtime": "20",
+        "starring": "Mo Bakker, Ruth Becquart, Aagje Claes, Inge van Bruystegem",
+        "auto": [
+          "year",
+          "runtime",
+          "starring"
+        ],
+        "autoSrc": [
+          "https://48.alcine.org/en/programa/19419/august",
+          "https://welovecinema.be/nl/wp-json/wp/v2/posts/73516"
+        ]
+      }
     },
     "4017": {
       "title": "Bastaard",
@@ -17,14 +31,42 @@
         "Short  Film Trailer"
       ],
       "zoom": 1.59,
-      "zoomPos": "51% 35.6%"
+      "zoomPos": "51% 35.6%",
+      "info": {
+        "year": "2019",
+        "auto": [
+          "year"
+        ],
+        "autoSrc": [
+          "https://flandersimage.vaf.be/titles/bastard/bastard.pdf",
+          "https://cineuropa.org/film/378773/"
+        ]
+      }
     },
     "4018": {
       "zoom": 1.08,
       "zoomThumb": true,
       "types": [
         "TV Serie"
-      ]
+      ],
+      "info": {
+        "year": "2016",
+        "episodes": "10",
+        "runtime": "50",
+        "platforms": "Telenet Play",
+        "starring": "Tiny Bertels, Romy Lauwers, Dirk Roofthooft, Josse De Pauw",
+        "auto": [
+          "year",
+          "episodes",
+          "runtime",
+          "platforms",
+          "starring"
+        ],
+        "autoSrc": [
+          "https://www.tvmaze.com/episodes/910722/chaussee-damour-1x01-aflevering-1/castappearances",
+          "https://cdn.uc.assets.prezly.com/9f4ef845-b797-4812-85fa-1583797c0129/-/inline/no/chaussee-damourpersdossier.pdf"
+        ]
+      }
     },
     "4019": {
       "types": [
@@ -36,7 +78,19 @@
       "types": [
         "Trailer"
       ],
-      "zoom": 1.35
+      "zoom": 1.35,
+      "info": {
+        "year": "2019",
+        "starring": "Anna Franziska Jaeger, Roy Aernouts, Martha Canga Antonio, Natali Broods, Koen De Sutter",
+        "auto": [
+          "year",
+          "starring"
+        ],
+        "autoSrc": [
+          "https://en.wikipedia.org/wiki/Cleo_(2019_Belgian_film)",
+          "https://flandersimage.vaf.be/titles/cleo/cleo.pdf"
+        ]
+      }
     },
     "4021": {
       "types": [
@@ -49,7 +103,18 @@
         "TV Serie"
       ],
       "zoom": 1.56,
-      "zoomPos": "51.1% 27.2%"
+      "zoomPos": "51.1% 27.2%",
+      "info": {
+        "year": "2018",
+        "platforms": "VIER",
+        "auto": [
+          "year",
+          "platforms"
+        ],
+        "autoSrc": [
+          "https://www.flandersimage.com/titles/the-day/the-day.pdf"
+        ]
+      }
     },
     "4024": {
       "zoom": 1.38,
@@ -78,7 +143,20 @@
     "4029": {
       "types": [
         "TV Serie"
-      ]
+      ],
+      "info": {
+        "year": "2013",
+        "platforms": "VTM",
+        "auto": [
+          "year",
+          "platforms"
+        ],
+        "autoSrc": [
+          "https://www.maartenmoerkerke.com/ontspoord",
+          "https://www.wikidata.org/wiki/Q18434481",
+          "http://www.sbcine.be/?p=9491"
+        ]
+      }
     },
     "4030": {
       "title": "Pizza Hut - Boring",
@@ -104,7 +182,23 @@
         "TV Serie"
       ],
       "zoom": 1.27,
-      "zoomPos": "52.6% 11%"
+      "zoomPos": "52.6% 11%",
+      "info": {
+        "year": "2017",
+        "episodes": "9",
+        "platforms": "Eén",
+        "starring": "Veerle Baetens, Stijn Van Opstal, Jeroen Perceval",
+        "auto": [
+          "year",
+          "episodes",
+          "platforms",
+          "starring"
+        ],
+        "autoSrc": [
+          "https://en.wikipedia.org/wiki/Tabula_Rasa_(TV_series)",
+          "https://tv.apple.com/ch/show/tabula-rasa/umc.cmc.24kz797r2q981tjcu58j5yn7i?l=en"
+        ]
+      }
     },
     "4040": {
       "zoom": 1.16,
@@ -140,7 +234,23 @@
       "types": [
         "TV Serie"
       ],
-      "zoom": 1.34
+      "zoom": 1.34,
+      "info": {
+        "year": "2017",
+        "episodes": "8",
+        "platforms": "France 2",
+        "starring": "Suliane Brahim, Hubert Delattre, Laurent Capelluto, Samuel Jouy",
+        "auto": [
+          "year",
+          "episodes",
+          "platforms",
+          "starring"
+        ],
+        "autoSrc": [
+          "https://www.francetvpro.fr/sites/default/files/files/2017/03/20/Zone%20Blanche-DP8.pdf",
+          "https://www.crew-united.com/fr/Zone-Blanche__287267.html"
+        ]
+      }
     },
     "4348": {
       "zoomThumb": true,
@@ -168,7 +278,22 @@
       ],
       "zoom": 1.35,
       "zoomPos": "41.3% 49.6%",
-      "title": "Sentinelle"
+      "title": "Sentinelle",
+      "info": {
+        "year": "2021",
+        "platforms": "Netflix",
+        "starring": "Olga Kurylenko, Marilyn Lima, Michel Nabokoff",
+        "auto": [
+          "year",
+          "platforms",
+          "starring"
+        ],
+        "autoSrc": [
+          "https://en.unifrance.org/movie/55321/sentinel",
+          "https://umedia.eu/en/?p=4338",
+          "https://boxofficemojo.com/title/tt11734264"
+        ]
+      }
     },
     "4860": {
       "types": [
@@ -259,7 +384,30 @@
           ]
         }
       ],
-      "zoom": 1.39
+      "zoom": 1.39,
+      "info": {
+        "year": "2021",
+        "episodes": "8",
+        "runtime": "52",
+        "platforms": "Canal+",
+        "camera": "ARRI ALEXA Mini",
+        "lenses": "Cooke anamorphiques",
+        "starring": "Jérémie Laheurte, Evelyne Brochu, Thibaut Evrard, Marc Barbé",
+        "auto": [
+          "year",
+          "episodes",
+          "runtime",
+          "platforms",
+          "camera",
+          "lenses",
+          "starring"
+        ],
+        "autoSrc": [
+          "https://arri.com/news-en/arri-cameras-and-lighting-convince-decision-makers-behind-french-television-/paris-police-1900-240786",
+          "https://www.allocine.fr/series/ficheserie_gen_cserie=25369.html",
+          "https://www.crew-united.com/de/Paris-Police-1900__264849.html"
+        ]
+      }
     },
     "8066": {
       "zoom": 1.32,
@@ -269,7 +417,23 @@
         "narrative"
       ],
       "zoomPos": "35% 29.6%",
-      "zoomThumb": true
+      "zoomThumb": true,
+      "info": {
+        "year": "2022",
+        "episodes": "7",
+        "platforms": "Netflix",
+        "starring": "Raika Hazanavicius, Khalil Gharbia, Marguerite Thiam Donnadieu, Théo Fernandez",
+        "auto": [
+          "year",
+          "episodes",
+          "platforms",
+          "starring"
+        ],
+        "autoSrc": [
+          "https://www.netflix.com/title/81213803",
+          "https://www.empreintedigitale.net/en/lea"
+        ]
+      }
     },
     "8070": {
       "title": "Cold",
@@ -277,7 +441,16 @@
         "Feature Film",
         "narrative"
       ],
-      "zoom": 1.35
+      "zoom": 1.35,
+      "info": {
+        "year": "2023",
+        "auto": [
+          "year"
+        ],
+        "autoSrc": [
+          "https://cineuropa.org/film/473550"
+        ]
+      }
     },
     "8991": {
       "zoom": 1.36,
@@ -291,7 +464,23 @@
         "awards": "Official selection • Plus Parcours, Film Fest Gent 2024",
         "awardsFrom": {
           "7d61103e8f3e": "Official selection • Plus Parcours, Film Fest Gent 2024"
-        }
+        },
+        "year": "2024",
+        "runtime": "133",
+        "camera": "ARRI Alexa LF Mini",
+        "lenses": "Cooke S7/i, Cooke Anamorphic/i SF",
+        "starring": "Tahar Rahim, Bastien Bouillon, Marie-Julie Baup, Camille Moutawakil",
+        "auto": [
+          "year",
+          "runtime",
+          "camera",
+          "lenses",
+          "starring"
+        ],
+        "autoSrc": [
+          "https://cookeoptics.com/?p=27910",
+          "https://www.allocine.fr/film/fichefilm_gen_cfilm=313486.html"
+        ]
       }
     },
     "9288": {
@@ -312,7 +501,21 @@
       "types": [
         "Narrative",
         "Feature Film"
-      ]
+      ],
+      "info": {
+        "year": "2025",
+        "runtime": "100",
+        "starring": "Zoé Marchal, Fadily Camara, Eva Huault, Vincent Regan",
+        "auto": [
+          "year",
+          "runtime",
+          "starring"
+        ],
+        "autoSrc": [
+          "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000015654.html",
+          "https://www.unifrance.org/film/60587/coka-chicas"
+        ]
+      }
     },
     "10553": {
       "zoomThumb": true,
@@ -321,7 +524,24 @@
         "Serie",
         "narrative"
       ],
-      "zoom": 1.31
+      "zoom": 1.31,
+      "info": {
+        "year": "2022",
+        "episodes": "6",
+        "runtime": "52",
+        "platforms": "Canal+",
+        "starring": "Jérémie Laheurte, Evelyne Brochu, Thibaut Evrard, Marc Barbé",
+        "auto": [
+          "year",
+          "episodes",
+          "runtime",
+          "platforms",
+          "starring"
+        ],
+        "autoSrc": [
+          "https://www.allocine.fr/series/ficheserie_gen_cserie=33311.html"
+        ]
+      }
     },
     "11171": {
       "zoom": 1.38,
@@ -350,7 +570,23 @@
             "https://images.slatecdn.net/syBD2IivsI2iFS4ApGpulMuWoLAJKSMlQqRefnwJwpg/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9pbGx1c3Ry/YXRpb24vMmQyMDZk/NDUtMTIwZS00ZjQ1/LWJhMmItMjk1ZDJk/MzljNjI1LzEyLnBu/Zw.webp"
           ]
         }
-      ]
+      ],
+      "info": {
+        "year": "2026",
+        "runtime": "99",
+        "platforms": "Netflix",
+        "starring": "Nawell Madani",
+        "auto": [
+          "year",
+          "runtime",
+          "platforms",
+          "starring"
+        ],
+        "autoSrc": [
+          "https://decine21.com/peliculas/hasta-el-final-52448",
+          "https://www.parismatch.be/culture/cinema/2026/07/08/nawell-madani-bouleversante-dans-le-nouveau-drame-netflix-jusquau-bout-un-enfant-est-tellement-sacre-quon-le-montre-tres-peu-a-limage-malade-4W4WOJEJJ5BH3LB2GBAGQJQXSI/"
+        ]
+      }
     }
   },
   "about": {
