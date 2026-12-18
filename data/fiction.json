@@ -1016,7 +1016,8 @@
         "awards": "Official selection • Séances spéciales, Séries Mania 2026",
         "awardsFrom": {
           "844accade909": "Official selection • Séances spéciales, Séries Mania 2026"
-        }
+        },
+        "platforms": "Netflix"
       }
     },
     "10706": {
@@ -1502,7 +1503,21 @@
       "platforms": [
         "Disney +"
       ],
-      "status": "new"
+      "status": "new",
+      "info": {
+        "year": "2026",
+        "episodes": "8",
+        "platforms": "Disney+",
+        "auto": [
+          "year",
+          "episodes",
+          "platforms"
+        ],
+        "autoSrc": [
+          "https://www.allocine.fr/series/ficheserie_gen_cserie=1000002485.html",
+          "https://www.dexerto.fr/films-series/surveillant-critique-1658981/"
+        ]
+      }
     },
     "11199": {
       "zoom": 1.24,
