@@ -36,7 +36,16 @@
       "types": [
         "Short Film",
         "narrative"
-      ]
+      ],
+      "info": {
+        "year": "2019",
+        "auto": [
+          "year"
+        ],
+        "autoSrc": [
+          "https://www.konbini.com/popculture/court-metrage-lunivers-de-wait-va-vous-rappeler-vos-premiers-crushs/"
+        ]
+      }
     },
     "6548": {
       "zoom": 1.34
@@ -46,7 +55,19 @@
       "types": [
         "Short Film",
         "narrative"
-      ]
+      ],
+      "info": {
+        "year": "2018",
+        "runtime": "2",
+        "auto": [
+          "year",
+          "runtime"
+        ],
+        "autoSrc": [
+          "https://www.unifrance.org/film/45789/blessure",
+          "https://es.unifrance.org/pelicula/45789/blessure"
+        ]
+      }
     },
     "6705": {
       "extras": [
@@ -67,7 +88,21 @@
       "types": [
         "Short Film",
         "Narrative"
-      ]
+      ],
+      "info": {
+        "year": "2022",
+        "runtime": "10",
+        "platforms": "Prime Video",
+        "auto": [
+          "year",
+          "runtime",
+          "platforms"
+        ],
+        "autoSrc": [
+          "https://www.crew-united.com/fr/Bleak-Who__361094.html",
+          "https://leclaireur.fnac.com/article/183880-bleak-who-le-prochain-thread-horreur-de-squeezie-sera-un-court-metrage/"
+        ]
+      }
     },
     "6708": {
       "zoom": 1.34
@@ -95,7 +130,17 @@
       "types": [
         "Short Film",
         "narrative"
-      ]
+      ],
+      "info": {
+        "year": "2019",
+        "auto": [
+          "year"
+        ],
+        "autoSrc": [
+          "https://m.imdb.com/de/name/nm3374427",
+          "https://france3-regions.franceinfo.fr/normandie/manche/hague-fausse-usine-casseroles-vraie-usine-nucleaire-entre-fiction-reel-1660307.html"
+        ]
+      }
     },
     "6718": {
       "title": "Bref. On a fait replay"
@@ -220,7 +265,19 @@
           ]
         }
       ],
-      "title": "20 Piges, les 2 âges dor du rap français - Partie 1"
+      "title": "20 Piges, les 2 âges dor du rap français - Partie 1",
+      "info": {
+        "year": "2024",
+        "platforms": "MTV",
+        "auto": [
+          "year",
+          "platforms"
+        ],
+        "autoSrc": [
+          "https://www.unifrance.org/film/59228/20-piges-les-deux-ages-d-or-du-rap-francais",
+          "https://www.konbini.com/popculture/20-piges-les-deux-ages-dor-du-rap-francais-une-nouvelle-serie-documentaire-pour-celebrer-lhistoire-du-rap-en-france/"
+        ]
+      }
     },
     "9190": {
       "types": [
@@ -231,7 +288,19 @@
       "types": [
         "Feature Film",
         "narrative"
-      ]
+      ],
+      "info": {
+        "year": "2025",
+        "starring": "Brahim Bouhlel, Fehdi Bendjima, Armindo Alves, Philippe Katerine",
+        "auto": [
+          "year",
+          "starring"
+        ],
+        "autoSrc": [
+          "https://www.unifrance.org/film/61731/comme-des-riches",
+          "https://www.allocine.fr/film/fichefilm_gen_cfilm=293914.html"
+        ]
+      }
     },
     "10705": {
       "zoom": 1.18,
@@ -247,7 +316,8 @@
         "awards": "Official selection • Séances spéciales, Séries Mania 2026",
         "awardsFrom": {
           "844accade909": "Official selection • Séances spéciales, Séries Mania 2026"
-        }
+        },
+        "platforms": "Netflix"
       }
     },
     "10893": {
@@ -282,7 +352,21 @@
       "types": [
         "Narrative",
         "Series"
-      ]
+      ],
+      "info": {
+        "year": "2026",
+        "episodes": "8",
+        "platforms": "Disney+",
+        "auto": [
+          "year",
+          "episodes",
+          "platforms"
+        ],
+        "autoSrc": [
+          "https://www.allocine.fr/series/ficheserie_gen_cserie=1000002485.html",
+          "https://www.dexerto.fr/films-series/surveillant-critique-1658981/"
+        ]
+      }
     },
     "11380": {
       "images": [
