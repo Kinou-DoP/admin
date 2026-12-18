@@ -1366,7 +1366,23 @@
             "https://images.slatecdn.net/syBD2IivsI2iFS4ApGpulMuWoLAJKSMlQqRefnwJwpg/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9pbGx1c3Ry/YXRpb24vMmQyMDZk/NDUtMTIwZS00ZjQ1/LWJhMmItMjk1ZDJk/MzljNjI1LzEyLnBu/Zw.webp"
           ]
         }
-      ]
+      ],
+      "info": {
+        "year": "2026",
+        "runtime": "99",
+        "platforms": "Netflix",
+        "starring": "Nawell Madani",
+        "auto": [
+          "year",
+          "runtime",
+          "platforms",
+          "starring"
+        ],
+        "autoSrc": [
+          "https://decine21.com/peliculas/hasta-el-final-52448",
+          "https://www.parismatch.be/culture/cinema/2026/07/08/nawell-madani-bouleversante-dans-le-nouveau-drame-netflix-jusquau-bout-un-enfant-est-tellement-sacre-quon-le-montre-tres-peu-a-limage-malade-4W4WOJEJJ5BH3LB2GBAGQJQXSI/"
+        ]
+      }
     },
     "11186": {
       "genre": "FEATURE FILM",
