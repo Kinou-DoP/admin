@@ -25,7 +25,25 @@
           "img": "https://images.slatecdn.net/Yfjb0dLncIiklxfzo8zXOoH2VQi0FxHJmO9rzEihKLE/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8x/NTk3MTM5NzA4MTYz/L3pvbmUtYmxhbmNo/ZS5qcGc.webp"
         }
       ],
-      "zoom": 1.15
+      "zoom": 1.15,
+      "info": {
+        "year": "2017",
+        "episodes": "8",
+        "runtime": "52",
+        "platforms": "France 2",
+        "starring": "Suliane Brahim, Laurent Capelluto, Hubert Delattre",
+        "auto": [
+          "year",
+          "episodes",
+          "runtime",
+          "platforms",
+          "starring"
+        ],
+        "autoSrc": [
+          "https://www.francetvpro.fr/sites/default/files/files/2017/03/20/Zone%20Blanche-DP8.pdf",
+          "https://www.ozap.com/actu/-zone-blanche-france-2-degaine-sa-nouvelle-serie-francaise-le-lundi-10-avril/522229"
+        ]
+      }
     },
     "214": {
       "types": [
@@ -64,7 +82,24 @@
       "types": [
         "TV Serie"
       ],
-      "zoom": 1.12
+      "zoom": 1.12,
+      "info": {
+        "year": "2017",
+        "episodes": "10",
+        "runtime": "45",
+        "platforms": "Viaplay",
+        "auto": [
+          "year",
+          "episodes",
+          "runtime",
+          "platforms"
+        ],
+        "autoSrc": [
+          "https://nordische-filmtage.de/en/programm/movie/view/2017/8791.html",
+          "https://www.flandersimage.com/titles/hassel/hassel.pdf",
+          "https://www.dailymotion.com/video/x5uroyd"
+        ]
+      }
     },
     "2385": {
       "title": "Cordon",
@@ -78,20 +113,71 @@
           "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1545448201-51780653_web.1280x720.2500.mp4",
           "img": "https://images.slatecdn.net/WFMMDADZmAcd924551HywiXZBgtrrCC8-pdq4O9E8nY/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8x/NTQ1NDQ4MTgwLzUx/NzgwNjUzX2xhcmdl/LmpwZw.webp"
         }
-      ]
+      ],
+      "info": {
+        "year": "2014",
+        "episodes": "20",
+        "platforms": "VTM",
+        "starring": "Wouter Hendrickx, Tom Dewispelaere, Liesa Van der Aa, Veerle Baetens, Mieke De Groote",
+        "auto": [
+          "year",
+          "episodes",
+          "platforms",
+          "starring"
+        ],
+        "autoSrc": [
+          "https://en.wikipedia.org/wiki/Cordon_(TV_series)"
+        ]
+      }
     },
     "2390": {
       "title": "Coppers",
       "types": [
         "TV Serie"
-      ]
+      ],
+      "info": {
+        "year": "2016",
+        "episodes": "13",
+        "platforms": "VTM",
+        "starring": "Hilde De Baerdemaeker, Luk Wyns, Lotte Pinoy, Bert Verbeke",
+        "auto": [
+          "year",
+          "episodes",
+          "platforms",
+          "starring"
+        ],
+        "autoSrc": [
+          "https://en.wikipedia.org/wiki/Coppers_(Belgian_TV_series)",
+          "https://www.crew-united.com/pl/Coppers__238075.html"
+        ]
+      }
     },
     "2577": {
       "title": "A Discovery of Witches",
       "types": [
         "Series"
       ],
-      "zoom": 1.35
+      "zoom": 1.35,
+      "info": {
+        "year": "2018",
+        "episodes": "8",
+        "runtime": "45",
+        "platforms": "Sky One",
+        "camera": "ARRI Alexa Mini",
+        "starring": "Matthew Goode, Teresa Palmer, Edward Bluemel, Louise Brealey, Alex Kingston",
+        "auto": [
+          "year",
+          "episodes",
+          "runtime",
+          "platforms",
+          "camera",
+          "starring"
+        ],
+        "autoSrc": [
+          "https://en.wikipedia.org/wiki/A_Discovery_of_Witches_(TV_series)",
+          "https://www.missiondigital.co.uk/credits-2/a-discovery-of-witches"
+        ]
+      }
     },
     "3089": {
       "types": [
@@ -124,7 +210,20 @@
       "title": "Versailles",
       "types": [
         "Series"
-      ]
+      ],
+      "info": {
+        "year": "2015",
+        "platforms": "Canal+",
+        "starring": "George Blagden, Alexander Vlahos, Tygh Runyan, Anna Brewster, Amira Casar",
+        "auto": [
+          "year",
+          "platforms",
+          "starring"
+        ],
+        "autoSrc": [
+          "https://en.wikipedia.org/wiki/Versailles_(TV_series)"
+        ]
+      }
     },
     "4143": {
       "title": "Baghdad Central",
@@ -145,20 +244,69 @@
         "Serie"
       ],
       "zoom": 1.3,
-      "zoomPos": "47.7% 28.8%"
+      "zoomPos": "47.7% 28.8%",
+      "info": {
+        "year": "2021",
+        "platforms": "Netflix",
+        "lenses": "P+S Technik Technovision Classic 1.5x anamorphic",
+        "starring": "Omar Sy, Ludivine Sagnier, Clotilde Hesme, Nicole Garcia, Soufiane Guerrab",
+        "auto": [
+          "year",
+          "platforms",
+          "lenses",
+          "starring"
+        ],
+        "autoSrc": [
+          "https://www.cined.com/5-fascinating-facts-netflix-lupin/",
+          "https://en.wikipedia.org/wiki/Lupin_(French_TV_series)"
+        ]
+      }
     },
     "5862": {
       "title": "Entre la Vie et la Mort",
       "types": [
         "Feature Film"
-      ]
+      ],
+      "info": {
+        "year": "2022",
+        "runtime": "95",
+        "starring": "Antonio de la Torre, Marine Vacth, Olivier Gourmet",
+        "auto": [
+          "year",
+          "runtime",
+          "starring"
+        ],
+        "autoSrc": [
+          "https://le-pacte.com/storage/uploads/fb0dc5b3-1dab-412b-b24a-52757561fe4c/DP-Entre-la-vie-et-la-mort-(sortie-vidéo).pdf",
+          "https://www.grignoux.be/filmpdf/1650/entre-la-vie-et-la-mort",
+          "https://www.imdb.com/title/tt12819094/reference"
+        ]
+      }
     },
     "5863": {
       "title": "Infiniti",
       "types": [
         "Serie"
       ],
-      "zoom": 1.28
+      "zoom": 1.28,
+      "info": {
+        "year": "2022",
+        "episodes": "6",
+        "runtime": "52",
+        "platforms": "Canal+",
+        "starring": "Céline Sallette, Daniyar Alshinov, Vlad Ivanov, Lex Shrapnel, Karina Arutyunyan",
+        "auto": [
+          "year",
+          "episodes",
+          "runtime",
+          "platforms",
+          "starring"
+        ],
+        "autoSrc": [
+          "https://canneseries.com/en/series/infiniti-1",
+          "https://www.cnc.fr/series-tv/actualites/infiniti-est-un-recit-un-peu-perche-quelque-part-entre-le-mysticisme-le-western-et-la-sciencefiction_1668546"
+        ]
+      }
     },
     "7897": {
       "types": [
@@ -183,7 +331,17 @@
         "awardsFrom": {
           "4d67fa934708": "Nominated, Outstanding Cinematography for a Series (One Hour) • épisode « Harvest », Primetime Emmy Awards 2025",
           "d6e340cd97cc": "Outstanding Achievement in Cinematography • Episode of a One-Hour Regular Series (ex aequo) • épisode « I Have Friends Everywhere », ASC Awards 2026"
-        }
+        },
+        "camera": "Sony Venice (Panavised)",
+        "lenses": "Panavision Ultra Vista 1.6x anamorphic, T Series",
+        "auto": [
+          "camera",
+          "lenses"
+        ],
+        "autoSrc": [
+          "https://www.panavision.com/highlights/highlights-detail/roundtable-with-andor-season-2-cinematographers"
+        ],
+        "platforms": "Disney +"
       }
     },
     "9977": {
@@ -233,7 +391,19 @@
         "awards": "Official selection • Film d'ouverture, Festival européen du film fantastique de Strasbourg 2026",
         "awardsFrom": {
           "e860a861d4d6": "Official selection • Film d'ouverture, Festival européen du film fantastique de Strasbourg 2026"
-        }
+        },
+        "year": "2025",
+        "runtime": "99",
+        "starring": "Jean Dujardin, Marie-Josée Croze",
+        "auto": [
+          "year",
+          "runtime",
+          "starring"
+        ],
+        "autoSrc": [
+          "https://www.pathe.fr/films/l-homme-qui-retrecit-42609",
+          "https://www.allocine.fr/film/fichefilm_gen_cfilm%3D321151.html"
+        ]
       }
     },
     "11199": {
@@ -272,7 +442,8 @@
       ],
       "phoneX": 48.3,
       "info": {
-        "year": "2026"
+        "year": "2026",
+        "platforms": "HBO max"
       }
     }
   },
