@@ -87,7 +87,38 @@
         "awardsFrom": {
           "f01097ed545d": "Nominated, Czech Lion • Meilleure série TV, Czech Lion Awards 2026",
           "aeb1389d5e40": "Nominated, Sun in a Net • Meilleur téléfilm, mini-série ou série, Sun in a Net Awards 2026"
-        }
+        },
+        "year": "2025",
+        "episodes": "3",
+        "runtime": "55",
+        "platforms": "Canal+",
+        "starring": "Miroslav Donutil",
+        "auto": [
+          "year",
+          "episodes",
+          "runtime",
+          "platforms",
+          "starring"
+        ],
+        "autoSrc": [
+          "https://www.filmcenter.gov.cz/en/news/technology-should-serve-the-story",
+          "https://www.justwatch.com/fr/serie/moloch",
+          "https://www.mediaguru.cz/cesky-thriller-moloch-zverejnil-teaser-odstartuje-na-canal"
+        ]
+      }
+    },
+    "10104": {
+      "info": {
+        "year": "2025",
+        "camera": "Panasonic Lumix S1H, Panasonic Lumix S5 II",
+        "auto": [
+          "year",
+          "camera"
+        ],
+        "autoSrc": [
+          "https://www.filmcenter.gov.cz/en/news/technology-should-serve-the-story",
+          "https://www.tview.co.uk/movie/1560417-respect-her-game-2025"
+        ]
       }
     },
     "10105": {
@@ -160,7 +191,23 @@
             "https://images.slatecdn.net/fvMtusxeoKwgLiZeGS1cdXlJ_MOkZTwNycxmIOVCFzk/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9pbGx1c3Ry/YXRpb24vMjdlM2Ey/MTctMTk0YS00MjFi/LWJiYmEtNzI5Yjcw/YTk5YTUzL2YwODU0/NDY0LTBmNGEtNDg3/ZS04ODg4LTFiMDll/MjM5ZGU1YS1ydy0x/OTIwLmpwZw.webp"
           ]
         }
-      ]
+      ],
+      "info": {
+        "year": "2023",
+        "episodes": "5",
+        "platforms": "Voyo",
+        "starring": "Antonia Lisková, Annet Charitonova, Josef Trojan",
+        "auto": [
+          "year",
+          "episodes",
+          "platforms",
+          "starring"
+        ],
+        "autoSrc": [
+          "https://www.wikipedia.org/wiki/V%C4%9Bdma",
+          "https://www.imdb.com/title/tt26914524"
+        ]
+      }
     },
     "10124": {
       "zoom": 1.25,
@@ -235,7 +282,26 @@
             "https://images.slatecdn.net/aFQkVc-FEIUEaZyE50Z1fCZbbGYNNIchjSHxJj4xo3g/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy9h/Y2EwN2YwMy00ZGRm/LTQ1YWItOTY3Ny03/YjA3OTVlYWVmYTkv/NDhkMjYyZTktZjJj/YS00NzcwLWI2OGMt/MDA4MzY4ODc2MzZi/LXJ3LTE5MjAuanBn.webp"
           ]
         }
-      ]
+      ],
+      "info": {
+        "year": "2024",
+        "episodes": "8",
+        "runtime": "60",
+        "platforms": "TV Nova, Voyo",
+        "starring": "Miroslav Donutil",
+        "auto": [
+          "year",
+          "episodes",
+          "runtime",
+          "platforms",
+          "starring"
+        ],
+        "autoSrc": [
+          "https://en.wikipedia.org/wiki/Z%C3%A1hadn%C3%A9_p%C5%99%C3%ADpady",
+          "https://www.seznamzpravy.cz/clanek/kultura-recenze-donutil-v-zahadnych-pripadech-vyvolava-duchy-televizni-minulosti-263305",
+          "https://www.novinky.cz/clanek/kultura-tv-streaming-recenze-donutil-resi-temna-zakouti-dusi-40494665"
+        ]
+      }
     },
     "10126": {
       "title": "DISPLACE - Echoes of a vibrant space",
