@@ -21,12 +21,11 @@
       "zoom": 1.36,
       "info": {
         "year": "2015",
-        "runtime": "120",
+        "runtime": "120 min",
         "ratio": "2.35",
         "starring": "Raphaël Personnaz, Nathalie Baye, Olivier Gourmet, Michel Vuillermoz, Adama Niane",
         "auto": [
           "year",
-          "runtime",
           "ratio",
           "starring"
         ],
@@ -115,13 +114,12 @@
       "zoom": 1.36,
       "info": {
         "year": "2015",
-        "runtime": "81",
+        "runtime": "81 min",
         "camera": "ARRI ALEXA 4K (ARRIRAW)",
         "lenses": "ARRI/Zeiss Master Anamorphic 35, 50, 75 mm; KOWA anamorphiques vintage",
         "starring": "Fergus Riordan, Madeleine Kelly, Darren Evans, McKell David",
         "auto": [
           "year",
-          "runtime",
           "camera",
           "lenses",
           "starring"
@@ -157,11 +155,10 @@
       "zoom": 1.36,
       "info": {
         "year": "2014",
-        "runtime": "120",
+        "runtime": "120 min",
         "starring": "Alban Lenoir, Charlie Bruneau, Tiphaine Daviot, Ahmed Sylla, Bruno Salomone",
         "auto": [
           "year",
-          "runtime",
           "starring"
         ],
         "autoSrc": [
@@ -178,10 +175,9 @@
       "zoom": 1.51,
       "info": {
         "year": "2016",
-        "runtime": "122",
+        "runtime": "122 min",
         "auto": [
-          "year",
-          "runtime"
+          "year"
         ],
         "autoSrc": [
           "https://www.unifrance.org/film/40852/l-odyssee",
@@ -296,11 +292,10 @@
       "zoom": 1.28,
       "info": {
         "year": "2021",
-        "runtime": "108",
+        "runtime": "108 min",
         "starring": "Romain Duris, Emma Mackey",
         "auto": [
           "year",
-          "runtime",
           "starring"
         ],
         "autoSrc": [
@@ -384,14 +379,13 @@
       "zoomPos": "49% 24.2%",
       "info": {
         "year": "2022",
-        "runtime": "97",
+        "runtime": "99 min",
         "platforms": "Netflix",
         "camera": "ARRI ALEXA 65, ALEXA Mini LF",
         "lenses": "Hawk65 anamorphic 1.3x, Hawk V-Series 2x, Angénieux Optimo Zoom, Leitz Thalia, Tribe7 Blackwing",
         "starring": "Dali Benssalah, Sami Slimane, Anthony Bajon, Ouassini Embarek, Alexis Manenti",
         "auto": [
           "year",
-          "runtime",
           "platforms",
           "camera",
           "lenses",
@@ -402,7 +396,8 @@
           "https://www.unifrance.org/film/55161/athena",
           "https://www.leitz-cine.com/interview/matias-boucard",
           "https://www.vantagefilm.com/en/news/eiffel-the-love-story-behind-the-tower-11597"
-        ]
+        ],
+        "ratio": "2.12"
       }
     },
     "6363": {
@@ -617,12 +612,11 @@
         },
         "year": "2025",
         "episodes": "8",
-        "runtime": "52",
+        "runtime": "52 min",
         "platforms": "Canal+",
         "auto": [
           "year",
           "episodes",
-          "runtime",
           "platforms"
         ],
         "autoSrc": [
@@ -741,7 +735,11 @@
         "autoSrc": [
           "https://www.netflix.com/tudum/articles/sacrifice-movie-release-date-plot-photos",
           "https://www.nrmagazine.com/cinema/titles/14498/sacrifice/full-credits"
-        ]
+        ],
+        "camera": "Arri Alexa 35 & Arri Alexa 65",
+        "lenses": "Arri Prime DNA Lenses & Arri Prime DNA Lenses",
+        "ratio": "2.39",
+        "runtime": "103 min"
       }
     },
     "11555": {
