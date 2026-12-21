@@ -18,7 +18,22 @@
       "types": [
         "Feature Film"
       ],
-      "zoom": 1.36
+      "zoom": 1.36,
+      "info": {
+        "year": "2015",
+        "runtime": "120",
+        "ratio": "2.35",
+        "starring": "Raphaël Personnaz, Nathalie Baye, Olivier Gourmet, Michel Vuillermoz, Adama Niane",
+        "auto": [
+          "year",
+          "runtime",
+          "ratio",
+          "starring"
+        ],
+        "autoSrc": [
+          "https://fr.wikipedia.org/wiki/L'Affaire_SK1"
+        ]
+      }
     },
     "502": {
       "zoom": 1.51
@@ -97,7 +112,26 @@
       "types": [
         "Feature Film"
       ],
-      "zoom": 1.36
+      "zoom": 1.36,
+      "info": {
+        "year": "2015",
+        "runtime": "81",
+        "camera": "ARRI ALEXA 4K (ARRIRAW)",
+        "lenses": "ARRI/Zeiss Master Anamorphic 35, 50, 75 mm; KOWA anamorphiques vintage",
+        "starring": "Fergus Riordan, Madeleine Kelly, Darren Evans, McKell David",
+        "auto": [
+          "year",
+          "runtime",
+          "camera",
+          "lenses",
+          "starring"
+        ],
+        "autoSrc": [
+          "https://videoandfilmmaker.com/wp/?p=4307",
+          "https://telescopefilm.com/iran/film/193589-dont-grow-up",
+          "https://www.us.empreintedigitale.net/grow"
+        ]
+      }
     },
     "2198": {
       "title": "Canal+",
@@ -120,14 +154,40 @@
       "types": [
         "Feature Film"
       ],
-      "zoom": 1.36
+      "zoom": 1.36,
+      "info": {
+        "year": "2014",
+        "runtime": "120",
+        "starring": "Alban Lenoir, Charlie Bruneau, Tiphaine Daviot, Ahmed Sylla, Bruno Salomone",
+        "auto": [
+          "year",
+          "runtime",
+          "starring"
+        ],
+        "autoSrc": [
+          "https://en.wikipedia.org/wiki/Goal_of_the_Dead",
+          "https://en.unifrance.org/movie/35825/goal-of-the-dead-second-half"
+        ]
+      }
     },
     "2868": {
       "title": "L'Odyssée",
       "types": [
         "Feature Film"
       ],
-      "zoom": 1.51
+      "zoom": 1.51,
+      "info": {
+        "year": "2016",
+        "runtime": "122",
+        "auto": [
+          "year",
+          "runtime"
+        ],
+        "autoSrc": [
+          "https://www.unifrance.org/film/40852/l-odyssee",
+          "https://cineuropa.org/en/film/309551"
+        ]
+      }
     },
     "2908": {
       "zoom": 1.48
@@ -233,7 +293,22 @@
         "Fiction",
         "Feature Film"
       ],
-      "zoom": 1.28
+      "zoom": 1.28,
+      "info": {
+        "year": "2021",
+        "runtime": "108",
+        "starring": "Romain Duris, Emma Mackey",
+        "auto": [
+          "year",
+          "runtime",
+          "starring"
+        ],
+        "autoSrc": [
+          "https://Www.wikipedia.org/wiki/Eiffel_(film)",
+          "https://tv.apple.com/movie/umc.cmc.kc9ibwvvwac1x21wv02i97pr",
+          "https://afcinema.com/Aymeric-Colas.html?lang=en"
+        ]
+      }
     },
     "5250": {
       "types": [
@@ -268,7 +343,18 @@
       "types": [
         "Feature Film"
       ],
-      "zoom": 1.36
+      "zoom": 1.36,
+      "info": {
+        "year": "2022",
+        "starring": "Gilles Lellouche, Joanna Kulig, Igor Jijikine",
+        "auto": [
+          "year",
+          "starring"
+        ],
+        "autoSrc": [
+          "https://en.wikipedia.org/wiki/Kompromat_(film)"
+        ]
+      }
     },
     "6256": {
       "types": [
@@ -295,7 +381,29 @@
         "Trailer"
       ],
       "zoom": 1.56,
-      "zoomPos": "49% 24.2%"
+      "zoomPos": "49% 24.2%",
+      "info": {
+        "year": "2022",
+        "runtime": "97",
+        "platforms": "Netflix",
+        "camera": "ARRI ALEXA 65, ALEXA Mini LF",
+        "lenses": "Hawk65 anamorphic 1.3x, Hawk V-Series 2x, Angénieux Optimo Zoom, Leitz Thalia, Tribe7 Blackwing",
+        "starring": "Dali Benssalah, Sami Slimane, Anthony Bajon, Ouassini Embarek, Alexis Manenti",
+        "auto": [
+          "year",
+          "runtime",
+          "platforms",
+          "camera",
+          "lenses",
+          "starring"
+        ],
+        "autoSrc": [
+          "https://www.labiennale.org/en/cinema/2022/venezia-79-competition/athena",
+          "https://www.unifrance.org/film/55161/athena",
+          "https://www.leitz-cine.com/interview/matias-boucard",
+          "https://www.vantagefilm.com/en/news/eiffel-the-love-story-behind-the-tower-11597"
+        ]
+      }
     },
     "6363": {
       "types": [
@@ -386,7 +494,22 @@
         "awardsFrom": {
           "48884bd911c5": "Official selection • Film d'ouverture, avant-première mondiale, Séries Mania 2025",
           "mmwux3rcweme": "Best Drama Series, International Emmy Awards 2026"
-        }
+        },
+        "year": "2025",
+        "episodes": "8",
+        "platforms": "Apple TV+",
+        "starring": "Benjamin Voisin, Lyna Khoudri, Jérémie Renier",
+        "auto": [
+          "year",
+          "episodes",
+          "platforms",
+          "starring"
+        ],
+        "autoSrc": [
+          "https://www.apple.com/uk/tv-pr/news/2025/02/apple-tv-unveils-a-delicious-first-look-at-french-language-drama-careme-premiering-globally-wednesday-april-30",
+          "https://afcinema.com/Matias-Boucard-AFC-reflects-on-the-visual-choices-made-for-the-Apple-TV-series-Careme-directed-by-Martin-Bourboulon.html",
+          "https://www.allocine.fr/series/ficheserie-34670/saison-51854/"
+        ]
       }
     },
     "10038": {
@@ -491,7 +614,21 @@
         "awards": "Official selection • Television Competition, American French Film Festival (ex-COLCOA) 2025",
         "awardsFrom": {
           "bee8ac9e098f": "Official selection • Television Competition, American French Film Festival (ex-COLCOA) 2025"
-        }
+        },
+        "year": "2025",
+        "episodes": "8",
+        "runtime": "52",
+        "platforms": "Canal+",
+        "auto": [
+          "year",
+          "episodes",
+          "runtime",
+          "platforms"
+        ],
+        "autoSrc": [
+          "https://www.cnc.fr/series-tv/actualites/les-sentinelles-une-adaptation-libre-a-la-croisee-des-genres_2466186",
+          "https://www.serie-news.com/canal-plus/11332-sentinelles-quand-sortiront-les-prochains-episodes-de-la-serie-phenomene-sur-canal-29-09-2025/"
+        ]
       }
     },
     "10345": {
@@ -592,7 +729,19 @@
         "awards": "Official selection • Special Presentations (première mondiale), Toronto International Film Festival (TIFF) 2025",
         "awardsFrom": {
           "53f974fda3d3": "Official selection • Special Presentations (première mondiale), Toronto International Film Festival (TIFF) 2025"
-        }
+        },
+        "year": "2026",
+        "platforms": "Netflix",
+        "starring": "Chris Evans, Anya Taylor-Joy, Vincent Cassel, Salma Hayek, John Malkovich",
+        "auto": [
+          "year",
+          "platforms",
+          "starring"
+        ],
+        "autoSrc": [
+          "https://www.netflix.com/tudum/articles/sacrifice-movie-release-date-plot-photos",
+          "https://www.nrmagazine.com/cinema/titles/14498/sacrifice/full-credits"
+        ]
       }
     },
     "11555": {
