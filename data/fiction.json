@@ -434,7 +434,21 @@
         "awards": "Official selection • Television Competition, American French Film Festival (ex-COLCOA) 2025",
         "awardsFrom": {
           "bee8ac9e098f": "Official selection • Television Competition, American French Film Festival (ex-COLCOA) 2025"
-        }
+        },
+        "year": "2025",
+        "episodes": "8",
+        "runtime": "52",
+        "platforms": "Canal+",
+        "auto": [
+          "year",
+          "episodes",
+          "runtime",
+          "platforms"
+        ],
+        "autoSrc": [
+          "https://www.cnc.fr/series-tv/actualites/les-sentinelles-une-adaptation-libre-a-la-croisee-des-genres_2466186",
+          "https://www.serie-news.com/canal-plus/11332-sentinelles-quand-sortiront-les-prochains-episodes-de-la-serie-phenomene-sur-canal-29-09-2025/"
+        ]
       }
     },
     "10140": {
@@ -1809,7 +1823,19 @@
         "awards": "Official selection • Special Presentations (première mondiale), Toronto International Film Festival (TIFF) 2025",
         "awardsFrom": {
           "53f974fda3d3": "Official selection • Special Presentations (première mondiale), Toronto International Film Festival (TIFF) 2025"
-        }
+        },
+        "year": "2026",
+        "platforms": "Netflix",
+        "starring": "Chris Evans, Anya Taylor-Joy, Vincent Cassel, Salma Hayek, John Malkovich",
+        "auto": [
+          "year",
+          "platforms",
+          "starring"
+        ],
+        "autoSrc": [
+          "https://www.netflix.com/tudum/articles/sacrifice-movie-release-date-plot-photos",
+          "https://www.nrmagazine.com/cinema/titles/14498/sacrifice/full-credits"
+        ]
       }
     },
     "11556": {
