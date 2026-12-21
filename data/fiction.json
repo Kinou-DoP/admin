@@ -437,12 +437,11 @@
         },
         "year": "2025",
         "episodes": "8",
-        "runtime": "52",
+        "runtime": "52 min",
         "platforms": "Canal+",
         "auto": [
           "year",
           "episodes",
-          "runtime",
           "platforms"
         ],
         "autoSrc": [
@@ -1835,7 +1834,11 @@
         "autoSrc": [
           "https://www.netflix.com/tudum/articles/sacrifice-movie-release-date-plot-photos",
           "https://www.nrmagazine.com/cinema/titles/14498/sacrifice/full-credits"
-        ]
+        ],
+        "camera": "Arri Alexa 35 & Arri Alexa 65",
+        "lenses": "Arri Prime DNA Lenses & Arri Prime DNA Lenses",
+        "ratio": "2.39",
+        "runtime": "103 min"
       }
     },
     "11556": {
