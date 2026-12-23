@@ -167,7 +167,7 @@
     var r = a.r, o = fic.overrides[c.slate] || {}, src = sortSrc(r);
     var others = {}; (a.all || []).forEach(function (h) { if (h !== r) (others[h.date] = others[h.date] || []).push(sortSrc(h)); });
     var use = el("button", { type: "button", class: "btn", text: "Utiliser cette date" }), keep = el("button", { type: "button", class: "btn ghost", text: o.date ? "Garder la nôtre" : "Ignorer" });
-    use.addEventListener("click", function () { setOverride(c, "date", r.date); setOverride(c, "dateSeen"); touch(); var y = window.scrollY; ficCapNew(); slate = ficSlate(); renderFic(); window.scrollTo(0, y); ficBadge(); });
+    use.addEventListener("click", function () { setOverride(c, "date", r.date); setOverride(c, "dateSeen"); touch(); var y = window.scrollY; ficSortSoon(); ficCapNew(); slate = ficSlate(); renderFic(); window.scrollTo(0, y); ficBadge(); });
     keep.addEventListener("click", function () { var l = [].concat(o.datesSeen || [], o.dateSeen ? [o.dateSeen] : []); if (l.indexOf(r.date) < 0) l.push(r.date); setOverride(c, "datesSeen", l); setOverride(c, "dateSeen"); touch(); box.remove(); ficBadge(); });
     var box = el("div", { class: "fdwarn" }, [
       el("p", {}, [el("b", { text: "! " }), (o.date ? "Autre date trouvée : " : "Date trouvée : ") + fdate(r.date) + " (" + (SK[r.kind] || r.kind || "") + (r.platform ? " · " + r.platform : "") + (r.country ? ", " + r.country : "") + " ; " + src + ")" + (o.date ? ". Chez nous : " + fdate(o.date) + "." : ".") + " ",
@@ -182,6 +182,15 @@
     if (!/^\d{4}-\d{2}-\d{2}$/.test(d || "")) return false;
     var now; try { now = new Intl.DateTimeFormat("sv-SE", { timeZone: "Europe/Paris", year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", hour12: false }).format(new Date()); } catch (e) { now = new Date().toISOString().slice(0, 13).replace("T", " "); }
     return now.slice(0, 10) > d || (now.slice(0, 10) === d && +now.slice(11, 13) >= 9);
+  }
+  // COMING SOON : le site affiche l'ordre inverse de la liste (prochaine sortie en premier), donc la liste doit aller de la sortie la plus lointaine à la plus proche (Gus 23/12 : un film de janvier
+  // ajouté en haut passait après un film de mars). Les films « coming soon » qui ont une date reprennent leurs places dans cet ordre ; les autres films ne bougent pas.
+  function ficSortSoon() {
+    var l = fic.films || [], idx = [], arr = [];
+    l.forEach(function (f, i) { var o = fic.overrides[f.slate] || {}; if (o.status === "soon" && o.date) { idx.push(i); arr.push({ f: f, i: i, d: o.date }); } });
+    arr.sort(function (a, b) { return a.d < b.d ? 1 : a.d > b.d ? -1 : a.i - b.i; });
+    var ch = false; idx.forEach(function (i, k) { if (l[i] !== arr[k].f) { l[i] = arr[k].f; ch = true; } });
+    return ch;
   }
   function ficAutoOut() {
     state = fic; // setOverride travaille sur state.overrides
@@ -221,13 +230,14 @@
     var date = el("input", { type: "date", class: "nodirty", value: o().date || "" });
     stSel.addEventListener("change", function () {
       setOverride(c, "status", stSel.value === "past" ? undefined : stSel.value); setOverride(c, "autoPast"); touch(); // choix à la main : plus « automatique »
-      var y = window.scrollY; ficCapNew(); slate = ficSlate(); renderFic(); window.scrollTo(0, y); // le film change d'onglet ; le 10e New release passe en Past release
+      var y = window.scrollY; ficSortSoon(); ficCapNew(); slate = ficSlate(); renderFic(); window.scrollTo(0, y); // le film change d'onglet ; le 10e New release passe en Past release
     });
     genre.addEventListener("change", function () { setOverride(c, "genre", genre.value || undefined); touch(); });
     date.addEventListener("change", function () {
       setOverride(c, "date", date.value || undefined); touch();
       var w2 = ficDateWarn(c); if (warn) warn.replaceWith(w2 || el("span")); warn = w2; ficBadge(); // avertissement « autre date trouvée » à jour
-      if (o().status === "new" && ficCapNew()) { var y = window.scrollY; slate = ficSlate(); renderFic(); window.scrollTo(0, y); }
+      var moved = o().status === "soon" && ficSortSoon();
+      if (moved || (o().status === "new" && ficCapNew())) { var y = window.scrollY; slate = ficSlate(); renderFic(); window.scrollTo(0, y); }
     });
     // Plateformes (Netflix, Canal+…) : un mot + Entrée = une étiquette ; × pour la retirer. Sur le site, en haut à gauche
     // de la vignette après le genre (« FEATURE FILM · NETFLIX »), au survol / à la sélection.
@@ -324,6 +334,7 @@
       sharedMerge(fic.overrides, out.overrides); // films reliés : changé sur une fiche ou le spotlight entre-temps
       awMerge(fic.overrides, out.overrides); // prix ajoutés depuis « Nos sélections » entre-temps
       out.reel = fic.reel; out.overrides = fic.overrides;
+      ficSortSoon();
       if (!fic.reel) { delete out.reel; delete out.readError; out.films = fic.films || []; } // sélection faite dans l'admin (sans Slate)
       if (justLink === true) out.readAsk = new Date().toISOString(); // fichier changé même avec le même lien → le robot relit la bande
       files.push({ path: "data/fiction.json", text: json(out) });
