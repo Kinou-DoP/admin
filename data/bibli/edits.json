@@ -6216,11 +6216,18 @@
       }
     },
     "s7544": {
+      "img": "https://d3toxii6rvamjf.cloudfront.net/depot/gpc77rcg8n6xmgj2uxs5/vignette.webp",
+      "thumbT": 37.127,
+      "hist": {
+        "img": [
+          "https://images.slatecdn.net/MO-bR24HNHsx4OBPFcYvgzy-9Ttz424pp_CT3WktGY0/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy9h/MzE3M2FiMi1lNDVj/LTRkNjgtODRlZi00/MmI1OTQyZmRlNGMv/Y2FwdHVyZS1kLWVj/cmFuLTIwMjMtMDct/MjUtYS0xNi4zMy4z/NC5wbmc.webp"
+        ]
+      },
       "crop": {
         "z": 1.8,
         "x": 50,
-        "y": 50,
-        "t": false
+        "y": 46.6,
+        "t": true
       }
     },
     "s7545": {
