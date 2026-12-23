@@ -14889,11 +14889,7 @@
     },
     "emy03sjlcxyf7ls": {
       "title": "Penthaus Calling × Dailes Theatre",
-      "dir": "Emils Ozolins",
-      "prod": "Penthaus",
-      "dops": [
-        "Nikita Popkov"
-      ],
+      "dir": "",
       "types": [
         "music video",
         "Art Film"
@@ -14936,7 +14932,8 @@
           ],
           "up": true
         }
-      ]
+      ],
+      "prod": "Penthaus"
     }
   }
 }
