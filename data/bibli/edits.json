@@ -14944,7 +14944,7 @@
         "narrative",
         "Feature Film"
       ],
-      "img": "https://d3toxii6rvamjf.cloudfront.net/nous/my07llad0m3v83/vignette-96329-800.webp",
+      "img": "https://d3toxii6rvamjf.cloudfront.net/nous/my07wetmoc6qgy/vignette-9553-800.webp",
       "snip": {
         "s": 15.083,
         "d": 2.167,
@@ -14973,9 +14973,10 @@
         "v": "https://d3toxii6rvamjf.cloudfront.net/nous/my07szw8k9ds74/montage-15083-2167_6917-1000_9292-958_78417-2125_83208-2334.mp4",
         "vf": "https://d3toxii6rvamjf.cloudfront.net/nous/my07bk6f47r60s/web.mp4"
       },
-      "thumbT": 96.329,
+      "thumbT": 9.553,
       "hist": {
         "img": [
+          "https://d3toxii6rvamjf.cloudfront.net/nous/my07llad0m3v83/vignette-96329-800.webp",
           "https://d3toxii6rvamjf.cloudfront.net/nous/my07bk6f47r60s/vignette-800.webp"
         ],
         "snip": [
@@ -14992,13 +14993,6 @@
         "x": 50,
         "y": 50,
         "t": true
-      },
-      "pend": {
-        "thumb": {
-          "path": "data/encode/rapide-1798035479050-fuz96.json",
-          "id": "my07wetmoc6qgy",
-          "t": 9.553
-        }
       }
     }
   }
