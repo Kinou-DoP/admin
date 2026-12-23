@@ -1653,14 +1653,26 @@
       "dops": [],
       "cats": [],
       "src": "upload",
-      "enc": {
-        "path": "data/encode/film-1798028041691-0b768.json",
-        "id": "my03h04bh2nldj"
-      },
       "size": 4524109140,
       "at": "2026-12-23T12:14:01.691Z",
       "by": "Gurvan",
-      "mkey": "depot/su8w9tjqx5eii6wsz5ty/SPOTIFY_HERO_DC_MASTER_2-3_UHD_VF-1222.mov"
+      "mkey": "depot/su8w9tjqx5eii6wsz5ty/SPOTIFY_HERO_DC_MASTER_2-3_UHD_VF-1222.mov",
+      "full": "https://d3toxii6rvamjf.cloudfront.net/nous/my03h04bh2nldj/web.mp4",
+      "video": "https://d3toxii6rvamjf.cloudfront.net/nous/my03h04bh2nldj/extrait-39547.mp4",
+      "img": "https://d3toxii6rvamjf.cloudfront.net/nous/my03h04bh2nldj/vignette-800.webp",
+      "img1600": "https://d3toxii6rvamjf.cloudfront.net/nous/my03h04bh2nldj/vignette-1600.webp",
+      "thumbT": 40.547,
+      "snip": {
+        "s": 39.547,
+        "d": 5,
+        "v": "https://d3toxii6rvamjf.cloudfront.net/nous/my03h04bh2nldj/extrait-39547.mp4",
+        "vf": "https://d3toxii6rvamjf.cloudfront.net/nous/my03h04bh2nldj/web.mp4"
+      },
+      "dur": 59.32,
+      "w": 3240,
+      "h": 2160,
+      "ws": 65170876,
+      "os": 4524109140
     },
     {
       "key": "emy03sjlcxyf7ls",
