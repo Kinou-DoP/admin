@@ -1711,12 +1711,12 @@
       "src": "upload",
       "enc": {
         "path": "data/encode/film-1798034506215-04ly1.json",
-        "id": "my07bk6f47r60s",
-        "sending": true
+        "id": "my07bk6f47r60s"
       },
       "size": 159126299,
       "at": "2026-12-23T14:01:46.215Z",
-      "by": "Gurvan"
+      "by": "Gurvan",
+      "mkey": "depot/g3h3pkge8krxd7s3h37a/BOURREAU-DES-COEURS-I-BANDE-ANNONCE-.mov"
     }
   ]
 }
