@@ -15005,12 +15005,12 @@
         "narrative",
         "series"
       ],
-      "pend": {
-        "thumb": {
-          "path": "data/encode/rapide-1798040492847-vwctl.json",
-          "id": "my0avvhrnzxf23",
-          "t": 27.687
-        }
+      "img": "https://d3toxii6rvamjf.cloudfront.net/nous/my0avvhrnzxf23/vignette-27687-800.webp",
+      "thumbT": 27.687,
+      "hist": {
+        "img": [
+          "https://d3toxii6rvamjf.cloudfront.net/nous/my09wshd06tabm/vignette-800.webp"
+        ]
       },
       "client": "Netflix"
     }
