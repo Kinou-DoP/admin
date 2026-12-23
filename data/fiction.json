@@ -1901,9 +1901,27 @@
           "b2fbc831195b": "Official selection • U.S. Fiction Short Films, Sundance Film Festival 2027"
         }
       }
+    },
+    "emy07bk6f47r60s": {
+      "genre": "FEATURE FILM"
     }
   },
   "films": [
+    {
+      "slate": "emy07bk6f47r60s",
+      "title": "Bourreau des cœurs",
+      "sub": "Carine May, Hakim Zouhani\nKazak Productions",
+      "video": "https://d3toxii6rvamjf.cloudfront.net/nous/my07bk6f47r60s/extrait-68667.mp4",
+      "full": "https://d3toxii6rvamjf.cloudfront.net/nous/my07bk6f47r60s/web.mp4",
+      "img": "https://d3toxii6rvamjf.cloudfront.net/nous/my07wetmoc6qgy/vignette-9553-800.webp",
+      "cats": [
+        "narrative",
+        "Feature Film"
+      ],
+      "artists": [
+        "Clément Arenou"
+      ]
+    },
     {
       "slate": 10909,
       "title": "LES FRAISES • Extrait",
