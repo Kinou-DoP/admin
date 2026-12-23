@@ -1916,6 +1916,11 @@
     },
     "emy09wshd06tabm": {
       "genre": "SERIES",
+      "status": "soon",
+      "date": "2027-02-25",
+      "platforms": [
+        "Netflix"
+      ],
       "info": {
         "starring": "Pio Marmaï, Alice Da Luz Gomes, Bouli Lanners",
         "synopsis": "Après une série de meurtres, un tueur insaisissable disparaît sans laisser de trace. Anna, l’unique survivante, est exfiltrée en urgence sur une île de l’Atlantique. Là vit Victor Coste, un flic en exil volontaire. Sa mission : faire parler Anna pour identifier le tueur avant qu’il ne frappe à nouveau. Mais quand les brumes les plus denses du monde s’abattent, une course contre la montre s’engage, alors que l’île elle-même se transforme en piège…\n\nD'après le roman d'Olivier Norek \"Dans les brumes de Capelans\".",
@@ -1925,21 +1930,6 @@
     }
   },
   "films": [
-    {
-      "slate": "emy09wshd06tabm",
-      "title": "Les Brumes",
-      "sub": "Thierry Poiraud, Alexandre De La Patellière, Matthieu Delaporte\nPathe Série",
-      "video": "https://d3toxii6rvamjf.cloudfront.net/nous/my09wshd06tabm/extrait-29659.mp4",
-      "full": "https://d3toxii6rvamjf.cloudfront.net/nous/my09wshd06tabm/web.mp4",
-      "img": "https://d3toxii6rvamjf.cloudfront.net/nous/my0avvhrnzxf23/vignette-27687-800.webp",
-      "cats": [
-        "narrative",
-        "series"
-      ],
-      "artists": [
-        "Brecht Goyvaerts"
-      ]
-    },
     {
       "slate": 10909,
       "title": "LES FRAISES • Extrait",
@@ -1954,6 +1944,21 @@
       ],
       "artists": [
         "Tristan Galand, SBC"
+      ]
+    },
+    {
+      "slate": "emy09wshd06tabm",
+      "title": "Les Brumes",
+      "sub": "Thierry Poiraud, Alexandre De La Patellière, Matthieu Delaporte\nPathe Série",
+      "video": "https://d3toxii6rvamjf.cloudfront.net/nous/my09wshd06tabm/extrait-29659.mp4",
+      "full": "https://d3toxii6rvamjf.cloudfront.net/nous/my09wshd06tabm/web.mp4",
+      "img": "https://d3toxii6rvamjf.cloudfront.net/nous/my0avvhrnzxf23/vignette-27687-800.webp",
+      "cats": [
+        "narrative",
+        "series"
+      ],
+      "artists": [
+        "Brecht Goyvaerts"
       ]
     },
     {
