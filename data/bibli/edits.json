@@ -15071,6 +15071,15 @@
         "y": 50,
         "t": true
       }
+    },
+    "s3560": {
+      "img": "https://d3toxii6rvamjf.cloudfront.net/depot/4e3xfrm9jcj29whh3znm/vignette.webp",
+      "thumbT": 6.177,
+      "hist": {
+        "img": [
+          "https://images.slatecdn.net/5zUGkuA8FkRE6rzlOgTCY3xjUdRsH984oB7htdXJ6nM/rs:fill:1440:810:1/q:80/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8z/ZjBhNDNkMS1lMTJl/LTQ3N2ItYTk4NS00/MDVhYjAxNjU5M2Ev/Y2FwdHVyZS1kLWVj/cmFuLTIwMjEtMDYt/MzAtYS0xMy4wNi41/MC5wbmc?v=1&format=webp"
+        ]
+      }
     }
   }
 }
