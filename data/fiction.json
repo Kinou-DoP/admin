@@ -1926,6 +1926,16 @@
         "synopsis": "Après une série de meurtres, un tueur insaisissable disparaît sans laisser de trace. Anna, l’unique survivante, est exfiltrée en urgence sur une île de l’Atlantique. Là vit Victor Coste, un flic en exil volontaire. Sa mission : faire parler Anna pour identifier le tueur avant qu’il ne frappe à nouveau. Mais quand les brumes les plus denses du monde s’abattent, une course contre la montre s’engage, alors que l’île elle-même se transforme en piège…\n\nD'après le roman d'Olivier Norek \"Dans les brumes de Capelans\".",
         "year": "2027",
         "platforms": "Netflix"
+      },
+      "thumbCrop": {
+        "z": 1.21,
+        "x": 0,
+        "y": 44.7
+      },
+      "snipCrop": {
+        "z": 1.18,
+        "x": 0,
+        "y": 39.7
       }
     }
   },
