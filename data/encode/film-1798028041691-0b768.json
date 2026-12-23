@@ -3,9 +3,14 @@
     {
       "id": "my03h04bh2nldj",
       "kind": "film",
-      "key": "depot/su8w9tjqx5eii6wsz5ty/SPOTIFY_HERO_DC_MASTER_2-3_UHD_VF-1222.mov"
+      "key": "depot/su8w9tjqx5eii6wsz5ty/SPOTIFY_HERO_DC_MASTER_2-3_UHD_VF-1222.mov",
+      "progress": {
+        "step": "lecture",
+        "pct": 0
+      }
     }
   ],
   "at": "2026-12-23T12:17:07.163Z",
-  "by": "Gurvan"
+  "by": "Gurvan",
+  "startedAt": "2026-12-23T12:23:04.540Z"
 }
