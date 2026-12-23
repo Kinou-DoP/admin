@@ -15006,10 +15006,22 @@
         "series"
       ],
       "img": "https://d3toxii6rvamjf.cloudfront.net/nous/my0avvhrnzxf23/vignette-27687-800.webp",
+      "snip": {
+        "s": 27.12,
+        "d": 7.88
+      },
       "thumbT": 27.687,
       "hist": {
         "img": [
           "https://d3toxii6rvamjf.cloudfront.net/nous/my09wshd06tabm/vignette-800.webp"
+        ],
+        "snip": [
+          {
+            "s": 29.659,
+            "d": 5,
+            "v": "https://d3toxii6rvamjf.cloudfront.net/nous/my09wshd06tabm/extrait-29659.mp4",
+            "vf": "https://d3toxii6rvamjf.cloudfront.net/nous/my09wshd06tabm/web.mp4"
+          }
         ]
       },
       "client": "Netflix"
