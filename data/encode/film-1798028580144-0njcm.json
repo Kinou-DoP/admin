@@ -4,13 +4,26 @@
       "id": "my03sjlcxyf7ls",
       "kind": "film",
       "key": "depot/re3fba5rfcubujdfi3r5/PENTHAUS-CALLING.mp4",
-      "progress": {
-        "step": "vignette",
-        "pct": 0
+      "answer": {
+        "full": "https://d3toxii6rvamjf.cloudfront.net/nous/my03sjlcxyf7ls/web.mp4",
+        "ws": 37267863,
+        "video": "https://d3toxii6rvamjf.cloudfront.net/nous/my03sjlcxyf7ls/extrait-51527.mp4",
+        "snip": {
+          "s": 51.527,
+          "d": 5
+        },
+        "thumbT": 52.527,
+        "img": "https://d3toxii6rvamjf.cloudfront.net/nous/my03sjlcxyf7ls/vignette-800.webp",
+        "img1600": "https://d3toxii6rvamjf.cloudfront.net/nous/my03sjlcxyf7ls/vignette-1600.webp",
+        "dur": 77.291,
+        "w": 2880,
+        "h": 2160,
+        "os": 158908943
       }
     }
   ],
   "at": "2026-12-23T12:23:06.617Z",
   "by": "Gurvan",
-  "startedAt": "2026-12-23T12:29:12.564Z"
+  "startedAt": "2026-12-23T12:29:12.564Z",
+  "doneAt": "2026-12-23T12:30:52.443Z"
 }
