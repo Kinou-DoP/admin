@@ -15152,7 +15152,13 @@
       }
     },
     "s4442": {
-      "crop": null
+      "img": "https://d3toxii6rvamjf.cloudfront.net/depot/2qf95cuc9fyu463vyzru/vignette.webp",
+      "thumbT": 20.436,
+      "hist": {
+        "img": [
+          "https://images.slatecdn.net/25mpPGbRV8HyHUn-BwkV_x0EF37FjAXOywQFsEe2Z44/rs:fill:1440:810:1/q:80/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy9k/OGFhMGU3NC04MmU0/LTQwZjYtOTdlMS1j/YTc5OWMwNzc4NGQv/Y2FwdHVyZS1kLWVj/cmFuLTIwMjAtMTEt/MTItYS0xNS4yOC4w/Mi0xLnBuZw?v=1&format=webp"
+        ]
+      }
     }
   }
 }
