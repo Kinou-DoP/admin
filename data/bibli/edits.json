@@ -15002,8 +15002,10 @@
         "Brecht Goyvaerts"
       ],
       "types": [
-        "narrative"
-      ]
+        "narrative",
+        "series"
+      ],
+      "client": "Netflix"
     }
   }
 }
