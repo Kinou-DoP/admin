@@ -1655,12 +1655,12 @@
       "src": "upload",
       "enc": {
         "path": "data/encode/film-1798028041691-0b768.json",
-        "id": "my03h04bh2nldj",
-        "sending": true
+        "id": "my03h04bh2nldj"
       },
       "size": 4524109140,
       "at": "2026-12-23T12:14:01.691Z",
-      "by": "Gurvan"
+      "by": "Gurvan",
+      "mkey": "depot/su8w9tjqx5eii6wsz5ty/SPOTIFY_HERO_DC_MASTER_2-3_UHD_VF-1222.mov"
     }
   ]
 }
