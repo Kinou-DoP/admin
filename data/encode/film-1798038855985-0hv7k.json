@@ -4,13 +4,26 @@
       "id": "my09wshd06tabm",
       "kind": "film",
       "key": "depot/z8qwuucspx55tnptkr95/Les-Brumes.mp4",
-      "progress": {
-        "step": "vignette",
-        "pct": 0
+      "answer": {
+        "full": "https://d3toxii6rvamjf.cloudfront.net/nous/my09wshd06tabm/web.mp4",
+        "ws": 20443141,
+        "video": "https://d3toxii6rvamjf.cloudfront.net/nous/my09wshd06tabm/extrait-29659.mp4",
+        "snip": {
+          "s": 29.659,
+          "d": 5
+        },
+        "thumbT": 30.659,
+        "img": "https://d3toxii6rvamjf.cloudfront.net/nous/my09wshd06tabm/vignette-800.webp",
+        "img1600": "https://d3toxii6rvamjf.cloudfront.net/nous/my09wshd06tabm/vignette-1600.webp",
+        "dur": 44.488,
+        "w": 1920,
+        "h": 1080,
+        "os": 24388907
       }
     }
   ],
   "at": "2026-12-23T15:14:21.279Z",
   "by": "Gurvan",
-  "startedAt": "2026-12-23T15:18:55.055Z"
+  "startedAt": "2026-12-23T15:18:55.055Z",
+  "doneAt": "2026-12-23T15:20:08.414Z"
 }
