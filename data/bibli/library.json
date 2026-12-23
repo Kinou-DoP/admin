@@ -1681,14 +1681,26 @@
       "dops": [],
       "cats": [],
       "src": "upload",
-      "enc": {
-        "path": "data/encode/film-1798028580144-0njcm.json",
-        "id": "my03sjlcxyf7ls"
-      },
       "size": 158908943,
       "at": "2026-12-23T12:23:00.143Z",
       "by": "Gurvan",
-      "mkey": "depot/re3fba5rfcubujdfi3r5/PENTHAUS-CALLING.mp4"
+      "mkey": "depot/re3fba5rfcubujdfi3r5/PENTHAUS-CALLING.mp4",
+      "full": "https://d3toxii6rvamjf.cloudfront.net/nous/my03sjlcxyf7ls/web.mp4",
+      "video": "https://d3toxii6rvamjf.cloudfront.net/nous/my03sjlcxyf7ls/extrait-51527.mp4",
+      "img": "https://d3toxii6rvamjf.cloudfront.net/nous/my03sjlcxyf7ls/vignette-800.webp",
+      "img1600": "https://d3toxii6rvamjf.cloudfront.net/nous/my03sjlcxyf7ls/vignette-1600.webp",
+      "thumbT": 52.527,
+      "snip": {
+        "s": 51.527,
+        "d": 5,
+        "v": "https://d3toxii6rvamjf.cloudfront.net/nous/my03sjlcxyf7ls/extrait-51527.mp4",
+        "vf": "https://d3toxii6rvamjf.cloudfront.net/nous/my03sjlcxyf7ls/web.mp4"
+      },
+      "dur": 77.291,
+      "w": 2880,
+      "h": 2160,
+      "ws": 37267863,
+      "os": 158908943
     }
   ]
 }
