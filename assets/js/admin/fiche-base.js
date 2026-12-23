@@ -202,10 +202,10 @@
     view.appendChild(el("div", { class: "dp-head" }, [el("h1", { text: state.name || "Nouveau chef op" }), isNew ? null : progressCtl()]));
     view.appendChild(onlineCtl());
     view.appendChild(genderCtl());
-    view.appendChild(el("p", { class: "lead", text: isNew ? "Nouvelle fiche — collez le lien du bundle Slate pour commencer." : "Sélection de la page : « Modifier la sélection » (Slate n'est plus lu ; « Réimporter depuis Slate » en option)." }));
+    view.appendChild(el("p", { class: "lead", text: isNew ? "Nouvelle fiche — collez le lien du bundle Slate pour commencer." : "Sélection de la page : « Modifier la sélection »." }));
     var nk = origSlug || (!isNew && state.slug); // une fois par fiche ouverte (render est rappelé à chaque changement)
     if (nk) { if (notesFor !== nk) { notesFor = nk; notesNode = notesBox(nk); } view.appendChild(notesNode); }
-    view.appendChild(bundleSection());
+    if (isNew) view.appendChild(bundleSection()); // section « Bundle Slate » / « Réimporter depuis Slate » retirée des fiches existantes (Gus 23/12) ; reste pour créer une nouvelle fiche
     view.appendChild(identitySection());
     view.appendChild(filmsSection());
     view.appendChild(aboutSection());
