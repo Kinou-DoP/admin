@@ -1739,12 +1739,12 @@
       "src": "upload",
       "enc": {
         "path": "data/encode/film-1798038855985-0hv7k.json",
-        "id": "my09wshd06tabm",
-        "sending": true
+        "id": "my09wshd06tabm"
       },
       "size": 24388907,
       "at": "2026-12-23T15:14:15.985Z",
-      "by": "Gurvan"
+      "by": "Gurvan",
+      "mkey": "depot/z8qwuucspx55tnptkr95/Les-Brumes.mp4"
     }
   ]
 }
