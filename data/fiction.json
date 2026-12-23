@@ -1903,7 +1903,13 @@
       }
     },
     "emy07bk6f47r60s": {
-      "genre": "FEATURE FILM"
+      "genre": "FEATURE FILM",
+      "info": {
+        "year": "2027",
+        "starring": "Birane Ba, Zoé Marchal, Fadily Camara",
+        "synopsis": "Moussa est un arnaqueur professionnel, avec sa complice et petite amie de toujours, Tania. Leur méthode : la séduction. Pour leur prochain coup, ils doivent infiltrer le milieu de l’art pour dérober un précieux masque Dogon. Pour y parvenir, Moussa se rapproche d’Awa, une galeriste chargée de la restitution de l’œuvre au Mali. Mais pour la première fois, il peine à jouer son rôle… S’il veut préserver ses projets de vie avec Tania, Moussa doit garder une seule chose en tête : ne pas tomber amoureux.",
+        "runtime": "93 min"
+      }
     }
   },
   "films": [
