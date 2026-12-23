@@ -1709,14 +1709,26 @@
       "dops": [],
       "cats": [],
       "src": "upload",
-      "enc": {
-        "path": "data/encode/film-1798034506215-04ly1.json",
-        "id": "my07bk6f47r60s"
-      },
       "size": 159126299,
       "at": "2026-12-23T14:01:46.215Z",
       "by": "Gurvan",
-      "mkey": "depot/g3h3pkge8krxd7s3h37a/BOURREAU-DES-COEURS-I-BANDE-ANNONCE-.mov"
+      "mkey": "depot/g3h3pkge8krxd7s3h37a/BOURREAU-DES-COEURS-I-BANDE-ANNONCE-.mov",
+      "full": "https://d3toxii6rvamjf.cloudfront.net/nous/my07bk6f47r60s/web.mp4",
+      "video": "https://d3toxii6rvamjf.cloudfront.net/nous/my07bk6f47r60s/extrait-68667.mp4",
+      "img": "https://d3toxii6rvamjf.cloudfront.net/nous/my07bk6f47r60s/vignette-800.webp",
+      "img1600": "https://d3toxii6rvamjf.cloudfront.net/nous/my07bk6f47r60s/vignette-1600.webp",
+      "thumbT": 69.667,
+      "snip": {
+        "s": 68.667,
+        "d": 5,
+        "v": "https://d3toxii6rvamjf.cloudfront.net/nous/my07bk6f47r60s/extrait-68667.mp4",
+        "vf": "https://d3toxii6rvamjf.cloudfront.net/nous/my07bk6f47r60s/web.mp4"
+      },
+      "dur": 103,
+      "w": 1920,
+      "h": 1080,
+      "ws": 52692957,
+      "os": 159126299
     }
   ]
 }
