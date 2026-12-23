@@ -15005,6 +15005,13 @@
         "narrative",
         "series"
       ],
+      "pend": {
+        "thumb": {
+          "path": "data/encode/rapide-1798040492847-vwctl.json",
+          "id": "my0avvhrnzxf23",
+          "t": 27.687
+        }
+      },
       "client": "Netflix"
     }
   }
