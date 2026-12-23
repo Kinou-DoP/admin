@@ -15168,6 +15168,16 @@
         "x": 50,
         "y": 50,
         "t": true
+      },
+      "pend": {
+        "snip": {
+          "path": "data/encode/rapide-1798048230050-sg6eg.json",
+          "id": "my0fhpk244ua31",
+          "s": 14,
+          "d": 3.334,
+          "pj": "null",
+          "from": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/2789f098-75a9-46bd-9770-b061cbe8e3c0-1280x720.2500.mp4"
+        }
       }
     }
   }
