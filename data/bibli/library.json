@@ -1671,12 +1671,12 @@
       "src": "upload",
       "enc": {
         "path": "data/encode/film-1798028580144-0njcm.json",
-        "id": "my03sjlcxyf7ls",
-        "sending": true
+        "id": "my03sjlcxyf7ls"
       },
       "size": 158908943,
       "at": "2026-12-23T12:23:00.143Z",
-      "by": "Gurvan"
+      "by": "Gurvan",
+      "mkey": "depot/re3fba5rfcubujdfi3r5/PENTHAUS-CALLING.mp4"
     }
   ]
 }
