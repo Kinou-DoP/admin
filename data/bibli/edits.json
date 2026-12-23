@@ -15076,23 +15076,15 @@
       "img": "https://d3toxii6rvamjf.cloudfront.net/depot/4e3xfrm9jcj29whh3znm/vignette.webp",
       "snip": {
         "s": 1.32,
-        "d": 4.8
+        "d": 4.8,
+        "v": "https://d3toxii6rvamjf.cloudfront.net/nous/my0eq9kfpbotns/extrait-1320.mp4",
+        "vf": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1561456907-traversees-trailer.1280x720.2500.mp4"
       },
       "thumbT": 6.177,
       "hist": {
         "img": [
           "https://images.slatecdn.net/5zUGkuA8FkRE6rzlOgTCY3xjUdRsH984oB7htdXJ6nM/rs:fill:1440:810:1/q:80/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8z/ZjBhNDNkMS1lMTJl/LTQ3N2ItYTk4NS00/MDVhYjAxNjU5M2Ev/Y2FwdHVyZS1kLWVj/cmFuLTIwMjEtMDYt/MzAtYS0xMy4wNi41/MC5wbmc?v=1&format=webp"
         ]
-      },
-      "pend": {
-        "snip": {
-          "path": "data/encode/rapide-1798046949615-fpyl9.json",
-          "id": "my0eq9kfpbotns",
-          "s": 1.32,
-          "d": 4.8,
-          "pj": "null",
-          "from": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1561456907-traversees-trailer.1280x720.2500.mp4"
-        }
       }
     }
   }
