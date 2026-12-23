@@ -3,9 +3,14 @@
     {
       "id": "my07bk6f47r60s",
       "kind": "film",
-      "key": "depot/g3h3pkge8krxd7s3h37a/BOURREAU-DES-COEURS-I-BANDE-ANNONCE-.mov"
+      "key": "depot/g3h3pkge8krxd7s3h37a/BOURREAU-DES-COEURS-I-BANDE-ANNONCE-.mov",
+      "progress": {
+        "step": "lecture",
+        "pct": 0
+      }
     }
   ],
   "at": "2026-12-23T14:01:52.803Z",
-  "by": "Gurvan"
+  "by": "Gurvan",
+  "startedAt": "2026-12-23T14:02:34.541Z"
 }
