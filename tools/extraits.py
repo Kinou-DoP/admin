@@ -361,7 +361,7 @@ def poids_texte(boites, vue, marques_texte):
     """1 = un texte à ce moment dans la zone affichée (titre, carton, logo, mentions) ; 0 = rien, ou seulement le nom
     sur un produit."""
     vus = [b for b in boites if vue[0] < b[2] < vue[2] and vue[1] < (b[0] + b[1]) / 2 < vue[3]
-           and b[6] < 5                        # penché : texte imprimé sur un produit ou un objet, pas un texte ajouté
+           and (b[6] < 5 or b[1] - b[0] > .12)  # petit et penché : texte imprimé sur un produit ; un grand titre penché compte
            and not (b[5] < .09 or b[4] > .91)  # collé au bord (filigrane vertical)
            and not any(meme_place(b, m) for m in marques_texte)]
     if sum(b[3] for b in vus) >= 25:
