@@ -593,6 +593,303 @@
       "v": "https://d3toxii6rvamjf.cloudfront.net/nous/539u0en6skl0r2/extrait-199600.mp4",
       "source": "vignette",
       "notes": []
+    },
+    "s11063": {
+      "titre": "Red Shadows",
+      "dops": [
+        "xavier-dolleans-afc"
+      ],
+      "s": 7.385,
+      "d": 4.91,
+      "v": "https://d3toxii6rvamjf.cloudfront.net/nous/cfbyusyqw7h6p5/extrait-7385.mp4",
+      "source": "70 %",
+      "notes": [
+        "vignette non retrouvée : pris à 70 %"
+      ]
+    },
+    "s11061": {
+      "titre": "Rocambolesque",
+      "dops": [
+        "xavier-dolleans-afc"
+      ],
+      "s": 49.04,
+      "d": 3.96,
+      "v": "https://d3toxii6rvamjf.cloudfront.net/nous/lzmwwzf92vtexn/extrait-49040.mp4",
+      "source": "vignette",
+      "notes": []
+    },
+    "s11054": {
+      "titre": "The Champion Brothers",
+      "dops": [
+        "xavier-dolleans-afc"
+      ],
+      "s": 32.6,
+      "d": 5.44,
+      "v": "https://d3toxii6rvamjf.cloudfront.net/nous/kn1qy6jv11j84k/extrait-32600.mp4",
+      "source": "70 %",
+      "notes": [
+        "vignette non retrouvée : pris à 70 %"
+      ]
+    },
+    "s11037": {
+      "titre": "Le Portail",
+      "dops": [
+        "xavier-dolleans-afc"
+      ],
+      "s": 4.24,
+      "d": 5.0,
+      "v": "https://d3toxii6rvamjf.cloudfront.net/nous/4mbq5cpechbipg/extrait-4240.mp4",
+      "source": "vignette",
+      "notes": []
+    },
+    "s7564": {
+      "titre": "Un Entretien - Saison 2",
+      "dops": [
+        "fabien-faure-cinematographer"
+      ],
+      "s": 27.48,
+      "d": 3.88,
+      "v": "https://d3toxii6rvamjf.cloudfront.net/nous/q2b9n03go8cffi/extrait-27480.mp4",
+      "source": "vignette",
+      "notes": []
+    },
+    "s7553": {
+      "titre": "Quintesens - Jardin",
+      "dops": [
+        "fabien-faure-cinematographer"
+      ],
+      "s": 15.28,
+      "d": 5.28,
+      "v": "https://d3toxii6rvamjf.cloudfront.net/nous/ras5bxkdd4vkts/extrait-15280.mp4",
+      "source": "vignette",
+      "notes": []
+    },
+    "s7738": {
+      "titre": "Le Théorème de Marguerite",
+      "dops": [
+        "jacques-girault"
+      ],
+      "s": 73.375,
+      "d": 3.833,
+      "v": "https://d3toxii6rvamjf.cloudfront.net/nous/ylqupji60ylosh/extrait-73375.mp4",
+      "source": "70 %",
+      "notes": [
+        "vignette non retrouvée : pris à 70 %",
+        "zoom 137 % pour les sous-titres"
+      ]
+    },
+    "s5514": {
+      "titre": "Petite Nature",
+      "dops": [
+        "jacques-girault"
+      ],
+      "s": 69.125,
+      "d": 4.542,
+      "v": "https://d3toxii6rvamjf.cloudfront.net/nous/5losozcr7mgrrg/extrait-69125.mp4",
+      "source": "70 %",
+      "notes": [
+        "vignette non retrouvée : pris à 70 %"
+      ]
+    },
+    "s3204": {
+      "titre": "Sauvage",
+      "dops": [
+        "jacques-girault"
+      ],
+      "s": 67.708,
+      "d": 2.542,
+      "v": "https://d3toxii6rvamjf.cloudfront.net/nous/0s6ps2h6j8uctf/extrait-67708.mp4",
+      "source": "70 %",
+      "notes": [
+        "vignette non retrouvée : pris à 70 %",
+        "court (2,5 s) pour éviter le texte"
+      ]
+    },
+    "s4925": {
+      "titre": "Seuls",
+      "dops": [
+        "jacques-girault"
+      ],
+      "s": 56.167,
+      "d": 5.0,
+      "v": "https://d3toxii6rvamjf.cloudfront.net/nous/hxwdz13e2fko40/extrait-56167.mp4",
+      "source": "vignette",
+      "notes": []
+    },
+    "s4663": {
+      "titre": "Zorey",
+      "dops": [
+        "jacques-girault"
+      ],
+      "s": 575.083,
+      "d": 7.375,
+      "v": "https://d3toxii6rvamjf.cloudfront.net/nous/7z6ldw6d9ekp2x/extrait-575083.mp4",
+      "source": "vignette",
+      "notes": []
+    },
+    "s4282": {
+      "titre": "À L'Abri",
+      "dops": [
+        "jacques-girault"
+      ],
+      "s": 518.76,
+      "d": 2.2,
+      "v": "https://d3toxii6rvamjf.cloudfront.net/nous/crk3o5qkxjvhhx/extrait-518760.mp4",
+      "source": "vignette",
+      "notes": [
+        "court (2,2 s) pour éviter le texte"
+      ]
+    },
+    "s4280": {
+      "titre": "Retour à la Nuit",
+      "dops": [
+        "jacques-girault"
+      ],
+      "s": 221.4,
+      "d": 5.0,
+      "v": "https://d3toxii6rvamjf.cloudfront.net/nous/xfdrt1s09v4d7x/extrait-221400.mp4",
+      "source": "vignette",
+      "notes": [
+        "vignette retrouvée de justesse"
+      ]
+    },
+    "s553": {
+      "titre": "Not K.O.",
+      "dops": [
+        "jacques-girault"
+      ],
+      "s": 13.083,
+      "d": 3.667,
+      "v": "https://d3toxii6rvamjf.cloudfront.net/nous/1r098vt6bmwmdh/extrait-13083.mp4",
+      "source": "vignette",
+      "notes": []
+    },
+    "s545": {
+      "titre": "Marianne",
+      "dops": [
+        "jacques-girault"
+      ],
+      "s": 3.792,
+      "d": 5.0,
+      "v": "https://d3toxii6rvamjf.cloudfront.net/nous/qu3lf3ny4lkkta/extrait-3792.mp4",
+      "source": "vignette",
+      "notes": []
+    },
+    "s2034": {
+      "titre": "Coco Morier \"Dreamer\"",
+      "dops": [
+        "jacques-girault"
+      ],
+      "s": 207.2,
+      "d": 3.08,
+      "v": "https://d3toxii6rvamjf.cloudfront.net/nous/necko1ezk760s0/extrait-207200.mp4",
+      "source": "vignette",
+      "notes": []
+    },
+    "s2351": {
+      "titre": "Bleue",
+      "dops": [
+        "jacques-girault"
+      ],
+      "s": 389.0,
+      "d": 5.0,
+      "v": "https://d3toxii6rvamjf.cloudfront.net/nous/9z417cxe7juoib/extrait-389000.mp4",
+      "source": "vignette",
+      "notes": []
+    },
+    "s2353": {
+      "titre": "Bleu Tonnerre",
+      "dops": [
+        "olivier-gossot"
+      ],
+      "s": 28.315,
+      "d": 5.004,
+      "v": "https://d3toxii6rvamjf.cloudfront.net/nous/oth5ua107upd8x/extrait-28315.mp4",
+      "source": "vignette",
+      "notes": [
+        "vignette retrouvée de justesse"
+      ]
+    },
+    "s1526": {
+      "titre": "life's a bitch",
+      "dops": [
+        "olivier-gossot"
+      ],
+      "s": 197.373,
+      "d": 6.339,
+      "v": "https://d3toxii6rvamjf.cloudfront.net/nous/t32p7sq4gs5jtu/extrait-197373.mp4",
+      "source": "vignette",
+      "notes": []
+    },
+    "s2817": {
+      "titre": "Flots Gris",
+      "dops": [
+        "olivier-gossot"
+      ],
+      "s": 27.023,
+      "d": 6.005,
+      "v": "https://d3toxii6rvamjf.cloudfront.net/nous/9drex5hx3gw23e/extrait-27023.mp4",
+      "source": "70 %",
+      "notes": [
+        "vignette non retrouvée : pris à 70 %"
+      ]
+    },
+    "s5271": {
+      "titre": "Via Rail",
+      "dops": [
+        "olivier-gossot"
+      ],
+      "s": 1.043,
+      "d": 5.005,
+      "v": "https://d3toxii6rvamjf.cloudfront.net/nous/grofcpku981jx0/extrait-1043.mp4",
+      "source": "vignette",
+      "notes": []
+    },
+    "s4599": {
+      "titre": "Fizz - Tailleur",
+      "dops": [
+        "olivier-gossot"
+      ],
+      "s": 5.255,
+      "d": 5.005,
+      "v": "https://d3toxii6rvamjf.cloudfront.net/nous/tial3s0spfwmzm/extrait-5255.mp4",
+      "source": "vignette",
+      "notes": []
+    },
+    "s731": {
+      "titre": "Royal Bank of Canada",
+      "dops": [
+        "olivier-gossot"
+      ],
+      "s": 6.088,
+      "d": 2.043,
+      "v": "https://d3toxii6rvamjf.cloudfront.net/nous/egkc8501yx58hw/extrait-6088.mp4",
+      "source": "vignette",
+      "notes": [
+        "court (2,0 s) pour éviter le texte"
+      ]
+    },
+    "s5627": {
+      "titre": "M83 - My Tears Are Becoming A Sea",
+      "dops": [
+        "olivier-gossot"
+      ],
+      "s": 124.64,
+      "d": 3.6,
+      "v": "https://d3toxii6rvamjf.cloudfront.net/nous/lte9t0oagv623g/extrait-124640.mp4",
+      "source": "vignette",
+      "notes": []
+    },
+    "s10768": {
+      "titre": "Un Père",
+      "dops": [
+        "arnaud-guez"
+      ],
+      "s": 123.125,
+      "d": 5.0,
+      "v": "https://d3toxii6rvamjf.cloudfront.net/nous/merorbi0n9j0bj/extrait-123125.mp4",
+      "source": "vignette",
+      "notes": []
     }
   },
   "rates": {}
