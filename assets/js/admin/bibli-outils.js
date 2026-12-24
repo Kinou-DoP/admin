@@ -89,7 +89,7 @@
       if (f.slate && !/^\d+$/.test(f.slate)) f = Object.assign({}, f, { key: f.slate, slate: null }); // import du video club placé dans une page
       var k = f.slate ? "s" + f.slate : f.key || "u" + (f.full || f.video || f.img || f.title); // imports d'images : leur clé « i… »
       var o = map[k];
-      if (!o) { o = map[k] = { key: k, slate: f.slate || null, title: "", dir: "", prod: "", dops: [], cats: [], types: [], video: "", full: "", img: "", images: null, pages: [], at: "" }; order.push(o); }
+      if (!o) { o = map[k] = { key: k, slate: f.slate || null, title: "", dir: "", prod: "", dops: [], cats: [], scats: [], types: [], video: "", full: "", img: "", images: null, pages: [], at: "" }; order.push(o); }
       ["title", "dir", "prod", "video", "full", "img", "at", "link", "client"].forEach(function (x) { if (!o[x] && f[x]) o[x] = f[x]; });
       if (!o.images && f.images && f.images.length) o.images = f.images;
       if (f.hov && o.video === f.video) o.hov = true; // la « vidéo » n'est que l'extrait au survol lié à un projet de stills : le projet reste un projet d'images (Gus 09/12)
@@ -132,7 +132,9 @@
       gh("/repos/" + NOTES_REPO + "/contents/" + BIB_SLATE, { raw: true, allow404: true }).then(function (t) { return t ? JSON.parse(t) : null; }).catch(function () { bad++; return null; }),
       gh("/repos/" + NOTES_REPO + "/contents/bibli/originaux.json", { raw: true, allow404: true }).then(function (t) { return t ? JSON.parse(t) : null; }).catch(function () { return null; }),
       // Poids de l'original et date de création sur Slate (Gus 16/12) : notes/bibli/slate-infos.json (privé), pour la fenêtre d'un film Slate.
-      gh("/repos/" + NOTES_REPO + "/contents/bibli/slate-infos.json", { raw: true, allow404: true }).then(function (t) { return t ? JSON.parse(t) : null; }).catch(function () { return null; })]).then(function (r) {
+      gh("/repos/" + NOTES_REPO + "/contents/bibli/slate-infos.json", { raw: true, allow404: true }).then(function (t) { return t ? JSON.parse(t) : null; }).catch(function () { return null; }),
+      // Catégories libres de Slate (Gus 24/12 : « skin » ne donnait que 5 films) : notes/bibli/slate-cats.json (privé), cherchées dans « Catégorie ».
+      gh("/repos/" + NOTES_REPO + "/contents/bibli/slate-cats.json", { raw: true, allow404: true }).then(function (t) { return t ? JSON.parse(t) : null; }).catch(function () { return null; })]).then(function (r) {
       var idx = r[0], lib = r[4], meta = (r[5] && r[5].films) || {}, edits = (r[6] && r[6].films) || {};
       ((lib && lib.items) || []).slice().reverse().forEach(function (it) { add(it, null); });
       return Promise.all((idx.dps || []).map(function (d) { return raw("dps/" + d.slug + ".json").then(function (f) { return [d, f]; }); })).then(function (fs) {
@@ -170,6 +172,9 @@
           add({ slate: f.slate, types: m.types || [] }, null);
           f.tags = m.tags || [];
         });
+        // Catégories libres de Slate (skin, skincare, beauty…) : en plus des onglets des pages, pas écrites dans les bandes ni sur le site.
+        var scats = (r[10] && r[10].films) || {};
+        order.forEach(function (f) { f.scats = (f.slate && scats[String(f.slate)]) || []; });
         // Infos retouchées dans la bibliothèque (edits.json) par-dessus celles des pages ; _orig garde celles des pages.
         order.forEach(function (f) { if (edits[f.key]) bibApply(f, edits[f.key]); });
         order = order.filter(function (f) { return !f.hidden; }); // films masqués (supprimés d'ici ; ils restent sur les pages du site)
@@ -183,7 +188,7 @@
           bibHay(f);
           f.dops.forEach(function (d) { put("dop", d); });
           bibDirs(f).forEach(function (d) { put("dir", d); });
-          bibProds(f).forEach(function (x) { put("prod", x); }); put("client", f.client); f.types.forEach(function (c) { put("type", c); }); f.cats.forEach(function (c) { put("cat", c); });
+          bibProds(f).forEach(function (x) { put("prod", x); }); put("client", f.client); f.types.forEach(function (c) { put("type", c); }); f.cats.forEach(function (c) { put("cat", c); }); (f.scats || []).forEach(function (c) { put("cat", c); });
         });
         var nImg = order.filter(bibIsImg).length; if (nImg) sug["type|" + bnrm(BIB_IMG)] = { type: "type", value: BIB_IMG, n: nImg };
         origs = (r[8] && r[8].films) || {}; slateInfos = (r[9] && r[9].films) || {};
@@ -222,7 +227,7 @@
   // Projet d'images (stills, photos) : ni film ni extrait vidéo. Taper « image » ou « stills » dans la recherche les montre tous (Gus 30/11, comme sur Slate).
   var BIB_IMG = "Projets d'images (stills)";
   function bibIsImg(f) { return !f.full && (!f.video || f.hov) && !f.enc && !!(f.img || (f.images && f.images.length)); }
-  function bibHay(f) { f.hay = bnrm([f.title, f.dir, f.prod, f.client, f.dops.join(" "), f.cats.join(" "), f.types.join(" "), (f.tags || []).join(" "), bibIsImg(f) ? "image images stills still photo photos" : ""].join(" ")); }
+  function bibHay(f) { f.hay = bnrm([f.title, f.dir, f.prod, f.client, f.dops.join(" "), f.cats.join(" "), (f.scats || []).join(" "), f.types.join(" "), (f.tags || []).join(" "), bibIsImg(f) ? "image images stills still photo photos" : ""].join(" ")); }
   function bibApply(f, e) {
     if (!f._orig) { f._orig = {}; BIB_EK.forEach(function (k) { f._orig[k] = f[k] === undefined ? undefined : JSON.parse(JSON.stringify(f[k])); }); }
     BIB_EK.forEach(function (k) { if (e[k] !== undefined) f[k] = JSON.parse(JSON.stringify(e[k])); });
@@ -246,7 +251,7 @@
     if (c.type === "client") return bnrm(f.client) === v;
     if (c.type === "type" && v === bnrm(BIB_IMG)) return bibIsImg(f);
     if (c.type === "type") return f.types.some(function (x) { return bnrm(x) === v; });
-    if (c.type === "cat") return f.cats.some(function (x) { return bnrm(x) === v; });
+    if (c.type === "cat") return f.cats.concat(f.scats || []).some(function (x) { return bnrm(x) === v; });
     return true;
   }
   // Filtres du video club : plusieurs filtres de la même sorte (2 catégories, 2 types de contenu) = l'un OU l'autre (Gus 27/11) ;
