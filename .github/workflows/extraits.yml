@@ -1,0 +1,74 @@
+# Extraits automatiques (Gus 24/12, tools/extraits.py) : fait les extraits au survol manquants des films des pages des chefs op,
+# envoie chez Amazon (rôle kinou-robot-copie, branche main) et écrit data/bibli/edits.json (snip.by = "claude" : « C » orange).
+# Lancement : écrire data/extraits/demande.json { "lot": 25, "paquets": 0, "robots": 4 } sur main, ou « Run workflow ».
+# paquets 0 = tout faire ; films sautés : data/extraits/rapport.json (« rates », les effacer pour les retenter).
+name: Extraits automatiques
+on:
+  push:
+    branches: [main]
+    paths: ["data/extraits/demande.json"]
+  workflow_dispatch:
+    inputs:
+      lot: { description: "Films par paquet (30 au plus)", default: "25" }
+      paquets: { description: "Paquets par robot (0 = tout)", default: "1" }
+      robots: { description: "Robots en parallèle (1 à 6)", default: "1" }
+permissions:
+  id-token: write
+  contents: write
+concurrency: extraits
+jobs:
+  reglages:
+    runs-on: ubuntu-latest
+    outputs:
+      parts: ${{ steps.r.outputs.parts }}
+      lot: ${{ steps.r.outputs.lot }}
+      paquets: ${{ steps.r.outputs.paquets }}
+      n: ${{ steps.r.outputs.n }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: r
+        env:
+          EVENT: ${{ github.event_name }}
+          I_LOT: ${{ inputs.lot }}
+          I_PAQUETS: ${{ inputs.paquets }}
+          I_ROBOTS: ${{ inputs.robots }}
+        run: |
+          python3 - <<'PY' >> "$GITHUB_OUTPUT"
+          import json, os
+          if os.environ["EVENT"] == "push":
+              d = json.load(open("data/extraits/demande.json"))
+          else:
+              d = {k: os.environ["I_" + k.upper()] for k in ("lot", "paquets", "robots")}
+          n = max(1, min(6, int(d.get("robots", 1))))
+          print("parts=" + json.dumps(list(range(n))))
+          print("n=%d" % n)
+          print("lot=%d" % max(1, min(30, int(d.get("lot", 25)))))
+          print("paquets=%d" % max(0, int(d.get("paquets", 1))))
+          PY
+  extraits:
+    needs: reglages
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    strategy:
+      fail-fast: false
+      matrix:
+        part: ${{ fromJSON(needs.reglages.outputs.parts) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: pip install -q numpy==2.5.3 pillow==13.0.0 onnxruntime==1.29.0 rapidocr-onnxruntime==1.2.3
+      - name: ffmpeg
+        timeout-minutes: 10
+        run: |
+          command -v ffmpeg && exit 0
+          APT="-o Acquire::Retries=3 -o Acquire::http::Timeout=20 -o Acquire::https::Timeout=20"
+          timeout 240 sudo apt-get $APT update -qq && timeout 240 sudo apt-get $APT install -y -qq ffmpeg
+      - uses: aws-actions/configure-aws-credentials@v4
+        with:
+          role-to-assume: arn:aws:iam::919012714656:role/kinou-robot-copie
+          aws-region: eu-north-1
+      - run: python3 -u tools/extraits.py --lot ${{ needs.reglages.outputs.lot }} --paquets ${{ needs.reglages.outputs.paquets }} --part ${{ matrix.part }}/${{ needs.reglages.outputs.n }}
+        env:
+          AWS_ROLE_COPIE: arn:aws:iam::919012714656:role/kinou-robot-copie
