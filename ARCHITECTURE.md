@@ -10,6 +10,7 @@ Vue d'ensemble des trois dépôts : `ARCHITECTURE.md` du dépôt `site`. Ici : l
 | `tools/maj-version.sh` | `beta` | met à jour `?v=` dans `index.html` après une modification du JS / CSS |
 | `assets/css/admin.css` | `beta` | tout le style |
 | `data/` | `main` | **les données du site** (fiches, accueil, spotlight, fiction, contact, bandes, bibliothèque, avancement) |
+| `.github/workflows/extraits.yml` + `tools/extraits.py` | `main` | extraits au survol manquants des pages des chefs op (« C » orange), lancé par `data/extraits/demande.json` |
 | `.github/workflows/home-full.yml` + `tools/fill-home.mjs`, `tools/link-films.mjs` | `main` | robot après chaque publication : films complets manquants, images des projets en images, types de contenu, infos partagées entre pages d'un même film |
 | `.github/workflows/bibli-meta.yml` + `tools/bibli-meta.mjs` | `main` | robot de nuit (~4 h) : client, types de contenu, mots-clés de chaque film lus sur les bundles → `data/bibli/meta.json` |
 | `.github/workflows/slate-ask.yml` + `tools/ask.mjs`, `tools/slate.mjs` | `main` | robot qui lit Slate quand les fonctions du site ne répondent pas (`data/ask/`) |
