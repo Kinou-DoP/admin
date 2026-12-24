@@ -272,6 +272,18 @@
       var ts = [pj.title].concat(pj.aka || [], [it.title]).map(function (x) { return bnrm(x || ""); }).filter(Boolean);
       return data.films.filter(function (f) { if (!ok(f)) return false; var t = bnrm(f.title || ""); return t && ts.some(function (x) { return x === t || (x.length > 5 && (t.indexOf(x) === 0 || x.indexOf(t) === 0)); }); })[0] || null;
     }
+    // Films d'un même projet k-recup (film, bande-annonce, stills… : Gus 24/12, « j'ai rempli les crédits d'un film, ça doit se relier aux autres ») : réal et prod saisis sur l'un
+    // sont repris par les autres films du projet qui n'en avaient pas (ou avaient les mêmes qu'avant) ; chefs op et rôles seulement s'ils n'en avaient aucun. Types : jamais.
+    function projShare(f, before) {
+      if (typeof proj === "undefined" || !proj) { if (typeof projRead === "function" && !f._pjTry) { f._pjTry = true; projRead().then(function () { projShare(f, before); }, function () {}); } return; }
+      var mates = {}; (proj.projects || []).forEach(function (q) { if ((q.films || []).indexOf(f.key) > -1) (q.films || []).forEach(function (k) { if (k !== f.key) mates[k] = 1; }); });
+      Object.keys(mates).forEach(function (k) {
+        var m = filmOf(k); if (!m) return; var patch = {};
+        ["dir", "prod"].forEach(function (c) { if (f[c] && f[c] !== (m[c] || "") && (!m[c] || m[c] === (before[c] || ""))) patch[c] = f[c]; });
+        if (!(m.dops || []).filter(Boolean).length && (f.dops || []).filter(Boolean).length) { patch.dops = f.dops.slice(); if (f.roles) patch.roles = JSON.parse(JSON.stringify(f.roles)); }
+        if (Object.keys(patch).length) { libPatch(m, patch); memCred(m.key, m); }
+      });
+    }
     // Appliquer une retouche d'une bande au film du video club (Gus 23/11 : « en faire la vignette / l'extrait officiel ») :
     // mêmes infos que la fenêtre du film (edits.json, seulement ce qui diffère des pages), reprises par les prochaines bandes.
     function libPatch(f, patch) {
@@ -334,7 +346,7 @@
           f.dops = (f.dops || []).filter(Boolean); f.types = f.types || []; f.libEdited = !!e; bibHay(f);
           libQ.todo[f.key] = e; soon("libEdits", libSaveEdits, 1500);
           memCred(f.key, f); var cur = filmOf(f.key); if (cur && cur !== f) { bibApply(cur, libQ.mem[f.key]); bibHay(cur); } // film relu entre-temps : l'objet affiché reçoit les crédits aussi
-          grpShare(f, before);
+          grpShare(f, before); projShare(f, before);
         },
         onClose: function () { unsoon("libEdits"); runSave(libSaveEdits); if (emb) emb.done(f); else draw(); },
         reset: function () { ["title", "dir", "prod", "dops", "roles", "types", "client", "cshow", "extras", "awards"].forEach(function (k) { f[k] = base[k] === undefined ? undefined : JSON.parse(JSON.stringify(base[k])); }); f.dops = f.dops || []; f.types = f.types || []; f.libEdited = false; bibHay(f); libQ.todo[f.key] = null; if (libQ.mem) delete libQ.mem[f.key]; }

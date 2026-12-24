@@ -188,9 +188,11 @@
           bibHay(f);
           f.dops.forEach(function (d) { put("dop", d); });
           bibDirs(f).forEach(function (d) { put("dir", d); });
-          bibProds(f).forEach(function (x) { put("prod", x); }); put("client", f.client); f.types.forEach(function (c) { put("type", c); }); f.cats.forEach(function (c) { put("cat", c); }); (f.scats || []).forEach(function (c) { put("cat", c); });
+          bibProds(f).forEach(function (x) { put("prod", x); }); put("client", f.client);
+          // Une seule sorte « Catégorie » (Gus 24/12) : onglets des pages + types de contenu + catégories libres de Slate, tous au même endroit, sans doublon par film.
+          var seenC = {}; f.cats.concat(f.types, f.scats || []).forEach(function (c) { var kc = bnrm(c); if (seenC[kc]) return; seenC[kc] = 1; put("cat", c); });
         });
-        var nImg = order.filter(bibIsImg).length; if (nImg) sug["type|" + bnrm(BIB_IMG)] = { type: "type", value: BIB_IMG, n: nImg };
+        var nImg = order.filter(bibIsImg).length; if (nImg) sug["cat|" + bnrm(BIB_IMG)] = { type: "cat", value: BIB_IMG, n: nImg };
         origs = (r[8] && r[8].films) || {}; slateInfos = (r[9] && r[9].films) || {};
         var res = { films: order, sug: Object.keys(sug).map(function (k) { return sug[k]; }), lib: lib || { items: [] }, pages: pages };
         if (!bad) { bibCache = res; bibAt = Date.now(); } else res.partial = true; // lecture incomplète : pas gardée
@@ -241,7 +243,7 @@
   function bibOrigForItem(it) { var f = bibCache && bibCache.films.filter(function (x) { return x.key === it.key; })[0]; return it.orig || bibOrigOf(f || it); } // film du video club retrouvé par sa clé (mkey), sinon par son id Slate
   function bibDirs(f) { return String(f.dir || "").split(/\s*,\s*|\s+&\s+/).filter(Boolean); }
   function bibProds(f) { return String(f.prod || "").split(/\s*,\s*/).filter(Boolean); } // plusieurs prods = séparées par une virgule
-  var BIB_T = { dop: "Chef op", dir: "Réal", prod: "Prod", client: "Client", type: "Type de contenu", cat: "Catégorie" };
+  var BIB_T = { dop: "Chef op", dir: "Réal", prod: "Prod", client: "Client", type: "Catégorie", cat: "Catégorie" };
   var BIB_ORDER = ["dop", "dir", "prod", "client", "type", "cat"];
   function bibMatch(f, c) {
     var v = bnrm(c.value);
@@ -249,16 +251,15 @@
     if (c.type === "dir") return bibDirs(f).some(function (d) { return bnrm(d) === v; });
     if (c.type === "prod") return bibProds(f).some(function (x) { return bnrm(x) === v; });
     if (c.type === "client") return bnrm(f.client) === v;
-    if (c.type === "type" && v === bnrm(BIB_IMG)) return bibIsImg(f);
-    if (c.type === "type") return f.types.some(function (x) { return bnrm(x) === v; });
-    if (c.type === "cat") return f.cats.concat(f.scats || []).some(function (x) { return bnrm(x) === v; });
+    if ((c.type === "type" || c.type === "cat") && v === bnrm(BIB_IMG)) return bibIsImg(f);
+    if (c.type === "type" || c.type === "cat") return f.cats.concat(f.types, f.scats || []).some(function (x) { return bnrm(x) === v; }); // catégorie = onglet de page, type de contenu ou catégorie libre de Slate
     return true;
   }
   // Filtres du video club : plusieurs filtres de la même sorte (2 catégories, 2 types de contenu) = l'un OU l'autre (Gus 27/11) ;
   // sortes différentes (réal + catégorie…) = les deux à la fois.
   function bibChipsOk(f, chips) {
-    var by = {}; chips.forEach(function (c) { (by[c.type] = by[c.type] || []).push(c); });
-    return Object.keys(by).every(function (t) { return t === "cat" || t === "type" ? by[t].some(function (c) { return bibMatch(f, c); }) : by[t].every(function (c) { return bibMatch(f, c); }); });
+    var by = {}; chips.forEach(function (c) { var t = c.type === "type" ? "cat" : c.type; (by[t] = by[t] || []).push(c); });
+    return Object.keys(by).every(function (t) { return t === "cat" ? by[t].some(function (c) { return bibMatch(f, c); }) : by[t].every(function (c) { return bibMatch(f, c); }); });
   }
   // Film importé du video club sans chef op crédité (stills ou vidéo tout juste envoyés) : montré même quand un filtre « chef op » est actif (Gus 08/12 : un projet de stills
   // ajouté à la page d'un chef op restait introuvable dans « Modifier la sélection ») ; les autres filtres (réal, prod, type…) s'appliquent toujours. Les films de Slate sans chef op
