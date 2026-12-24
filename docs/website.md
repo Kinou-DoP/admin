@@ -49,3 +49,10 @@ Film ajouté sous un autre (Gus 09/12, `rowsFromFilm`) : en plus de sa ligne vid
 Extrait au survol importé de l'ordinateur (Gus 09/12) : sur un projet de stills, à côté du 🔍, le bouton ⤒ envoie une vidéo chez Amazon, le robot (`extrait`, file `rapide`) en tire un extrait 720p sans le son, posé en `hover: { title, video }` sans créer de projet vidéo. Pas de reprise si on quitte la page avant le message vert (l'extrait reste chez Amazon, il suffit de réimporter).
 Crédits modifiés dans « edit » (09/12) : à la fermeture de la fenêtre, la carte du chef op reprend `dir`, `prod`, `dops`, `roles`, `types` s'ils ont changé dans la fenêtre (`f._orig`) et réaffiche ses crédits sans recharger (`vcEditBtn`).
 Crédits de la carte (09/12) : « réal » = 1re ligne ordinaire, « prod » = 2e, par position même si vide (`vcSetCredits`) ; si le réal est vide et la prod remplie, la 1re ligne reste vide à l'affichage (`vcCredits`) : une prod seule ne devient plus le réal.
+
+**Extraits automatiques « C »** (Gus 24/12) : le robot `tools/extraits.py` (branche `main`, workflow `extraits.yml`, lancé par
+`data/extraits/demande.json { lot, paquets, robots }`) fait les extraits manquants des films des pages des chefs op : ~5 s, 720p, sans
+son, depuis le plan de la vignette (introuvable → 70 %), coupes de plan, textes évités (coupés à l'image près, ou montage de morceaux
+de 0,5 s au moins), sous-titres et logos sortis par zoom gravé. Écrit `edits.json` → `snip { s, d, v, by: "claude", parts?, check? }`,
+ne touche jamais un extrait existant (fiches, fiction, spotlight, accueil) ; films sautés dans `data/extraits/rapport.json`. L'admin
+affiche un « C » orange (liste des fiches, pastille d'extrait des films) ; il disparaît quand l'extrait est refait à la main.

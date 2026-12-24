@@ -686,6 +686,10 @@
   }
   function vcKey(id) { return /^\d+$/.test(String(id)) ? "s" + id : String(id); }
   function vcOf(c) { return vcFilms[vcKey(c.slate)] || {}; }
+  // « C » orange (Gus 24/12) : extrait fait par le robot (`snip.by = "claude"`, tools/extraits.py). Il disparaît dès qu'on refait l'extrait
+  // à la main : le nouveau passage (ou le mp4 importé, `snipVideo`) n'a plus la marque.
+  function byClaude(e) { return !!(e && e.snip && e.snip.by === "claude" && !e.snipVideo); }
+  function claudeMark(title) { return el("span", { class: "cmark", text: "C", title: title }); }
   function vcImg(c) { var e = vcOf(c); return e.img || c.img; }
   function vcSnipOf(c) { var e = vcOf(c); return e.snipVideo || (e.snip && e.snip.v) || (typeof e.video === "string" && e.video) || c.video; }
   // Recadrage : celui du video club ({ z, x, y, t } ; null = aucun), sinon celui de la page (overrides zoom, zoomPos, zoomThumb).
@@ -824,7 +828,10 @@
       // Pastille d'extrait (comme dans le video club) : verte = extrait prêt, orange = choisi mais pas encore exporté, orange qui clignote = en cours d'export, grise = pas d'extrait
       var ve = vcOf(c), exOk = function () { var e = vcOf(c); return c.video || e.snipVideo || (e.snip && e.snip.v); };
       var mark = el("span", { class: "snipmark" });
-      var paintMark = function () { var e = vcOf(c), w = e.pend && e.pend.snip, o = e.snip && !(e.snip.v || e.snipVideo) && !c.video; mark.className = "snipmark" + (w ? " wait" : o ? " old" : exOk() ? " on" : ""); mark.title = w ? "Extrait en cours d'export…" : o ? "Extrait choisi, pas encore exporté" : exOk() ? "Extrait présent" : "Pas d'extrait"; };
+      var paintMark = function () { var e = vcOf(c), w = e.pend && e.pend.snip, o = e.snip && !(e.snip.v || e.snipVideo) && !c.video; mark.className = "snipmark" + (w ? " wait" : o ? " old" : exOk() ? " on" : ""); mark.title = w ? "Extrait en cours d'export…" : o ? "Extrait choisi, pas encore exporté" : exOk() ? "Extrait présent" : "Pas d'extrait";
+        if (cm) { cm.remove(); cm = null; }
+        if (byClaude(e)) { cm = claudeMark("Extrait fait par Claude" + (e.snip.check ? " : à vérifier" : "")); thumb.appendChild(cm); } };
+      var cm = null;
       paintMark(); thumb.appendChild(mark);
       // Pas d'extrait : un petit ciseau sous la pastille ouvre directement la fenêtre de montage ; « Exporter » enregistre et demande l'extrait au robot (la pastille clignote puis passe au vert).
       var full0 = ve.full || c.full;

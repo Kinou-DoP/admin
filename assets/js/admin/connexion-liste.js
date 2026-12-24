@@ -108,12 +108,18 @@
     bar.hidden = true; editing = false;
     view.textContent = "";
     view.appendChild(el("p", { class: "status", text: "Chargement…" }));
-    Promise.all([loadIndex(), gh("/repos/" + REPO + "/contents/data/dps?ref=" + BRANCH), loadProgress()]).then(function (r) {
+    // Chefs op qui ont des extraits faits par Claude (« C ») : le rapport du robot dit sur quelles fiches est chaque film.
+    var claude = Promise.all([readFile(BIB_EDITS), readFile("data/extraits/rapport.json")]).then(function (x) {
+      var ed = (x[0] && x[0].films) || {}, done = (x[1] && x[1].faits) || {}, by = {};
+      Object.keys(done).forEach(function (k) { if (byClaude(ed[k])) (done[k].dops || []).forEach(function (s) { by[s] = (by[s] || 0) + 1; }); });
+      return by;
+    }).catch(function () { return {}; });
+    Promise.all([loadIndex(), gh("/repos/" + REPO + "/contents/data/dps?ref=" + BRANCH), loadProgress(), claude]).then(function (r) {
       var files = {}; r[1].forEach(function (f) { files[f.name] = true; });
       var ul = el("ul", { class: "dps" }), entries = [], want = 0; // want : étape choisie dans le tableau de bord (fiches pas encore à cette étape)
       index.dps.forEach(function (d) {
         var has = files[d.slug + ".json"], step = stepOf(d.slug, has);
-        var li = el("li", {}, [el("a", { href: "#/dp/" + d.slug, class: (has ? "live" : "") + (d.hidden ? " off" : "") }, [d.name, d.hidden ? el("span", { class: "offtag", text: "hors ligne" }) : null, has ? pips(step) : el("small", { text: "Pas encore de fiche" })])]);
+        var li = el("li", {}, [el("a", { href: "#/dp/" + d.slug, class: (has ? "live" : "") + (d.hidden ? " off" : "") }, [d.name, r[3][d.slug] ? claudeMark(r[3][d.slug] + " extrait(s) fait(s) par Claude") : null, d.hidden ? el("span", { class: "offtag", text: "hors ligne" }) : null, has ? pips(step) : el("small", { text: "Pas encore de fiche" })])]);
         li._key = slugify(d.name).replace(/-/g, " ") + " " + d.slug.replace(/-/g, " "); li._step = step;
         entries.push({ step: step });
         ul.appendChild(li);
