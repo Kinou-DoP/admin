@@ -1187,6 +1187,319 @@
       "v": "https://d3toxii6rvamjf.cloudfront.net/nous/twfpisyq4urlvb/extrait-438160.mp4",
       "source": "vignette",
       "notes": []
+    },
+    "s3881": {
+      "titre": "Lola Vers la mer",
+      "dops": [
+        "olivier-boonjing"
+      ],
+      "s": 78.68,
+      "d": 4.04,
+      "v": "https://d3toxii6rvamjf.cloudfront.net/nous/4l3zz6pwem7rc2/extrait-78680.mp4",
+      "source": "vignette",
+      "notes": []
+    },
+    "s11065": {
+      "titre": "Mrs Davis",
+      "dops": [
+        "xavier-dolleans-afc"
+      ],
+      "s": 97.889,
+      "d": 2.252,
+      "v": "https://d3toxii6rvamjf.cloudfront.net/nous/j8umz241f1gzyd/extrait-97889.mp4",
+      "source": "70 %",
+      "notes": [
+        "vignette non retrouvée : pris à 70 %",
+        "court (2,3 s) pour éviter le texte",
+        "zoom 126 % pour un logo"
+      ]
+    },
+    "s11046": {
+      "titre": "CUT | Season 4",
+      "dops": [
+        "xavier-dolleans-afc"
+      ],
+      "s": 122.6,
+      "d": 5.84,
+      "v": "https://d3toxii6rvamjf.cloudfront.net/nous/azeuvsmqk9v6wv/extrait-122600.mp4",
+      "source": "vignette",
+      "notes": [
+        "vignette retrouvée de justesse"
+      ]
+    },
+    "s11044": {
+      "titre": "Cadors",
+      "dops": [
+        "xavier-dolleans-afc"
+      ],
+      "s": 23.16,
+      "d": 5.0,
+      "v": "https://d3toxii6rvamjf.cloudfront.net/nous/lb9m5j50cfezk0/extrait-23160.mp4",
+      "source": "70 %",
+      "notes": [
+        "vignette non retrouvée : pris à 70 %"
+      ]
+    },
+    "s11050": {
+      "titre": "Animal - Extract 01",
+      "dops": [
+        "xavier-dolleans-afc"
+      ],
+      "s": 48.125,
+      "d": 3.917,
+      "v": "https://d3toxii6rvamjf.cloudfront.net/nous/s97hcp7g0sf5ix/extrait-48125.mp4",
+      "source": "70 %",
+      "notes": [
+        "vignette non retrouvée : pris à 70 %"
+      ]
+    },
+    "s11033": {
+      "titre": "Mauvaise Graine",
+      "dops": [
+        "xavier-dolleans-afc"
+      ],
+      "s": 138.8,
+      "d": 4.76,
+      "v": "https://d3toxii6rvamjf.cloudfront.net/nous/k4wpu82peudav1/extrait-138800.mp4",
+      "source": "vignette",
+      "notes": []
+    },
+    "s11038": {
+      "titre": "Lavomatic Blues",
+      "dops": [
+        "xavier-dolleans-afc"
+      ],
+      "s": 66.667,
+      "d": 5.0,
+      "v": "https://d3toxii6rvamjf.cloudfront.net/nous/godkakuz1ddw3o/extrait-66667.mp4",
+      "source": "70 %",
+      "notes": [
+        "vignette non retrouvée : pris à 70 %"
+      ]
+    },
+    "s7976": {
+      "titre": "Krump - Wrecker",
+      "dops": [
+        "fabien-faure-cinematographer"
+      ],
+      "s": 22.6,
+      "d": 5.56,
+      "v": "https://d3toxii6rvamjf.cloudfront.net/nous/k8ikifa9n91zx6/extrait-22600.mp4",
+      "source": "vignette",
+      "notes": []
+    },
+    "s7852": {
+      "titre": "Euromillion",
+      "dops": [
+        "fabien-faure-cinematographer"
+      ],
+      "s": 0.0,
+      "d": 6.76,
+      "v": "https://d3toxii6rvamjf.cloudfront.net/nous/13m30xbyitt85n/extrait-0.mp4",
+      "source": "vignette",
+      "notes": []
+    },
+    "s3311": {
+      "titre": "Rose / Kerosene | Trailer",
+      "dops": [
+        "pierre-hugues-galien-afc-cinematographer"
+      ],
+      "s": 157.44,
+      "d": 5.52,
+      "v": "https://d3toxii6rvamjf.cloudfront.net/nous/q2sohrb8nyw3me/extrait-157440.mp4",
+      "source": "70 %",
+      "notes": [
+        "vignette non retrouvée : pris à 70 %"
+      ]
+    },
+    "s7108": {
+      "titre": "Sages-Femmes",
+      "dops": [
+        "jacques-girault",
+        "jacques-girault"
+      ],
+      "s": 16.08,
+      "d": 5.0,
+      "v": "https://d3toxii6rvamjf.cloudfront.net/nous/msdthr65zmk3h7/extrait-16080.mp4",
+      "source": "70 %",
+      "notes": [
+        "vignette non retrouvée : pris à 70 %"
+      ]
+    },
+    "s4286": {
+      "titre": "La Maison (pas très loin du Donegal)",
+      "dops": [
+        "jacques-girault"
+      ],
+      "s": 713.0,
+      "d": 5.0,
+      "v": "https://d3toxii6rvamjf.cloudfront.net/nous/7l5p1yj3wxwx3g/extrait-713000.mp4",
+      "source": "vignette",
+      "notes": []
+    },
+    "s4284": {
+      "titre": "Auguste Pêcheur",
+      "dops": [
+        "jacques-girault"
+      ],
+      "s": 718.0,
+      "d": 5.0,
+      "v": "https://d3toxii6rvamjf.cloudfront.net/nous/xl7rv4h6vs7d4s/extrait-718000.mp4",
+      "source": "vignette",
+      "notes": []
+    },
+    "s1810": {
+      "titre": "La Peur du Vide",
+      "dops": [
+        "jacques-girault"
+      ],
+      "s": 21.88,
+      "d": 2.84,
+      "v": "https://d3toxii6rvamjf.cloudfront.net/nous/ms41i2ixrcw51l/extrait-21880.mp4",
+      "source": "70 %",
+      "notes": [
+        "vignette non retrouvée : pris à 70 %",
+        "court (2,8 s) pour éviter le texte"
+      ]
+    },
+    "s328": {
+      "titre": "Duo",
+      "dops": [
+        "jacques-girault"
+      ],
+      "s": 21.25,
+      "d": 5.958,
+      "v": "https://d3toxii6rvamjf.cloudfront.net/nous/e88qtkqvfpm66y/extrait-21250.mp4",
+      "source": "vignette",
+      "notes": []
+    },
+    "s1687": {
+      "titre": "Le Dernier des Céfrans",
+      "dops": [
+        "jacques-girault"
+      ],
+      "s": 37.958,
+      "d": 6.958,
+      "v": "https://d3toxii6rvamjf.cloudfront.net/nous/e3xfdmqhkdchuu/extrait-37958.mp4",
+      "source": "70 %",
+      "notes": [
+        "vignette non retrouvée : pris à 70 %"
+      ]
+    },
+    "s3668": {
+      "titre": "Maxime Simoens",
+      "dops": [
+        "jacques-girault"
+      ],
+      "s": 87.68,
+      "d": 5.0,
+      "v": "https://d3toxii6rvamjf.cloudfront.net/nous/xruypo2qd3trkl/extrait-87680.mp4",
+      "source": "vignette",
+      "notes": []
+    },
+    "s3843": {
+      "titre": "Fisher Price",
+      "dops": [
+        "jacques-girault"
+      ],
+      "s": 15.12,
+      "d": 2.28,
+      "v": "https://d3toxii6rvamjf.cloudfront.net/nous/3zv1vc6bybusw6/extrait-15120.mp4",
+      "source": "vignette",
+      "notes": [
+        "vignette retrouvée de justesse",
+        "court (2,3 s) pour éviter le texte"
+      ]
+    },
+    "s2646": {
+      "titre": "Kungs - Don't You Know (Ft. Jamie N Commons)",
+      "dops": [
+        "jacques-girault"
+      ],
+      "s": 4.32,
+      "d": 3.72,
+      "v": "https://d3toxii6rvamjf.cloudfront.net/nous/cdsfjsuiewer2g/extrait-4320.mp4",
+      "source": "vignette",
+      "notes": [
+        "vignette retrouvée de justesse"
+      ]
+    },
+    "s2872": {
+      "titre": "Fauve",
+      "dops": [
+        "olivier-gossot"
+      ],
+      "s": 10.875,
+      "d": 4.333,
+      "v": "https://d3toxii6rvamjf.cloudfront.net/nous/s1z7araurc8qv3/extrait-10875.mp4",
+      "source": "70 %",
+      "notes": [
+        "vignette non retrouvée : pris à 70 %"
+      ]
+    },
+    "s6344": {
+      "titre": "Cercueil, tabarnak!",
+      "dops": [
+        "olivier-gossot"
+      ],
+      "s": 22.875,
+      "d": 4.292,
+      "v": "https://d3toxii6rvamjf.cloudfront.net/nous/gpuch6w42sl0ps/extrait-22875.mp4",
+      "source": "vignette",
+      "notes": []
+    },
+    "s4175": {
+      "titre": "Regret",
+      "dops": [
+        "olivier-gossot"
+      ],
+      "s": 25.25,
+      "d": 5.167,
+      "v": "https://d3toxii6rvamjf.cloudfront.net/nous/3o51qmh5t05d1m/extrait-25250.mp4",
+      "source": "70 %",
+      "notes": [
+        "vignette non retrouvée : pris à 70 %"
+      ]
+    },
+    "s1258": {
+      "titre": "Milk",
+      "dops": [
+        "olivier-gossot"
+      ],
+      "s": 50.876,
+      "d": 2.252,
+      "v": "https://d3toxii6rvamjf.cloudfront.net/nous/4q7edgnd104u85/extrait-50876.mp4",
+      "source": "70 %",
+      "notes": [
+        "vignette non retrouvée : pris à 70 %",
+        "court (2,3 s) pour éviter le texte"
+      ]
+    },
+    "s1245": {
+      "titre": "Oh What a Wonderful Feeling",
+      "dops": [
+        "olivier-gossot"
+      ],
+      "s": 26.314,
+      "d": 5.004,
+      "v": "https://d3toxii6rvamjf.cloudfront.net/nous/7ba6iysrjngsb1/extrait-26314.mp4",
+      "source": "vignette",
+      "notes": [
+        "vignette retrouvée de justesse"
+      ]
+    },
+    "s2336": {
+      "titre": "Crème de Menthe",
+      "dops": [
+        "olivier-gossot"
+      ],
+      "s": 45.663,
+      "d": 4.837,
+      "v": "https://d3toxii6rvamjf.cloudfront.net/nous/bivvgopfn88dqa/extrait-45663.mp4",
+      "source": "70 %",
+      "notes": [
+        "vignette non retrouvée : pris à 70 %"
+      ]
     }
   },
   "rates": {}
