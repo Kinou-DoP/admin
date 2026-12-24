@@ -1581,6 +1581,13 @@
         "x": 50,
         "y": 50,
         "t": true
+      },
+      "snip": {
+        "s": 75.08,
+        "d": 4.96,
+        "v": "https://d3toxii6rvamjf.cloudfront.net/nous/d7umuk0pijxnde/extrait-75080.mp4",
+        "by": "claude",
+        "check": true
       }
     },
     "s458": {
@@ -1619,6 +1626,23 @@
         "x": 0,
         "y": 0,
         "t": true
+      },
+      "snip": {
+        "s": 41.792,
+        "d": 3.375,
+        "v": "https://d3toxii6rvamjf.cloudfront.net/nous/el8qsfq7ss3fu9/extrait-41792.mp4",
+        "by": "claude",
+        "parts": [
+          {
+            "s": 41.792,
+            "d": 3.375,
+            "c": {
+              "z": 1.02,
+              "x": 50,
+              "y": 50
+            }
+          }
+        ]
       }
     },
     "s544": {
@@ -1627,6 +1651,13 @@
         "x": 50,
         "y": 50,
         "t": true
+      },
+      "snip": {
+        "s": 58.215,
+        "d": 4.337,
+        "v": "https://d3toxii6rvamjf.cloudfront.net/nous/rczb476rfkenq6/extrait-58215.mp4",
+        "by": "claude",
+        "check": true
       }
     },
     "s3029": {
@@ -19104,6 +19135,209 @@
         "v": "https://d3toxii6rvamjf.cloudfront.net/nous/fa691r8ir5eakh/extrait-73083.mp4",
         "by": "claude",
         "check": true
+      }
+    },
+    "s2790": {
+      "snip": {
+        "s": 90.68,
+        "d": 4.64,
+        "v": "https://d3toxii6rvamjf.cloudfront.net/nous/zjrwtjhvpghl25/extrait-90680.mp4",
+        "by": "claude",
+        "check": true
+      }
+    },
+    "s2061": {
+      "snip": {
+        "s": 7.92,
+        "d": 3.32,
+        "v": "https://d3toxii6rvamjf.cloudfront.net/nous/e1ddf13ail5v64/extrait-7920.mp4",
+        "by": "claude"
+      }
+    },
+    "s803": {
+      "snip": {
+        "s": 55.32,
+        "d": 3.88,
+        "v": "https://d3toxii6rvamjf.cloudfront.net/nous/9xoyu5i3pb274j/extrait-55320.mp4",
+        "by": "claude"
+      }
+    },
+    "s694": {
+      "snip": {
+        "s": 3.2,
+        "d": 2.16,
+        "v": "https://d3toxii6rvamjf.cloudfront.net/nous/g083cr1b3b7b1j/extrait-3200.mp4",
+        "by": "claude"
+      }
+    },
+    "s4953": {
+      "snip": {
+        "s": 40.32,
+        "d": 3.72,
+        "v": "https://d3toxii6rvamjf.cloudfront.net/nous/vk0ul6gf7dyo1r/extrait-40320.mp4",
+        "by": "claude"
+      }
+    },
+    "s7888": {
+      "snip": {
+        "s": 65.6,
+        "d": 4.76,
+        "v": "https://d3toxii6rvamjf.cloudfront.net/nous/pd7viemq12aqpb/extrait-65600.mp4",
+        "by": "claude",
+        "check": true
+      }
+    },
+    "s7895": {
+      "snip": {
+        "s": 94.28,
+        "d": 5.0,
+        "v": "https://d3toxii6rvamjf.cloudfront.net/nous/rxnp92ffpsibjc/extrait-94280.mp4",
+        "by": "claude"
+      }
+    },
+    "s6667": {
+      "snip": {
+        "s": 62.0,
+        "d": 3.667,
+        "v": "https://d3toxii6rvamjf.cloudfront.net/nous/2tc1gyqhbtxwht/extrait-62000.mp4",
+        "by": "claude"
+      }
+    },
+    "s6267": {
+      "snip": {
+        "s": 70.48,
+        "d": 1.92,
+        "v": "https://d3toxii6rvamjf.cloudfront.net/nous/aw16an846ew670/extrait-70480.mp4",
+        "by": "claude",
+        "check": true
+      }
+    },
+    "s2778": {
+      "snip": {
+        "s": 89.16,
+        "d": 4.24,
+        "v": "https://d3toxii6rvamjf.cloudfront.net/nous/p0pse4cth1aoam/extrait-89160.mp4",
+        "by": "claude"
+      }
+    },
+    "s1294": {
+      "snip": {
+        "s": 45.75,
+        "d": 5.917,
+        "v": "https://d3toxii6rvamjf.cloudfront.net/nous/7unkia15f9n3aj/extrait-45750.mp4",
+        "by": "claude"
+      }
+    },
+    "s5543": {
+      "snip": {
+        "s": 13.744,
+        "d": 3.665,
+        "v": "https://d3toxii6rvamjf.cloudfront.net/nous/lg8fqppheo1ky8/extrait-13744.mp4",
+        "by": "claude",
+        "parts": [
+          {
+            "s": 13.744,
+            "d": 3.665,
+            "c": {
+              "z": 1.21,
+              "x": 50,
+              "y": 0
+            }
+          }
+        ]
+      }
+    },
+    "s4564": {
+      "snip": {
+        "s": 72.52,
+        "d": 5.0,
+        "v": "https://d3toxii6rvamjf.cloudfront.net/nous/lkygz4nisjwv7c/extrait-72520.mp4",
+        "by": "claude"
+      }
+    },
+    "s649": {
+      "snip": {
+        "s": 53.44,
+        "d": 6.92,
+        "v": "https://d3toxii6rvamjf.cloudfront.net/nous/p2vnmsx5u7pejc/extrait-53440.mp4",
+        "by": "claude"
+      }
+    },
+    "s550": {
+      "snip": {
+        "s": 59.8,
+        "d": 3.96,
+        "v": "https://d3toxii6rvamjf.cloudfront.net/nous/04zb5ghwco38ev/extrait-59800.mp4",
+        "by": "claude",
+        "check": true
+      }
+    },
+    "s5548": {
+      "snip": {
+        "s": 23.36,
+        "d": 5.76,
+        "v": "https://d3toxii6rvamjf.cloudfront.net/nous/24yj7nhfpvz8y7/extrait-23360.mp4",
+        "by": "claude"
+      }
+    },
+    "s3728": {
+      "snip": {
+        "s": 13.36,
+        "d": 5.88,
+        "v": "https://d3toxii6rvamjf.cloudfront.net/nous/6ku15hb590yjpe/extrait-13360.mp4",
+        "by": "claude"
+      }
+    },
+    "s2063": {
+      "snip": {
+        "s": 97.96,
+        "d": 5.0,
+        "v": "https://d3toxii6rvamjf.cloudfront.net/nous/5w4car2sndyewu/extrait-97960.mp4",
+        "by": "claude"
+      }
+    },
+    "s4636": {
+      "snip": {
+        "s": 67.917,
+        "d": 2.0,
+        "v": "https://d3toxii6rvamjf.cloudfront.net/nous/40uxnmlci1a2wz/extrait-67917.mp4",
+        "by": "claude",
+        "check": true
+      }
+    },
+    "s11637": {
+      "snip": {
+        "s": 21.76,
+        "d": 7.96,
+        "v": "https://d3toxii6rvamjf.cloudfront.net/nous/a8amv4qjc7l5j3/extrait-21760.mp4",
+        "by": "claude"
+      }
+    },
+    "s8147": {
+      "snip": {
+        "s": 0.0,
+        "d": 3.6,
+        "v": "https://d3toxii6rvamjf.cloudfront.net/nous/3h5cefi5jkt0zt/extrait-0.mp4",
+        "by": "claude",
+        "parts": [
+          {
+            "s": 0.0,
+            "d": 3.6,
+            "c": {
+              "z": 1.24,
+              "x": 50,
+              "y": 0
+            }
+          }
+        ]
+      }
+    },
+    "s8477": {
+      "snip": {
+        "s": 2.84,
+        "d": 2.0,
+        "v": "https://d3toxii6rvamjf.cloudfront.net/nous/oqesyqzcfa4yts/extrait-2840.mp4",
+        "by": "claude"
       }
     }
   }
