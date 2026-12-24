@@ -6014,6 +6014,155 @@
       "v": "https://d3toxii6rvamjf.cloudfront.net/nous/eh31mmun27gbos/extrait-10880.mp4",
       "source": "vignette",
       "notes": []
+    },
+    "s235": {
+      "titre": "Veillée",
+      "dops": [
+        "sacha-wiernik-afc-sbc-cinematographer"
+      ],
+      "s": 1.0,
+      "d": 6.4,
+      "v": "https://d3toxii6rvamjf.cloudfront.net/nous/jzdwc0fi9mgrei/extrait-1000.mp4",
+      "source": "vignette",
+      "notes": []
+    },
+    "s4276": {
+      "titre": "Jules - Fun Fair",
+      "dops": [
+        "sacha-wiernik-afc-sbc-cinematographer"
+      ],
+      "s": 20.4,
+      "d": 4.68,
+      "v": "https://d3toxii6rvamjf.cloudfront.net/nous/psga82fh9vzik0/extrait-20400.mp4",
+      "source": "vignette",
+      "notes": []
+    },
+    "s4274": {
+      "titre": "Jules - Scandinavian",
+      "dops": [
+        "sacha-wiernik-afc-sbc-cinematographer"
+      ],
+      "s": 31.24,
+      "d": 5.2,
+      "v": "https://d3toxii6rvamjf.cloudfront.net/nous/304f0o7nkdcjnh/extrait-31240.mp4",
+      "source": "vignette",
+      "notes": []
+    },
+    "s3624": {
+      "titre": "Jules Touché Coulé",
+      "dops": [
+        "sacha-wiernik-afc-sbc-cinematographer"
+      ],
+      "s": 18.12,
+      "d": 4.44,
+      "v": "https://d3toxii6rvamjf.cloudfront.net/nous/2vp8ftfg9icm61/extrait-18120.mp4",
+      "source": "vignette",
+      "notes": []
+    },
+    "s1173": {
+      "titre": "Motorola ",
+      "dops": [
+        "ludovic-zuili"
+      ],
+      "s": 5.04,
+      "d": 3.52,
+      "v": "https://d3toxii6rvamjf.cloudfront.net/nous/djslti0bl8aaxs/extrait-5040.mp4",
+      "source": "vignette",
+      "notes": []
+    },
+    "s4882": {
+      "titre": "Lacoste - Five Players Chains",
+      "dops": [
+        "ludovic-zuili"
+      ],
+      "s": 2.36,
+      "d": 4.56,
+      "v": "https://d3toxii6rvamjf.cloudfront.net/nous/gcqkkudcz6rdsd/extrait-2360.mp4",
+      "source": "vignette",
+      "notes": []
+    },
+    "s3340": {
+      "titre": "Vogue",
+      "dops": [
+        "ludovic-zuili"
+      ],
+      "s": 45.722,
+      "d": 5.278,
+      "v": "https://d3toxii6rvamjf.cloudfront.net/nous/tldy3ki91d918p/extrait-45722.mp4",
+      "source": "vignette",
+      "notes": [
+        "zoom 120 % pour les sous-titres"
+      ]
+    },
+    "s8049": {
+      "titre": "Acud Arav - Habaytak",
+      "dops": [
+        "ludovic-zuili"
+      ],
+      "s": 53.24,
+      "d": 2.68,
+      "v": "https://d3toxii6rvamjf.cloudfront.net/nous/afl3rocz764nzj/extrait-53240.mp4",
+      "source": "vignette",
+      "notes": [
+        "court (2,7 s) pour éviter le texte"
+      ]
+    },
+    "s6348": {
+      "titre": "Hey Hey My My - High Life",
+      "dops": [
+        "ludovic-zuili"
+      ],
+      "s": 185.6,
+      "d": 5.68,
+      "v": "https://d3toxii6rvamjf.cloudfront.net/nous/m4lxk06u282uag/extrait-185600.mp4",
+      "source": "vignette",
+      "notes": []
+    },
+    "s6100": {
+      "titre": "Pomme - Nelly",
+      "dops": [
+        "ludovic-zuili"
+      ],
+      "s": 186.04,
+      "d": 4.76,
+      "v": "https://d3toxii6rvamjf.cloudfront.net/nous/d0a8gi90dt0zm4/extrait-186040.mp4",
+      "source": "70 %",
+      "notes": [
+        "vignette non retrouvée : pris à 70 %"
+      ]
+    },
+    "s1745": {
+      "titre": "in the dark",
+      "dops": [
+        "ludovic-zuili"
+      ],
+      "s": 175.96,
+      "d": 4.72,
+      "v": "https://d3toxii6rvamjf.cloudfront.net/nous/ye3987akmorn97/extrait-175960.mp4",
+      "source": "vignette",
+      "notes": []
+    },
+    "s144": {
+      "titre": "Yanis - Embrace",
+      "dops": [
+        "ludovic-zuili"
+      ],
+      "s": 119.583,
+      "d": 5.0,
+      "v": "https://d3toxii6rvamjf.cloudfront.net/nous/ldvxcwpa94rql4/extrait-119583.mp4",
+      "source": "vignette",
+      "notes": []
+    },
+    "s1946": {
+      "titre": "ELECTRONIC EXPERIENCE",
+      "dops": [
+        "ludovic-zuili"
+      ],
+      "s": 69.76,
+      "d": 6.24,
+      "v": "https://d3toxii6rvamjf.cloudfront.net/nous/0g6g65prwancvc/extrait-69760.mp4",
+      "source": "vignette",
+      "notes": []
     }
   },
   "rates": {
