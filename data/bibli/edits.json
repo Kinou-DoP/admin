@@ -17141,6 +17141,12 @@
         "d": 5,
         "v": "https://d3toxii6rvamjf.cloudfront.net/nous/xruypo2qd3trkl/extrait-87680.mp4",
         "by": "claude"
+      },
+      "crop": {
+        "z": 1.54,
+        "x": 50,
+        "y": 50,
+        "t": false
       }
     },
     "s3843": {
