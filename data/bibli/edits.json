@@ -17772,6 +17772,12 @@
         "d": 4.84,
         "v": "https://d3toxii6rvamjf.cloudfront.net/nous/ouj9u6qxk5cexj/extrait-35560.mp4",
         "by": "claude"
+      },
+      "crop": {
+        "z": 1.17,
+        "x": 50,
+        "y": 50,
+        "t": false
       }
     },
     "s7885": {
