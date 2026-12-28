@@ -5,9 +5,17 @@
       "kind": "snip",
       "src": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/654cc45f-604a-489e-ae6b-1340073aa0fa-1280x720.2500.mp4",
       "s": 19.8,
-      "d": 3.966
+      "d": 3.966,
+      "answer": {
+        "video": "https://d3toxii6rvamjf.cloudfront.net/nous/my72f9hh26mns8/extrait-19800.mp4",
+        "snip": {
+          "s": 19.8,
+          "d": 3.966
+        }
+      }
     }
   ],
   "at": "2026-12-28T09:19:04.133Z",
-  "by": "Gurvan"
+  "by": "Gurvan",
+  "doneAt": "2026-12-28T09:20:18.597Z"
 }
