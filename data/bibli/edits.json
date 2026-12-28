@@ -16212,6 +16212,12 @@
         "d": 5.2,
         "v": "https://d3toxii6rvamjf.cloudfront.net/nous/gisp4vimkh1xg4/extrait-85080.mp4",
         "by": "claude"
+      },
+      "crop": {
+        "z": 1.34,
+        "x": 50,
+        "y": 50,
+        "t": false
       }
     },
     "s4354": {
