@@ -17127,6 +17127,12 @@
         "v": "https://d3toxii6rvamjf.cloudfront.net/nous/e3xfdmqhkdchuu/extrait-37958.mp4",
         "by": "claude",
         "check": true
+      },
+      "crop": {
+        "z": 1.07,
+        "x": 50,
+        "y": 50,
+        "t": false
       }
     },
     "s3668": {
