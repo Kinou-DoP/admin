@@ -17252,6 +17252,12 @@
         "v": "https://d3toxii6rvamjf.cloudfront.net/nous/4q7edgnd104u85/extrait-50876.mp4",
         "by": "claude",
         "check": true
+      },
+      "crop": {
+        "z": 1.12,
+        "x": 50,
+        "y": 50,
+        "t": false
       }
     },
     "s1245": {
