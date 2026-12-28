@@ -653,15 +653,21 @@
       center.hidden = o.get("phoneX") === undefined;
     }
     // Liste des points + bouton « Ajouter un point ici »
-    var pbox = el("div", { class: "ppts" }), padd = el("button", { type: "button", class: "zcenter", text: "Ajouter un point ici" });
+    var pbox = el("div", { class: "ppts" }), padd = el("button", { type: "button", class: "zcenter padd", text: "Ajouter un point ici (touche I)" });
     function plist() {
       pbox.textContent = ""; if (!canPts) { pbox.appendChild(el("p", { class: "hint", text: "Points de cadrage indisponibles pour un extrait en plusieurs passages." })); padd.hidden = true; return; }
       pts().forEach(function (q, i) {
         var go = el("button", { type: "button", class: "zcenter", text: q.t.toFixed(1) + " s : " + Math.round(q.x) + " %", on: { click: function () { var v = v2 || v1; if (v) { v.currentTime = (seg0 ? seg0.start : 0) + q.t + .01; v.pause(); } apply(); } } });
-        var del = el("button", { type: "button", class: "zcenter", text: "✕", title: "Supprimer ce point", on: { click: function () { o.setPts(pts().filter(function (z) { return z !== q && z.t !== q.t; })); plist(); apply(); touch(); } } });
+        var del = el("button", { type: "button", class: "zcenter pdel", text: "Supprimer", title: "Supprimer ce point", on: { click: function () { o.setPts(pts().filter(function (z) { return z !== q && z.t !== q.t; })); plist(); apply(); touch(); } } });
         pbox.appendChild(el("span", { class: "ppt" }, [go, del]));
       });
     }
+    function onKey(e) { // touche I = ajouter un point à l'instant de l'extrait (hors saisie de texte)
+      if (box.hidden || e.metaKey || e.ctrlKey || e.altKey || !/^[iI]$/.test(e.key) || /^(INPUT|TEXTAREA|SELECT)$/.test((e.target || {}).tagName || "")) return;
+      if (!box.isConnected) { document.removeEventListener("keydown", onKey); return; }
+      if (canPts) { e.preventDefault(); padd.click(); }
+    }
+    document.addEventListener("keydown", onKey);
     padd.addEventListener("click", function () {
       var t = Math.round(tnow() * 10) / 10, x = Math.round(px() * 1000) / 10, l = pts().filter(function (q) { return q.t !== t; }); l.push({ t: t, x: x });
       o.setPts(l); plist(); apply(); touch();
