@@ -49,7 +49,15 @@
       "title": "Lavomatic Blues"
     },
     "11045": {
-      "title": "Escort Boys | Season 2"
+      "title": "Escort Boys | Season 2",
+      "info": {
+        "starring": "Guillaume Labbé, Thibaut Evrard, Corentin Fila",
+        "synopsis": "En Camargue, quatre garçons en galère tombent dans l’escorting pour sauver le domaine apicole de leur enfance. Coachés par la petite sœur du groupe qui dirige cette “entreprise” unique dans la région, ils devront se mettre au service des femmes et à travers leur désir… apprendre à être des hommes d’aujourd’hui.",
+        "synopsisEn": "In the Camargue, four struggling young men turn to escorting in a bid to save the beekeeping estate where they grew up. Guided by the youngest sister of the group, who runs this one-of-a-kind business in the region, they find themselves at the service of women and, through their desires... learn what it truly means to be men today.",
+        "episodes": "6",
+        "runtime": "45 min",
+        "platforms": "Prime Video"
+      }
     },
     "11046": {
       "title": "CUT | Season 4"
@@ -60,7 +68,11 @@
           "title": "Animal - Extract 2",
           "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/f96368c9-3675-463d-adf7-11552c561d75-0x1080.5000.mp4",
           "img": "https://images.slatecdn.net/NrSmRGFGsXbaKZJTZR6MHgUGR2JvyTzcgHFK6aSsHSM/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8x/NjNmYTdlYS0xZTgz/LTQxMzMtOTYwNi1m/YWYzOGNlMzk4ODYv/YW5pbWFsLXJlY2Fk/cmVlLTE1LndlYnA.webp",
-          "key": "s11049"
+          "key": "s11049",
+          "cols": {
+            "d": 2,
+            "m": 2
+          }
         },
         {
           "title": "Animal | Intro",
@@ -68,7 +80,11 @@
           "img": "https://images.slatecdn.net/_EY5emYr2CZBOKItWg2qV_v0FeVWvCko_iSKiZ0bSIo/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy82/MzA2MTQ1Zi1jNDc3/LTQwNTEtOGI4Ni1i/Njc5Y2RkZDFhMWYv/YW5pbWFsLXJlY2Fk/cmVlLTIxLndlYnA.webp",
           "key": "s11048"
         }
-      ]
+      ],
+      "info": {
+        "runtime": "19 min",
+        "awards": "Best Cinematography Slum Film Festival Nairobi, Kenya, 2017"
+      }
     },
     "11053": {
       "title": "Une Ame Voilée"
@@ -97,7 +113,14 @@
       ]
     },
     "11060": {
-      "title": "Sea Shadows"
+      "title": "Sea Shadows",
+      "info": {
+        "synopsis": "A la suite du naufrage inexplicable d'un chalutier et de ses marins-pêcheurs qui demeurent introuvables, Abigail, océanographe, est envoyée par l’IFREMER en mission à Fécamp, sa ville natale, qu'elle a quittée quelques années plus tôt à la suite d'un drame familial. Alors que ses recherches progressent, de nouveaux phénomènes mystérieux se produisent en mer, rendant impossible l'activité des pêcheurs, pourtant essentielle à la vie locale. Abigail va comprendre que ces catastrophes pourraient avoir pour origine une présence sous-marine à même de bouleverser le fragile équilibre entre l'homme et la nature… Et si la cause des perturbations ne correspondait à rien de connu ?",
+        "synopsisEn": "After the unexplained sinking of a fishing trawler whose crew has vanished without a trace, Abigail, an oceanographer, is sent by IFREMER on a mission to Fécamp, her hometown, which she left several years earlier following a family tragedy. As her investigation unfolds, new mysterious events at sea make fishing—vital to the local community—impossible. Abigail soon realizes these disasters may be caused by an underwater presence capable of disrupting the fragile balance between humanity and nature... What if the source of these disturbances is unlike anything ever known?",
+        "starring": "Fleur Geffrier, Guillaume Labbé, Thierry Godard",
+        "episodes": "6",
+        "platforms": "France TV"
+      }
     },
     "11061": {
       "title": "Rocambolesque"
@@ -122,13 +145,26 @@
           "img": "https://images.slatecdn.net/PPq2Z2Fxs0xamG3RHd6BYENX6_BDuzZ2KYjL7gfSiNY/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy9h/YmE5MDI2Yi1mNjNi/LTRmOWYtYmViOC01/Yjc2YTEyMThiOTcv/Y2FwdHVyZS1kLWVj/cmFuLTIwMjYtMDct/MDgtYS0xNi41Ny41/Ni5wbmc.webp",
           "key": "s11064"
         }
-      ]
+      ],
+      "info": {
+        "synopsis": "Une nonne se lance contre une Intelligence Artificielle surpuissante appelée \"Mme Davis\".",
+        "synopsisEn": "A nun takes on a powerful artificial intelligence known as “Mrs. Davis.”",
+        "starring": "Betty Gilpin, Jake McDorman, Andy McQueen",
+        "episodes": "8"
+      }
     },
     "11066": {
       "title": "Mental | Season 1"
     },
     "11098": {
-      "title": "Germinal"
+      "title": "Germinal",
+      "info": {
+        "episodes": "6",
+        "runtime": "52 min",
+        "synopsis": "Le combat d'Etienne Lantier dans les corons. Instigateur d'une grève à l'encontre de la Compagnie des Mines qui a décrété la baisse du salaires des miniers qui ont déjà des conditions de travail pénibles.\n\nD'après l'oeuvre \"Germinal\" d'Emile Zola.",
+        "synopsisEn": "Étienne Lantier leads the miners' struggle in the coalfields. He sparks a strike against the Mining Company after it decides to cut the miners' wages despite their already harsh working conditions. \n\nBased on the novel Germinal by Émile Zola.",
+        "starring": "Louis Peres, Guillaume De Tonquédec, Alix Poisson"
+      }
     },
     "11226": {
       "title": "High Value Target",
@@ -143,10 +179,26 @@
           ],
           "key": "s11097"
         }
-      ]
+      ],
+      "info": {
+        "year": "2026",
+        "episodes": "8",
+        "runtime": "45 min",
+        "synopsis": "John Nixon, analyste du CIA, est le premier Américain à identifier puis interroger Saddam Hussein après sa capture en 2003 à la suite de l'invasion de l'Irak. Au fil de leurs échanges, Nixon cerne mieux le profil du dictateur irakien et le chaos humanitaire et géopolitique que ces événements risquent de déclencher.",
+        "synopsisEn": "In 2003, following the invasion of Iraq, CIA analyst John Nixon becomes the first American to identify and interrogate Saddam Hussein after his capture. As their conversations unfold, Nixon gains a deeper understanding of the Iraqi dictator—and of the humanitarian and geopolitical turmoil these events are about to unleash.",
+        "starring": "Joel Kinnaman, Waleed Zuaiter, Lena Góra"
+      }
     },
     "11324": {
-      "title": "Treasure Island"
+      "title": "Treasure Island",
+      "info": {
+        "synopsis": "Jim Hawkins découvre une carte au trésor, mais les actions de sa mère Bess les mettent tous les deux en danger. À bord de l’Hispaniola, ils doivent faire face aux menaces du pirate John Silver et de l’agent Aaron Graham, tandis que les alliances évoluent et que leur survie ne tient qu’à un fil.",
+        "synopsisEn": "Jim Hawkins discover a treasure map, but his mother Bess's actions put them both in danger. Aboard The Hispaniola, they navigate threats from pirate John Silver and Agent Aaron Graham as alliances shift and survival hangs in the balance.",
+        "starring": "David Oyelowo, Tom Sweet, Hayley Atwell",
+        "episodes": "6",
+        "runtime": "60 min",
+        "platforms": "MGM +"
+      }
     }
   },
   "about": {
