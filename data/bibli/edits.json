@@ -16263,6 +16263,12 @@
         "d": 5.421,
         "v": "https://d3toxii6rvamjf.cloudfront.net/nous/ti2v6g0gcv0ofg/extrait-4962.mp4",
         "by": "claude"
+      },
+      "crop": {
+        "z": 1.13,
+        "x": 50,
+        "y": 50,
+        "t": false
       }
     },
     "s4071": {
