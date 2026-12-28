@@ -16675,6 +16675,12 @@
         "d": 5,
         "v": "https://d3toxii6rvamjf.cloudfront.net/nous/duxwfc6z8mv32n/extrait-22042.mp4",
         "by": "claude"
+      },
+      "crop": {
+        "z": 1.26,
+        "x": 50,
+        "y": 100,
+        "t": false
       }
     },
     "s3508": {
