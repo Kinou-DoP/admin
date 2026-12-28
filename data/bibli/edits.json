@@ -16880,6 +16880,12 @@
         "d": 5.254,
         "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mq5rs25f975ns9/extrait-42619.mp4",
         "by": "claude"
+      },
+      "crop": {
+        "z": 1.35,
+        "x": 50,
+        "y": 50,
+        "t": false
       }
     },
     "s3948": {
