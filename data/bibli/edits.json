@@ -15715,6 +15715,12 @@
         "d": 6.417,
         "v": "https://d3toxii6rvamjf.cloudfront.net/nous/j0myk0w18qi26d/extrait-110208.mp4",
         "by": "claude"
+      },
+      "crop": {
+        "z": 1.36,
+        "x": 50,
+        "y": 50,
+        "t": false
       }
     },
     "s11098": {
