@@ -16428,6 +16428,12 @@
         "v": "https://d3toxii6rvamjf.cloudfront.net/nous/0s6ps2h6j8uctf/extrait-67708.mp4",
         "by": "claude",
         "check": true
+      },
+      "crop": {
+        "z": 1.08,
+        "x": 50,
+        "y": 50,
+        "t": false
       }
     },
     "s4925": {
