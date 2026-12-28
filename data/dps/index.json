@@ -38,7 +38,7 @@
       "name": "Pablo Berron"
     },
     {
-      "slug": "florian-berutti",
+      "slug": "florian-berutti-sbc-cinematographer",
       "name": "Florian Berutti, SBC"
     },
     {
@@ -51,7 +51,7 @@
       "name": "Tom Black"
     },
     {
-      "slug": "olivier-boonjing",
+      "slug": "olivier-boonjing-sbc-cinematographer",
       "name": "Olivier Boonjing, SBC"
     },
     {
@@ -59,7 +59,7 @@
       "name": "Matias Boucard, AFC"
     },
     {
-      "slug": "thomas-bremond",
+      "slug": "thomas-bremond-afc",
       "name": "Thomas Brémond, AFC"
     },
     {
@@ -67,7 +67,7 @@
       "name": "Baptiste Chesnais"
     },
     {
-      "slug": "julie-chevailler",
+      "slug": "julie-chevailler-cinematographer",
       "name": "Julie Chevailler",
       "gender": "f"
     },
@@ -113,11 +113,11 @@
       "name": "Pierre-Hugues Galien, AFC"
     },
     {
-      "slug": "jacques-girault",
+      "slug": "jacques-girault-cinematographer",
       "name": "Jacques Girault"
     },
     {
-      "slug": "olivier-gossot",
+      "slug": "olivier-gossot-cinematographer",
       "name": "Olivier Gossot"
     },
     {
@@ -129,7 +129,7 @@
       "name": "Arnaud Guez"
     },
     {
-      "slug": "hovig-hagopian",
+      "slug": "hovig-hagopian-cinematographer",
       "name": "Hovig Hagopian"
     },
     {
@@ -162,7 +162,7 @@
       "name": "Virgil Leclercq"
     },
     {
-      "slug": "alexandre-leglise",
+      "slug": "alexandre-leglise-cinematographer",
       "name": "Alexandre Léglise"
     },
     {
@@ -170,11 +170,11 @@
       "name": "Mahdi Lepart, AFC"
     },
     {
-      "slug": "daniel-lindholm",
+      "slug": "daniel-lindholm-fsc-cinematographer",
       "name": "Daniel Lindholm, FSC"
     },
     {
-      "slug": "juliette-lossky",
+      "slug": "juliette-lossky-cinematographer",
       "name": "Juliette Lossky",
       "gender": "f"
     },
@@ -226,7 +226,7 @@
       "name": "Steeven Petitteville, AFC"
     },
     {
-      "slug": "paloma-pineda",
+      "slug": "paloma-pineda-cinematographer",
       "name": "Paloma Pineda",
       "gender": "f"
     },
@@ -318,7 +318,7 @@
       "name": "Sacha Wiernik, AFC, SBC"
     },
     {
-      "slug": "ludovic-zuili",
+      "slug": "ludovic-zuili-cinematographer",
       "name": "Ludovic Zuili"
     }
   ]
