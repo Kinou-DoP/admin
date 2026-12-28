@@ -16299,6 +16299,12 @@
         "d": 6.458,
         "v": "https://d3toxii6rvamjf.cloudfront.net/nous/d71vybk56zmibh/extrait-22000.mp4",
         "by": "claude"
+      },
+      "crop": {
+        "z": 1.25,
+        "x": 50,
+        "y": 50,
+        "t": false
       }
     },
     "s2658": {
