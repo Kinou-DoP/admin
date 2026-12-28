@@ -38,19 +38,20 @@ var TL_RATES = [1, 2, 4]; // vitesses des touches E (avant) et Z / J (arrière) 
 function hueFor(n) { return (n * 83 + 15) % 360; } // couleur propre à chaque bloc (même teinte dans la frise des blocs et sur la frise de la source)
 function montageWin(films, opt) {
   opt = opt || {}; var EX = opt.mode === "home" ? (+opt.exact || 10) : 0;
-  var SNIP = opt.mode === "snip", MAXT = SNIP ? (+opt.max || 30) : 0; // extrait d'une vidéo du video club : jusqu'à MAXT secondes (pas de durée exacte), sans le son
+  var SNIP = opt.mode === "snip", MAXT = SNIP ? (+opt.max || 30) : 0, PH = !!(EX || (SNIP && opt.phone)); // extrait d'une vidéo du video club : jusqu'à MAXT secondes (pas de durée exacte), sans le son
   var pool = films.filter(function (f) { return f.full && f.dur; }), uid = 0;
   if (!pool.length) { alert("Aucune vidéo encodée à assembler pour l'instant."); return; }
   var blocks = SNIP && !(opt.parts && opt.parts.length) ? [] : opt.parts && opt.parts.length ? opt.parts.map(function (p) { return { id: ++uid, f: pool[0], s: p.s, d: p.d, x: p.x, c: p.c ? { z: p.c.z, x: p.c.x, y: p.c.y } : undefined, hue: hueFor(uid) }; }) : pool.map(function (f) { return { id: ++uid, f: f, s: 0, d: f.dur }; });
-  var sel = EX ? 0 : -1, src = (blocks[0] && blocks[0].f) || pool[0], selMem = {}, mode = "src", playing = false, cur = 0, loaded = "", quality = "original";
+  var sel = PH ? 0 : -1, src = (blocks[0] && blocks[0].f) || pool[0], selMem = {}, mode = "src", playing = false, cur = 0, loaded = "", quality = "original";
   var MIND = .2, zw = null, revOn = false, revRaf = 0; // zw : partie visible de la frise de la source (zoom Option + molette) ; revOn : lecture à l'envers
   function zwin() { return zw || [0, src.dur]; }
   function pcz(t) { var w = zwin(); return (t - w[0]) / (w[1] - w[0]) * 100; }
   var r3 = function (x) { return Math.round(x * 1000) / 1000; }, clamp = function (x, a, b) { return Math.max(a, Math.min(b, x)); };
   var fmt = function (t) { t = Math.max(0, t || 0); var m = Math.floor(t / 60), s = t - m * 60; return m + ":" + (s < 10 ? "0" : "") + s.toFixed(2).replace(".", ","); };
-  var ov = el("div", { class: "bmodal bmont bmfit" + (EX ? " bmhome" : "") }), box = el("div", { class: "bmbox bmontbox" });
+  var ov = el("div", { class: "bmodal bmont bmfit" + (PH ? " bmhome" : "") }), box = el("div", { class: "bmbox bmontbox" });
   var vid = el("video", { playsinline: true, preload: "auto" }), nameI = el("input", { type: "text", value: opt.name || "Bout à bout — " + (pool[0].title || "").slice(0, 40), placeholder: "Nom du montage" });
   var zm = EX ? Math.max(1, +opt.zoom || 1) : 1, zph = EX && opt.phoneZoom !== undefined ? Math.max(1, +opt.phoneZoom) : zm, split = EX && opt.phoneZoom !== undefined && Math.abs(zph - zm) > .001;
+  if (SNIP && opt.phone) { zm = 1; zph = Math.max(1, +(opt.phoneZoom !== undefined ? opt.phoneZoom : opt.zoom) || 1); } // cadrage téléphone seul : l'image du téléphone suit son zoom
   var zpos = (/^([\d.]+)% ([\d.]+)%$/.exec(opt.zoomPos || "") || [0, 50, 50]).slice(1).map(function (v) { return +v / 100; }); // point de cadrage (zoomPos), 0..1
   var phoneCv = el("canvas", { class: "hmphone", width: 180, height: Math.round(180 / PHONE_A) }), zbox = el("div", { class: "hzoomrow" });
   function drawZoom() { // « Recadrage » : un curseur pour les deux écrans, ou un par écran une fois séparés
@@ -106,7 +107,7 @@ function montageWin(films, opt) {
   }
   function phoneX(b) { return !b ? (opt.phoneX === undefined ? 50 : opt.phoneX) : b.x === undefined ? (opt.phoneX === undefined ? 50 : opt.phoneX) : b.x; }
   function drawPhoneScreen() { // écran de téléphone : ce que verra le téléphone (bloc en lecture ou choisi), avec son cadrage et son zoom
-    if (!EX || !vid.videoWidth) return; var b = mode === "seq" && playing ? viewBlock() : sel >= 0 ? blocks[sel] : mode === "seq" ? blocks[cur] : null, cx = phoneCv.getContext("2d"), cb = cropOf(b), vw = vid.videoWidth * (cb ? cb.bw : 1), vh = vid.videoHeight * (cb ? cb.bw : 1), z = zph;
+    if (!PH || !vid.videoWidth) return; var b = mode === "seq" && playing ? viewBlock() : sel >= 0 ? blocks[sel] : mode === "seq" ? blocks[cur] : null, cx = phoneCv.getContext("2d"), cb = cropOf(b), vw = vid.videoWidth * (cb ? cb.bw : 1), vh = vid.videoHeight * (cb ? cb.bw : 1), z = zph;
     var ox = cb ? cb.ox * vid.videoWidth : 0, oy = cb ? cb.oy * vid.videoHeight : 0; // le bloc recadré : le téléphone voit cette partie de l'image
     var w0 = vh * PHONE_A, x0 = Math.max(0, (vw - w0)) * phoneX(b) / 100, sw = w0 / z, sh = vh / z, sx = x0 + w0 * (zpos[0] - zpos[0] / z), sy = vh * (zpos[1] - zpos[1] / z);
     try { cx.drawImage(vid, ox + sx, oy + sy, sw, sh, 0, 0, phoneCv.width, phoneCv.height); } catch (e) {}
@@ -225,7 +226,7 @@ function montageWin(films, opt) {
     if (playing && mode === "seq" && blocks[cur]) { var b = blocks[cur]; if (loaded === b.f.full && !holdB && vid.currentTime >= b.s + b.d + .02) advance(); }
     drawCursor(); requestAnimationFrame(tick);
   }
-  function phoneBlock() { return !EX ? null : sel >= 0 && !(mode === "seq" && playing) ? blocks[sel] : null; } // bande rouge : seulement pour régler un bloc (pas pendant le montage)
+  function phoneBlock() { return !PH ? null : sel >= 0 && !(mode === "seq" && playing) ? blocks[sel] : null; } // bande rouge : seulement pour régler un bloc (pas pendant le montage)
   function drawPhone() {
     var b = phoneBlock(); pband.hidden = !b; if (!b) return;
     var x = phoneX(b), a = PHONE_A, z = zph, left0 = x / 100 * (1 - a / VID_A), w0 = a / VID_A;
@@ -476,6 +477,13 @@ function montageWin(films, opt) {
     sel = 0; loopI = -1; cur = 0; src = blocks[0].f; drawZoom(); applyZoom(); drawBar(); load(src, blocks[0].s, false);
   }
   function drawExpSnip() {
+    if (opt.phone) { // cadrage téléphone seul (Gus 28/12) : les plans de l'extrait ne bougent pas ; on règle la bande rouge par plan (C coupe un plan en deux pour changer de position)
+      exp.textContent = ""; exp.appendChild(nameI); nameI.classList.add("hxtitle"); exp.appendChild(el("span", { class: "label", text: "Cadrage téléphone" }));
+      exp.appendChild(el("p", { class: "hint", text: "Chaque plan a sa position : choisis un plan, glisse la bande rouge sur la vidéo. Pour changer de position au milieu d'un plan, place-toi sur l'image voulue (flèches ← →) et coupe avec C. Les durées de l'extrait ne sont pas modifiées." }));
+      exp.appendChild(el("button", { type: "button", class: "btn primary", text: "Enregistrer le cadrage", on: { click: function () {
+        if (opt.onSave) opt.onSave(blocks.map(function (b) { return { s: r3(b.s), d: r3(b.d), x: b.x === undefined ? (opt.phoneX === undefined ? 50 : opt.phoneX) : b.x }; })); close(); } } }));
+      return;
+    }
     exp.textContent = ""; var tot = total(), ok = tot > 0 && tot <= MAXT + .01, fr = function (x) { return x.toFixed(1).replace(".", ","); };
     exp.appendChild(nameI); nameI.classList.add("hxtitle"); exp.appendChild(el("span", { class: "label", text: "Extrait de la vidéo" }));
     exp.appendChild(el("p", { class: ok ? "hint bok" : "hint berr", text: tot ? fr(tot) + " s sur " + MAXT + " s au plus" + (ok ? "" : " : trop long") : "Aucun bloc." }));
@@ -592,7 +600,7 @@ function montageWin(films, opt) {
   // Accueil : pas d'en-tête, seulement « Fermer » en haut à droite (↶ ↷ avec les boutons de lecture) ; autres montages : en-tête avec le nom.
   var closeB = el("button", { type: "button", class: "btn ghost hmclose", text: "Fermer", on: { click: close } });
   box.appendChild(closeB); // pas d'en-tête : « Fermer » en haut à droite, le nom du montage en haut de la colonne de droite
-  box.appendChild(el("div", { class: "hmain" + (EX ? " hmhome" : "") }, [el("div", { class: "hvid" + (EX ? " hvhome" : "") }, [el("div", { class: "hvrow" }, [EX ? phoneCv : "", el("div", { class: "hvw" }, [vid, frz, pband])]), (hctlEl = el("div", { class: "hctl" }, [
+  box.appendChild(el("div", { class: "hmain" + (PH ? " hmhome" : "") }, [el("div", { class: "hvid" + (PH ? " hvhome" : "") }, [el("div", { class: "hvrow" }, [PH ? phoneCv : "", el("div", { class: "hvw" }, [vid, frz, pband])]), (hctlEl = el("div", { class: "hctl" }, [
     iconBtn("M5 5h2v14H5zM20 5v14L9 12z", "Image précédente (←)", function () { stepF(-1); }),
     el("button", { type: "button", class: "btn ghost hplay", text: "▶ / ❚❚", title: "Lire la vidéo source (espace)", on: { click: function () { if (revOn || (playing && mode === "src")) pause(); else playSrc(); } } }), // à l'envers = en lecture : ce bouton met en pause (Gus 08/12)
     iconBtn("M17 5h2v14h-2zM4 5v14l11-7z", "Image suivante (→)", function () { stepF(1); }),

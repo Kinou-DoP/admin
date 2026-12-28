@@ -638,12 +638,7 @@
     var center = el("button", { type: "button", class: "zcenter", text: "Recentrer" });
     var v1 = null, v2 = null, drag = null;
     function zp() { var m = /^([\d.]+)% ([\d.]+)%$/.exec(o.get("zoomPos") || ""); return m ? [m[1] / 100, m[2] / 100] : [.5, .5]; }
-    // Points de cadrage (Gus 28/12) : `phoneXs` = [{ t, x }] (t en secondes depuis le début de l'extrait) ; avant le 1er point, c'est `phoneX`.
-    var seg0 = typeof o.media() === "object" && o.media(), canPts = !!o.setPts && !(seg0 && seg0.parts && seg0.parts.length > 1);
-    function pts() { return (o.get("phoneXs") || []).slice().sort(function (a, b) { return a.t - b.t; }); }
-    function tnow() { var v = v2 || v1; return v ? Math.max(0, v.currentTime - (seg0 ? seg0.start : 0)) : 0; }
-    function act() { var r = null; pts().forEach(function (q) { if (tnow() >= q.t - .02) r = q; }); return r; }
-    function px() { var a = canPts && act(); if (a) return a.x / 100; return o.get("phoneX") !== undefined ? o.get("phoneX") / 100 : .5; }
+        function px() { return o.get("phoneX") !== undefined ? o.get("phoneX") / 100 : .5; }
     function apply() {
       var z = o.get("phoneZoom") !== undefined ? Math.max(1, o.get("phoneZoom")) : o.get("zoom") > 1 ? o.get("zoom") : 1, q = zp(), p = px(), a = PHONE_A; // zoom téléphone séparé (montage de l'accueil), sinon le même qu'ordinateur
       var x0 = q[0] * a * (1 - 1 / z), u0 = (x0 + (VID_A - a) * p) / VID_A;
@@ -652,46 +647,6 @@
       if (v2) { v2.style.objectPosition = p * 100 + "% 50%"; v2.style.transform = "scale(" + z + ")"; v2.style.transformOrigin = q[0] * 100 + "% " + q[1] * 100 + "%"; }
       center.hidden = o.get("phoneX") === undefined;
     }
-    // Liste des points + bouton « Ajouter un point ici »
-    var pbox = el("div", { class: "ppts" }), padd = el("button", { type: "button", class: "zcenter padd", text: "Ajouter un point ici (touche I)" });
-    function plist() {
-      pbox.textContent = ""; if (!canPts) { pbox.appendChild(el("p", { class: "hint", text: "Points de cadrage indisponibles pour un extrait en plusieurs passages." })); padd.hidden = true; return; }
-      pts().forEach(function (q, i) {
-        var go = el("button", { type: "button", class: "zcenter", text: q.t.toFixed(1) + " s : " + Math.round(q.x) + " %", on: { click: function () { var v = v2 || v1; if (v) { v.currentTime = (seg0 ? seg0.start : 0) + q.t + .01; v.pause(); } apply(); } } });
-        var del = el("button", { type: "button", class: "zcenter pdel", text: "Supprimer", title: "Supprimer ce point", on: { click: function () { o.setPts(pts().filter(function (z) { return z !== q && z.t !== q.t; })); plist(); apply(); touch(); } } });
-        pbox.appendChild(el("span", { class: "ppt" }, [go, del]));
-      });
-    }
-    function onKey(e) { // touche I = ajouter un point à l'instant de l'extrait (hors saisie de texte)
-      if (box.hidden || e.metaKey || e.ctrlKey || e.altKey || !/^[iI]$/.test(e.key) || /^(INPUT|TEXTAREA|SELECT)$/.test((e.target || {}).tagName || "")) return;
-      if (!box.isConnected) { document.removeEventListener("keydown", onKey); return; }
-      if (canPts) { e.preventDefault(); padd.click(); }
-    }
-    document.addEventListener("keydown", onKey);
-    padd.addEventListener("click", function () {
-      var t = Math.round(tnow() * 10) / 10, x = Math.round(px() * 1000) / 10, l = pts().filter(function (q) { return q.t !== t; }); l.push({ t: t, x: x });
-      o.setPts(l); plist(); apply(); touch();
-    });
-    function close() { box.hidden = true; if (v1) { v1.remove(); v2.remove(); v1 = v2 = null; } }
-    btn.addEventListener("click", function () {
-      if (!box.hidden) { close(); return; }
-      if (zoomStopOther && zoomStopOther !== close) zoomStopOther();
-      zoomStopOther = close;
-      box.hidden = false; v1 = mkVid(o.media(), o.poster); v2 = mkVid(o.media(), o.poster);
-      stage.insertBefore(v1, band); phone.appendChild(v2); apply();
-    });
-    band.addEventListener("pointerdown", function (e) { e.preventDefault(); band.setPointerCapture(e.pointerId); drag = { x: e.clientX, p: px(), w: stage.getBoundingClientRect().width }; });
-    band.addEventListener("pointermove", function (e) {
-      if (!drag) return;
-      var p = drag.p + (e.clientX - drag.x) / drag.w * VID_A / (VID_A - PHONE_A);
-      p = Math.round(Math.max(0, Math.min(1, p)) * 1000) / 10;
-      var a = canPts && act();
-      if (a) o.setPts(pts().map(function (q) { return q === a || q.t === a.t ? { t: q.t, x: p } : q; })); else o.setX(p === 50 ? undefined : p);
-      apply(); plist(); touch();
-    });
-    band.addEventListener("pointerup", function () { drag = null; });
-    band.addEventListener("pointercancel", function () { drag = null; });
-    center.addEventListener("click", function () { o.setX(undefined); apply(); touch(); });
     // Zoom téléphone séparé de celui de l'ordinateur (Gus 28/12) : `phoneZoom` ; absent = le même qu'ordinateur.
     var zbox = null;
     if (o.setZoom) {
@@ -705,8 +660,8 @@
     stage.appendChild(band);
     box.appendChild(el("p", { class: "hint", text: o.hint }));
     box.appendChild(el("div", { class: "prow" }, [stage, phone]));
-    box.appendChild(center); box.appendChild(padd); box.appendChild(pbox); plist(); if (zbox) box.appendChild(zbox);
-    ["timeupdate", "seeked"].forEach(function (n) { stage.addEventListener(n, apply, true); phone.addEventListener(n, apply, true); }); // la bande suit le point en cours quand on lit l'extrait
+    box.appendChild(center); if (zbox) box.appendChild(zbox);
+
     apply();
     var wrap = el("div", { class: "pctl" }, [btn, box]);
     wrap._open = function () { if (box.hidden) btn.click(); };
@@ -719,16 +674,50 @@
     if (e.snip && full) return { src: full, start: e.snip.s, end: e.snip.s + e.snip.d, parts: e.snip.parts && e.snip.parts.length > 1 ? e.snip.parts : undefined };
     return c.video;
   }
+  // Cadrage téléphone par plan (Gus 28/12) : la fenêtre de montage, avec les plans de l'extrait tels qu'ils sont coupés (image par image, bande rouge par plan,
+  // C pour couper un plan en deux). On n'enregistre que les positions : `phoneX` (1er plan) et `phoneXs` = [{ t, x }] (t = début du plan dans l'extrait, en s).
+  function phoneMontBtn(c) {
+    var e = vcOf(c), full0 = e.full || c.full, sn = e.snip;
+    if (!full0 || !sn || sn.s === undefined || !(sn.d > 0)) return null;
+    var btn = el("button", { type: "button", class: "btn primary", text: "✂ Régler le cadrage téléphone plan par plan", title: "Ouvre la fenêtre de montage sur les plans de l'extrait" });
+    btn.addEventListener("click", function () {
+      btn.disabled = true; var tv = el("video", { preload: "metadata", muted: true });
+      tv.addEventListener("loadedmetadata", function () {
+        var dur = tv.duration || 0; tv.removeAttribute("src"); btn.disabled = false; if (!dur) { alert("Durée de la vidéo illisible."); return; }
+        var o = state.overrides[c.slate] || {}, base = o.phoneX !== undefined ? o.phoneX : 50, pts = (o.phoneXs || []).slice().sort(function (a, b) { return a.t - b.t; });
+        var xAt = function (t) { var x = base; pts.forEach(function (q) { if (t >= q.t - .02) x = q.x; }); return x; };
+        var plan = sn.parts && sn.parts.length ? sn.parts : [{ s: sn.s, d: sn.d }], out = [], t0 = 0, r3 = function (n) { return Math.round(n * 1000) / 1000; };
+        plan.forEach(function (q) { // un morceau par plan, coupé en plus aux points déjà réglés
+          var cuts = [0].concat(pts.map(function (z) { return z.t - t0; }).filter(function (u) { return u > .05 && u < q.d - .05; })).concat([q.d]);
+          for (var i = 0; i < cuts.length - 1; i++) out.push({ s: r3(q.s + cuts[i]), d: r3(cuts[i + 1] - cuts[i]), x: xAt(t0 + cuts[i]), c: q.c });
+          t0 += q.d;
+        });
+        montageWin([{ key: "f" + c.slate, title: c.title || "Film", full: full0, dur: dur }], { mode: "snip", phone: true, max: 3600, name: c.title, parts: out, phoneX: base, phoneZoom: o.phoneZoom, zoom: (vcCrop(c) || {}).z, zoomPos: (vcCrop(c) ? vcCrop(c).x + "% " + vcCrop(c).y + "%" : undefined),
+          onSave: function (ps) {
+            var t = 0, last = null, list = []; ps.forEach(function (q, i) { if (i === 0) last = q.x; else if (q.x !== last) { list.push({ t: Math.round(t * 1000) / 1000, x: q.x }); last = q.x; } t += q.d; });
+            setOverride(c, "phoneX", ps[0].x === 50 ? undefined : ps[0].x); setOverride(c, "phoneXs", list.length ? list : undefined);
+            touch(); var det = btn.closest("details"); if (det) det.replaceWith(listSection(true));
+          } });
+      });
+      tv.addEventListener("error", function () { btn.disabled = false; alert("Vidéo illisible."); });
+      tv.src = full0;
+    });
+    return btn;
+  }
   function filmPhoneCtl(c) {
+    var mb = phoneMontBtn(c), ctl = filmPhoneCtl0(c); if (!mb) return ctl;
+    var n = ((state.overrides[c.slate] || {}).phoneXs || []).length;
+    return el("div", { class: "pmont" }, [mb, el("p", { class: "hint", text: n ? n + " changement" + (n > 1 ? "s" : "") + " de position dans l'extrait." : "Une seule position pour tout l'extrait." }), ctl]);
+  }
+  function filmPhoneCtl0(c) {
     return phoneCtl({
       label: "Cadrage téléphone (fond de la liste)", poster: vcImg(c),
-      hint: "Faites glisser la bande rouge : c'est la partie de l'extrait visible en fond de la liste sur téléphone. Pour changer de position à un plan précis : mettez l'extrait en pause à cet instant, cliquez sur « Ajouter un point ici », puis glissez la bande (elle règle le point en cours).",
+      hint: "Faites glisser la bande rouge : c'est la partie de l'extrait visible en fond de la liste sur téléphone.",
       get: function (k) { // zoom / cadrage ordinateur : ceux du video club (ce que lit le site), sinon ceux de la page
         var cr = (k === "zoom" || k === "zoomPos") && vcCrop(c); if (cr) return k === "zoom" ? cr.z : cr.x + "% " + cr.y + "%";
         return (state.overrides[c.slate] || {})[k]; },
       setX: function (v) { setOverride(c, "phoneX", v); },
       setZoom: function (v) { setOverride(c, "phoneZoom", v); },
-      setPts: function (l) { setOverride(c, "phoneXs", l && l.length ? l : undefined); },
       media: function () { return bgExtract(c); } // l'extrait ACTUEL du video club (celui du site), pas le vieil extrait de 30 s de la page (Gus 30/11)
     });
   }
