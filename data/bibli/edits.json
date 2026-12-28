@@ -9862,6 +9862,12 @@
         ],
         "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mxd2ilm1icb1b4/montage-94375-1125_106458-1334_104958-1292_110250-1542_116292-6666.mp4",
         "vf": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1545398047-tout-pour-e-cc-82tre-heureux-technicolor-h264-1080x1920_wiredrive.1280x720.2500.mp4"
+      },
+      "crop": {
+        "z": 1.18,
+        "x": 50,
+        "y": 50,
+        "t": false
       }
     },
     "s2397": {
