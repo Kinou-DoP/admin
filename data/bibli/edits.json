@@ -16624,7 +16624,33 @@
         "x": 47.7,
         "y": 100,
         "t": false
-      }
+      },
+      "extras": [
+        {
+          "title": "Mrs Davis | Extract",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/fb6bc40d-dfb8-4a34-b49e-7f6d6b908a95-0x1080.5000.mp4",
+          "img": "https://images.slatecdn.net/PPq2Z2Fxs0xamG3RHd6BYENX6_BDuzZ2KYjL7gfSiNY/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy9h/YmE5MDI2Yi1mNjNi/LTRmOWYtYmViOC01/Yjc2YTEyMThiOTcv/Y2FwdHVyZS1kLWVj/cmFuLTIwMjYtMDct/MDgtYS0xNi41Ny41/Ni5wbmc.webp",
+          "key": "s11064"
+        },
+        {
+          "title": "Stills",
+          "stills": [
+            "https://d3toxii6rvamjf.cloudfront.net/depot/axk9pd7g9hxtpqsnfbf8/001_o-png.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/axk9pd7g9hxtpqsnfbf8/002_o-png.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/axk9pd7g9hxtpqsnfbf8/003_o-png.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/axk9pd7g9hxtpqsnfbf8/004_o-png.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/axk9pd7g9hxtpqsnfbf8/005_o-png.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/axk9pd7g9hxtpqsnfbf8/006_o-png.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/axk9pd7g9hxtpqsnfbf8/007_o-png.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/axk9pd7g9hxtpqsnfbf8/008_o-png.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/axk9pd7g9hxtpqsnfbf8/009_o-png.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/axk9pd7g9hxtpqsnfbf8/010_o-png.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/axk9pd7g9hxtpqsnfbf8/011_o-png.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/axk9pd7g9hxtpqsnfbf8/012_o-png.webp"
+          ],
+          "up": true
+        }
+      ]
     },
     "s11046": {
       "snip": {
