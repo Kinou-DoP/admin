@@ -591,7 +591,16 @@
     det.appendChild(el("div", { class: "row" }, [q]));
     det.appendChild(res);
     if (!auto) det.appendChild(el("button", { type: "button", class: "btn ghost", text: "Revenir à l'automatique", on: { click: function () { delete state.listFilm; touch(); det.replaceWith(listSection(true)); } } }));
-    if (cur && state !== spot && state !== fic) det.appendChild(filmPhoneCtl(cur));
+    if (cur && state !== spot && state !== fic) {
+      // Recadrage ordinateur (même réglage que sur la carte du film : video club) puis recadrage téléphone (zoom à part)
+      var lw = el("div", { class: "film listzoom" }), th = el("div", { class: "thumb" }); th.style.backgroundImage = vcImg(cur) ? 'url("' + imgShow(vcImg(cur)) + '")' : "";
+      lw.appendChild(th);
+      lw.appendChild(zoomCtl(th, function () { var h = (state.overrides[cur.slate] || {}).hover; return vcSnipOf(cur) || (h && h.video); }, function () { var cr = vcCrop(cur); return cr ? cr.z : undefined; }, function (z) { vcSetCrop(cur, "z", z); },
+        function () { var cr = vcCrop(cur); return cr ? cr.x + "% " + cr.y + "%" : undefined; }, function (p) { vcSetCrop(cur, "pos", p); },
+        function () { var cr = vcCrop(cur); return cr ? cr.t : undefined; }, function (t) { vcSetCrop(cur, "t", t); }, function () {}));
+      det.appendChild(el("span", { class: "label", text: "Recadrage ordinateur" })); det.appendChild(lw);
+      det.appendChild(el("span", { class: "label", text: "Recadrage téléphone" })); det.appendChild(filmPhoneCtl(cur));
+    }
     else det.appendChild(el("p", { class: "hint", text: "Aucun film de la fiche n'a encore d'extrait." }));
     return det;
   }
@@ -656,10 +665,20 @@
     band.addEventListener("pointerup", function () { drag = null; });
     band.addEventListener("pointercancel", function () { drag = null; });
     center.addEventListener("click", function () { o.setX(undefined); apply(); touch(); });
+    // Zoom téléphone séparé de celui de l'ordinateur (Gus 28/12) : `phoneZoom` ; absent = le même qu'ordinateur.
+    var zbox = null;
+    if (o.setZoom) {
+      var zr = el("input", { type: "range", min: "100", max: "250", step: "1", class: "nodirty" }), zl = el("span", { class: "zval" }), same = el("button", { type: "button", class: "zcenter", text: "Comme l'ordinateur" });
+      var zcur = function () { var pz = o.get("phoneZoom"); return pz !== undefined ? Math.max(1, pz) : o.get("zoom") > 1 ? o.get("zoom") : 1; };
+      var zpaint = function () { zr.value = String(Math.round(zcur() * 100)); zl.textContent = "Zoom téléphone " + Math.round(zcur() * 100) + " %" + (o.get("phoneZoom") === undefined ? " (comme l'ordinateur)" : ""); same.hidden = o.get("phoneZoom") === undefined; };
+      zr.addEventListener("input", function () { o.setZoom(Math.round(zr.value) / 100); zpaint(); apply(); touch(); });
+      same.addEventListener("click", function () { o.setZoom(undefined); zpaint(); apply(); touch(); });
+      zpaint(); zbox = el("div", { class: "zoom" }, [zl, zr, same]);
+    }
     stage.appendChild(band);
     box.appendChild(el("p", { class: "hint", text: o.hint }));
     box.appendChild(el("div", { class: "prow" }, [stage, phone]));
-    box.appendChild(center);
+    box.appendChild(center); if (zbox) box.appendChild(zbox);
     apply();
     var wrap = el("div", { class: "pctl" }, [btn, box]);
     wrap._open = function () { if (box.hidden) btn.click(); };
@@ -676,8 +695,11 @@
     return phoneCtl({
       label: "Cadrage téléphone (fond de la liste)", poster: vcImg(c),
       hint: "Faites glisser la bande rouge : c'est la partie de l'extrait visible en fond de la liste sur téléphone.",
-      get: function (k) { return (state.overrides[c.slate] || {})[k]; },
+      get: function (k) { // zoom / cadrage ordinateur : ceux du video club (ce que lit le site), sinon ceux de la page
+        var cr = (k === "zoom" || k === "zoomPos") && vcCrop(c); if (cr) return k === "zoom" ? cr.z : cr.x + "% " + cr.y + "%";
+        return (state.overrides[c.slate] || {})[k]; },
       setX: function (v) { setOverride(c, "phoneX", v); },
+      setZoom: function (v) { setOverride(c, "phoneZoom", v); },
       media: function () { return bgExtract(c); } // l'extrait ACTUEL du video club (celui du site), pas le vieil extrait de 30 s de la page (Gus 30/11)
     });
   }
