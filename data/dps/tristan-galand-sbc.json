@@ -2,9 +2,16 @@
   "slug": "tristan-galand-sbc",
   "name": "Tristan Galand, SBC",
   "hue": 0,
+  "showcase": [
+    "SHORT FILM",
+    "FEATURE FILM"
+  ],
   "overrides": {
     "9142": {
       "title": "Life to Come"
+    },
+    "9146": {
+      "title": "Family"
     },
     "9148": {
       "info": {
