@@ -17228,6 +17228,12 @@
         "d": 4.292,
         "v": "https://d3toxii6rvamjf.cloudfront.net/nous/gpuch6w42sl0ps/extrait-22875.mp4",
         "by": "claude"
+      },
+      "crop": {
+        "z": 1.37,
+        "x": 50,
+        "y": 50,
+        "t": false
       }
     },
     "s4175": {
