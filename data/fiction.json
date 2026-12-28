@@ -816,14 +816,12 @@
         "y": 39.7
       },
       "info": {
-        "awards": "Official selection, International Film Festival Rotterdam 2026\nOfficial selection • Critics' Picks, Tallinn Black Nights Film Festival 2025\nOfficial selection, Les Arcs Film Festival 2025\nOfficial selection • Sélection officielle, Palić Film Festival\nOfficial selection, RamDam Festival 2026\nOfficial selection • Compétition Choix des critiques, Tallinn Black Nights Film Festival 2025",
+        "awards": "Official selection, International Film Festival Rotterdam 2026\nOfficial selection • Critics' Picks, Tallinn Black Nights Film Festival 2025\nOfficial selection, Les Arcs Film Festival 2025\nOfficial selection • Sélection officielle, Palić Film Festival",
         "awardsFrom": {
           "833c008caad9": "Official selection, International Film Festival Rotterdam 2026",
           "2ee83938bf8a": "Official selection • Critics' Picks, Tallinn Black Nights Film Festival 2025",
           "68c39466026a": "Official selection, Les Arcs Film Festival 2025",
-          "ebda4cc35fb7": "Official selection • Sélection officielle, Palić Film Festival",
-          "9ae9752383b1": "Official selection, RamDam Festival 2026",
-          "8ac6a5c8fd48": "Official selection • Compétition Choix des critiques, Tallinn Black Nights Film Festival 2025"
+          "ebda4cc35fb7": "Official selection • Sélection officielle, Palić Film Festival"
         },
         "year": "2026",
         "runtime": "116",
@@ -1884,15 +1882,14 @@
       },
       "extras": [
         {
-          "link": "https://kinou.slateapp.com/work/en-haut-de-la-pile-stills",
           "title": "En Haut de la Pile | Stills",
           "stills": [
-            "https://images.slatecdn.net/mTdqmX5uWei5VtPw5X3uVD3Lz4nAy21Z-xmWUn15dek/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9pbGx1c3Ry/YXRpb24vZjUwOWYz/NWQtYzM3Zi00OWUy/LTgwOGYtNGM5Mzc5/N2NlZmMxL2NhcHR1/cmUtZC1lY3Jhbi0y/MDI2LTExLTE4LWEt/MTUuMjUuMTEucG5n.webp",
-            "https://images.slatecdn.net/Jh9Ew9tMOmuN2BdA95pJkQmVfQ1LICqYr16LRzzFR4k/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9pbGx1c3Ry/YXRpb24vOTkzOTJh/MDktYWEyZS00ZmZi/LWFiYmUtODc1MjIz/MDdhNGEwL2NhcHR1/cmUtZC1lY3Jhbi0y/MDI2LTExLTE4LWEt/MTUuMjUuMTQucG5n.webp",
-            "https://images.slatecdn.net/LKeR2T76nh5Sh0t20wli6aHYIGfSD6D7zuNGG1M1blE/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9pbGx1c3Ry/YXRpb24vMDk4ZGE1/MDUtMjMyYi00M2Ri/LWFlZWMtYjE5OTM1/OWE2ZTU5L2NhcHR1/cmUtZC1lY3Jhbi0y/MDI2LTExLTE4LWEt/MTUuMjUuMTYucG5n.webp",
-            "https://images.slatecdn.net/u5nrRCwt-o-FMuxT0zeAcIjw3SW9cw2_rUt36n1yCIA/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9pbGx1c3Ry/YXRpb24vM2JhODQ5/YTEtMTk5Zi00Njk2/LWFmODctZjg5YWU0/NTBiYTdhL2NhcHR1/cmUtZC1lY3Jhbi0y/MDI2LTExLTE4LWEt/MTUuMjUuMTgucG5n.webp",
-            "https://images.slatecdn.net/HoCW4uPoQY41ISHRZydb7Oiyo2xihblI0R5qEl0RGT4/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9pbGx1c3Ry/YXRpb24vNjYyZTMz/NjMtYzU2ZC00ZTU5/LTkyNjktNWM0NDEx/ODE0NWE2L2NhcHR1/cmUtZC1lY3Jhbi0y/MDI2LTExLTE4LWEt/MTUuMjUuMjEucG5n.webp",
-            "https://images.slatecdn.net/ee0n7x8Ue5tW6bZSXIt5AoYm6bmICBPLu5GFEIS4r6A/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9pbGx1c3Ry/YXRpb24vMzFmMmFh/OTktMTkxMC00NmU0/LTk3ODctNWVhYjI4/NjBhZThjL2NhcHR1/cmUtZC1lY3Jhbi0y/MDI2LTExLTE4LWEt/MTUuMjUuMjIucG5n.webp"
+            "https://d3toxii6rvamjf.cloudfront.net/thumbs/kinou/production/illustration/f509f35d-c37f-49e2-808f-4c93797cefc1/capture-d-ecran-2026-11-18-a-15.25.11-1600.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/thumbs/kinou/production/illustration/99392a09-aa2e-4ffb-abbe-87522307a4a0/capture-d-ecran-2026-11-18-a-15.25.14-1600.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/thumbs/kinou/production/illustration/098da505-232b-43db-aeec-b199359a6e59/capture-d-ecran-2026-11-18-a-15.25.16-1600.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/thumbs/kinou/production/illustration/3ba849a1-199f-4696-af87-f89ae450ba7a/capture-d-ecran-2026-11-18-a-15.25.18-1600.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/thumbs/kinou/production/illustration/662e3363-c56d-4e59-9269-5c44118145a6/capture-d-ecran-2026-11-18-a-15.25.21-1600.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/thumbs/kinou/production/illustration/31f2aa99-1910-46e4-9787-5eab2860ae8c/capture-d-ecran-2026-11-18-a-15.25.22-1600.webp"
           ]
         }
       ]
