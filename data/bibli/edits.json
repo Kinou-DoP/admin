@@ -15730,6 +15730,12 @@
         "v": "https://d3toxii6rvamjf.cloudfront.net/nous/z3licg5j0he320/extrait-13960.mp4",
         "by": "claude",
         "check": true
+      },
+      "crop": {
+        "z": 1.35,
+        "x": 50,
+        "y": 50,
+        "t": false
       }
     },
     "s11045": {
