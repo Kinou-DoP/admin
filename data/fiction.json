@@ -1654,7 +1654,15 @@
           ],
           "key": "s11097"
         }
-      ]
+      ],
+      "info": {
+        "year": "2026",
+        "episodes": "8",
+        "runtime": "45 min",
+        "synopsis": "John Nixon, analyste du CIA, est le premier Américain à identifier puis interroger Saddam Hussein après sa capture en 2003 à la suite de l'invasion de l'Irak. Au fil de leurs échanges, Nixon cerne mieux le profil du dictateur irakien et le chaos humanitaire et géopolitique que ces événements risquent de déclencher.",
+        "synopsisEn": "In 2003, following the invasion of Iraq, CIA analyst John Nixon becomes the first American to identify and interrogate Saddam Hussein after his capture. As their conversations unfold, Nixon gains a deeper understanding of the Iraqi dictator—and of the humanitarian and geopolitical turmoil these events are about to unleash.",
+        "starring": "Joel Kinnaman, Waleed Zuaiter, Lena Góra"
+      }
     },
     "11253": {
       "zoom": 1.36,
@@ -1683,7 +1691,15 @@
       },
       "platforms": [
         "MGM +"
-      ]
+      ],
+      "info": {
+        "synopsis": "Jim Hawkins découvre une carte au trésor, mais les actions de sa mère Bess les mettent tous les deux en danger. À bord de l’Hispaniola, ils doivent faire face aux menaces du pirate John Silver et de l’agent Aaron Graham, tandis que les alliances évoluent et que leur survie ne tient qu’à un fil.",
+        "synopsisEn": "Jim Hawkins discover a treasure map, but his mother Bess's actions put them both in danger. Aboard The Hispaniola, they navigate threats from pirate John Silver and Agent Aaron Graham as alliances shift and survival hangs in the balance.",
+        "starring": "David Oyelowo, Tom Sweet, Hayley Atwell",
+        "episodes": "6",
+        "runtime": "60 min",
+        "platforms": "MGM +"
+      }
     },
     "11340": {
       "zoom": 1.35,
