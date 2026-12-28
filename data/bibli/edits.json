@@ -20471,7 +20471,9 @@
     "s6513": {
       "snip": {
         "s": 19.8,
-        "d": 3.966
+        "d": 3.966,
+        "v": "https://d3toxii6rvamjf.cloudfront.net/nous/my72f9hh26mns8/extrait-19800.mp4",
+        "vf": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/654cc45f-604a-489e-ae6b-1340073aa0fa-1280x720.2500.mp4"
       },
       "hist": {
         "snip": [
@@ -20494,18 +20496,7 @@
             "check": true
           }
         ]
-      },
-      "pend": {
-        "snip": {
-          "path": "data/encode/rapide-1798449544133-k9koy.json",
-          "id": "my72f9hh26mns8",
-          "s": 19.8,
-          "d": 3.966,
-          "pj": "null",
-          "from": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/654cc45f-604a-489e-ae6b-1340073aa0fa-1280x720.2500.mp4"
-        }
-      },
-      "crop": null
+      }
     },
     "s4638": {
       "snip": {
