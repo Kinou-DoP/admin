@@ -16631,6 +16631,12 @@
         "d": 2.043,
         "v": "https://d3toxii6rvamjf.cloudfront.net/nous/egkc8501yx58hw/extrait-6088.mp4",
         "by": "claude"
+      },
+      "crop": {
+        "z": 1.31,
+        "x": 50,
+        "y": 50,
+        "t": false
       }
     },
     "s5627": {
