@@ -16154,6 +16154,12 @@
         "d": 4.76,
         "v": "https://d3toxii6rvamjf.cloudfront.net/nous/n4nyis2lt1wxwx/extrait-30080.mp4",
         "by": "claude"
+      },
+      "crop": {
+        "z": 1.36,
+        "x": 50,
+        "y": 50,
+        "t": false
       }
     },
     "s4183": {
