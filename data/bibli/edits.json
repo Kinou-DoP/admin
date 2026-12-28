@@ -16226,6 +16226,12 @@
         "d": 5,
         "v": "https://d3toxii6rvamjf.cloudfront.net/nous/evq3aml8pr2t9c/extrait-218125.mp4",
         "by": "claude"
+      },
+      "crop": {
+        "z": 1.06,
+        "x": 50,
+        "y": 50,
+        "t": false
       }
     },
     "s720": {
