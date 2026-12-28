@@ -16525,6 +16525,12 @@
         "v": "https://d3toxii6rvamjf.cloudfront.net/nous/s97hcp7g0sf5ix/extrait-48125.mp4",
         "by": "claude",
         "check": true
+      },
+      "crop": {
+        "z": 1.36,
+        "x": 50,
+        "y": 50,
+        "t": false
       }
     },
     "s11033": {
