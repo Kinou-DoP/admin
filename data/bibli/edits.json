@@ -6231,7 +6231,26 @@
         "y": 32.1,
         "t": false
       },
-      "awards": "Official selection, Festival du film francophone d'Angoulême 2026\nValois du public, Festival du film francophone d'Angoulême 2026\nMention spéciale d'interprétation (Mélissa Guers, Ava Baya, Gabrielle Cohen), Festival du film francophone d'Angoulême 2026\nOfficial selection • Discovery, Toronto International Film Festival 2026"
+      "extras": [
+        {
+          "title": "Stills",
+          "stills": [
+            "https://d3toxii6rvamjf.cloudfront.net/depot/s5kae3r6vcmvrxjmpiaj/001_o-png.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/s5kae3r6vcmvrxjmpiaj/002_o-png.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/s5kae3r6vcmvrxjmpiaj/003_o-png.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/s5kae3r6vcmvrxjmpiaj/004_o-png.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/s5kae3r6vcmvrxjmpiaj/005_o-png.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/s5kae3r6vcmvrxjmpiaj/006_o-png.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/s5kae3r6vcmvrxjmpiaj/007_o-png.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/s5kae3r6vcmvrxjmpiaj/008_o-png.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/s5kae3r6vcmvrxjmpiaj/009_o-png.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/s5kae3r6vcmvrxjmpiaj/010_o-png.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/s5kae3r6vcmvrxjmpiaj/011_o-png.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/s5kae3r6vcmvrxjmpiaj/012_o-png.webp"
+          ],
+          "up": true
+        }
+      ]
     },
     "s10363": {
       "crop": {
@@ -21625,6 +21644,30 @@
         "y": 50,
         "t": true
       }
+    },
+    "s10989": {
+      "dir": "Hanaël EL YOUSFI",
+      "prod": "CG CINEMA"
+    },
+    "s10990": {
+      "dir": "Hanaël EL YOUSFI",
+      "prod": "CG CINEMA"
+    },
+    "s10991": {
+      "dir": "Hanaël EL YOUSFI",
+      "prod": "CG CINEMA"
+    },
+    "s10992": {
+      "dir": "Hanaël EL YOUSFI",
+      "prod": "CG CINEMA"
+    },
+    "s10993": {
+      "dir": "Hanaël EL YOUSFI",
+      "prod": "CG CINEMA"
+    },
+    "s10994": {
+      "dir": "Hanaël EL YOUSFI",
+      "prod": "CG CINEMA"
     }
   }
 }
