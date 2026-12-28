@@ -16888,6 +16888,12 @@
         "d": 4.92,
         "v": "https://d3toxii6rvamjf.cloudfront.net/nous/yj0hqp657acpub/extrait-6520.mp4",
         "by": "claude"
+      },
+      "crop": {
+        "z": 1.08,
+        "x": 50,
+        "y": 50,
+        "t": false
       }
     },
     "s3833": {
