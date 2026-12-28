@@ -16686,6 +16686,10 @@
       }
     },
     "s11050": {
+      "dops": [
+        "Xavier Dolléans",
+        "Karim El Katari"
+      ],
       "snip": {
         "s": 48.125,
         "d": 3.917,
