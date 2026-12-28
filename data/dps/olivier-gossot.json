@@ -145,12 +145,13 @@
         "url": "https://www.imdb.com/name/nm3665210/"
       }
     ],
-    "pos": "50% 26%",
+    "pos": "49% 20%",
     "bioEn": [
       "Olivier is a French and Canadian cinematographer. He’s known for feature films such as Amour Apocalypse, Paradise and Jeune Juliette, as well as many short films selected at Cannes, Sundance and the Academy Awards."
     ],
     "img": "img/olivier-gossot.webp",
-    "og": "img/olivier-gossot-og-1795439862079.jpg"
+    "og": "img/olivier-gossot-og-1795439862079.jpg",
+    "cv": "cv/CV-Olivier-Gossot.pdf"
   },
   "categories": [
     "FEATURED",
