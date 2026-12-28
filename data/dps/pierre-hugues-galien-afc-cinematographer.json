@@ -3,13 +3,42 @@
   "name": "Pierre-Hugues Galien, AFC",
   "hue": 0,
   "overrides": {
+    "277": {
+      "title": "Two Women Vogue Italia"
+    },
+    "2847": {
+      "title": "Jour J"
+    },
+    "4125": {
+      "title": "Tant Que Tu Danses"
+    },
+    "4183": {
+      "title": "Selfie"
+    },
+    "6023": {
+      "title": "Jean Paul Gautier - Mixte"
+    },
+    "8425": {
+      "title": "Au plus près du soleil"
+    },
+    "8426": {
+      "title": "Maintenant ou jamais"
+    },
+    "8429": {
+      "title": "La bonté des femmes"
+    },
+    "8430": {
+      "title": "Partagé(e)s"
+    },
     "8740": {
       "info": {
         "awards": "Official selection • Hors compétition, CANNESERIES 2024",
         "awardsFrom": {
           "5c7238c8135c": "Official selection • Hors compétition, CANNESERIES 2024"
-        }
-      }
+        },
+        "platforms": "Canal +"
+      },
+      "title": "Terminal"
     },
     "11253": {
       "info": {
@@ -36,7 +65,8 @@
     "ogColor": true,
     "bioEn": [
       "Pierre-Hugues is a French cinematographer based in Paris."
-    ]
+    ],
+    "cv": "cv/CV-Pierre-Hugues-Galien.pdf"
   },
   "categories": [
     "FEATURED",
