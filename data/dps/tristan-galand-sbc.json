@@ -3,6 +3,39 @@
   "name": "Tristan Galand, SBC",
   "hue": 0,
   "overrides": {
+    "9142": {
+      "title": "Life to Come"
+    },
+    "9148": {
+      "info": {
+        "awards": "Camerimage Festival 2021 – Golden Frog for Best documentary feature"
+      }
+    },
+    "9150": {
+      "info": {
+        "awards": "Berlin Music Video Awards 2023 – Official selection"
+      }
+    },
+    "9151": {
+      "info": {
+        "awards": "Cannes Film Festival 2024 – Jury Prize « Un Certain Regard »\n\nCannes Film Festival 2024 – Best actor for Abou Sangare « Un Certain Regard »\n\nCannes Film Festival 2024 – FIPRESCI prize « Un Certain Regard »\n\nToronto International Film Festival 2024 – Official selection\n\nBusan International Film Festival 2024 – Official selection\n\nMelbourne International Film Festival 2024 – Official selection"
+      }
+    },
+    "9957": {
+      "title": "Even lovers get the blues"
+    },
+    "9958": {
+      "title": "SOFT LEAVES"
+    },
+    "9959": {
+      "title": "Le Puissant royaume"
+    },
+    "9960": {
+      "title": "Absolute Beginners"
+    },
+    "9961": {
+      "title": "Lettre à Théo"
+    },
     "10909": {
       "info": {
         "year": "2027",
@@ -178,6 +211,27 @@
       "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/c214bdd6-548f-4a02-990d-26460089c1a1-1280x720.2500.mp4",
       "img": "https://images.slatecdn.net/8LCnyf3I64oNkaaKU-cdQmcouxKv0-sZHy0q8Pu7z-g/w:1440/q:100/aHR0cHM6Ly9tZWRp/YS11cy13ZXN0c2xh/dGVhcHBjb20uczMu/dXMtd2VzdC0xLmFt/YXpvbmF3cy5jb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy85/MTQ2LTY3MWZiZDc2/ZDFhNjIxLjk5MDc3/Mjk2LTAzNWIxY2Ez/NDg0ZTExMTZmYjg5/YjI3NjAzMjZiOGFm/LmpwZw.webp",
       "slate": 9146,
+      "cat": "SHORT FILM"
+    },
+    {
+      "title": "Betty Brûle",
+      "sub": "Camille Vigny\nNeed Productions / Insolence Productions",
+      "img": "https://d3toxii6rvamjf.cloudfront.net/depot/hknyp3edfvcn2eykhkay/012_o-jpg.webp",
+      "stills": [
+        "https://d3toxii6rvamjf.cloudfront.net/depot/hknyp3edfvcn2eykhkay/001_o-jpg.webp",
+        "https://d3toxii6rvamjf.cloudfront.net/depot/hknyp3edfvcn2eykhkay/002_o-jpg.webp",
+        "https://d3toxii6rvamjf.cloudfront.net/depot/hknyp3edfvcn2eykhkay/003_o-jpg.webp",
+        "https://d3toxii6rvamjf.cloudfront.net/depot/hknyp3edfvcn2eykhkay/004_o-jpg.webp",
+        "https://d3toxii6rvamjf.cloudfront.net/depot/hknyp3edfvcn2eykhkay/005_o-jpg.webp",
+        "https://d3toxii6rvamjf.cloudfront.net/depot/hknyp3edfvcn2eykhkay/006_o-jpg.webp",
+        "https://d3toxii6rvamjf.cloudfront.net/depot/hknyp3edfvcn2eykhkay/007_o-jpg.webp",
+        "https://d3toxii6rvamjf.cloudfront.net/depot/hknyp3edfvcn2eykhkay/008_o-jpg.webp",
+        "https://d3toxii6rvamjf.cloudfront.net/depot/hknyp3edfvcn2eykhkay/009_o-jpg.webp",
+        "https://d3toxii6rvamjf.cloudfront.net/depot/hknyp3edfvcn2eykhkay/010_o-jpg.webp",
+        "https://d3toxii6rvamjf.cloudfront.net/depot/hknyp3edfvcn2eykhkay/011_o-jpg.webp",
+        "https://d3toxii6rvamjf.cloudfront.net/depot/hknyp3edfvcn2eykhkay/012_o-jpg.webp"
+      ],
+      "slate": "imy757rcb",
       "cat": "SHORT FILM"
     },
     {
