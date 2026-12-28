@@ -20470,22 +20470,30 @@
     },
     "s6513": {
       "snip": {
-        "s": 15.6,
-        "d": 3.333,
-        "v": "https://d3toxii6rvamjf.cloudfront.net/nous/v61bez7ykjx5e5/extrait-15600.mp4",
-        "by": "claude",
-        "parts": [
+        "s": 19.8,
+        "d": 3.966
+      },
+      "hist": {
+        "snip": [
           {
             "s": 15.6,
             "d": 3.333,
-            "c": {
-              "z": 1.39,
-              "x": 50,
-              "y": 0
-            }
+            "v": "https://d3toxii6rvamjf.cloudfront.net/nous/v61bez7ykjx5e5/extrait-15600.mp4",
+            "by": "claude",
+            "parts": [
+              {
+                "s": 15.6,
+                "d": 3.333,
+                "c": {
+                  "z": 1.39,
+                  "x": 50,
+                  "y": 0
+                }
+              }
+            ],
+            "check": true
           }
-        ],
-        "check": true
+        ]
       }
     },
     "s4638": {
