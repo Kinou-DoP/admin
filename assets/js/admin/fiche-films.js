@@ -557,16 +557,44 @@
   // On fait glisser la bande rouge (partie visible sur un téléphone) → overrides[<id>].phoneX (0–100, absent = centre),
   // object-position horizontale de #bgvid sur le site. Le recadrage (zoom / zoomPos) du film s'applique aussi.
   var PHONE_A = 9 / 17, VID_A = 16 / 9; // écran de téléphone, extrait
-  // Gus 28/12 : le film dont l'extrait joue au survol du nom dans la liste (et en fond de la roulette) se choisit (`state.listFilm`, id du film) ; sans choix = le 1er FEATURED qui a un extrait.
+  // Gus 28/12 : le film dont l'extrait joue au survol du nom dans la liste (et en fond de la roulette) se choisit (`state.listFilm`, id du film) dans la section « Film de la liste » ;
+  // sans choix = le 1er FEATURED qui a un extrait (comportement d'avant). Un film choisi peut être n'importe quel film de la fiche qui a un extrait.
   function listCands() {
     return slate.clips.filter(function (c) { return c.featured && (vcSnipOf(c) || vcOf(c).snip) && !(state.overrides[c.slate] || {}).hidden; })
       .sort(function (a, b) { return a.featuredOrder - b.featuredOrder; });
   }
   function bgFilm() {
-    var l = listCands(), w = state.listFilm !== undefined && String(state.listFilm);
-    return (w && l.filter(function (c) { return String(c.slate) === w; })[0]) || l[0];
+    var w = state.listFilm !== undefined && String(state.listFilm);
+    var ch = w && slate.clips.filter(function (c) { return String(c.slate) === w && (vcSnipOf(c) || vcOf(c).snip) && !(state.overrides[c.slate] || {}).hidden; })[0];
+    return ch || listCands()[0];
   }
-  function listPaint() { var cur = (bgFilm() || {}).slate; [].forEach.call(document.querySelectorAll(".film .lsel"), function (b) { b.classList.toggle("on", String(b._slate) === String(cur)); }); }
+  // Petit onglet déroulant (fermé de base) entre « Identité » et « Films » : film de la liste + son cadrage téléphone.
+  function listSection(open) {
+    var det = el("details", { class: "listfilm" }); det.open = !!open;
+    var cur = bgFilm(), auto = state.listFilm === undefined || !cur || String(cur.slate) !== String(state.listFilm);
+    function ttl(c) { return (state.overrides[c.slate] || {}).title || c.title || String(c.slate); }
+    det.appendChild(el("summary", { text: "Film de la liste des chefs op" + (cur ? " : " + ttl(cur) + (auto ? " (automatique)" : "") : "") }));
+    det.appendChild(el("p", { class: "hint", text: "Son extrait joue au survol du nom dans la liste du site (et en fond de la roulette sur téléphone). Automatique = le 1er film de FEATURED qui a un extrait." }));
+    var q = el("input", { type: "search", class: "nodirty", placeholder: "Chercher un film de la fiche…" }), res = el("div", { class: "selres" });
+    function find() {
+      res.textContent = ""; var w = bnrm(q.value).split(/\s+/).filter(Boolean); if (!w.length) return; var seen = {};
+      slate.clips.filter(function (c) { if (seen[c.slate]) return false; seen[c.slate] = 1; return w.every(function (x) { return bnrm(ttl(c) + " " + (c.sub || "")).indexOf(x) > -1; }); }).slice(0, 8).forEach(function (c) {
+        var ok = (vcSnipOf(c) || vcOf(c).snip) && !(state.overrides[c.slate] || {}).hidden;
+        var b = el("button", { type: "button", class: "selpick", disabled: !ok, on: { click: function () {
+          var first = (listCands()[0] || {}).slate; if (c.slate === first) delete state.listFilm; else state.listFilm = c.slate;
+          touch(); det.replaceWith(listSection(true)); } } }, [el("strong", { text: ttl(c) }), el("small", { text: ok ? "" : "pas d'extrait" })]);
+        res.appendChild(b);
+      });
+      if (!res.childNodes.length) res.appendChild(el("p", { class: "hint", text: "Aucun film ne correspond." }));
+    }
+    q.addEventListener("input", find);
+    det.appendChild(el("div", { class: "row" }, [q]));
+    det.appendChild(res);
+    if (!auto) det.appendChild(el("button", { type: "button", class: "btn ghost", text: "Revenir à l'automatique", on: { click: function () { delete state.listFilm; touch(); det.replaceWith(listSection(true)); } } }));
+    if (cur && state !== spot && state !== fic) det.appendChild(filmPhoneCtl(cur));
+    else det.appendChild(el("p", { class: "hint", text: "Aucun film de la fiche n'a encore d'extrait." }));
+    return det;
+  }
   // Vidéo d'aperçu : un extrait (adresse) ou un passage d'un film complet ({ src, start, end }) lu en boucle, sans le son.
   function mkVid(m, poster) {
     var seg = typeof m === "object" && m;
@@ -987,18 +1015,6 @@
     function zoomIn(z) { return z.classList.contains("zoom") ? z : z.querySelector(".zoom") || z; } // le bouton va dans la ligne « Recadrage », pas dans la case « aussi sur la vignette »
     zoomIn(zoom).appendChild(editB);
     card.appendChild(thumb); card.appendChild(zoom);
-    // Choix du film de la liste (Gus 28/12) : rond « ▶ » en haut à gauche de la vignette d'un film FEATURED qui a un extrait ; plein = c'est lui qui joue au survol du nom dans la liste des chefs op.
-    if (state !== spot && state !== fic && c.featured && listCands().some(function (x) { return x.slate === c.slate; })) {
-      var lsel = el("button", { type: "button", class: "lsel", text: "▶", title: "Extrait joué au survol du nom dans la liste des chefs op (et en fond sur téléphone)" }); lsel._slate = c.slate;
-      lsel.addEventListener("click", function (ev) {
-        ev.stopPropagation(); var first = (listCands()[0] || {}).slate;
-        if (c.slate === first) delete state.listFilm; else state.listFilm = c.slate; // le 1er = comportement d'avant, rien à enregistrer
-        touch(); listPaint();
-        var sec2 = card.closest("section"); if (sec2) sec2.replaceWith(filmsSection()); // le réglage du cadrage téléphone suit le film choisi : on redessine la liste des films
-      });
-      thumb.appendChild(lsel);
-    }
-    if (state !== spot && state !== fic && (bgFilm() || {}).slate === c.slate) card.appendChild(filmPhoneCtl(c)); // film de la liste seulement (fiches)
     card.appendChild(awardsCtl(c));
     // Client (Gus 26/11) : enregistré dans le video club comme les crédits ; affiché avant le titre sur le site (« McDo | Big Mac »).
     var cli = el("input", { type: "text", class: "nodirty bcli", placeholder: "Client (affiché avant le titre)", value: vcOf(c).cshow === false ? "" : vcOf(c).client || vcMeta(c) || "", title: "Client : « McDo | Big Mac » sur le site et dans les bandes. Vide = pas de client affiché." });

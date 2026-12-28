@@ -207,6 +207,7 @@
     if (nk) { if (notesFor !== nk) { notesFor = nk; notesNode = notesBox(nk); } view.appendChild(notesNode); }
     if (isNew) view.appendChild(bundleSection()); // section « Bundle Slate » / « Réimporter depuis Slate » retirée des fiches existantes (Gus 23/12) ; reste pour créer une nouvelle fiche
     view.appendChild(identitySection());
+    if (!isNew && slate && typeof listSection === "function") view.appendChild(listSection());
     view.appendChild(filmsSection());
     view.appendChild(aboutSection());
     if (!isNew && canWeb && typeof dpDeleteCtl === "function") view.appendChild(dpDeleteCtl());
