@@ -16464,6 +16464,12 @@
         "d": 2.2,
         "v": "https://d3toxii6rvamjf.cloudfront.net/nous/crk3o5qkxjvhhx/extrait-518760.mp4",
         "by": "claude"
+      },
+      "crop": {
+        "z": 1.37,
+        "x": 50,
+        "y": 50,
+        "t": false
       }
     },
     "s4280": {
