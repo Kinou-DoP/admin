@@ -9871,12 +9871,7 @@
       }
     },
     "s2397": {
-      "crop": {
-        "z": 1.36,
-        "x": 50,
-        "y": 50,
-        "t": false
-      }
+      "crop": null
     },
     "emxd7vgz8b2dwj6": {
       "title": "Air France - Movement (confidentiel - ne pas partager)",
