@@ -4845,7 +4845,27 @@
         "x": 50,
         "y": 50,
         "t": false
-      }
+      },
+      "extras": [
+        {
+          "title": "Stills",
+          "stills": [
+            "https://d3toxii6rvamjf.cloudfront.net/depot/4a58se92kehxb7y5f6p6/001_o-jpg.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/4a58se92kehxb7y5f6p6/002_o-jpg.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/4a58se92kehxb7y5f6p6/003_o-jpg.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/4a58se92kehxb7y5f6p6/004_o-jpg.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/4a58se92kehxb7y5f6p6/005_o-jpg.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/4a58se92kehxb7y5f6p6/006_o-jpg.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/4a58se92kehxb7y5f6p6/007_o-jpg.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/4a58se92kehxb7y5f6p6/008_o-jpg.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/4a58se92kehxb7y5f6p6/009_o-jpg.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/4a58se92kehxb7y5f6p6/010_o-jpg.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/4a58se92kehxb7y5f6p6/011_o-jpg.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/4a58se92kehxb7y5f6p6/012_o-jpg.webp"
+          ],
+          "up": true
+        }
+      ]
     },
     "s9145": {
       "crop": {
