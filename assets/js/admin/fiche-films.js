@@ -557,10 +557,16 @@
   // On fait glisser la bande rouge (partie visible sur un téléphone) → overrides[<id>].phoneX (0–100, absent = centre),
   // object-position horizontale de #bgvid sur le site. Le recadrage (zoom / zoomPos) du film s'applique aussi.
   var PHONE_A = 9 / 17, VID_A = 16 / 9; // écran de téléphone, extrait
-  function bgFilm() {
+  // Gus 28/12 : le film dont l'extrait joue au survol du nom dans la liste (et en fond de la roulette) se choisit (`state.listFilm`, id du film) ; sans choix = le 1er FEATURED qui a un extrait.
+  function listCands() {
     return slate.clips.filter(function (c) { return c.featured && (vcSnipOf(c) || vcOf(c).snip) && !(state.overrides[c.slate] || {}).hidden; })
-      .sort(function (a, b) { return a.featuredOrder - b.featuredOrder; })[0];
+      .sort(function (a, b) { return a.featuredOrder - b.featuredOrder; });
   }
+  function bgFilm() {
+    var l = listCands(), w = state.listFilm !== undefined && String(state.listFilm);
+    return (w && l.filter(function (c) { return String(c.slate) === w; })[0]) || l[0];
+  }
+  function listPaint() { var cur = (bgFilm() || {}).slate; [].forEach.call(document.querySelectorAll(".film .lsel"), function (b) { b.classList.toggle("on", String(b._slate) === String(cur)); }); }
   // Vidéo d'aperçu : un extrait (adresse) ou un passage d'un film complet ({ src, start, end }) lu en boucle, sans le son.
   function mkVid(m, poster) {
     var seg = typeof m === "object" && m;
@@ -981,7 +987,18 @@
     function zoomIn(z) { return z.classList.contains("zoom") ? z : z.querySelector(".zoom") || z; } // le bouton va dans la ligne « Recadrage », pas dans la case « aussi sur la vignette »
     zoomIn(zoom).appendChild(editB);
     card.appendChild(thumb); card.appendChild(zoom);
-    if (state !== spot && state !== fic && (bgFilm() || {}).slate === c.slate) card.appendChild(filmPhoneCtl(c)); // 1er film FEATURED seulement (fiches)
+    // Choix du film de la liste (Gus 28/12) : rond « ▶ » en haut à gauche de la vignette d'un film FEATURED qui a un extrait ; plein = c'est lui qui joue au survol du nom dans la liste des chefs op.
+    if (state !== spot && state !== fic && c.featured && listCands().some(function (x) { return x.slate === c.slate; })) {
+      var lsel = el("button", { type: "button", class: "lsel", text: "▶", title: "Extrait joué au survol du nom dans la liste des chefs op (et en fond sur téléphone)" }); lsel._slate = c.slate;
+      lsel.addEventListener("click", function (ev) {
+        ev.stopPropagation(); var first = (listCands()[0] || {}).slate;
+        if (c.slate === first) delete state.listFilm; else state.listFilm = c.slate; // le 1er = comportement d'avant, rien à enregistrer
+        touch(); listPaint();
+        var sec2 = card.closest("section"); if (sec2) sec2.replaceWith(filmsSection()); // le réglage du cadrage téléphone suit le film choisi : on redessine la liste des films
+      });
+      thumb.appendChild(lsel);
+    }
+    if (state !== spot && state !== fic && (bgFilm() || {}).slate === c.slate) card.appendChild(filmPhoneCtl(c)); // film de la liste seulement (fiches)
     card.appendChild(awardsCtl(c));
     // Client (Gus 26/11) : enregistré dans le video club comme les crédits ; affiché avant le titre sur le site (« McDo | Big Mac »).
     var cli = el("input", { type: "text", class: "nodirty bcli", placeholder: "Client (affiché avant le titre)", value: vcOf(c).cshow === false ? "" : vcOf(c).client || vcMeta(c) || "", title: "Client : « McDo | Big Mac » sur le site et dans les bandes. Vide = pas de client affiché." });

@@ -1496,3 +1496,8 @@ input.bcn { width: 90px; }
 .drop.over { border-color: #ff9a3d; color: #ff9a3d; background-color: rgba(255,154,61,.10); }
 .bthumbs.over, .bzoomw.over { outline: 2px dashed #ff9a3d; outline-offset: 3px; }
 .selfold { background: none; border: 0; color: inherit; cursor: pointer; font-size: .8em; padding: 0 6px; opacity: .7; } .selfold:hover { opacity: 1; }
+
+/* Film dont l'extrait joue au survol du nom dans la liste des chefs op (Gus 28/12) : rond en haut à gauche de la vignette, plein = choisi */
+.film .thumb .lsel { position: absolute; z-index: 2; left: 8px; top: 7px; width: 18px; height: 18px; padding: 0; border-radius: 50%; border: 1.5px solid rgba(255,252,235,.85); background: rgba(0,0,0,.45); color: rgba(255,252,235,.85); font-size: 8px; line-height: 15px; text-align: center; cursor: pointer; box-shadow: 0 0 6px rgba(0,0,0,.6); }
+.film .thumb .lsel:hover { background: rgba(0,0,0,.7); }
+.film .thumb .lsel.on { background: #FFFCEB; border-color: #FFFCEB; color: #000; }
