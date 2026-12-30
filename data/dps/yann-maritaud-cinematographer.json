@@ -3,6 +3,132 @@
   "name": "Yann Maritaud",
   "hue": 0,
   "overrides": {
+    "3266": {
+      "title": "Odol Gorri"
+    },
+    "3267": {
+      "title": "Maman(s)"
+    },
+    "3269": {
+      "title": "Tangente"
+    },
+    "3271": {
+      "title": "Dryad"
+    },
+    "3272": {
+      "title": "Cessez-Le-Feu"
+    },
+    "3275": {
+      "title": "Girl With A Backpack"
+    },
+    "3276": {
+      "title": "Une Odeur de Pique Nique"
+    },
+    "3277": {
+      "title": "The Dead Sea"
+    },
+    "3278": {
+      "title": "Bleu-Gris"
+    },
+    "3591": {
+      "title": "100 Kilos d'étoiles"
+    },
+    "4186": {
+      "title": "Mignonnes",
+      "info": {
+        "awards": "Césars 2021 - Female Revelation\n\nSundance 2020 - Directing Award\n\nBerlin 2020 - Special Jury Mention\n\nAlice Guy 2021 Award\n\nAngouleme 2020 - Coup de coeur"
+      }
+    },
+    "4327": {
+      "info": {
+        "awards": "Césars 2022 - 2 Nominations\n\nCannes 2020 - Official Selection\n\nOrano Valenti Award 2020\n\nAngouleme 2020 - Valois Magelis Award\n\nDeauville 2020 - Official Selection\n\nNamur 2020 - Best Cinematography Award\n\nElle Award & Lumière Award - Noée Abita"
+      },
+      "title": "Slalom"
+    },
+    "4386": {
+      "info": {
+        "awards": "Festival Alpe d’Huez 2020"
+      },
+      "title": "Terrible Jungle",
+      "extras": [
+        {
+          "title": "Terrible Jungle | Teaser Tracker",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/ca24bae8-1b67-48bb-be59-ec6a396c12fe-1280x720.2500.mp4",
+          "img": "https://images.slatecdn.net/sM4zRN1eepAubAegSqMs2LpqfKeJGDsk7GIxOhF7wwA/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8x/NTk1NDk1MDc0NjA2/L2NhcHR1cmUtZC1l/Y3Jhbi0yMDIwLTA3/LTIzLWEtMTEuMDQu/MTUucG5n.webp",
+          "key": "s4391"
+        },
+        {
+          "title": "Terrible Jungle | Teaser Or",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/c1f68ce8-8a88-4c06-81d3-ac89f2ce329c-1280x720.2500.mp4",
+          "img": "https://images.slatecdn.net/k1xL_aQ24JXfupEDEdSGJwYsoNhNP1J7OEVXQiXQ050/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8x/NTk1NDk1MTcxOTky/L2NhcHR1cmUtZC1l/Y3Jhbi0yMDIwLTA3/LTIzLWEtMTEuMDUu/MTcucG5n.webp",
+          "key": "s4390"
+        },
+        {
+          "title": "Terrible Jungle | Teaser Drogue",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/b560e3c1-fa94-4125-8b60-900e467c57a5-1280x720.2500.mp4",
+          "img": "https://images.slatecdn.net/j4D2Bqg-ZPMpwIWrd6c0mjtIDS10sYnoNnpnorliuiQ/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8x/NTk1NDk1MjQ2NjA0/L2NhcHR1cmUtZC1l/Y3Jhbi0yMDIwLTA3/LTIzLWEtMTEuMDYu/NTkucG5n.webp",
+          "key": "s4389"
+        },
+        {
+          "title": "Terrible Jungle | Teaser Deneuve",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/b53c004a-e590-4553-a58d-fabdaa45cc7b-1280x720.2500.mp4",
+          "img": "https://images.slatecdn.net/qyRuDbhtTxXnhGcS9Ikr7iYdDEzKqxbatMb7R3hIrXk/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8x/NTk1NDk1NDI1Mzky/L2NhcHR1cmUtZC1l/Y3Jhbi0yMDIwLTA3/LTIzLWEtMTEuMTAu/MDEucG5n.webp",
+          "key": "s4388"
+        },
+        {
+          "title": "Terrible Jungle | Teaser Deneuve",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/2580b258-799a-4e26-9a34-f5dbfcc1e610-1280x720.2500.mp4",
+          "img": "https://images.slatecdn.net/_jv5eFzeayt86Kwaiwr1dT9YHR53ZBbw8mYWyPt57R0/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8x/NTk0ODA1OTE0MDUw/L2NhcHR1cmUtZC1l/Y3Jhbi0yMDIwLTA3/LTE1LWEtMTEuMzcu/NTQtMi5wbmc.webp",
+          "key": "s4324"
+        }
+      ]
+    },
+    "4591": {
+      "title": "Un Triomphe"
+    },
+    "6367": {
+      "title": "La Maison"
+    },
+    "6660": {
+      "info": {
+        "awards": "Tallin Black Nights - Best Feature Award"
+      },
+      "title": "The Land Within",
+      "extras": [
+        {
+          "title": "THE LAND WITHIN - Stills",
+          "stills": [
+            "https://images.slatecdn.net/RmYMgo4tR194RUeNrVuxZP_mCWy8eTuI51mxqxdaOWQ/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy82/MTQyYTM5Yi00ZWUz/LTRlZjctOTc2OS0y/MjhiMjIwZDIzODMv/MTNjNDEyLThiMGE5/YjNjZjVlYzRhOWFi/N2NhYjU4YWM2NjRm/NDg0LW12Mi5qcGc.webp",
+            "https://images.slatecdn.net/Wqmuu2d-ztqNMSL2SO_8f6vN1Ra7bly2cQWM37LJ0y8/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8y/YTFmYzhlMy1jMjVk/LTQzYjgtYjdkYS1m/NzRiYjM1ODY1Nzgv/MTNjNDEyLTUzZDA5/NWEyZjZhODQwNjI4/MzQ3ODBmNjU3M2Ni/YTFkLW12Mi5qcGc.webp",
+            "https://images.slatecdn.net/LGbC-_fAOUCXQu7gb0YCKhZH7zhWXrNr7eOJjBb1KU4/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8z/ODYzYmVmNC1lOWUz/LTQ5ZTctODZjMy1k/YWVmY2FmYmFlM2Iv/MTNjNDEyLTcyZjZi/YmM0OTM5NjQ3MWM4/OTlkMzljZGMxYjA5/ZDYyLW12Mi5qcGc.webp",
+            "https://images.slatecdn.net/WxoSkJxOXYsFzdAPz1ZX4hn0hhAGwG4Gr_bdg-Kacso/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy9m/MGMxOGVmZi1kNWI1/LTQ3ODUtOWI5OC03/NzM4NmNkMWMwZWEv/MTNjNDEyLTIzMmJh/OTZmZGNmZTRlNWRi/NTc3NWY2ODNhMjMy/NmJjLW12Mi5qcGc.webp",
+            "https://images.slatecdn.net/zG5FzOQyYR7JmULUu1yVqodpnhMpaO4wjRektwb8lVc/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy9m/Y2Q5MGQ0NC03MjFh/LTRmYmMtOTcwNC05/OTM5MWU3ZDNhOWEv/MTNjNDEyLWJjNjRh/YjMyZGNjNzQ5NzFi/NzE0NWY1NGJhMzk3/MzAzLW12Mi5qcGc.webp",
+            "https://images.slatecdn.net/tLMXZ9U9rs5dwTlVcjIzq6x6KBaOBeSjFGaoLeoC1ig/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy9i/Nzg5MDJiYy1jMThl/LTQwMmMtOTBmMC1j/ZWIzMGY2ZGUzZGEv/MTNjNDEyLWMyNWY3/ZThlZTM2OTQwYzZi/NzY4OGZhZjgxYzRh/NzhmLW12Mi5qcGc.webp"
+          ],
+          "key": "s6485"
+        }
+      ]
+    },
+    "8342": {
+      "title": "La fille qu'on appelle"
+    },
+    "8874": {
+      "title": "Zénithal",
+      "info": {
+        "awards": "Alpe d'Huez 2020 - Official Selection"
+      },
+      "extras": [
+        {
+          "title": "Zénithal - stills",
+          "stills": [
+            "https://images.slatecdn.net/_nX30aR6pHJeQjoDwxJzP5an8W78yNOjWT4gO2R1fYA/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy9l/YzRhN2I5NC05OTVh/LTQ3YjUtYjU4MC0w/OTM4ODNkNjU2NjEv/emVuaXRoYWwtNi1j/LWxvdWlzLWxlcHJv/bi5qcGc.webp",
+            "https://images.slatecdn.net/2zmKzYXB9Bb78616qd51v0GH1Cx4CqkECzMgOvuH7Ms/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy9h/MTczNWEyZS01OWEx/LTRiMDctOGNhMC1m/Y2QxNDc4NzkwYjYv/emVuaXRoYWwtMS1j/LWplYW4tYmFwdGlz/dGUtc2F1cmVsLnBu/Zw.webp",
+            "https://images.slatecdn.net/z8gnpcYZhVaDu8ozwCKgBGfOtcgybaDk-qroTOkbZfs/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy84/NGI0ZmUyNS0yNzA4/LTQxYWItYmMyZi0y/OThkMGU4MzJmMTYv/emVuaXRoYWwtMi1j/LWxvdWlzLWxlcHJv/bi5qcGc.webp"
+          ],
+          "key": "s8818"
+        }
+      ]
+    },
     "10694": {
       "extras": [
         {
@@ -39,7 +165,8 @@
     ],
     "pos": "67% 29%",
     "img": "img/yann-maritaud-cinematographer.webp",
-    "og": "img/yann-maritaud-cinematographer-og-1796049971637.jpg"
+    "og": "img/yann-maritaud-cinematographer-og-1796049971637.jpg",
+    "cv": "cv/CV-Yann-Maritaud.pdf"
   },
   "categories": [
     "FEATURED",
