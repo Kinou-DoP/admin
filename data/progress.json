@@ -195,9 +195,9 @@
     "by": "GusBZH"
   },
   "julie-chevailler-cinematographer": {
-    "step": 0,
-    "at": "2026-11-17T15:06:48.592Z",
-    "by": "GusBZH"
+    "step": 4,
+    "at": "2026-12-05T16:49:07.253Z",
+    "by": "Gurvan"
   },
   "frida-marzouk-afc": {
     "step": 1,
@@ -215,14 +215,14 @@
     "by": "John"
   },
   "paloma-pineda-cinematographer": {
-    "step": 0,
-    "at": "2026-11-17T15:08:54.673Z",
-    "by": "GusBZH"
+    "step": 4,
+    "at": "2026-12-09T19:00:48.125Z",
+    "by": "Gurvan"
   },
   "juliette-lossky-cinematographer": {
-    "step": 0,
-    "at": "2026-11-17T15:09:04.625Z",
-    "by": "GusBZH"
+    "step": 1,
+    "at": "2026-11-25T10:38:08.038Z",
+    "by": "John"
   },
   "sacha-wiernik-afc-sbc-cinematographer": {
     "step": 1,
@@ -243,11 +243,6 @@
     "step": 1,
     "at": "2026-11-23T11:12:42.343Z",
     "by": "John-Kinou"
-  },
-  "juliette-lossky-cinematographer": {
-    "step": 1,
-    "at": "2026-11-25T10:38:08.038Z",
-    "by": "John"
   },
   "matteo-bonaddio": {
     "step": 4,
@@ -299,16 +294,6 @@
     "at": "2026-12-05T16:22:21.065Z",
     "by": "Gurvan"
   },
-  "julie-chevailler-cinematographer": {
-    "step": 4,
-    "at": "2026-12-05T16:49:07.253Z",
-    "by": "Gurvan"
-  },
-  "paloma-pineda-cinematographer": {
-    "step": 4,
-    "at": "2026-12-09T19:00:48.125Z",
-    "by": "Gurvan"
-  },
   "simon-roca-cinematographer": {
     "step": 4,
     "at": "2026-12-11T12:50:14.558Z",
@@ -342,6 +327,11 @@
   "olivier-gossot-cinematographer": {
     "step": 4,
     "at": "2026-12-28T14:05:14.896Z",
+    "by": "Gurvan"
+  },
+  "arnaud-guez": {
+    "step": 4,
+    "at": "2026-12-30T11:38:15.096Z",
     "by": "Gurvan"
   }
 }
