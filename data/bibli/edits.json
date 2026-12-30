@@ -23173,6 +23173,20 @@
         "y": 50,
         "t": true
       }
+    },
+    "s10144": {
+      "extras": [
+        {
+          "title": "Stills",
+          "stills": [
+            "https://d3toxii6rvamjf.cloudfront.net/depot/9vjpw98rmm8enswmi7c2/001_o-png.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/9vjpw98rmm8enswmi7c2/002_o-png.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/9vjpw98rmm8enswmi7c2/003_o-png.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/9vjpw98rmm8enswmi7c2/004_o-png.webp"
+          ],
+          "up": true
+        }
+      ]
     }
   }
 }
