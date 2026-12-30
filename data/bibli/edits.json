@@ -18018,6 +18018,12 @@
         "d": 5,
         "v": "https://d3toxii6rvamjf.cloudfront.net/nous/p086rbxs8jm4cw/extrait-229000.mp4",
         "by": "claude"
+      },
+      "crop": {
+        "z": 1.37,
+        "x": 50,
+        "y": 50,
+        "t": false
       }
     },
     "s6685": {
