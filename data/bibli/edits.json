@@ -16371,11 +16371,17 @@
       }
     },
     "s10766": {
+      "img": "https://d3toxii6rvamjf.cloudfront.net/depot/y3y85a8qy2ddejeqng56/007_o-jpeg.webp",
       "snip": {
         "s": 347.92,
         "d": 5,
         "v": "https://d3toxii6rvamjf.cloudfront.net/nous/p0emdnf78p7ww2/extrait-347920.mp4",
         "by": "claude"
+      },
+      "hist": {
+        "img": [
+          "https://images.slatecdn.net/t7IhT4FmZv79QgC9ShxwFP7GzXPJnTLVRe-7LO-iGvI/rs:fill:1440:810:1/q:80/aHR0cHM6Ly9tZWRp/YS11cy13ZXN0c2xh/dGVhcHBjb20uczMu/dXMtd2VzdC0xLmFt/YXpvbmF3cy5jb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8x/MDc2Ni02OWYyMjBh/M2VkMmFmMi40MjA1/Mjk1Ni0yMmVjYmFh/YTcxNDgxMmM2YjIy/ZDM3YWQ0ZTRlMjc3/Zi5qcGc?v=1&format=webp"
+        ]
       },
       "extras": [
         {
