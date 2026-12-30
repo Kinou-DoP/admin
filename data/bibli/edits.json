@@ -20256,6 +20256,12 @@
         "d": 5.505,
         "v": "https://d3toxii6rvamjf.cloudfront.net/nous/h5df3v61y953kg/extrait-32199.mp4",
         "by": "claude"
+      },
+      "crop": {
+        "z": 1.08,
+        "x": 50,
+        "y": 50,
+        "t": false
       }
     },
     "s6304": {
