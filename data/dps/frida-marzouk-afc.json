@@ -59,7 +59,8 @@
           "https://en.wikipedia.org/wiki/Under_the_Fig_Trees"
         ],
         "awards": "Prix Bayard d’Or du meilleur film\" at Festival International du Film Francophone de Namur (FIFF) 2022"
-      }
+      },
+      "title": "Under The Fig Trees"
     },
     "9951": {
       "info": {
@@ -104,7 +105,8 @@
           "https://cinelogue.com/film/she-sings/",
           "https://www.nobudge.com/videos/she-sings"
         ]
-      }
+      },
+      "title": "She Sings"
     },
     "10074": {
       "info": {
@@ -207,7 +209,8 @@
           "https://variety.com/2025/film/news/nomad-shadow-first-clip-toronto-1236504367",
           "https://cineuropa.org/en/film/483613/"
         ]
-      }
+      },
+      "title": "Nomad Shadow"
     },
     "11149": {
       "info": {
@@ -292,7 +295,8 @@
     ],
     "pos": "65% 35%",
     "img": "img/frida-marzouk-afc.webp",
-    "og": "img/frida-marzouk-afc-og-1796049241656.jpg"
+    "og": "img/frida-marzouk-afc-og-1796049241656.jpg",
+    "cv": "cv/CV-Frida-Marzouk.pdf"
   },
   "categories": [
     "FEATURED",
