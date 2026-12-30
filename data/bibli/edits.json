@@ -19640,6 +19640,12 @@
         "d": 4.083,
         "v": "https://d3toxii6rvamjf.cloudfront.net/nous/ywx5r1ynd12qzu/extrait-454333.mp4",
         "by": "claude"
+      },
+      "crop": {
+        "z": 1.15,
+        "x": 50,
+        "y": 50,
+        "t": false
       }
     },
     "s5831": {
