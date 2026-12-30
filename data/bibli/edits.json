@@ -18407,7 +18407,18 @@
             "https://d3toxii6rvamjf.cloudfront.net/depot/emzkdkvitq393jw4ep7g/009_o-jpeg.webp",
             "https://d3toxii6rvamjf.cloudfront.net/depot/emzkdkvitq393jw4ep7g/010_o-jpeg.webp"
           ],
-          "up": true
+          "up": true,
+          "crop": {
+            "per": {
+              "https://d3toxii6rvamjf.cloudfront.net/depot/emzkdkvitq393jw4ep7g/010_o-jpeg.webp": {
+                "w": 0.8597404585997015,
+                "h": 1,
+                "l": 0.07275198101290048,
+                "t": 0,
+                "ar": 1.528
+              }
+            }
+          }
         }
       ]
     },
