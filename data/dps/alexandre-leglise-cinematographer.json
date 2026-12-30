@@ -5,21 +5,128 @@
   "bundle": "https://kinou.slateapp.com/bundles/dbbe2d62-e43d-11f1-952e-02ffedfede17",
   "open": 10442,
   "overrides": {
+    "3527": {
+      "title": "26 rue Saint-Fargeau",
+      "info": {
+        "year": "2017",
+        "runtime": "29",
+        "auto": [
+          "year",
+          "runtime"
+        ],
+        "autoSrc": [
+          "https://imdb.com/title/tt8217008",
+          "https://vimeo.com/236657335"
+        ]
+      }
+    },
     "3529": {
       "zoom": 1.16,
-      "zoomThumb": true
+      "zoomThumb": true,
+      "title": "Athènes Rhapsodie",
+      "info": {
+        "runtime": "78",
+        "auto": [
+          "runtime"
+        ],
+        "autoSrc": [
+          "https://www.unifrance.org/film/40956/athenes-rhapsodie",
+          "https://medias.unifrance.org/medias/41/218/186921/presse/athenes-rhapsodie-carpeta-de-prensa-frances.pdf"
+        ]
+      }
     },
     "3531": {
       "zoom": 1.12,
       "zoomThumb": true
     },
+    "3536": {
+      "title": "Demain",
+      "info": {
+        "year": "2015",
+        "runtime": "118",
+        "ratio": "2.40",
+        "auto": [
+          "year",
+          "runtime",
+          "ratio"
+        ],
+        "autoSrc": [
+          "https://www.unifrance.org/film/39638/demain",
+          "https://en.wikipedia.org/wiki/Tomorrow_(2015_film)",
+          "https://www.cineuropa.org/film/303818"
+        ]
+      }
+    },
     "3537": {
       "zoom": 1.27,
       "zoomThumb": true
     },
+    "3538": {
+      "title": "Far From Manhattan"
+    },
+    "3540": {
+      "title": "Flaubert et Buisson"
+    },
+    "3541": {
+      "title": "FLESH MEMORY",
+      "info": {
+        "year": "2018",
+        "auto": [
+          "year"
+        ],
+        "autoSrc": [
+          "https://www.unifrance.org/film/46867/flesh-memory",
+          "https://fidmarseille.org/en/festivals/festival-29/films/flesh-memory"
+        ]
+      }
+    },
+    "3542": {
+      "title": "FLORIS",
+      "info": {
+        "year": "2016",
+        "runtime": "53",
+        "auto": [
+          "year",
+          "runtime"
+        ],
+        "autoSrc": [
+          "https://africultures.com/films/?no=18733",
+          "https://www.spla.pro/file.film.floris.18733.html",
+          "https://www.imdb.com/title/tt6391094"
+        ]
+      }
+    },
+    "3546": {
+      "title": "J'attends Jupiter",
+      "info": {
+        "year": "2018",
+        "runtime": "23",
+        "auto": [
+          "year",
+          "runtime"
+        ],
+        "autoSrc": [
+          "https://telescopefilm.com/film/350725-jattends-jupiter",
+          "https://mubi.com/en/us/films/waiting-for-jupiter"
+        ]
+      }
+    },
     "3548": {
       "zoom": 1.09,
-      "zoomThumb": true
+      "zoomThumb": true,
+      "title": "L’Héritage",
+      "info": {
+        "year": "2013",
+        "runtime": "22",
+        "auto": [
+          "year",
+          "runtime"
+        ],
+        "autoSrc": [
+          "https://swissfilms.ch/en/movie/L-heritage/A6A6D69EBB8440C3B95BED6AD5ACF3B8",
+          "https://www.unifrance.org/film/36089/l-heritage"
+        ]
+      }
     },
     "3550": {
       "zoom": 1.4,
@@ -27,11 +134,15 @@
     },
     "3551": {
       "zoom": 1.38,
-      "zoomThumb": true
+      "zoomThumb": true,
+      "title": "Le Dernier"
     },
     "3553": {
       "zoom": 1.39,
       "zoomThumb": true
+    },
+    "3560": {
+      "title": "Traversées"
     },
     "3564": {
       "zoom": 1.28,
@@ -40,7 +151,51 @@
     "4764": {
       "zoom": 1.36,
       "zoomThumb": true,
-      "zoomPos": "29.7% 48.5%"
+      "zoomPos": "29.7% 48.5%",
+      "title": "LOLA"
+    },
+    "5106": {
+      "extras": [
+        {
+          "title": "Un beau voyou | Trailer",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/1561456907-un-beau-voyou-bande-annonce.1280x720.2500.mp4",
+          "img": "https://images.slatecdn.net/lvoai6SPzK64ilJHypN4f4y3RRWYLPXW8LRZRieBvwo/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8y/MjRhNTI5MC0zYTAy/LTRmYzAtYjFjOC0w/OTlhMjM0MWE0NWMv/dmlnbmV0dGUtc2l0/ZS5qcGc.webp",
+          "key": "s3561"
+        }
+      ],
+      "info": {
+        "year": "2019",
+        "runtime": "104",
+        "auto": [
+          "year",
+          "runtime"
+        ],
+        "autoSrc": [
+          "https://unifrance.org/film/44155",
+          "https://v1.academie-cinema.org/en/films/un-beau-voyou-2"
+        ]
+      }
+    },
+    "5273": {
+      "title": "Animal",
+      "info": {
+        "year": "2021",
+        "runtime": "105",
+        "camera": "ARRI AMIRA",
+        "auto": [
+          "year",
+          "runtime",
+          "camera"
+        ],
+        "autoSrc": [
+          "https://www.arri.com/news-en/dp-alexandres-leglise-on-the-documentary-animal-shot-on-arri-amira-with-master-grips",
+          "https://cineuropa.org/en/film/406497",
+          "https://www.unifrance.org/film/51113/animal"
+        ]
+      }
+    },
+    "5278": {
+      "title": "Le temps"
     },
     "5959": {
       "extras": [
@@ -79,7 +234,8 @@
           "img": "https://images.slatecdn.net/7x5MajOeF74Jj27lm2ORBqQS1KgI2Io39In3jEi3a6Q/rs:fill:1440:810:1/q:80/aHR0cHM6Ly9tZWRp/YS11cy13ZXN0c2xh/dGVhcHBjb20uczMu/dXMtd2VzdC0xLmFt/YXpvbmF3cy5jb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy81/OTYwLTYyNzkxY2Rh/MTc5NGYwLjk1Nzgw/OTYyLWEyM2VhNGJl/ZDAxNjZlMWZjMzNm/NTE0OTAyNzA0MmMy/LmpwZw?v=1&format=webp",
           "key": "s5960"
         }
-      ]
+      ],
+      "title": "Caisse"
     },
     "5960": {
       "extras": [
@@ -118,7 +274,8 @@
           "img": "https://images.slatecdn.net/3MSjjuaRqCbvz-1TWTES1TLuCvu_N8FPttCA_OsiDWc/rs:fill:1440:810:1/q:80/aHR0cHM6Ly9tZWRp/YS11cy13ZXN0c2xh/dGVhcHBjb20uczMu/dXMtd2VzdC0xLmFt/YXpvbmF3cy5jb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy81/OTU5LTYyNzkxY2Rh/MjRkZjM0LjY5MzIy/NTk4LTliMTIzMmUw/ZjQ3MTM1MTRhOWZh/NmUzOWY2OTVmN2My/LmpwZw?v=1&format=webp",
           "key": "s5959"
         }
-      ]
+      ],
+      "title": "Fraises"
     },
     "5961": {
       "extras": [
@@ -157,7 +314,48 @@
           "img": "https://images.slatecdn.net/3MSjjuaRqCbvz-1TWTES1TLuCvu_N8FPttCA_OsiDWc/rs:fill:1440:810:1/q:80/aHR0cHM6Ly9tZWRp/YS11cy13ZXN0c2xh/dGVhcHBjb20uczMu/dXMtd2VzdC0xLmFt/YXpvbmF3cy5jb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy81/OTU5LTYyNzkxY2Rh/MjRkZjM0LjY5MzIy/NTk4LTliMTIzMmUw/ZjQ3MTM1MTRhOWZh/NmUzOWY2OTVmN2My/LmpwZw?v=1&format=webp",
           "key": "s5959"
         }
-      ]
+      ],
+      "title": "Quinoa"
+    },
+    "6366": {
+      "title": "Marion",
+      "info": {
+        "year": "2022",
+        "episodes": "6",
+        "runtime": "45",
+        "starring": "Louise Monot, Gwendolyn Gourvenec, Bertrand Nadler, Jina Djemba, Sarah Pachoud",
+        "auto": [
+          "year",
+          "episodes",
+          "runtime",
+          "starring"
+        ],
+        "autoSrc": [
+          "https://filmandpicture.com/catalog/view/1522/marion.html",
+          "https://canneseries.com/en/event/marion-1"
+        ]
+      }
+    },
+    "6620": {
+      "title": "Cinéma"
+    },
+    "7603": {
+      "title": "Super Bourrés",
+      "info": {
+        "year": "2023",
+        "runtime": "79",
+        "starring": "Pierre Gommé, Nina Poletto, Barbara Schulz, Vincent Moscato",
+        "auto": [
+          "year",
+          "runtime",
+          "starring"
+        ],
+        "autoSrc": [
+          "https://www.unifrance.org/film/56340/super-bourres",
+          "https://cineuropa.org/film/454496",
+          "https://cs.panavision.com/highlights/credits/credits-detail/super-bourr%C3%A9s"
+        ]
+      }
     },
     "8577": {
       "extras": [
@@ -237,13 +435,33 @@
         }
       ]
     },
+    "8647": {
+      "title": "BOUTEILLE"
+    },
     "8866": {
       "zoom": 1.37,
-      "zoomThumb": true
+      "zoomThumb": true,
+      "title": "CARTON"
     },
     "8867": {
       "zoom": 1.34,
-      "zoomThumb": true
+      "zoomThumb": true,
+      "title": "TIROIR"
+    },
+    "8868": {
+      "title": "TOASTE"
+    },
+    "8869": {
+      "title": "WRAP"
+    },
+    "8871": {
+      "title": "MUFFIN x Ulys"
+    },
+    "8872": {
+      "title": "NACHO KING"
+    },
+    "8987": {
+      "title": "Crois Pas qu'on Dort"
     },
     "8988": {
       "zoom": 1.37,
@@ -255,6 +473,13 @@
           "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/2ade6e54-e18c-4f82-b502-1ecb7b4c183c-1280x720.2500.mp4",
           "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/9749/058f910f-2110-11f0-bfce-022353abf6f5.mp4",
           "img": "https://images.slatecdn.net/9M69b3yaP8g5ZvDBq_LcJJQXAO7KtGlWh-33M1mWdtw/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy81/MDY4OTZiYS03M2Vj/LTRiNmQtOGJjNS05/MmM1NTdiMTljNzQv/YXRhLWRvcG1vb2Qu/cG5n.webp"
+        },
+        {
+          "title": "A Toute Allure",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/f022ee75-4087-424e-8ab4-024d866dd9bd-1280x720.2500.mp4",
+          "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/9492/19f1ff3c-faa7-11ef-bfce-022353abf6f5.mp4",
+          "img": "https://images.slatecdn.net/h52fdJEDN-2D9eEHfn6qVr3UNfKr64pjuHPVWbM5WWw/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy81/NTExZDAzNi1jNTQ0/LTQxNWQtOGU2ZC1i/NTc5OWQzOTg2MTIv/YXRhMS5wbmc.webp",
+          "key": "s9492"
         }
       ],
       "info": {
@@ -264,15 +489,173 @@
         }
       }
     },
+    "9008": {
+      "extras": [
+        {
+          "title": "C'est le Pompon",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/44ee64cc-336a-41c3-b6ed-be53876f3b7d-1280x720.2500.mp4",
+          "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/10310/a01304c4-cba0-11f0-9ce3-0215583debcb.mp4",
+          "img": "https://images.slatecdn.net/-5ahbpsRDDDYOjke7BM6pIei57fdZy1vyJrT-_q7mqk/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8x/OWQwYjI0OC1iNTNj/LTQ0ZDktODc2OC1l/MDYxMjhmMmY5Zjkv/MTc2NDI1NTA2ODIw/MC5qcGc.webp",
+          "key": "s10310"
+        },
+        {
+          "title": "Ni Remboursé Ni Échangé",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/de6101e3-2b36-4aca-a52e-b6149a8383be-1280x720.2500.mp4",
+          "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/10309/5c4b9729-cba0-11f0-9ce3-0215583debcb.mp4",
+          "img": "https://images.slatecdn.net/2fBz9_SiCRUT4xVLA0xfjYnxv-yoAcAC-wrSa8siMp8/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8x/ZTA4NDQ3Yi1iMDQw/LTQzODMtODMzNi1j/NjQwZmI3YjM3OWUv/MTc2NDI1NDk2OTIy/My5qcGc.webp",
+          "key": "s10309"
+        },
+        {
+          "title": "Amigos Y Sombreros",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/787a52bf-7db6-4776-8f69-80a82c82b1c0-1280x720.2500.mp4",
+          "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/10307/0af80468-cba0-11f0-9ce3-0215583debcb.mp4",
+          "img": "https://images.slatecdn.net/6kW_-JGFD9nqAoxOn3u9Gb_vzFb5LAtV114j-O4QIuc/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy85/MGI3YzQ4OC02Y2Qw/LTRjZGQtOWQ0OS05/OWQ5ZjJhYTA0MDEv/MTc2NDI1NDg0NDI1/OS5qcGc.webp",
+          "key": "s10307"
+        },
+        {
+          "title": "C'est le bon",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/b62b98f3-2415-42d9-8be6-c57902d6e58c-1280x720.2500.mp4",
+          "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/9012/81f60635-71de-11ef-bfce-022353abf6f5.mp4",
+          "img": "https://images.slatecdn.net/GRiiHYGj4fBPT0NcxFC-7Z64ya3NGeqjEZsQhLIQwbo/w:1440/q:100/aHR0cHM6Ly9tZWRp/YS11cy13ZXN0c2xh/dGVhcHBjb20uczMu/dXMtd2VzdC0xLmFt/YXpvbmF3cy5jb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy85/MDEyLTY2ZTQ0ZDhh/MmQxNzkyLjY3NDA1/MzM5LWM2MDA5MmNk/ZjIxYzE1YjQ3MzBk/NTZkNTE2MTI0Yjc4/LmpwZw.webp",
+          "key": "s9012"
+        },
+        {
+          "title": "Le Plafond",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/aefca09b-0e75-43c8-a36e-387553979987-1280x720.2500.mp4",
+          "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/9011/5bfb140f-71de-11ef-bfce-022353abf6f5.mp4",
+          "img": "https://images.slatecdn.net/kb8RAqWv16SCMSn7DLAU2mp-t3kC9IqFZnfg1LPFloM/w:1440/q:100/aHR0cHM6Ly9tZWRp/YS11cy13ZXN0c2xh/dGVhcHBjb20uczMu/dXMtd2VzdC0xLmFt/YXpvbmF3cy5jb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy85/MDExLTY2ZTQ0ZDhh/MmQ5NmQ1LjE2ODc2/NTUxLTBlMGE4M2Fi/NTJlODE1MDM1MDkw/MjczY2FhMGQxNjdj/LmpwZw.webp",
+          "key": "s9011"
+        },
+        {
+          "title": "L'ascenseur",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/9a8643e8-e874-4785-b6b2-aa34afbb2c31-1280x720.2500.mp4",
+          "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/9010/64fc1a81-71de-11ef-bfce-022353abf6f5.mp4",
+          "img": "https://images.slatecdn.net/bFyxOkHxbJEqTFpjBz9U1QOrilZdnBs9tFq0EBvmvC8/w:1440/q:100/aHR0cHM6Ly9tZWRp/YS11cy13ZXN0c2xh/dGVhcHBjb20uczMu/dXMtd2VzdC0xLmFt/YXpvbmF3cy5jb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy85/MDEwLTY2ZTQ0ZDg5/ZWU5ZjIxLjQ0MDQ5/NzE2LWE1YWNlNjRl/OWEzNjU0ZGJmODYx/ZTI2NjMzNjRlMWNm/LmpwZw.webp",
+          "key": "s9010"
+        },
+        {
+          "title": "Job en or",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/5368840a-ed0c-4e9b-86f9-ab82d5b817d9-1280x720.2500.mp4",
+          "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/9009/6fab5539-71de-11ef-bfce-022353abf6f5.mp4",
+          "img": "https://images.slatecdn.net/VYn-L2y2aYoqn4BGVbfEFaVI7NYKwJbfaz2-_zSSxdY/w:1440/q:100/aHR0cHM6Ly9tZWRp/YS11cy13ZXN0c2xh/dGVhcHBjb20uczMu/dXMtd2VzdC0xLmFt/YXpvbmF3cy5jb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy85/MDA5LTY2ZTQ0ZDhh/M2I2NWE2LjI1NDMy/NzMzLWQ4ZmNlNjk1/MDY0N2EyMDhiZDM3/MTVlMmNiYTU1MjE5/LmpwZw.webp",
+          "key": "s9009"
+        },
+        {
+          "title": "Crédit agricole - l'attente",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/e82e56a0-3254-45b5-a415-dc28ced8a47f-1280x720.2500.mp4",
+          "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/9277/25d888e5-bbc5-11ef-bfce-022353abf6f5.mp4",
+          "img": "https://images.slatecdn.net/6Xbku1CoNBlzk2C2Yv_DqG7LU_zGTvLMxRDPQhtKMKM/w:1440/q:100/aHR0cHM6Ly9tZWRp/YS11cy13ZXN0c2xh/dGVhcHBjb20uczMu/dXMtd2VzdC0xLmFt/YXpvbmF3cy5jb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy85/Mjc3LTY3NjA0YTNl/NGMwMjIzLjQ3MDEw/OTE2LTQ0MDgwMTUx/Y2ZlMzczNGIzZTgx/Y2I4MzUyY2EyOGEz/LmpwZw.webp",
+          "key": "s9277"
+        },
+        {
+          "title": "Coupe Du Monde | Credit Agricole",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/04aebb58-618c-4c2d-8ae4-9630fa015297-0x1080.5000.mp4",
+          "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/11015/3ed9e82d-7492-11f1-a349-0215583debcb.mp4",
+          "img": "https://images.slatecdn.net/320DOcTMo8PGCHgwnghJTW11WpjOZE7C7_f6lqaouNY/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy80/M2EyZDhlYy0zYWM2/LTRkNjYtYjQ1Yi02/NzMxODFlMDAyNzYv/MTc4MjgzMDk1NjEz/Mi5qcGc.webp",
+          "key": "s11015"
+        }
+      ]
+    },
     "9024": {
       "zoom": 1.85,
       "zoomPos": "54.6% 29.2%",
-      "zoomThumb": true
+      "zoomThumb": true,
+      "title": "Planque Ordinaire",
+      "info": {
+        "year": "2024",
+        "runtime": "14",
+        "auto": [
+          "year",
+          "runtime"
+        ],
+        "autoSrc": [
+          "https://www.unifrance.org/film/60329/planque-ordinaire"
+        ]
+      }
     },
     "9025": {
       "zoom": 1.98,
       "zoomPos": "57.1% 34.1%",
-      "zoomThumb": true
+      "zoomThumb": true,
+      "title": "Dilemne Dilemme",
+      "info": {
+        "year": "2023",
+        "starring": "Julia Faure, Vincent Macaigne, Jesuthasan Antonythasan",
+        "auto": [
+          "year",
+          "starring"
+        ],
+        "autoSrc": [
+          "https://imdb.com/title/tt27530681"
+        ]
+      }
+    },
+    "9280": {
+      "extras": [
+        {
+          "title": "Crédit agricole - l'attente",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/e82e56a0-3254-45b5-a415-dc28ced8a47f-1280x720.2500.mp4",
+          "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/9277/25d888e5-bbc5-11ef-bfce-022353abf6f5.mp4",
+          "img": "https://images.slatecdn.net/6Xbku1CoNBlzk2C2Yv_DqG7LU_zGTvLMxRDPQhtKMKM/w:1440/q:100/aHR0cHM6Ly9tZWRp/YS11cy13ZXN0c2xh/dGVhcHBjb20uczMu/dXMtd2VzdC0xLmFt/YXpvbmF3cy5jb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy85/Mjc3LTY3NjA0YTNl/NGMwMjIzLjQ3MDEw/OTE2LTQ0MDgwMTUx/Y2ZlMzczNGIzZTgx/Y2I4MzUyY2EyOGEz/LmpwZw.webp",
+          "key": "s9277"
+        },
+        {
+          "title": "Coupe Du Monde | Credit Agricole",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/04aebb58-618c-4c2d-8ae4-9630fa015297-0x1080.5000.mp4",
+          "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/11015/3ed9e82d-7492-11f1-a349-0215583debcb.mp4",
+          "img": "https://images.slatecdn.net/320DOcTMo8PGCHgwnghJTW11WpjOZE7C7_f6lqaouNY/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy80/M2EyZDhlYy0zYWM2/LTRkNjYtYjQ1Yi02/NzMxODFlMDAyNzYv/MTc4MjgzMDk1NjEz/Mi5qcGc.webp",
+          "key": "s11015"
+        },
+        {
+          "title": "C'est le Pompon",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/44ee64cc-336a-41c3-b6ed-be53876f3b7d-1280x720.2500.mp4",
+          "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/10310/a01304c4-cba0-11f0-9ce3-0215583debcb.mp4",
+          "img": "https://images.slatecdn.net/-5ahbpsRDDDYOjke7BM6pIei57fdZy1vyJrT-_q7mqk/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8x/OWQwYjI0OC1iNTNj/LTQ0ZDktODc2OC1l/MDYxMjhmMmY5Zjkv/MTc2NDI1NTA2ODIw/MC5qcGc.webp",
+          "key": "s10310"
+        },
+        {
+          "title": "Ni Remboursé Ni Échangé",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/de6101e3-2b36-4aca-a52e-b6149a8383be-1280x720.2500.mp4",
+          "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/10309/5c4b9729-cba0-11f0-9ce3-0215583debcb.mp4",
+          "img": "https://images.slatecdn.net/2fBz9_SiCRUT4xVLA0xfjYnxv-yoAcAC-wrSa8siMp8/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8x/ZTA4NDQ3Yi1iMDQw/LTQzODMtODMzNi1j/NjQwZmI3YjM3OWUv/MTc2NDI1NDk2OTIy/My5qcGc.webp",
+          "key": "s10309"
+        },
+        {
+          "title": "Amigos Y Sombreros",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/787a52bf-7db6-4776-8f69-80a82c82b1c0-1280x720.2500.mp4",
+          "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/10307/0af80468-cba0-11f0-9ce3-0215583debcb.mp4",
+          "img": "https://images.slatecdn.net/6kW_-JGFD9nqAoxOn3u9Gb_vzFb5LAtV114j-O4QIuc/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy85/MGI3YzQ4OC02Y2Qw/LTRjZGQtOWQ0OS05/OWQ5ZjJhYTA0MDEv/MTc2NDI1NDg0NDI1/OS5qcGc.webp",
+          "key": "s10307"
+        },
+        {
+          "title": "C'est le bon",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/b62b98f3-2415-42d9-8be6-c57902d6e58c-1280x720.2500.mp4",
+          "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/9012/81f60635-71de-11ef-bfce-022353abf6f5.mp4",
+          "img": "https://images.slatecdn.net/GRiiHYGj4fBPT0NcxFC-7Z64ya3NGeqjEZsQhLIQwbo/w:1440/q:100/aHR0cHM6Ly9tZWRp/YS11cy13ZXN0c2xh/dGVhcHBjb20uczMu/dXMtd2VzdC0xLmFt/YXpvbmF3cy5jb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy85/MDEyLTY2ZTQ0ZDhh/MmQxNzkyLjY3NDA1/MzM5LWM2MDA5MmNk/ZjIxYzE1YjQ3MzBk/NTZkNTE2MTI0Yjc4/LmpwZw.webp",
+          "key": "s9012"
+        },
+        {
+          "title": "Le Plafond",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/aefca09b-0e75-43c8-a36e-387553979987-1280x720.2500.mp4",
+          "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/9011/5bfb140f-71de-11ef-bfce-022353abf6f5.mp4",
+          "img": "https://images.slatecdn.net/kb8RAqWv16SCMSn7DLAU2mp-t3kC9IqFZnfg1LPFloM/w:1440/q:100/aHR0cHM6Ly9tZWRp/YS11cy13ZXN0c2xh/dGVhcHBjb20uczMu/dXMtd2VzdC0xLmFt/YXpvbmF3cy5jb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy85/MDExLTY2ZTQ0ZDhh/MmQ5NmQ1LjE2ODc2/NTUxLTBlMGE4M2Fi/NTJlODE1MDM1MDkw/MjczY2FhMGQxNjdj/LmpwZw.webp",
+          "key": "s9011"
+        },
+        {
+          "title": "L'ascenseur",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/9a8643e8-e874-4785-b6b2-aa34afbb2c31-1280x720.2500.mp4",
+          "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/9010/64fc1a81-71de-11ef-bfce-022353abf6f5.mp4",
+          "img": "https://images.slatecdn.net/bFyxOkHxbJEqTFpjBz9U1QOrilZdnBs9tFq0EBvmvC8/w:1440/q:100/aHR0cHM6Ly9tZWRp/YS11cy13ZXN0c2xh/dGVhcHBjb20uczMu/dXMtd2VzdC0xLmFt/YXpvbmF3cy5jb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy85/MDEwLTY2ZTQ0ZDg5/ZWU5ZjIxLjQ0MDQ5/NzE2LWE1YWNlNjRl/OWEzNjU0ZGJmODYx/ZTI2NjMzNjRlMWNm/LmpwZw.webp",
+          "key": "s9010"
+        },
+        {
+          "title": "Job en or",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/5368840a-ed0c-4e9b-86f9-ab82d5b817d9-1280x720.2500.mp4",
+          "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/9009/6fab5539-71de-11ef-bfce-022353abf6f5.mp4",
+          "img": "https://images.slatecdn.net/VYn-L2y2aYoqn4BGVbfEFaVI7NYKwJbfaz2-_zSSxdY/w:1440/q:100/aHR0cHM6Ly9tZWRp/YS11cy13ZXN0c2xh/dGVhcHBjb20uczMu/dXMtd2VzdC0xLmFt/YXpvbmF3cy5jb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy85/MDA5LTY2ZTQ0ZDhh/M2I2NWE2LjI1NDMy/NzMzLWQ4ZmNlNjk1/MDY0N2EyMDhiZDM3/MTVlMmNiYTU1MjE5/LmpwZw.webp",
+          "key": "s9009"
+        }
+      ]
     },
     "9749": {
       "zoom": 1.38,
@@ -284,13 +667,326 @@
           "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/7d198c0b-e9e6-42f8-8c2d-89aef19c1edf-1280x720.2500.mp4",
           "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/8988/61c7eb4c-690b-11ef-bfce-022353abf6f5.mp4",
           "img": "https://images.slatecdn.net/m_SbdcRflESNfZoHyaknLlYiGyNVmNepz_d4KfOYK7g/w:1440/q:100/aHR0cHM6Ly9tZWRp/YS11cy13ZXN0c2xh/dGVhcHBjb20uczMu/dXMtd2VzdC0xLmFt/YXpvbmF3cy5jb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy84/OTg4LTY2ZDU3ZjBm/Y2Q0YzQyLjc3NTQ3/NTkzLTVkYWVjM2Ew/OGNkOTRjMjYyZWM0/MzUyM2VmMGUzZmQy/LmpwZw.webp"
+        },
+        {
+          "title": "A Toute Allure",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/f022ee75-4087-424e-8ab4-024d866dd9bd-1280x720.2500.mp4",
+          "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/9492/19f1ff3c-faa7-11ef-bfce-022353abf6f5.mp4",
+          "img": "https://images.slatecdn.net/h52fdJEDN-2D9eEHfn6qVr3UNfKr64pjuHPVWbM5WWw/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy81/NTExZDAzNi1jNTQ0/LTQxNWQtOGU2ZC1i/NTc5OWQzOTg2MTIv/YXRhMS5wbmc.webp",
+          "key": "s9492"
         }
       ],
       "info": {
         "awards": "Official selection • Avant-Premières, Festival du Film Francophone d'Angoulême 2024",
         "awardsFrom": {
           "0ab58b79db97": "Official selection • Avant-Premières, Festival du Film Francophone d'Angoulême 2024"
+        },
+        "year": "2024",
+        "runtime": "86",
+        "camera": "RED Rhino Super 35",
+        "lenses": "Leitz Summicron-C",
+        "starring": "Pio Marmaï, Eye Haïdara, José Garcia",
+        "auto": [
+          "year",
+          "runtime",
+          "camera",
+          "lenses",
+          "starring"
+        ],
+        "autoSrc": [
+          "https://www.cnc.fr/professionnels/visas-et-classification/153576",
+          "https://www.leitz-cine.com/production/a-toute-allure-2024",
+          "https://cineuropa.org/film/469629"
+        ]
+      }
+    },
+    "10306": {
+      "extras": [
+        {
+          "title": "C'est le Pompon",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/44ee64cc-336a-41c3-b6ed-be53876f3b7d-1280x720.2500.mp4",
+          "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/10310/a01304c4-cba0-11f0-9ce3-0215583debcb.mp4",
+          "img": "https://images.slatecdn.net/-5ahbpsRDDDYOjke7BM6pIei57fdZy1vyJrT-_q7mqk/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8x/OWQwYjI0OC1iNTNj/LTQ0ZDktODc2OC1l/MDYxMjhmMmY5Zjkv/MTc2NDI1NTA2ODIw/MC5qcGc.webp",
+          "key": "s10310"
+        },
+        {
+          "title": "Ni Remboursé Ni Échangé",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/de6101e3-2b36-4aca-a52e-b6149a8383be-1280x720.2500.mp4",
+          "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/10309/5c4b9729-cba0-11f0-9ce3-0215583debcb.mp4",
+          "img": "https://images.slatecdn.net/2fBz9_SiCRUT4xVLA0xfjYnxv-yoAcAC-wrSa8siMp8/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8x/ZTA4NDQ3Yi1iMDQw/LTQzODMtODMzNi1j/NjQwZmI3YjM3OWUv/MTc2NDI1NDk2OTIy/My5qcGc.webp",
+          "key": "s10309"
+        },
+        {
+          "title": "Amigos Y Sombreros",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/787a52bf-7db6-4776-8f69-80a82c82b1c0-1280x720.2500.mp4",
+          "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/10307/0af80468-cba0-11f0-9ce3-0215583debcb.mp4",
+          "img": "https://images.slatecdn.net/6kW_-JGFD9nqAoxOn3u9Gb_vzFb5LAtV114j-O4QIuc/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy85/MGI3YzQ4OC02Y2Qw/LTRjZGQtOWQ0OS05/OWQ5ZjJhYTA0MDEv/MTc2NDI1NDg0NDI1/OS5qcGc.webp",
+          "key": "s10307"
+        },
+        {
+          "title": "Crédit agricole - l'attente",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/e82e56a0-3254-45b5-a415-dc28ced8a47f-1280x720.2500.mp4",
+          "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/9277/25d888e5-bbc5-11ef-bfce-022353abf6f5.mp4",
+          "img": "https://images.slatecdn.net/6Xbku1CoNBlzk2C2Yv_DqG7LU_zGTvLMxRDPQhtKMKM/w:1440/q:100/aHR0cHM6Ly9tZWRp/YS11cy13ZXN0c2xh/dGVhcHBjb20uczMu/dXMtd2VzdC0xLmFt/YXpvbmF3cy5jb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy85/Mjc3LTY3NjA0YTNl/NGMwMjIzLjQ3MDEw/OTE2LTQ0MDgwMTUx/Y2ZlMzczNGIzZTgx/Y2I4MzUyY2EyOGEz/LmpwZw.webp",
+          "key": "s9277"
+        },
+        {
+          "title": "C'est le bon",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/b62b98f3-2415-42d9-8be6-c57902d6e58c-1280x720.2500.mp4",
+          "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/9012/81f60635-71de-11ef-bfce-022353abf6f5.mp4",
+          "img": "https://images.slatecdn.net/GRiiHYGj4fBPT0NcxFC-7Z64ya3NGeqjEZsQhLIQwbo/w:1440/q:100/aHR0cHM6Ly9tZWRp/YS11cy13ZXN0c2xh/dGVhcHBjb20uczMu/dXMtd2VzdC0xLmFt/YXpvbmF3cy5jb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy85/MDEyLTY2ZTQ0ZDhh/MmQxNzkyLjY3NDA1/MzM5LWM2MDA5MmNk/ZjIxYzE1YjQ3MzBk/NTZkNTE2MTI0Yjc4/LmpwZw.webp",
+          "key": "s9012"
+        },
+        {
+          "title": "Le Plafond",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/aefca09b-0e75-43c8-a36e-387553979987-1280x720.2500.mp4",
+          "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/9011/5bfb140f-71de-11ef-bfce-022353abf6f5.mp4",
+          "img": "https://images.slatecdn.net/kb8RAqWv16SCMSn7DLAU2mp-t3kC9IqFZnfg1LPFloM/w:1440/q:100/aHR0cHM6Ly9tZWRp/YS11cy13ZXN0c2xh/dGVhcHBjb20uczMu/dXMtd2VzdC0xLmFt/YXpvbmF3cy5jb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy85/MDExLTY2ZTQ0ZDhh/MmQ5NmQ1LjE2ODc2/NTUxLTBlMGE4M2Fi/NTJlODE1MDM1MDkw/MjczY2FhMGQxNjdj/LmpwZw.webp",
+          "key": "s9011"
+        },
+        {
+          "title": "L'ascenseur",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/9a8643e8-e874-4785-b6b2-aa34afbb2c31-1280x720.2500.mp4",
+          "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/9010/64fc1a81-71de-11ef-bfce-022353abf6f5.mp4",
+          "img": "https://images.slatecdn.net/bFyxOkHxbJEqTFpjBz9U1QOrilZdnBs9tFq0EBvmvC8/w:1440/q:100/aHR0cHM6Ly9tZWRp/YS11cy13ZXN0c2xh/dGVhcHBjb20uczMu/dXMtd2VzdC0xLmFt/YXpvbmF3cy5jb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy85/MDEwLTY2ZTQ0ZDg5/ZWU5ZjIxLjQ0MDQ5/NzE2LWE1YWNlNjRl/OWEzNjU0ZGJmODYx/ZTI2NjMzNjRlMWNm/LmpwZw.webp",
+          "key": "s9010"
+        },
+        {
+          "title": "Job en or",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/5368840a-ed0c-4e9b-86f9-ab82d5b817d9-1280x720.2500.mp4",
+          "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/9009/6fab5539-71de-11ef-bfce-022353abf6f5.mp4",
+          "img": "https://images.slatecdn.net/VYn-L2y2aYoqn4BGVbfEFaVI7NYKwJbfaz2-_zSSxdY/w:1440/q:100/aHR0cHM6Ly9tZWRp/YS11cy13ZXN0c2xh/dGVhcHBjb20uczMu/dXMtd2VzdC0xLmFt/YXpvbmF3cy5jb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy85/MDA5LTY2ZTQ0ZDhh/M2I2NWE2LjI1NDMy/NzMzLWQ4ZmNlNjk1/MDY0N2EyMDhiZDM3/MTVlMmNiYTU1MjE5/LmpwZw.webp",
+          "key": "s9009"
+        },
+        {
+          "title": "Coupe Du Monde | Credit Agricole",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/04aebb58-618c-4c2d-8ae4-9630fa015297-0x1080.5000.mp4",
+          "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/11015/3ed9e82d-7492-11f1-a349-0215583debcb.mp4",
+          "img": "https://images.slatecdn.net/320DOcTMo8PGCHgwnghJTW11WpjOZE7C7_f6lqaouNY/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy80/M2EyZDhlYy0zYWM2/LTRkNjYtYjQ1Yi02/NzMxODFlMDAyNzYv/MTc4MjgzMDk1NjEz/Mi5qcGc.webp",
+          "key": "s11015"
         }
+      ]
+    },
+    "10308": {
+      "extras": [
+        {
+          "title": "C'est le Pompon",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/44ee64cc-336a-41c3-b6ed-be53876f3b7d-1280x720.2500.mp4",
+          "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/10310/a01304c4-cba0-11f0-9ce3-0215583debcb.mp4",
+          "img": "https://images.slatecdn.net/-5ahbpsRDDDYOjke7BM6pIei57fdZy1vyJrT-_q7mqk/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8x/OWQwYjI0OC1iNTNj/LTQ0ZDktODc2OC1l/MDYxMjhmMmY5Zjkv/MTc2NDI1NTA2ODIw/MC5qcGc.webp",
+          "key": "s10310"
+        },
+        {
+          "title": "Ni Remboursé Ni Échangé",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/de6101e3-2b36-4aca-a52e-b6149a8383be-1280x720.2500.mp4",
+          "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/10309/5c4b9729-cba0-11f0-9ce3-0215583debcb.mp4",
+          "img": "https://images.slatecdn.net/2fBz9_SiCRUT4xVLA0xfjYnxv-yoAcAC-wrSa8siMp8/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8x/ZTA4NDQ3Yi1iMDQw/LTQzODMtODMzNi1j/NjQwZmI3YjM3OWUv/MTc2NDI1NDk2OTIy/My5qcGc.webp",
+          "key": "s10309"
+        },
+        {
+          "title": "Amigos Y Sombreros",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/787a52bf-7db6-4776-8f69-80a82c82b1c0-1280x720.2500.mp4",
+          "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/10307/0af80468-cba0-11f0-9ce3-0215583debcb.mp4",
+          "img": "https://images.slatecdn.net/6kW_-JGFD9nqAoxOn3u9Gb_vzFb5LAtV114j-O4QIuc/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy85/MGI3YzQ4OC02Y2Qw/LTRjZGQtOWQ0OS05/OWQ5ZjJhYTA0MDEv/MTc2NDI1NDg0NDI1/OS5qcGc.webp",
+          "key": "s10307"
+        },
+        {
+          "title": "C'est le bon",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/b62b98f3-2415-42d9-8be6-c57902d6e58c-1280x720.2500.mp4",
+          "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/9012/81f60635-71de-11ef-bfce-022353abf6f5.mp4",
+          "img": "https://images.slatecdn.net/GRiiHYGj4fBPT0NcxFC-7Z64ya3NGeqjEZsQhLIQwbo/w:1440/q:100/aHR0cHM6Ly9tZWRp/YS11cy13ZXN0c2xh/dGVhcHBjb20uczMu/dXMtd2VzdC0xLmFt/YXpvbmF3cy5jb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy85/MDEyLTY2ZTQ0ZDhh/MmQxNzkyLjY3NDA1/MzM5LWM2MDA5MmNk/ZjIxYzE1YjQ3MzBk/NTZkNTE2MTI0Yjc4/LmpwZw.webp",
+          "key": "s9012"
+        },
+        {
+          "title": "Le Plafond",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/aefca09b-0e75-43c8-a36e-387553979987-1280x720.2500.mp4",
+          "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/9011/5bfb140f-71de-11ef-bfce-022353abf6f5.mp4",
+          "img": "https://images.slatecdn.net/kb8RAqWv16SCMSn7DLAU2mp-t3kC9IqFZnfg1LPFloM/w:1440/q:100/aHR0cHM6Ly9tZWRp/YS11cy13ZXN0c2xh/dGVhcHBjb20uczMu/dXMtd2VzdC0xLmFt/YXpvbmF3cy5jb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy85/MDExLTY2ZTQ0ZDhh/MmQ5NmQ1LjE2ODc2/NTUxLTBlMGE4M2Fi/NTJlODE1MDM1MDkw/MjczY2FhMGQxNjdj/LmpwZw.webp",
+          "key": "s9011"
+        },
+        {
+          "title": "L'ascenseur",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/9a8643e8-e874-4785-b6b2-aa34afbb2c31-1280x720.2500.mp4",
+          "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/9010/64fc1a81-71de-11ef-bfce-022353abf6f5.mp4",
+          "img": "https://images.slatecdn.net/bFyxOkHxbJEqTFpjBz9U1QOrilZdnBs9tFq0EBvmvC8/w:1440/q:100/aHR0cHM6Ly9tZWRp/YS11cy13ZXN0c2xh/dGVhcHBjb20uczMu/dXMtd2VzdC0xLmFt/YXpvbmF3cy5jb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy85/MDEwLTY2ZTQ0ZDg5/ZWU5ZjIxLjQ0MDQ5/NzE2LWE1YWNlNjRl/OWEzNjU0ZGJmODYx/ZTI2NjMzNjRlMWNm/LmpwZw.webp",
+          "key": "s9010"
+        },
+        {
+          "title": "Job en or",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/5368840a-ed0c-4e9b-86f9-ab82d5b817d9-1280x720.2500.mp4",
+          "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/9009/6fab5539-71de-11ef-bfce-022353abf6f5.mp4",
+          "img": "https://images.slatecdn.net/VYn-L2y2aYoqn4BGVbfEFaVI7NYKwJbfaz2-_zSSxdY/w:1440/q:100/aHR0cHM6Ly9tZWRp/YS11cy13ZXN0c2xh/dGVhcHBjb20uczMu/dXMtd2VzdC0xLmFt/YXpvbmF3cy5jb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy85/MDA5LTY2ZTQ0ZDhh/M2I2NWE2LjI1NDMy/NzMzLWQ4ZmNlNjk1/MDY0N2EyMDhiZDM3/MTVlMmNiYTU1MjE5/LmpwZw.webp",
+          "key": "s9009"
+        },
+        {
+          "title": "Crédit agricole - l'attente",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/e82e56a0-3254-45b5-a415-dc28ced8a47f-1280x720.2500.mp4",
+          "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/9277/25d888e5-bbc5-11ef-bfce-022353abf6f5.mp4",
+          "img": "https://images.slatecdn.net/6Xbku1CoNBlzk2C2Yv_DqG7LU_zGTvLMxRDPQhtKMKM/w:1440/q:100/aHR0cHM6Ly9tZWRp/YS11cy13ZXN0c2xh/dGVhcHBjb20uczMu/dXMtd2VzdC0xLmFt/YXpvbmF3cy5jb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy85/Mjc3LTY3NjA0YTNl/NGMwMjIzLjQ3MDEw/OTE2LTQ0MDgwMTUx/Y2ZlMzczNGIzZTgx/Y2I4MzUyY2EyOGEz/LmpwZw.webp",
+          "key": "s9277"
+        },
+        {
+          "title": "Coupe Du Monde | Credit Agricole",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/04aebb58-618c-4c2d-8ae4-9630fa015297-0x1080.5000.mp4",
+          "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/11015/3ed9e82d-7492-11f1-a349-0215583debcb.mp4",
+          "img": "https://images.slatecdn.net/320DOcTMo8PGCHgwnghJTW11WpjOZE7C7_f6lqaouNY/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy80/M2EyZDhlYy0zYWM2/LTRkNjYtYjQ1Yi02/NzMxODFlMDAyNzYv/MTc4MjgzMDk1NjEz/Mi5qcGc.webp",
+          "key": "s11015"
+        }
+      ]
+    },
+    "10442": {
+      "extras": [
+        {
+          "title": "Coupe Du Monde | Credit Agricole",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/04aebb58-618c-4c2d-8ae4-9630fa015297-0x1080.5000.mp4",
+          "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/11015/3ed9e82d-7492-11f1-a349-0215583debcb.mp4",
+          "img": "https://images.slatecdn.net/320DOcTMo8PGCHgwnghJTW11WpjOZE7C7_f6lqaouNY/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy80/M2EyZDhlYy0zYWM2/LTRkNjYtYjQ1Yi02/NzMxODFlMDAyNzYv/MTc4MjgzMDk1NjEz/Mi5qcGc.webp",
+          "key": "s11015"
+        },
+        {
+          "title": "Crédit agricole - l'attente",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/e82e56a0-3254-45b5-a415-dc28ced8a47f-1280x720.2500.mp4",
+          "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/9277/25d888e5-bbc5-11ef-bfce-022353abf6f5.mp4",
+          "img": "https://images.slatecdn.net/6Xbku1CoNBlzk2C2Yv_DqG7LU_zGTvLMxRDPQhtKMKM/w:1440/q:100/aHR0cHM6Ly9tZWRp/YS11cy13ZXN0c2xh/dGVhcHBjb20uczMu/dXMtd2VzdC0xLmFt/YXpvbmF3cy5jb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy85/Mjc3LTY3NjA0YTNl/NGMwMjIzLjQ3MDEw/OTE2LTQ0MDgwMTUx/Y2ZlMzczNGIzZTgx/Y2I4MzUyY2EyOGEz/LmpwZw.webp",
+          "key": "s9277"
+        },
+        {
+          "title": "C'est le Pompon",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/44ee64cc-336a-41c3-b6ed-be53876f3b7d-1280x720.2500.mp4",
+          "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/10310/a01304c4-cba0-11f0-9ce3-0215583debcb.mp4",
+          "img": "https://images.slatecdn.net/-5ahbpsRDDDYOjke7BM6pIei57fdZy1vyJrT-_q7mqk/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8x/OWQwYjI0OC1iNTNj/LTQ0ZDktODc2OC1l/MDYxMjhmMmY5Zjkv/MTc2NDI1NTA2ODIw/MC5qcGc.webp",
+          "key": "s10310"
+        },
+        {
+          "title": "Ni Remboursé Ni Échangé",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/de6101e3-2b36-4aca-a52e-b6149a8383be-1280x720.2500.mp4",
+          "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/10309/5c4b9729-cba0-11f0-9ce3-0215583debcb.mp4",
+          "img": "https://images.slatecdn.net/2fBz9_SiCRUT4xVLA0xfjYnxv-yoAcAC-wrSa8siMp8/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8x/ZTA4NDQ3Yi1iMDQw/LTQzODMtODMzNi1j/NjQwZmI3YjM3OWUv/MTc2NDI1NDk2OTIy/My5qcGc.webp",
+          "key": "s10309"
+        },
+        {
+          "title": "Amigos Y Sombreros",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/787a52bf-7db6-4776-8f69-80a82c82b1c0-1280x720.2500.mp4",
+          "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/10307/0af80468-cba0-11f0-9ce3-0215583debcb.mp4",
+          "img": "https://images.slatecdn.net/6kW_-JGFD9nqAoxOn3u9Gb_vzFb5LAtV114j-O4QIuc/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy85/MGI3YzQ4OC02Y2Qw/LTRjZGQtOWQ0OS05/OWQ5ZjJhYTA0MDEv/MTc2NDI1NDg0NDI1/OS5qcGc.webp",
+          "key": "s10307"
+        },
+        {
+          "title": "C'est le bon",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/b62b98f3-2415-42d9-8be6-c57902d6e58c-1280x720.2500.mp4",
+          "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/9012/81f60635-71de-11ef-bfce-022353abf6f5.mp4",
+          "img": "https://images.slatecdn.net/GRiiHYGj4fBPT0NcxFC-7Z64ya3NGeqjEZsQhLIQwbo/w:1440/q:100/aHR0cHM6Ly9tZWRp/YS11cy13ZXN0c2xh/dGVhcHBjb20uczMu/dXMtd2VzdC0xLmFt/YXpvbmF3cy5jb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy85/MDEyLTY2ZTQ0ZDhh/MmQxNzkyLjY3NDA1/MzM5LWM2MDA5MmNk/ZjIxYzE1YjQ3MzBk/NTZkNTE2MTI0Yjc4/LmpwZw.webp",
+          "key": "s9012"
+        },
+        {
+          "title": "Le Plafond",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/aefca09b-0e75-43c8-a36e-387553979987-1280x720.2500.mp4",
+          "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/9011/5bfb140f-71de-11ef-bfce-022353abf6f5.mp4",
+          "img": "https://images.slatecdn.net/kb8RAqWv16SCMSn7DLAU2mp-t3kC9IqFZnfg1LPFloM/w:1440/q:100/aHR0cHM6Ly9tZWRp/YS11cy13ZXN0c2xh/dGVhcHBjb20uczMu/dXMtd2VzdC0xLmFt/YXpvbmF3cy5jb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy85/MDExLTY2ZTQ0ZDhh/MmQ5NmQ1LjE2ODc2/NTUxLTBlMGE4M2Fi/NTJlODE1MDM1MDkw/MjczY2FhMGQxNjdj/LmpwZw.webp",
+          "key": "s9011"
+        },
+        {
+          "title": "L'ascenseur",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/9a8643e8-e874-4785-b6b2-aa34afbb2c31-1280x720.2500.mp4",
+          "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/9010/64fc1a81-71de-11ef-bfce-022353abf6f5.mp4",
+          "img": "https://images.slatecdn.net/bFyxOkHxbJEqTFpjBz9U1QOrilZdnBs9tFq0EBvmvC8/w:1440/q:100/aHR0cHM6Ly9tZWRp/YS11cy13ZXN0c2xh/dGVhcHBjb20uczMu/dXMtd2VzdC0xLmFt/YXpvbmF3cy5jb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy85/MDEwLTY2ZTQ0ZDg5/ZWU5ZjIxLjQ0MDQ5/NzE2LWE1YWNlNjRl/OWEzNjU0ZGJmODYx/ZTI2NjMzNjRlMWNm/LmpwZw.webp",
+          "key": "s9010"
+        },
+        {
+          "title": "Job en or",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/5368840a-ed0c-4e9b-86f9-ab82d5b817d9-1280x720.2500.mp4",
+          "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/9009/6fab5539-71de-11ef-bfce-022353abf6f5.mp4",
+          "img": "https://images.slatecdn.net/VYn-L2y2aYoqn4BGVbfEFaVI7NYKwJbfaz2-_zSSxdY/w:1440/q:100/aHR0cHM6Ly9tZWRp/YS11cy13ZXN0c2xh/dGVhcHBjb20uczMu/dXMtd2VzdC0xLmFt/YXpvbmF3cy5jb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy85/MDA5LTY2ZTQ0ZDhh/M2I2NWE2LjI1NDMy/NzMzLWQ4ZmNlNjk1/MDY0N2EyMDhiZDM3/MTVlMmNiYTU1MjE5/LmpwZw.webp",
+          "key": "s9009"
+        }
+      ]
+    },
+    "11014": {
+      "extras": [
+        {
+          "title": "Coupe Du Monde | Credit Agricole",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/04aebb58-618c-4c2d-8ae4-9630fa015297-0x1080.5000.mp4",
+          "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/11015/3ed9e82d-7492-11f1-a349-0215583debcb.mp4",
+          "img": "https://images.slatecdn.net/320DOcTMo8PGCHgwnghJTW11WpjOZE7C7_f6lqaouNY/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy80/M2EyZDhlYy0zYWM2/LTRkNjYtYjQ1Yi02/NzMxODFlMDAyNzYv/MTc4MjgzMDk1NjEz/Mi5qcGc.webp",
+          "key": "s11015"
+        },
+        {
+          "title": "Crédit agricole - l'attente",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/e82e56a0-3254-45b5-a415-dc28ced8a47f-1280x720.2500.mp4",
+          "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/9277/25d888e5-bbc5-11ef-bfce-022353abf6f5.mp4",
+          "img": "https://images.slatecdn.net/6Xbku1CoNBlzk2C2Yv_DqG7LU_zGTvLMxRDPQhtKMKM/w:1440/q:100/aHR0cHM6Ly9tZWRp/YS11cy13ZXN0c2xh/dGVhcHBjb20uczMu/dXMtd2VzdC0xLmFt/YXpvbmF3cy5jb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy85/Mjc3LTY3NjA0YTNl/NGMwMjIzLjQ3MDEw/OTE2LTQ0MDgwMTUx/Y2ZlMzczNGIzZTgx/Y2I4MzUyY2EyOGEz/LmpwZw.webp",
+          "key": "s9277"
+        },
+        {
+          "title": "C'est le Pompon",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/44ee64cc-336a-41c3-b6ed-be53876f3b7d-1280x720.2500.mp4",
+          "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/10310/a01304c4-cba0-11f0-9ce3-0215583debcb.mp4",
+          "img": "https://images.slatecdn.net/-5ahbpsRDDDYOjke7BM6pIei57fdZy1vyJrT-_q7mqk/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8x/OWQwYjI0OC1iNTNj/LTQ0ZDktODc2OC1l/MDYxMjhmMmY5Zjkv/MTc2NDI1NTA2ODIw/MC5qcGc.webp",
+          "key": "s10310"
+        },
+        {
+          "title": "Ni Remboursé Ni Échangé",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/de6101e3-2b36-4aca-a52e-b6149a8383be-1280x720.2500.mp4",
+          "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/10309/5c4b9729-cba0-11f0-9ce3-0215583debcb.mp4",
+          "img": "https://images.slatecdn.net/2fBz9_SiCRUT4xVLA0xfjYnxv-yoAcAC-wrSa8siMp8/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8x/ZTA4NDQ3Yi1iMDQw/LTQzODMtODMzNi1j/NjQwZmI3YjM3OWUv/MTc2NDI1NDk2OTIy/My5qcGc.webp",
+          "key": "s10309"
+        },
+        {
+          "title": "Amigos Y Sombreros",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/787a52bf-7db6-4776-8f69-80a82c82b1c0-1280x720.2500.mp4",
+          "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/10307/0af80468-cba0-11f0-9ce3-0215583debcb.mp4",
+          "img": "https://images.slatecdn.net/6kW_-JGFD9nqAoxOn3u9Gb_vzFb5LAtV114j-O4QIuc/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy85/MGI3YzQ4OC02Y2Qw/LTRjZGQtOWQ0OS05/OWQ5ZjJhYTA0MDEv/MTc2NDI1NDg0NDI1/OS5qcGc.webp",
+          "key": "s10307"
+        },
+        {
+          "title": "C'est le bon",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/b62b98f3-2415-42d9-8be6-c57902d6e58c-1280x720.2500.mp4",
+          "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/9012/81f60635-71de-11ef-bfce-022353abf6f5.mp4",
+          "img": "https://images.slatecdn.net/GRiiHYGj4fBPT0NcxFC-7Z64ya3NGeqjEZsQhLIQwbo/w:1440/q:100/aHR0cHM6Ly9tZWRp/YS11cy13ZXN0c2xh/dGVhcHBjb20uczMu/dXMtd2VzdC0xLmFt/YXpvbmF3cy5jb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy85/MDEyLTY2ZTQ0ZDhh/MmQxNzkyLjY3NDA1/MzM5LWM2MDA5MmNk/ZjIxYzE1YjQ3MzBk/NTZkNTE2MTI0Yjc4/LmpwZw.webp",
+          "key": "s9012"
+        },
+        {
+          "title": "Le Plafond",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/aefca09b-0e75-43c8-a36e-387553979987-1280x720.2500.mp4",
+          "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/9011/5bfb140f-71de-11ef-bfce-022353abf6f5.mp4",
+          "img": "https://images.slatecdn.net/kb8RAqWv16SCMSn7DLAU2mp-t3kC9IqFZnfg1LPFloM/w:1440/q:100/aHR0cHM6Ly9tZWRp/YS11cy13ZXN0c2xh/dGVhcHBjb20uczMu/dXMtd2VzdC0xLmFt/YXpvbmF3cy5jb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy85/MDExLTY2ZTQ0ZDhh/MmQ5NmQ1LjE2ODc2/NTUxLTBlMGE4M2Fi/NTJlODE1MDM1MDkw/MjczY2FhMGQxNjdj/LmpwZw.webp",
+          "key": "s9011"
+        },
+        {
+          "title": "L'ascenseur",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/9a8643e8-e874-4785-b6b2-aa34afbb2c31-1280x720.2500.mp4",
+          "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/9010/64fc1a81-71de-11ef-bfce-022353abf6f5.mp4",
+          "img": "https://images.slatecdn.net/bFyxOkHxbJEqTFpjBz9U1QOrilZdnBs9tFq0EBvmvC8/w:1440/q:100/aHR0cHM6Ly9tZWRp/YS11cy13ZXN0c2xh/dGVhcHBjb20uczMu/dXMtd2VzdC0xLmFt/YXpvbmF3cy5jb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy85/MDEwLTY2ZTQ0ZDg5/ZWU5ZjIxLjQ0MDQ5/NzE2LWE1YWNlNjRl/OWEzNjU0ZGJmODYx/ZTI2NjMzNjRlMWNm/LmpwZw.webp",
+          "key": "s9010"
+        },
+        {
+          "title": "Job en or",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/5368840a-ed0c-4e9b-86f9-ab82d5b817d9-1280x720.2500.mp4",
+          "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/9009/6fab5539-71de-11ef-bfce-022353abf6f5.mp4",
+          "img": "https://images.slatecdn.net/VYn-L2y2aYoqn4BGVbfEFaVI7NYKwJbfaz2-_zSSxdY/w:1440/q:100/aHR0cHM6Ly9tZWRp/YS11cy13ZXN0c2xh/dGVhcHBjb20uczMu/dXMtd2VzdC0xLmFt/YXpvbmF3cy5jb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy85/MDA5LTY2ZTQ0ZDhh/M2I2NWE2LjI1NDMy/NzMzLWQ4ZmNlNjk1/MDY0N2EyMDhiZDM3/MTVlMmNiYTU1MjE5/LmpwZw.webp",
+          "key": "s9009"
+        }
+      ]
+    },
+    "11579": {
+      "info": {
+        "year": "2024",
+        "episodes": "6",
+        "runtime": "52",
+        "platforms": "TF1",
+        "starring": "Stéphane De Groodt, Valérie Karsenti, Chine Thybaud, Ness Merad, Adil Dehbi",
+        "auto": [
+          "year",
+          "episodes",
+          "runtime",
+          "platforms",
+          "starring"
+        ],
+        "autoSrc": [
+          "https://www.be-films.com/tv-fiction/lyceetoulouselautrec-s2-ep3-4",
+          "https://www.ozap.com/actu/-lycee-toulouse-lautrec-fait-sa-deuxieme-rentree-des-classes-sur-tf1-des-le-lundi-4-mars/642519",
+          "https://federationstudios.com/?p=3689"
+        ]
       }
     }
   },
@@ -309,7 +1005,8 @@
     ],
     "pos": "69% 45%",
     "img": "img/alexandre-leglise.webp",
-    "og": "img/alexandre-leglise-og-1795110386641.jpg"
+    "og": "img/alexandre-leglise-og-1795110386641.jpg",
+    "cv": "cv/CV-Alexandre-Leglise.pdf"
   },
   "categories": [
     "FEATURED",
