@@ -14,6 +14,28 @@
     "5841": {
       "title": "Runaways / Saens"
     },
+    "5842": {
+      "extras": [
+        {
+          "title": "Tennis Canada / Omnium",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/f6a7b0f1-7076-4121-be8b-0ca77934c4f3-1280x720.2500.mp4",
+          "video": "https://d3toxii6rvamjf.cloudfront.net/nous/apxjc68o0fni98/extrait-4838.mp4",
+          "img": "https://images.slatecdn.net/tOl-DpjXWyTuiECdaT8yrmCQY1LJQ-lTg-jWT-0V31U/rs:fill:1440:810:1/q:80/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8z/NDY2MDJiMy1hZDc4/LTQzZWYtODQwMC0z/NWJkM2YzY2NhOTAv/Y2FwdHVyZS1kLWVj/cmFuLTIwMjItMDMt/MTctYS0xOC4wNi4z/Ni5qcGc?v=1&format=webp",
+          "key": "s5843"
+        }
+      ]
+    },
+    "5843": {
+      "extras": [
+        {
+          "title": "Tennis Canada / Girl Set Match",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/b776efde-5962-4d40-9bfb-57d4242e1649-1280x720.2500.mp4",
+          "video": "https://d3toxii6rvamjf.cloudfront.net/nous/fo8334jc1seaju/extrait-19292.mp4",
+          "img": "https://images.slatecdn.net/ZBSQJRkGzQ9wvrXY1gNKjyrOxXEGmVDwL4Rb22Fx7qw/rs:fill:1440:810:1/q:80/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8w/ZTk0Mjg1Zi01NzZm/LTQwMWUtOTBiOC04/M2Y3M2Y0YjY4ZTEv/Y2FwdHVyZS1kLWVj/cmFuLTIwMjMtMTIt/MTItYS0xMy4xNC4w/OS5wbmc?v=1&format=webp",
+          "key": "s5842"
+        }
+      ]
+    },
     "5878": {
       "title": "Juste Nous Deux"
     },
@@ -40,7 +62,19 @@
       "title": "Birks - Dare to dream"
     },
     "7598": {
-      "title": "Rodéo"
+      "title": "Rodéo",
+      "info": {
+        "year": "2022",
+        "starring": "Maxime Le Flaguais, Lilou Roy-Lanouette",
+        "auto": [
+          "year",
+          "starring"
+        ],
+        "autoSrc": [
+          "https://en.wikipedia.org/wiki/Rodeo_(2022_Canadian_film)",
+          "https://www.colonellefilms.com/en/?p=1513"
+        ]
+      }
     },
     "7599": {
       "zoom": 1.54,
@@ -91,7 +125,19 @@
           "52e785b7b182": "Official selection, Festival Images en Vues 2024",
           "cd7438bf2004": "Official selection, Atlantic Film Festival 2024",
           "c1f2989493a4": "Official selection, Charlottetown Film Festival 2024"
-        }
+        },
+        "year": "2024",
+        "runtime": "21",
+        "starring": "Noam Desbiens-Lépine, Amélie Clément, Adam Schneider, Pamela Sellers, Nicolas Viau",
+        "auto": [
+          "year",
+          "runtime",
+          "starring"
+        ],
+        "autoSrc": [
+          "https://en.wikipedia.org/wiki/Himalia_(film)",
+          "https://www.travellingdistribution.com/films/himalia"
+        ]
       }
     },
     "9499": {
@@ -154,7 +200,8 @@
     "color": true,
     "img": "img/juliette-lossky.webp",
     "og": "img/juliette-lossky-og-1795446377400.jpg",
-    "ogColor": true
+    "ogColor": true,
+    "cv": "cv/CV-Juliette-Lossky.pdf"
   },
   "categories": [
     "FEATURED",
