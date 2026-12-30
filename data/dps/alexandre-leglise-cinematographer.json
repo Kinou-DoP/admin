@@ -343,11 +343,10 @@
       "title": "Super Bourrés",
       "info": {
         "year": "2023",
-        "runtime": "79",
+        "runtime": "79 min",
         "starring": "Pierre Gommé, Nina Poletto, Barbara Schulz, Vincent Moscato",
         "auto": [
           "year",
-          "runtime",
           "starring"
         ],
         "autoSrc": [
