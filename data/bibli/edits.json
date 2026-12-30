@@ -16418,7 +16418,41 @@
             "https://d3toxii6rvamjf.cloudfront.net/depot/nvqi645t7vksagvnh5vc/007_o-jpeg.webp",
             "https://d3toxii6rvamjf.cloudfront.net/depot/nvqi645t7vksagvnh5vc/008_o-jpeg.webp"
           ],
-          "up": true
+          "up": true,
+          "crop": {
+            "per": {
+              "https://d3toxii6rvamjf.cloudfront.net/depot/nvqi645t7vksagvnh5vc/003_o-png.webp": {
+                "w": 0.751100562722505,
+                "h": 1,
+                "l": 0.12568234888795315,
+                "t": 0,
+                "ar": 1.335
+              },
+              "https://d3toxii6rvamjf.cloudfront.net/depot/nvqi645t7vksagvnh5vc/007_o-jpeg.webp": {
+                "w": 0.751100562722505,
+                "h": 1,
+                "l": 0.12568234888795315,
+                "t": 0,
+                "ar": 1.335
+              },
+              "https://d3toxii6rvamjf.cloudfront.net/depot/nvqi645t7vksagvnh5vc/008_o-jpeg.webp": {
+                "w": 0.751100562722505,
+                "h": 1,
+                "l": 0.12568234888795315,
+                "t": 0,
+                "ar": 1.335
+              }
+            },
+            "presets": [
+              {
+                "n": "Cadre 1",
+                "l": 0.12568234888795315,
+                "t": 0,
+                "w": 0.751100562722505,
+                "h": 1
+              }
+            ]
+          }
         }
       ]
     },
