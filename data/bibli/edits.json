@@ -19482,6 +19482,12 @@
         "d": 5.047,
         "v": "https://d3toxii6rvamjf.cloudfront.net/nous/nndzrdvxgebhu7/extrait-42084.mp4",
         "by": "claude"
+      },
+      "crop": {
+        "z": 1.35,
+        "x": 50,
+        "y": 50,
+        "t": false
       }
     },
     "s5832": {
