@@ -353,9 +353,7 @@
       "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/99f84735-944a-4591-87dd-b0327d6f128f-1280x720.2500.mp4",
       "img": "https://images.slatecdn.net/lf1v8V6yRYLMUWlEAOrnHedGVKembec5YDwPhf-U-VE/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy9i/MDA4ODY0NC02NmUz/LTRhN2MtYWRhOC1k/Nzk4Yzk3YWNkODgv/Y2FwdHVyZS1kLWVj/cmFuLTIwMjUtMTAt/MjgtYS0xMS40Mi41/Ny5wbmc.webp",
       "slate": 10198,
-      "cat": "FEATURE FILM",
-      "featured": true,
-      "featuredOrder": 6
+      "cat": "FEATURE FILM"
     },
     {
       "title": "CHRONIQUES DHAÏFA",
@@ -393,7 +391,7 @@
       "slate": 9949,
       "cat": "FEATURE FILM",
       "featured": true,
-      "featuredOrder": 7
+      "featuredOrder": 6
     },
     {
       "title": "Kenneth Cole - Mankind Rise",
@@ -403,7 +401,7 @@
       "slate": 9956,
       "cat": "COMMERCIAL",
       "featured": true,
-      "featuredOrder": 9
+      "featuredOrder": 8
     },
     {
       "title": "She Sings Trailer",
@@ -411,7 +409,9 @@
       "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/c5c229d6-2c5d-4996-8488-9ab23d7e9100-1280x720.2500.mp4",
       "img": "https://images.slatecdn.net/14hDoakxXwWH1MQZujzjUkJTFRdY2S7tBR9DZ2OOcxg/w:1440/q:100/aHR0cHM6Ly9tZWRp/YS11cy13ZXN0c2xh/dGVhcHBjb20uczMu/dXMtd2VzdC0xLmFt/YXpvbmF3cy5jb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy85/OTU0LTY4NTE5YzJj/YzRiY2IxLjYwNjg3/NTAxLTlhN2MyZTZl/NTI2ZjllMWQ5OTZj/OWIyMWZlMzAyNjE3/LmpwZw.webp",
       "slate": 9954,
-      "cat": "SHORT FILM"
+      "cat": "SHORT FILM",
+      "featured": true,
+      "featuredOrder": 9
     },
     {
       "title": "BYE BYE TIBERIAS Trailer  TIFF 2023",
@@ -421,7 +421,7 @@
       "slate": 9951,
       "cat": "DOCUMENTARY",
       "featured": true,
-      "featuredOrder": 8
+      "featuredOrder": 7
     }
   ]
 }
