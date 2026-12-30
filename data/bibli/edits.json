@@ -22893,6 +22893,14 @@
         "v": "https://d3toxii6rvamjf.cloudfront.net/nous/mya9lk4s0xf0o9/montage-14640-2960_103800-3760.mp4",
         "vf": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/aaeb02c3-28d6-4d94-a6c5-044d873de9ea-1280x720.2500.mp4"
       }
+    },
+    "s8583": {
+      "crop": {
+        "z": 1.36,
+        "x": 50,
+        "y": 50,
+        "t": false
+      }
     }
   }
 }
