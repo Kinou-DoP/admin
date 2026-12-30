@@ -18387,6 +18387,12 @@
         "v": "https://d3toxii6rvamjf.cloudfront.net/nous/uf9rt8i4jex2ae/extrait-3920.mp4",
         "by": "claude",
         "check": true
+      },
+      "crop": {
+        "z": 1.22,
+        "x": 50.5,
+        "y": 100,
+        "t": false
       }
     },
     "s3541": {
