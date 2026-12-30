@@ -11,6 +11,13 @@
           "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/10051/30d0060b-842b-11f0-9ce3-0215583debcb.mp4",
           "img": "https://images.slatecdn.net/QYj9knO6xlVQPv-hrB8FHA9JhrTZyzJXU7ZvYV508-s/rs:fill:1440:810:1/q:80/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy85/ZWJhOTFmOC05YTUx/LTRlMTYtYTQ0OC0w/MzU4ZDMxZTJkY2Mv/Y2FwdHVyZS1kLWVj/cmFuLTIwMjUtMDkt/MDItYS0xMC40MS4x/Ni5wbmc?v=1&format=webp",
           "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/f2dac955-4e88-4da0-98a7-ac968f902ebf-1280x720.2500.mp4"
+        },
+        {
+          "title": "PROMIS LE CIEL - Extrait",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/f2dac955-4e88-4da0-98a7-ac968f902ebf-1280x720.2500.mp4",
+          "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/10051/30d0060b-842b-11f0-9ce3-0215583debcb.mp4",
+          "img": "https://images.slatecdn.net/FHuEctVYSOcvCj-TZpmRhf9WG85ROiczEcV6SVP5IRk/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy85/ZWJhOTFmOC05YTUx/LTRlMTYtYTQ0OC0w/MzU4ZDMxZTJkY2Mv/Y2FwdHVyZS1kLWVj/cmFuLTIwMjUtMDkt/MDItYS0xMC40MS4x/Ni5wbmc.webp",
+          "key": "s10051"
         }
       ],
       "info": {
@@ -23,7 +30,93 @@
           "9adb5e8f17c8": "Prix de la Critique, Cinemamed 2025",
           "107c8b31f5d6": "Prix Les Grenades, Cinemamed 2025",
           "3b0fbb32e2f2": "Official selection • Un certain regard, Festival de Cannes 2025"
-        }
+        },
+        "year": "2025",
+        "ratio": "2.39",
+        "camera": "ARRI Alexa Mini LF",
+        "lenses": "Panavision Panaspeed",
+        "auto": [
+          "year",
+          "ratio",
+          "camera",
+          "lenses"
+        ],
+        "autoSrc": [
+          "https://www.panavision.com/highlights/credits/credits-detail/promis-le-ciel",
+          "https://britishcinematographer.co.uk/frida-marzouk-afc-promised-sky/"
+        ]
+      }
+    },
+    "9949": {
+      "info": {
+        "year": "2022",
+        "runtime": "92",
+        "auto": [
+          "year",
+          "runtime"
+        ],
+        "autoSrc": [
+          "https://en.wikipedia.org/wiki/Under_the_Fig_Trees"
+        ],
+        "awards": "Prix Bayard d’Or du meilleur film\" at Festival International du Film Francophone de Namur (FIFF) 2022"
+      }
+    },
+    "9951": {
+      "info": {
+        "year": "2023",
+        "runtime": "82",
+        "auto": [
+          "year",
+          "runtime"
+        ],
+        "autoSrc": [
+          "https://cineuropa.org/film/448395",
+          "https://wmm.com/catalog/film/bye-bye-tiberias",
+          "https://player.bfi.org.uk/rentals/film/watch-bye-bye-tiberias-2023-online"
+        ]
+      },
+      "title": "BYE BYE TIBERIAS"
+    },
+    "9953": {
+      "info": {
+        "runtime": "109",
+        "ratio": "2.39",
+        "auto": [
+          "runtime",
+          "ratio"
+        ],
+        "autoSrc": [
+          "https://en.unifrance.org/movie/54595/alam",
+          "https://cineuropa.org/film/430128/",
+          "https://filmmovement.com/press/film/alam"
+        ]
+      }
+    },
+    "9954": {
+      "info": {
+        "year": "2024",
+        "runtime": "15",
+        "auto": [
+          "year",
+          "runtime"
+        ],
+        "autoSrc": [
+          "https://cinelogue.com/film/she-sings/",
+          "https://www.nobudge.com/videos/she-sings"
+        ]
+      }
+    },
+    "10074": {
+      "info": {
+        "year": "2025",
+        "starring": "Manar Shehab, Toufic Danial, Wafaa Aoun",
+        "auto": [
+          "year",
+          "starring"
+        ],
+        "autoSrc": [
+          "https://www.sortiraparis.com/en/what-to-do-in-paris/cinema-series/articles/332264-film-chronicles-of-haifa-palestinian-stories-2025"
+        ]
       }
     },
     "10198": {
@@ -36,8 +129,42 @@
           "f7ddf7ee8c2a": "Official selection • Stockholm Competition, Festival international du film de Stockholm 2025",
           "4ce0b1c6a0c7": "Official selection, International Film Festival Rotterdam 2025",
           "40f12481848e": "Official selection • World Cinema Dramatic Competition, Sundance Film Festival 2025"
+        },
+        "year": "2025",
+        "runtime": "99",
+        "camera": "RED Helium",
+        "lenses": "ARRI Ultra Prime",
+        "auto": [
+          "year",
+          "runtime",
+          "camera",
+          "lenses"
+        ],
+        "autoSrc": [
+          "https://cineuropa.org/film/471798",
+          "https://filmmakermagazine.com/?p=128754",
+          "https://www.filmfesthamburg.de/en/film-info/where-the-wind-comes-from/"
+        ]
+      },
+      "extras": [
+        {
+          "title": "Where The Wind Comes From",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/959a0297-6e50-449e-bc77-93673cc8b6b3-0x1080.5000.mp4",
+          "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/11149/5647a194-8159-11f1-a349-0215583debcb.mp4",
+          "img": "https://images.slatecdn.net/-20QyvLmpCDiM7DVCYsqkyxgTtbLeaY3SNvnx8C9Rrg/rs:fill:1440:810:1/q:80/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy84/NDBhODU4Ni1mMGVj/LTQyMjgtOTVkZi02/MzA4Njk5NTc0MzAv/c3RpbGxzLXd0d2Nm/LXNjb3BlLTAwMDkw/MDAyLnBuZw?v=1&format=webp",
+          "key": "s11149",
+          "cols": {
+            "d": 2,
+            "m": 1
+          }
+        },
+        {
+          "title": "WHERE THE WIND COMES FROM Clip  NEXT WAVE 2025",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/b1abbb55-9e18-4702-a491-27043a6f04dc-1280x720.2500.mp4",
+          "img": "https://images.slatecdn.net/OBKU8LlmdITowaAEgwACwMGpKgjVfAGgeFci0ldn0FM/w:1440/q:100/aHR0cHM6Ly9tZWRp/YS11cy13ZXN0c2xh/dGVhcHBjb20uczMu/dXMtd2VzdC0xLmFt/YXpvbmF3cy5jb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy85/OTUyLTY4NTE5YzJj/YzZlNmIyLjY5NzYz/OTcxLTdhNjkzODgz/NjlmNDM5OWIyMDkz/MzNjZWE2ODc1NzM4/LmpwZw.webp",
+          "key": "s9952"
         }
-      }
+      ]
     },
     "10708": {
       "info": {
@@ -51,7 +178,35 @@
           "0c6be8dca49d": "Prix du public, Festival du film de Doha 2025",
           "8d068dfdc400": "Official selection, Chicago International Film Festival 2025",
           "f18caaa965d9": "Official selection • Semaine internationale de la critique, Mostra de Venise • Semaine internationale de la critique 2025"
-        }
+        },
+        "year": "2025",
+        "runtime": "94",
+        "starring": "Mihad Murtada, Rabha Mohamed Mahmoud, Talaat Fareed, Mohamed Musa, Hassan Kassala",
+        "auto": [
+          "year",
+          "runtime",
+          "starring"
+        ],
+        "autoSrc": [
+          "https://en.wikipedia.org/wiki/Cotton_Queen_(2025_film)",
+          "https://www.cnc.fr/cinema/actualites/cotton-queen--une-chronique-politique-et-sociale-produite-entre-la-france-lallemagne-et-la-palestine_2634645"
+        ]
+      }
+    },
+    "10709": {
+      "info": {
+        "year": "2025",
+        "runtime": "82",
+        "starring": "Nadhira Mohamed, Suleiman Filali, Omar Salem",
+        "auto": [
+          "year",
+          "runtime",
+          "starring"
+        ],
+        "autoSrc": [
+          "https://variety.com/2025/film/news/nomad-shadow-first-clip-toronto-1236504367",
+          "https://cineuropa.org/en/film/483613/"
+        ]
       }
     },
     "11149": {
@@ -64,8 +219,36 @@
           "f7ddf7ee8c2a": "Official selection • Stockholm Competition, Festival international du film de Stockholm 2025",
           "4ce0b1c6a0c7": "Official selection, International Film Festival Rotterdam 2025",
           "40f12481848e": "Official selection • World Cinema Dramatic Competition, Sundance Film Festival 2025"
+        },
+        "year": "2025",
+        "runtime": "100",
+        "starring": "Eya Bellagha, Slim Baccar, Sondos Belhassen, Lobna Noomene, Maya Blouza",
+        "auto": [
+          "year",
+          "runtime",
+          "starring"
+        ],
+        "autoSrc": [
+          "https://en.wikipedia.org/wiki/Where_the_Wind_Comes_From",
+          "https://cineuropa.org/film/471798",
+          "https://iffr.com/en/iffr/2025/films/where-the-wind-comes-from"
+        ]
+      },
+      "extras": [
+        {
+          "title": "WHERE THE WIND COMES FROM Clip  NEXT WAVE 2025",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/b1abbb55-9e18-4702-a491-27043a6f04dc-1280x720.2500.mp4",
+          "img": "https://images.slatecdn.net/OBKU8LlmdITowaAEgwACwMGpKgjVfAGgeFci0ldn0FM/w:1440/q:100/aHR0cHM6Ly9tZWRp/YS11cy13ZXN0c2xh/dGVhcHBjb20uczMu/dXMtd2VzdC0xLmFt/YXpvbmF3cy5jb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy85/OTUyLTY4NTE5YzJj/YzZlNmIyLjY5NzYz/OTcxLTdhNjkzODgz/NjlmNDM5OWIyMDkz/MzNjZWE2ODc1NzM4/LmpwZw.webp",
+          "key": "s9952"
+        },
+        {
+          "title": "Where The Wind Comes From | Trailer",
+          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/99f84735-944a-4591-87dd-b0327d6f128f-1280x720.2500.mp4",
+          "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/10198/0cf7cb9d-b3eb-11f0-9ce3-0215583debcb.mp4",
+          "img": "https://images.slatecdn.net/lf1v8V6yRYLMUWlEAOrnHedGVKembec5YDwPhf-U-VE/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy9i/MDA4ODY0NC02NmUz/LTRhN2MtYWRhOC1k/Nzk4Yzk3YWNkODgv/Y2FwdHVyZS1kLWVj/cmFuLTIwMjUtMTAt/MjgtYS0xMS40Mi41/Ny5wbmc.webp",
+          "key": "s10198"
         }
-      }
+      ]
     },
     "11342": {
       "info": {
@@ -75,7 +258,12 @@
           "f9711d21663f": "Valois des étudiants, Festival du film francophone d'Angoulême 2026",
           "353584b328f1": "Prix du jury étudiant, Festival du Film Francophone d'Angoulême 2026",
           "3b03be4eb757": "Official selection • Compétition officielle, Festival du Film Francophone d'Angoulême 2026"
-        }
+        },
+        "starring": "Nina Meurisse, Sofian Khammes, Jeanne Balibar",
+        "year": "2026",
+        "runtime": "100 min",
+        "synopsis": "Charlie et Hicham, la trentaine, s’aiment follement mais ne parviennent pas à avoir d’enfant : leur couple est confronté à l’infécondité. Ils entament alors un parcours d’Aide Médicale à la Procréation. Pendant trois ans, entre espoirs et déceptions, ils vont mettre leur amour et leurs corps à l’épreuve, vivre une odyssée qui va les bouleverser…",
+        "synopsisEn": "Charlie and Hicham, both in their thirties, are madly in love but unable to have a child. Their relationship is confronted with infertility, and they embark on a journey of medically assisted reproduction. Over the course of three years, between hopes and disappointments, they will put their love and bodies to the test, embarking on an odyssey that will change them forever…"
       }
     }
   },
