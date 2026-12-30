@@ -68,7 +68,7 @@
       "slate": 3172,
       "cat": "NARRATIVE",
       "featured": true,
-      "featuredOrder": 4
+      "featuredOrder": 3
     },
     {
       "title": "Demain Tout Commence | Feature Film Trailer",
@@ -78,7 +78,7 @@
       "slate": 2857,
       "cat": "NARRATIVE",
       "featured": true,
-      "featuredOrder": 5
+      "featuredOrder": 4
     },
     {
       "title": "Comme des Freres / Trailer",
@@ -121,7 +121,7 @@
       "slate": 10127,
       "cat": "BEAUTY",
       "featured": true,
-      "featuredOrder": 7
+      "featuredOrder": 6
     },
     {
       "title": "L'Oréal Pro Zen (dircut)",
@@ -281,7 +281,7 @@
       "slate": 6226,
       "cat": "FOOD",
       "featured": true,
-      "featuredOrder": 8
+      "featuredOrder": 7
     },
     {
       "title": "Burger King Pub Long Chicken",
@@ -361,7 +361,9 @@
       "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/0eac9b29-b61b-4f67-9623-f2aab92eb798-1280x720.2500.mp4",
       "img": "https://images.slatecdn.net/AM38bYVpcZR9gpzrA4GCgpIrdytOqbEsks1o2JBCW9A/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy9m/LWNrZWQtODQ1ZTFl/NDdlZWU4ZDE1N2Rj/ZjIyZTQzMzdjMGJk/MzcuanBn.webp",
       "slate": 2881,
-      "cat": "MUSIC VIDEO"
+      "cat": "MUSIC VIDEO",
+      "featured": true,
+      "featuredOrder": 8
     },
     {
       "title": "The Avener \"To Let Myself Go ft. Ane Brun\"",
@@ -411,16 +413,6 @@
       "cat": "MUSIC VIDEO"
     },
     {
-      "title": "Fédération Française de Cardiologie",
-      "sub": "Maïwenn\nLes Fils De",
-      "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/d16162b2-e691-4b6f-8a54-cdbdc1debc59-1280x720.2500.mp4",
-      "img": "https://images.slatecdn.net/u4izYYKZGKWZYT8sCE6LSPQ_RCGIUq2_MXrBDpe3254/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy8x/N2ExYTMxYS0xZTBh/LTQxMDAtODljMy02/NDVhMjZiZDlhZDUv/Y2FwdHVyZS1kLWVj/cmFuLTIwMjEtMDkt/MTctYS0xMy4xOC4y/NC5wbmc.webp",
-      "slate": 5408,
-      "cat": "",
-      "featured": true,
-      "featuredOrder": 3
-    },
-    {
       "title": "Bandes Annonces César | Denis Podalydès",
       "sub": "Hugo Gélin\nMatters Films",
       "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/10520/9cd2c011-0cdc-11f1-9ce3-0215583debcb.mp4",
@@ -429,7 +421,7 @@
       "slate": 10520,
       "cat": "",
       "featured": true,
-      "featuredOrder": 6
+      "featuredOrder": 5
     }
   ]
 }
