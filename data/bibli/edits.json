@@ -18158,6 +18158,12 @@
         "d": 5,
         "v": "https://d3toxii6rvamjf.cloudfront.net/nous/nyo2uerojlg2ls/extrait-135320.mp4",
         "by": "claude"
+      },
+      "crop": {
+        "z": 1.06,
+        "x": 50,
+        "y": 50,
+        "t": false
       }
     },
     "s3540": {
