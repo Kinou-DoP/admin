@@ -20095,6 +20095,12 @@
         "d": 2.44,
         "v": "https://d3toxii6rvamjf.cloudfront.net/nous/18390562k2s8ua/extrait-15640.mp4",
         "by": "claude"
+      },
+      "crop": {
+        "z": 1.4,
+        "x": 50,
+        "y": 50,
+        "t": false
       }
     },
     "s4523": {
