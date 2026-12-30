@@ -19660,6 +19660,12 @@
         "d": 5.005,
         "v": "https://d3toxii6rvamjf.cloudfront.net/nous/28ul733z9wgyv8/extrait-80956.mp4",
         "by": "claude"
+      },
+      "crop": {
+        "z": 1.26,
+        "x": 50,
+        "y": 50,
+        "t": false
       }
     },
     "s7280": {
