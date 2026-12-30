@@ -3760,12 +3760,14 @@
       }
     },
     "s9949": {
+      "dir": "Erige Sehiri",
       "crop": {
         "z": 1.3,
         "x": 50,
         "y": 50,
         "t": false
-      }
+      },
+      "prod": ""
     },
     "s9956": {
       "img": "https://d3toxii6rvamjf.cloudfront.net/depot/49qnciw8gdu5e73h76qa/vignette.webp",
