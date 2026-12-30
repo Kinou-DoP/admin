@@ -49,11 +49,17 @@
       "genre": "FEATURE FILM",
       "extras": [
         {
-          "link": "https://kinou.slateapp.com/work/promis-le-ciel-extrait",
           "title": "PROMIS LE CIEL - Extrait",
-          "video": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/10051/30d0060b-842b-11f0-9ce3-0215583debcb.mp4",
-          "img": "https://images.slatecdn.net/QYj9knO6xlVQPv-hrB8FHA9JhrTZyzJXU7ZvYV508-s/rs:fill:1440:810:1/q:80/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy85/ZWJhOTFmOC05YTUx/LTRlMTYtYTQ0OC0w/MzU4ZDMxZTJkY2Mv/Y2FwdHVyZS1kLWVj/cmFuLTIwMjUtMDkt/MDItYS0xMC40MS4x/Ni5wbmc?v=1&format=webp",
-          "full": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/f2dac955-4e88-4da0-98a7-ac968f902ebf-1280x720.2500.mp4"
+          "video": "https://d3toxii6rvamjf.cloudfront.net/kinou/production/clips/10051/30d0060b-842b-11f0-9ce3-0215583debcb.mp4",
+          "img": "https://d3toxii6rvamjf.cloudfront.net/thumbs/kinou/production/clips/9eba91f8-9a51-4e16-a448-0358d31e2dcc/capture-d-ecran-2025-09-02-a-10.41.16-1600.webp",
+          "full": "https://d3toxii6rvamjf.cloudfront.net/kinou/production/clips/f2dac955-4e88-4da0-98a7-ac968f902ebf-1280x720.2500.mp4"
+        },
+        {
+          "title": "PROMIS LE CIEL - Extrait",
+          "full": "https://d3toxii6rvamjf.cloudfront.net/kinou/production/clips/f2dac955-4e88-4da0-98a7-ac968f902ebf-1280x720.2500.mp4",
+          "video": "https://d3toxii6rvamjf.cloudfront.net/kinou/production/clips/10051/30d0060b-842b-11f0-9ce3-0215583debcb.mp4",
+          "img": "https://d3toxii6rvamjf.cloudfront.net/thumbs/kinou/production/clips/9eba91f8-9a51-4e16-a448-0358d31e2dcc/capture-d-ecran-2025-09-02-a-10.41.16-1600.webp",
+          "key": "s10051"
         }
       ],
       "title": "Promis Le Ciel",
@@ -70,7 +76,21 @@
           "9adb5e8f17c8": "Prix de la Critique, Cinemamed 2025",
           "107c8b31f5d6": "Prix Les Grenades, Cinemamed 2025",
           "3b0fbb32e2f2": "Official selection • Un certain regard, Festival de Cannes 2025"
-        }
+        },
+        "year": "2025",
+        "ratio": "2.39",
+        "camera": "ARRI Alexa Mini LF",
+        "lenses": "Panavision Panaspeed",
+        "auto": [
+          "year",
+          "ratio",
+          "camera",
+          "lenses"
+        ],
+        "autoSrc": [
+          "https://www.panavision.com/highlights/credits/credits-detail/promis-le-ciel",
+          "https://britishcinematographer.co.uk/frida-marzouk-afc-promised-sky/"
+        ]
       }
     },
     "9977": {
@@ -1105,7 +1125,19 @@
           "0c6be8dca49d": "Prix du public, Festival du film de Doha 2025",
           "8d068dfdc400": "Official selection, Chicago International Film Festival 2025",
           "f18caaa965d9": "Official selection • Semaine internationale de la critique, Mostra de Venise • Semaine internationale de la critique 2025"
-        }
+        },
+        "year": "2025",
+        "runtime": "94",
+        "starring": "Mihad Murtada, Rabha Mohamed Mahmoud, Talaat Fareed, Mohamed Musa, Hassan Kassala",
+        "auto": [
+          "year",
+          "runtime",
+          "starring"
+        ],
+        "autoSrc": [
+          "https://en.wikipedia.org/wiki/Cotton_Queen_(2025_film)",
+          "https://www.cnc.fr/cinema/actualites/cotton-queen--une-chronique-politique-et-sociale-produite-entre-la-france-lallemagne-et-la-palestine_2634645"
+        ]
       }
     },
     "10771": {
@@ -1383,8 +1415,36 @@
           "f7ddf7ee8c2a": "Official selection • Stockholm Competition, Festival international du film de Stockholm 2025",
           "4ce0b1c6a0c7": "Official selection, International Film Festival Rotterdam 2025",
           "40f12481848e": "Official selection • World Cinema Dramatic Competition, Sundance Film Festival 2025"
+        },
+        "year": "2025",
+        "runtime": "100",
+        "starring": "Eya Bellagha, Slim Baccar, Sondos Belhassen, Lobna Noomene, Maya Blouza",
+        "auto": [
+          "year",
+          "runtime",
+          "starring"
+        ],
+        "autoSrc": [
+          "https://en.wikipedia.org/wiki/Where_the_Wind_Comes_From",
+          "https://cineuropa.org/film/471798",
+          "https://iffr.com/en/iffr/2025/films/where-the-wind-comes-from"
+        ]
+      },
+      "extras": [
+        {
+          "title": "WHERE THE WIND COMES FROM Clip  NEXT WAVE 2025",
+          "full": "https://d3toxii6rvamjf.cloudfront.net/kinou/production/clips/b1abbb55-9e18-4702-a491-27043a6f04dc-1280x720.2500.mp4",
+          "img": "https://d3toxii6rvamjf.cloudfront.net/thumbs/kinou/production/clips/9952-68519c2cc6e6b2.69763971-7a69388369f4399b209333cea6875738-1600.webp",
+          "key": "s9952"
+        },
+        {
+          "title": "Where The Wind Comes From | Trailer",
+          "full": "https://d3toxii6rvamjf.cloudfront.net/kinou/production/clips/99f84735-944a-4591-87dd-b0327d6f128f-1280x720.2500.mp4",
+          "video": "https://d3toxii6rvamjf.cloudfront.net/kinou/production/clips/10198/0cf7cb9d-b3eb-11f0-9ce3-0215583debcb.mp4",
+          "img": "https://d3toxii6rvamjf.cloudfront.net/thumbs/kinou/production/clips/b0088644-66e3-4a7c-ada8-d798c97acd88/capture-d-ecran-2025-10-28-a-11.42.57-1600.webp",
+          "key": "s10198"
         }
-      }
+      ]
     },
     "11171": {
       "zoom": 1.36,
@@ -1756,7 +1816,12 @@
           "f9711d21663f": "Valois des étudiants, Festival du film francophone d'Angoulême 2026",
           "353584b328f1": "Prix du jury étudiant, Festival du Film Francophone d'Angoulême 2026",
           "3b03be4eb757": "Official selection • Compétition officielle, Festival du Film Francophone d'Angoulême 2026"
-        }
+        },
+        "starring": "Nina Meurisse, Sofian Khammes, Jeanne Balibar",
+        "year": "2026",
+        "runtime": "100 min",
+        "synopsis": "Charlie et Hicham, la trentaine, s’aiment follement mais ne parviennent pas à avoir d’enfant : leur couple est confronté à l’infécondité. Ils entament alors un parcours d’Aide Médicale à la Procréation. Pendant trois ans, entre espoirs et déceptions, ils vont mettre leur amour et leurs corps à l’épreuve, vivre une odyssée qui va les bouleverser…",
+        "synopsisEn": "Charlie and Hicham, both in their thirties, are madly in love but unable to have a child. Their relationship is confronted with infertility, and they embark on a journey of medically assisted reproduction. Over the course of three years, between hopes and disappointments, they will put their love and bodies to the test, embarking on an odyssey that will change them forever…"
       },
       "poster": "fiction/11342-mwm7wu1o.webp"
     },
