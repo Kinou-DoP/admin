@@ -20328,6 +20328,12 @@
         "d": 3.208,
         "v": "https://d3toxii6rvamjf.cloudfront.net/nous/9vfyq4w9vj4evm/extrait-98583.mp4",
         "by": "claude"
+      },
+      "crop": {
+        "z": 1.33,
+        "x": 50,
+        "y": 50,
+        "t": false
       }
     },
     "s7169": {
