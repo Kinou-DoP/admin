@@ -4,6 +4,9 @@
   "hue": 33,
   "bundle": "https://kinou.slateapp.com/bundles/a5023437-e749-11f1-952e-02ffedfede17",
   "open": 10916,
+  "showcase": [
+    "NARRATIVE"
+  ],
   "overrides": {
     "5463": {
       "title": "Koba Lad - Coffre Plein Ft. Maes Zed"
