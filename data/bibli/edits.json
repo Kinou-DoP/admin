@@ -21024,11 +21024,17 @@
       }
     },
     "s7122": {
+      "img": "https://d3toxii6rvamjf.cloudfront.net/depot/z2v3f3utcgqyxwv7zckk/010_o-jpg.webp",
       "snip": {
         "s": 130.2,
         "d": 4.28,
         "v": "https://d3toxii6rvamjf.cloudfront.net/nous/d48o0mj67suc4e/extrait-130200.mp4",
         "by": "claude"
+      },
+      "hist": {
+        "img": [
+          "https://images.slatecdn.net/Aok88HIJYFdeOc-1C31b0m77d4q06-N6iAxT95R3ufE/rs:fill:1440:810:1/q:80/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy9j/ODNiMzRhMy05NDc5/LTRmZGYtYWZlNS04/MTA4YjFmNjMzYjcv/Y2FwdHVyZS1kLWVj/cmFuLTIwMjMtMDQt/MjAtYS0xNS40NC4z/Ny5wbmc?v=1&format=webp"
+        ]
       },
       "extras": [
         {
