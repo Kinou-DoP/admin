@@ -20456,6 +20456,12 @@
         "d": 2.7,
         "v": "https://d3toxii6rvamjf.cloudfront.net/nous/5w858sd5i55vbz/extrait-42033.mp4",
         "by": "claude"
+      },
+      "crop": {
+        "z": 1.15,
+        "x": 50,
+        "y": 50,
+        "t": false
       }
     },
     "s5449": {
