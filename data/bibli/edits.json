@@ -19623,6 +19623,12 @@
         "d": 3.96,
         "v": "https://d3toxii6rvamjf.cloudfront.net/nous/62ezz54gdlxtp4/extrait-30720.mp4",
         "by": "claude"
+      },
+      "crop": {
+        "z": 1.11,
+        "x": 50,
+        "y": 50,
+        "t": false
       }
     },
     "s7170": {
