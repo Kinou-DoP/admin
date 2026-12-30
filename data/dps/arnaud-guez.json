@@ -6,7 +6,21 @@
   "open": 10761,
   "overrides": {
     "10759": {
-      "title": "In Der Luft"
+      "title": "In Der Luft",
+      "info": {
+        "year": "2024",
+        "runtime": "21 min",
+        "starring": "Gauthier Erbs, Jérémy Kobler, Lucas Fauth, Jonathan Schuler",
+        "auto": [
+          "year"
+        ],
+        "autoSrc": [
+          "https://www.cnc.fr/professionnels/visas-et-classification/161060",
+          "https://www.imdb.com/title/tt33410367"
+        ],
+        "ratio": "1.66",
+        "synopsis": "Au cœur de Sarreguemines, Hugo vit l’été de ses 15 ans entre la gare et les friches industrielles de la ville. Quand il n’est pas sur sa moto, il trompe son manque d’assurance en s’improvisant leader de son trio de copains. Aujourd’hui, ils viennent de mettre la main sur un authentique pistolet : c’est l’occasion ou jamais de prouver sa valeur auprès des adultes de la zone commerciale."
+      }
     },
     "10760": {
       "title": "Je Suis Une Retrouvaille",
@@ -17,26 +31,66 @@
       "title": "La Danse des Renards",
       "zoom": 1.2,
       "info": {
-        "awards": "Nominated, Best Cinematography • First or Second Feature, Prix AFC 2027",
+        "awards": "Nominated, Best Cinematography • First or Second Feature, Prix AFC 2027\nQuinzaine des Cinéastes, Festival de Cannes 2025\nPrix SACD\nPrix Label Europa Cinemas\nPrix du jury Pass Culture\nPrix d’interprétation masculine, Festival 2 Valenciennes\nPrix d’interprétation masculine, Premiers Plans d’Angers",
         "awardsFrom": {
           "f2bc03a9ab13": "Nominated, Best Cinematography • First or Second Feature, Prix AFC 2027"
-        }
+        },
+        "year": "2026",
+        "runtime": "92 min",
+        "camera": "ARRI Alexa Mini",
+        "lenses": "Zeiss Standard",
+        "starring": "Samuel Kircher, Faycal Anaflous, Anna Heckel, Jean-Baptiste Durand",
+        "auto": [
+          "camera",
+          "lenses"
+        ],
+        "autoSrc": [
+          "https://www.unifrance.org/film/61432",
+          "https://www.afcinema.com/Arnaud-Guez-looks-back-on-the-technical-and-aesthetic-choices-for-Wild-Foxes-by-Valery-Carnoy.html?lage=1",
+          "https://www.offi.fr/cinema/evenement/la-danse-des-renards-105013.html",
+          "https://www.pathe.fr/films/la-danse-des-renards-48320"
+        ],
+        "synopsis": "Dans un internat sportif, Camille, un jeune boxeur virtuose, est sauvé in extremis d'un accident mortel par son meilleur ami Matteo. Alors que les médecins le pensent guéri, une douleur inexpliquée l'envahit peu à peu, jusqu'à remettre en question ses rêves de grandeur.",
+        "ratio": "1.5"
       }
     },
     "10762": {
       "title": "Le Goût Framboise",
       "zoom": 1.37,
-      "zoomThumb": true
+      "zoomThumb": true,
+      "info": {
+        "year": "2018",
+        "runtime": "15 min",
+        "ratio": "2.39",
+        "starring": "Stéphanie Van Vyve, Christelle Cornil",
+        "synopsis": "Aslinn, astronaute, va partir sur Mars pour une mission d'implantation. Un aller sans retour. Elle passe sa dernière journée sur Terre en compagnie de sa soeur, au milieu du champ d'éoliennes de leur enfance."
+      }
     },
     "10763": {
       "zoom": 1.34,
       "zoomThumb": true,
-      "title": "Le Premier Pas"
+      "title": "Le Premier Pas",
+      "info": {
+        "year": "2018",
+        "auto": [
+          "year"
+        ],
+        "autoSrc": [
+          "https://grenzlandfilmtage-selb.de/en/programm/le-premier-pas,2573.html"
+        ]
+      }
     },
     "10764": {
       "zoom": 1.36,
       "zoomThumb": true,
-      "title": "Maintenant On peut mourir tranquille"
+      "title": "Maintenant On peut mourir tranquille",
+      "info": {
+        "year": "2018",
+        "runtime": "4 min",
+        "ratio": "1.33",
+        "synopsis": "Le soir de la finale de coupe du monde 98, un flic en planque attend dans sa camionnette de surveillance. Avec son collègue, ils doivent faire tomber un gros poisson. Mais tout ne va pas se passer comme prévu.",
+        "starring": "Georges Siatidis, Ronald Leclercq, Valéry Carnoy"
+      }
     },
     "10765": {
       "zoom": 1.17,
@@ -44,23 +98,66 @@
       "title": "Ma Planète"
     },
     "10766": {
-      "title": "Ta Fille"
+      "title": "Ta Fille",
+      "info": {
+        "year": "2022",
+        "runtime": "14 min",
+        "ratio": "1.85",
+        "synopsis": "Après la mort de son père qu'elle a peu connu, Clara se rend au théâtre où il performait en tant que drag queen pour trier ses costumes.",
+        "starring": "Saffiya Laabab, Luna Yemin"
+      }
     },
     "10767": {
       "title": "Titan",
       "zoom": 1.04,
-      "zoomThumb": true
+      "zoomThumb": true,
+      "info": {
+        "year": "2021",
+        "runtime": "19 min",
+        "starring": "Mathéo Kabati, Jef Cuppens, Marcel Degotte, Killyan Guetchoum-Robert, Phénix Brossard",
+        "auto": [
+          "year"
+        ],
+        "autoSrc": [
+          "https://psfilmfest.org/2022-shortfest/film-finder/titan",
+          "https://www.cnc.fr/professionnels/visas-et-classification/154211",
+          "https://es.unifrance.org/pelicula/52182/titan"
+        ],
+        "ratio": "1.85",
+        "synopsis": "Nathan, treize ans, s’apprête à retrouver la bande de son nouvel ami Malik, pour participer à un étrange rituel d‘intégration."
+      }
     },
     "10768": {
       "title": "Un Père",
       "zoom": 1.05,
-      "zoomThumb": true
+      "zoomThumb": true,
+      "info": {
+        "year": "2020",
+        "starring": "Camille Claris, Jean Fornerod, Megan Northam",
+        "synopsis": "Pour Agathe, la possibilité d'une vie nouvelle se dessine lorsqu'elle reçoit sa lettre d'admission à l'école de cirque dont elle rêve secrètement. Mais encore faut-il annoncer la nouvelle à son père, Jean-Pierre, dont l'ambition est d'élverer sa fille au rang de championne de gymnastique.",
+        "ratio": "1.85",
+        "runtime": "21 min"
+      }
     },
     "10769": {
-      "title": "Zone Blanche"
+      "title": "Zone Blanche",
+      "info": {
+        "year": "2024",
+        "runtime": "21 min",
+        "ratio": "1.66",
+        "synopsis": "Amerigo a 15 ans. Sa mère est électrosensible, une maladie qui les pousse à vivre dans la montagne en Corse où les ondes ne passent pas. Un jour, Amerigo découvre qu'une antenne relais va être construite à côté.",
+        "starring": "Igor van Dessel, Christelle Cornil, Lucie Giuntini"
+      }
     },
     "10869": {
-      "title": "Sour Milk"
+      "title": "Sour Milk",
+      "info": {
+        "year": "2026",
+        "runtime": "14 min",
+        "ratio": "1.85",
+        "starring": "Alexia Depicker, Delphine Bibet, Pierre Gervais",
+        "synopsis": "Laure rend visite à sa mère Gioia, hospitalisée aux Urgences. L’atmosphère est lourde, suspendue entre silences gênés, banalités échangées et gestes maladroits. Si Gioia se montre fragile, digne et affectueuse, Laure, elle, semble distante, froide, presque cruelle. Mais derrière cette apparente dureté se cache une colère ancienne, nourrie par des années de suspicion : sa mère feint-elle la maladie, une fois encore ?"
+      }
     }
   },
   "about": {
