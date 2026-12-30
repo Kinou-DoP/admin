@@ -19868,6 +19868,12 @@
         "d": 4.6,
         "v": "https://d3toxii6rvamjf.cloudfront.net/nous/otpydnws3hltku/extrait-4280.mp4",
         "by": "claude"
+      },
+      "crop": {
+        "z": 1.38,
+        "x": 50,
+        "y": 50,
+        "t": false
       }
     },
     "s4327": {
