@@ -18920,6 +18920,12 @@
         "d": 5,
         "v": "https://d3toxii6rvamjf.cloudfront.net/nous/5s9njvvj2164ca/extrait-7125.mp4",
         "by": "claude"
+      },
+      "crop": {
+        "z": 1.08,
+        "x": 50,
+        "y": 50,
+        "t": false
       }
     },
     "s3538": {
