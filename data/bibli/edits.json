@@ -19490,6 +19490,12 @@
         "d": 6.875,
         "v": "https://d3toxii6rvamjf.cloudfront.net/nous/ndy8nuho7wgnni/extrait-227958.mp4",
         "by": "claude"
+      },
+      "crop": {
+        "z": 1.09,
+        "x": 50,
+        "y": 50,
+        "t": false
       }
     },
     "s7164": {
