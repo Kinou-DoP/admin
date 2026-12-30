@@ -19809,6 +19809,12 @@
         "d": 5,
         "v": "https://d3toxii6rvamjf.cloudfront.net/nous/rcb912xxggshim/extrait-6160.mp4",
         "by": "claude"
+      },
+      "crop": {
+        "z": 1.37,
+        "x": 50,
+        "y": 50,
+        "t": false
       }
     },
     "s6226": {
