@@ -21152,7 +21152,13 @@
           "img": "https://images.slatecdn.net/MuHHLkTeQcGQzTU8mhGt_z4I-flVTRXBC2Mcxdu87g0/w:1440/q:100/aHR0cHM6Ly9zMy11/cy13ZXN0LTEuYW1h/em9uYXdzLmNvbS9t/ZWRpYS11cy13ZXN0/c2xhdGVhcHBjb20v/a2lub3UvcHJvZHVj/dGlvbi9jbGlwcy85/MmViOGNkNC0yZjcx/LTRiZjUtODIyYS0w/M2I1OGU0ZjNmZGQv/Y2FwdHVyZS1kLWVj/cmFuLTIwMjMtMDQt/MjAtYS0xNS4yOS4w/MS5wbmc.webp",
           "key": "s7118"
         }
-      ]
+      ],
+      "crop": {
+        "z": 1.08,
+        "x": 50,
+        "y": 50,
+        "t": false
+      }
     },
     "s7160": {
       "snip": {
