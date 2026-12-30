@@ -3798,7 +3798,17 @@
           ],
           "up": true
         }
-      ]
+      ],
+      "pend": {
+        "snip": {
+          "path": "data/encode/rapide-1798654210222-ldwyf.json",
+          "id": "myag9yumz3puu7",
+          "s": 69.458,
+          "d": 0.584,
+          "pj": "[{\"s\":69.458,\"d\":0.584},{\"s\":73.375,\"d\":1.25},{\"s\":5.625,\"d\":0.834},{\"s\":25.375,\"d\":1}]",
+          "from": "https://d1ko11x0ybxl0h.cloudfront.net/kinou/production/clips/35eeb075-a85a-4243-b4c2-f92bd70817b1-1280x720.2500.mp4"
+        }
+      }
     },
     "s9951": {
       "crop": {
