@@ -19909,6 +19909,12 @@
         "d": 4.72,
         "v": "https://d3toxii6rvamjf.cloudfront.net/nous/zsqy1ccvtxcxk9/extrait-360.mp4",
         "by": "claude"
+      },
+      "crop": {
+        "z": 1.35,
+        "x": 50,
+        "y": 50,
+        "t": false
       }
     },
     "s3266": {
