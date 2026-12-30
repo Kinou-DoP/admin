@@ -22412,7 +22412,67 @@
             "https://d3toxii6rvamjf.cloudfront.net/depot/dmepbkzh3urzr674apri/007_o-jpeg.webp",
             "https://d3toxii6rvamjf.cloudfront.net/depot/dmepbkzh3urzr674apri/008_o-jpeg.webp"
           ],
-          "up": true
+          "up": true,
+          "crop": {
+            "w": 1,
+            "h": 1,
+            "l": 0,
+            "t": 0,
+            "ar": 1.5,
+            "per": {
+              "https://d3toxii6rvamjf.cloudfront.net/depot/dmepbkzh3urzr674apri/003_o-jpeg.webp": {
+                "w": 0.8444206255024308,
+                "h": 1,
+                "l": 0.07742602304482638,
+                "t": 0,
+                "ar": 1.501
+              },
+              "https://d3toxii6rvamjf.cloudfront.net/depot/dmepbkzh3urzr674apri/004_o-jpeg.webp": {
+                "w": 0.8444206255024308,
+                "h": 1,
+                "l": 0.07742602304482638,
+                "t": 0,
+                "ar": 1.501
+              },
+              "https://d3toxii6rvamjf.cloudfront.net/depot/dmepbkzh3urzr674apri/005_o-jpeg.webp": {
+                "w": 0.8444206255024308,
+                "h": 1,
+                "l": 0.07742602304482638,
+                "t": 0,
+                "ar": 1.501
+              },
+              "https://d3toxii6rvamjf.cloudfront.net/depot/dmepbkzh3urzr674apri/006_o-jpeg.webp": {
+                "w": 0.8444206255024308,
+                "h": 1,
+                "l": 0.07742602304482638,
+                "t": 0,
+                "ar": 1.501
+              },
+              "https://d3toxii6rvamjf.cloudfront.net/depot/dmepbkzh3urzr674apri/007_o-jpeg.webp": {
+                "w": 0.8444206255024308,
+                "h": 1,
+                "l": 0.07742602304482638,
+                "t": 0,
+                "ar": 1.501
+              },
+              "https://d3toxii6rvamjf.cloudfront.net/depot/dmepbkzh3urzr674apri/008_o-jpeg.webp": {
+                "w": 0.8444206255024308,
+                "h": 1,
+                "l": 0.07742602304482638,
+                "t": 0,
+                "ar": 1.501
+              }
+            },
+            "presets": [
+              {
+                "n": "Cadre 1",
+                "l": 0.07742602304482638,
+                "t": 0,
+                "w": 0.8444206255024308,
+                "h": 1
+              }
+            ]
+          }
         }
       ]
     }
