@@ -18391,7 +18391,25 @@
         "d": 4.719,
         "v": "https://d3toxii6rvamjf.cloudfront.net/nous/85bmgqzo0wcb2g/extrait-17532.mp4",
         "by": "claude"
-      }
+      },
+      "extras": [
+        {
+          "title": "Stills",
+          "stills": [
+            "https://d3toxii6rvamjf.cloudfront.net/depot/emzkdkvitq393jw4ep7g/001_o-jpeg.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/emzkdkvitq393jw4ep7g/002_o-jpeg.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/emzkdkvitq393jw4ep7g/003_o-jpeg.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/emzkdkvitq393jw4ep7g/004_o-jpeg.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/emzkdkvitq393jw4ep7g/005_o-jpeg.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/emzkdkvitq393jw4ep7g/006_o-jpeg.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/emzkdkvitq393jw4ep7g/007_o-jpeg.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/emzkdkvitq393jw4ep7g/008_o-jpeg.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/emzkdkvitq393jw4ep7g/009_o-jpeg.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/emzkdkvitq393jw4ep7g/010_o-jpeg.webp"
+          ],
+          "up": true
+        }
+      ]
     },
     "s9403": {
       "snip": {
