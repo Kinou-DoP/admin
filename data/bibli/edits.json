@@ -3671,7 +3671,24 @@
         "x": 50,
         "y": 50,
         "t": false
-      }
+      },
+      "extras": [
+        {
+          "title": "Stills",
+          "stills": [
+            "https://d3toxii6rvamjf.cloudfront.net/depot/xr54rb28wmnbxbqpjnut/001_o-png.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/xr54rb28wmnbxbqpjnut/002_o-png.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/xr54rb28wmnbxbqpjnut/003_o-png.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/xr54rb28wmnbxbqpjnut/004_o-png.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/xr54rb28wmnbxbqpjnut/005_o-png.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/xr54rb28wmnbxbqpjnut/006_o-png.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/xr54rb28wmnbxbqpjnut/007_o-png.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/xr54rb28wmnbxbqpjnut/008_o-png.webp",
+            "https://d3toxii6rvamjf.cloudfront.net/depot/xr54rb28wmnbxbqpjnut/009_o-png.webp"
+          ],
+          "up": true
+        }
+      ]
     },
     "s10709": {
       "crop": {
