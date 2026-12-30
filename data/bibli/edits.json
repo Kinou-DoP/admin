@@ -19686,6 +19686,12 @@
         "v": "https://d3toxii6rvamjf.cloudfront.net/nous/jg4grdbyuclkbj/extrait-60560.mp4",
         "by": "claude",
         "check": true
+      },
+      "crop": {
+        "z": 1.36,
+        "x": 50,
+        "y": 50,
+        "t": false
       }
     },
     "s3278": {
